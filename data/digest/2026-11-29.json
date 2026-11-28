@@ -1,0 +1,686 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T06:31:20.130563+09:00",
+  "stats": {
+    "fetched": 724,
+    "unique": 683,
+    "new": 208,
+    "clusters": 200,
+    "selected": 30
+  },
+  "items": [
+    {
+      "id": "e32c52b3e0a509e7",
+      "title": "Lenovo launches new 24.5-inch 75Hz portable AI smart display that doubles as a desktop monitor",
+      "url": "https://www.gizmochina.com/2026/11/28/lenovo-lecoo-ai-smart-display-launched-specs-price/",
+      "canonical": "https://www.gizmochina.com/2026/11/28/lenovo-lecoo-ai-smart-display-launched-specs-price",
+      "summary": "Lenovo has announced the Lecoo AI Portable Smart Display in China, a 24.5-inch monitor that operates independently on battery power. The device is priced at 1,799 yuan ($269), with an introductory launch price of 1,599 yuan ($239). Lenovo Lecoo AI Portable Smart Display Specs The hardware is built around a 24.5-inch VA panel with a [&#8230;] The post Lenovo launches new 24.5-inch 75Hz portable AI ",
+      "published": "2026-11-28T21:03:53+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 18,
+      "reasons": [
+        "+3 announced",
+        "+3 launch",
+        "+3 price",
+        "+3 specs",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "b16dc1f4e5f49924",
+      "title": "VZMORE iX9 Max mini PC review – Part 3: Ubuntu 26.04 Linux",
+      "url": "https://www.cnx-software.com/2026/11/28/vzmore-ix9-max-mini-pc-review-part-3-ubuntu-26-04-linux/",
+      "canonical": "https://www.cnx-software.com/2026/11/28/vzmore-ix9-max-mini-pc-review-part-3-ubuntu-26-04-linux",
+      "summary": "After checking out the hardware with an unboxing and a teardown of the VZMORE iX9 Max mini PC in the first part of the review, we tested the Intel Core Ultra 9 185H Meteor Lake mini PC on Windows 11 Pro using different &#8220;V-Boost Pro&#8221; power modes and compared the results to the very similar GEEKOM IT13 Max model in the second part. We&#8217;ve now had time to install Ubuntu 26.04.1 and t",
+      "published": "2026-11-28T08:06:38+00:00",
+      "source_id": "cnx_software",
+      "source": "CNX Software",
+      "category": "weird",
+      "tier": 2,
+      "kind": "news",
+      "score": 17,
+      "reasons": [
+        "+5 teardown",
+        "+4 review",
+        "+4 mini pc",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "72b3245db39b8b08",
+      "title": "Vivo X500e launches with 6.59-inch 1.5K AMOLED, 50MP 3x periscope, 7,200mAh battery",
+      "url": "https://www.gizmochina.com/2026/11/28/vivo-x500e-launched/",
+      "canonical": "https://www.gizmochina.com/2026/11/28/vivo-x500e-launched",
+      "summary": "Vivo recently unveiled the Vivo X500 series in multiple markets. The China lineup includes the X500, X500 Pro, and X500 Pro Max, while global markets get those phones plus a new addition, the Vivo X500e, stylized as Vivo X500 E. It succeeds last year&#8217;s X300e and has now launched in Russia with a 7,200mAh battery, [&#8230;] The post Vivo X500e launches with 6.59-inch 1.5K AMOLED, 50MP 3x peri",
+      "published": "2026-11-28T17:32:28+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 17,
+      "reasons": [
+        "+4 unveil",
+        "+3 launch",
+        "+3 tier1",
+        "+3 fresh",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "Notebookcheck (Smartphone)"
+      ],
+      "related_urls": [
+        "https://www.notebookcheck.net/Vivo-unveils-mid-range-phone-with-7-200mAh-battery-144Hz-AMOLED-display-and-50MP-periscope-camera.1461892.0.html"
+      ]
+    },
+    {
+      "id": "8ecc510df592460e",
+      "title": "A modular smartphone with a de-Googled OS, a $25 E Ink Dev Kit, and a Cyberdeck that runs on power tool batteries: Liliputing News Roundup",
+      "url": "https://liliputing.com/a-modular-smartphone-with-a-de-googled-os-a-25-e-ink-dev-kit-and-a-cyberdeck-that-runs-on-power-tool-batteries-liliputing-news-roundup/",
+      "canonical": "https://liliputing.com/a-modular-smartphone-with-a-de-googled-os-a-25-e-ink-dev-kit-and-a-cyberdeck-that-runs-on-power-tool-batteries-liliputing-news-roundup",
+      "summary": "The new AYN Odin3 Portal is a 1 pound (450 gram) Android gaming handheld with a Qualcomm Dragonwing Q8 processor, 9,000 mAh battery, active cooling, hall-effect joysticks • The Arduino VENTUNO Q launched for a $299 promo price in August, but it's getting a price hike to $399 for its retail price • This custom cyberdeck takes the guts of a mini PC and stuffs them into a 3D printed case with a custo",
+      "published": "2026-10-20T19:26:05+00:00",
+      "source_id": "liliputing",
+      "source": "Liliputing",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 16,
+      "reasons": [
+        "+3 launch",
+        "+3 price",
+        "+4 mini pc",
+        "+4 handheld",
+        "+4 e ink",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "1d65ae42ded12006",
+      "title": "Apple HomePod mini 2's (Product) Red version surfaces ahead of rumored launch",
+      "url": "https://www.gsmarena.com/apple_homepod_mini_2_product_red_images-news-75687.php",
+      "canonical": "https://www.gsmarena.com/apple_homepod_mini_2_product_red_images-news-75687.php",
+      "summary": "Apple announced the HomePod mini 2 in October, which comes in five colors: white, blue, green, pink, and midnight. We recently heard that Apple is planning to launch a (Product) Red version of the HomePod mini 2 on December 1, adding a new color to the lineup. There's no confirmation from Apple yet, but a couple of images of the (Product) Red HomePod mini 2 have surfaced, giving us an early look a",
+      "published": "2026-11-28T12:03:04+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 16,
+      "reasons": [
+        "+3 announced",
+        "+3 launch",
+        "+3 tier1",
+        "+3 fresh",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "9to5Mac"
+      ],
+      "related_urls": [
+        "https://9to5mac.com/2026/11/27/productred-homepod-mini-2-seemingly-surfaces-ahead-of-rumored-announcement/"
+      ]
+    },
+    {
+      "id": "706961f5407ce749",
+      "title": "The name of OnePlus' next tablet leaks along with its launch date",
+      "url": "https://www.gsmarena.com/the_name_of_oneplus_next_tablet_leaks_along_with_its_launch_date-news-75681.php",
+      "canonical": "https://www.gsmarena.com/the_name_of_oneplus_next_tablet_leaks_along_with_its_launch_date-news-75681.php",
+      "summary": "The OnePlus Pad Go 2 was launched in December of last year and now the company is allegedly preparing to unveil a new member of this family. According to a tipster on X, OnePlus is currently putting the finishing touches on the OnePlus Pad Go 2r. This device will apparently be launching in India on December 9. Unfortunately, there are absolutely no details about its specs or pricing yet. So all we",
+      "published": "2026-11-28T03:04:02+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 12,
+      "reasons": [
+        "+4 unveil",
+        "+3 launch",
+        "+3 specs",
+        "-8 in india",
+        "+3 tier1",
+        "+3 fresh",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "Notebookcheck (Smartphone)"
+      ],
+      "related_urls": [
+        "https://www.notebookcheck.net/New-OnePlus-tablet-launch-date-leaked.1461714.0.html"
+      ]
+    },
+    {
+      "id": "27a7932931f54d1c",
+      "title": "Warframe's Tau Expansion Is Big Enough To Be a Sequel and Lands on December 9",
+      "url": "https://www.techpowerup.com/355286/warframes-tau-expansion-is-big-enough-to-be-a-sequel-and-lands-on-december-9",
+      "canonical": "https://www.techpowerup.com/355286/warframes-tau-expansion-is-big-enough-to-be-a-sequel-and-lands-on-december-9",
+      "summary": "Since Warframe launched 13 years ago, the PvE, third-person looter-shooter has been confined to the Origin solar system—an in-game representation of the real-world solar system Earth is part of—but the game's next update, named Tau, changes that. The Tau update , now officially confirmed to be launching on December 9 on PC, Xbox, PlayStation, Android, Switch, and iOS, introduces a whole new solar ",
+      "published": "2026-11-28T05:16:32+00:00",
+      "source_id": "techpowerup",
+      "source": "TechPowerUp",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 12,
+      "reasons": [
+        "+3 launch",
+        "+3 official",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "05ac2095c02ffd5a",
+      "title": "Nebula P1 projector with detachable speakers gets $250 markdown",
+      "url": "https://www.androidauthority.com/soundcore-nebula-p1-black-friday-deal-3740618/",
+      "canonical": "https://www.androidauthority.com/soundcore-nebula-p1-black-friday-deal-3740618",
+      "summary": "The Nebula P1 drops to $549, its lowest price yet, with two wireless speakers you can place around the room.",
+      "published": "2026-11-28T13:21:21+00:00",
+      "source_id": "androidauthority",
+      "source": "Android Authority",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 12,
+      "reasons": [
+        "+3 price",
+        "+3 projector",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "c294e1ada5aa2734",
+      "title": "Japanese brand intros affordable laptops with up to 64 GB RAM and 10-core CPU",
+      "url": "https://www.notebookcheck.net/Japanese-brand-intros-affordable-laptops-with-up-to-64-GB-RAM-and-10-core-CPU.1461017.0.html",
+      "canonical": "https://www.notebookcheck.net/Japanese-brand-intros-affordable-laptops-with-up-to-64-GB-RAM-and-10-core-CPU.1461017.0.html",
+      "summary": "Well-known Japanese brand Iiyama has introduced two new affordably priced laptops featuring a powerful Raptor Lake-H CPU. However, the rest of the laptop's spec sheet is very mediocre and does not sport any fancy features.",
+      "published": "2026-11-28T01:17:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 11,
+      "reasons": [
+        "+3 price",
+        "+4 japan",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "3e34f41372361581",
+      "title": "New AMD-powered Lenovo laptop launches globally with 120Hz OLED and up to 32GB RAM",
+      "url": "https://www.notebookcheck.net/New-AMD-powered-Lenovo-laptop-launches-globally-with-120Hz-OLED-and-up-to-32GB-RAM.1461461.0.html",
+      "canonical": "https://www.notebookcheck.net/New-AMD-powered-Lenovo-laptop-launches-globally-with-120Hz-OLED-and-up-to-32GB-RAM.1461461.0.html",
+      "summary": "Lenovo has unveiled the 15AHP12, its latest AMD-powered IdeaPad Vibe laptop. The 15-inch model offers a choice of Hawk Point processors and can be configured with up to 32GB of RAM, a 65Wh battery, and a 2.1K OLED display with a 120Hz refresh rate.",
+      "published": "2026-11-28T05:31:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 11,
+      "reasons": [
+        "+4 unveil",
+        "+3 launch",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "b6b104dd1f9add4d",
+      "title": "GTA 6 takes 10 places in the UK's top 100 a week after launch",
+      "url": "https://www.notebookcheck.net/GTA-6-takes-10-places-in-the-UK-s-top-100-a-week-after-launch.1462058.0.html",
+      "canonical": "https://www.notebookcheck.net/GTA-6-takes-10-places-in-the-UK-s-top-100-a-week-after-launch.1462058.0.html",
+      "summary": "Ten songs linked to GTA 6 have entered the UK Official Singles Chart top 100 a week after the game's launch. Justice's Flower In A Hurricane, featuring Tame Impala, SZA and King Gizzard & The Lizard Wizard, has climbed to No. 3.",
+      "published": "2026-11-28T05:10:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 10,
+      "reasons": [
+        "+3 launch",
+        "+3 official",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "e20992d3aa0678e2",
+      "title": "WOLFBOX’s MF500Pro Cordless Leaf Blower Hits Its 90 Day Low Price Of $143.98 On Amazon, Get Hurricane-Level Power In The Palm Of Yours Hands",
+      "url": "https://wccftech.com/wolfbox-mf500pro-cordless-leaf-blower-for-less-than-150/",
+      "canonical": "https://wccftech.com/wolfbox-mf500pro-cordless-leaf-blower-for-less-than-150",
+      "summary": "We’ve mentioned WOLFBOX’s flagship MF500Pro cordless leaf blower from time to time, and the only reason we’re all praise about it is because of the power it brings to the table and the price customers have to pay for it right now. Typically, high-powered handheld air blowers capable of drying an entire car or clearing wet patio debris without dragging extension cords usually carry steep price tags",
+      "published": "2026-11-28T10:02:15+00:00",
+      "source_id": "wccftech",
+      "source": "Wccftech",
+      "category": "pc",
+      "tier": 3,
+      "kind": "news",
+      "score": 10,
+      "reasons": [
+        "+3 price",
+        "+4 handheld",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "b099b0493c4852e9",
+      "title": "XREAL AURA review: Is Android XR really worth it?",
+      "url": "https://www.androidauthority.com/xreal-aura-review-3739471/",
+      "canonical": "https://www.androidauthority.com/xreal-aura-review-3739471",
+      "summary": "The XREAL AURA is easily the best Android XR system you can buy today — if you actually need Android XR.",
+      "published": "2026-11-28T11:30:42+00:00",
+      "source_id": "androidauthority",
+      "source": "Android Authority",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 10,
+      "reasons": [
+        "+4 review",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "b4d4cdb9f988e707",
+      "title": "Unofficial 209 GB GTA 6 Windows repack reportedly surfaces just one week after console launch",
+      "url": "https://www.notebookcheck.net/Unofficial-209-GB-GTA-6-Windows-repack-reportedly-surfaces-just-one-week-after-console-launch.1462237.0.html",
+      "canonical": "https://www.notebookcheck.net/Unofficial-209-GB-GTA-6-Windows-repack-reportedly-surfaces-just-one-week-after-console-launch.1462237.0.html",
+      "summary": "An unofficial 208.62 GB Windows repack of Grand Theft Auto VI is reportedly circulating on Russian file-sharing networks. Based on the leaked Xbox build and the VIctory compatibility layer, the package comes with considerable hardware requirements, questionable performance and potentially serious security risks.",
+      "published": "2026-11-28T12:50:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 10,
+      "reasons": [
+        "+3 launch",
+        "+3 official",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "09ecd8ddb62954f5",
+      "title": "New Raspberry Pi alternative launches with eMMC storage, an NPU, and Wi-Fi",
+      "url": "https://www.notebookcheck.net/New-Raspberry-Pi-alternative-launches-with-eMMC-storage-an-NPU-and-Wi-Fi.1462317.0.html",
+      "canonical": "https://www.notebookcheck.net/New-Raspberry-Pi-alternative-launches-with-eMMC-storage-an-NPU-and-Wi-Fi.1462317.0.html",
+      "summary": "The Banana Pi BPI-M2C is a new single-board computer offering an alternative to the Raspberry Pi. It features a range of connectivity options, including support for external sensors, and is available to order now.",
+      "published": "2026-11-28T13:58:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 10,
+      "reasons": [
+        "+3 launch",
+        "+3 single-board",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "778b17ab67ee0edc",
+      "title": "I took two watches through a Spartan 10K, and now I understand the appeal of an ultralight smartwatch",
+      "url": "https://9to5google.com/2026/11/28/coros-pace-4-vs-amazfit-cheetah-2-ultra-spartan-race/",
+      "canonical": "https://9to5google.com/2026/11/28/coros-pace-4-vs-amazfit-cheetah-2-ultra-spartan-race",
+      "summary": "The Coros Pace 4 and Amazfit Cheetah 2 Ultra are in very different price brackets, but it wasn’t the price that ended up separating them the most. more…",
+      "published": "2026-11-28T16:37:14+00:00",
+      "source_id": "9to5google",
+      "source": "9to5Google",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 10,
+      "reasons": [
+        "+3 price",
+        "+3 smartwatch",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "3998f1bebec0bb25",
+      "title": "Android's Audio Sharing lets two earbuds stream from one phone, but LE Audio bugs hold it back",
+      "url": "https://www.androidpolice.com/androids-audio-sharing-lets-two-earbuds-stream-from-one-phone-but-le-audio-bugs-hold-it-back/",
+      "canonical": "https://www.androidpolice.com/androids-audio-sharing-lets-two-earbuds-stream-from-one-phone-but-le-audio-bugs-hold-it-back",
+      "summary": "I'm officially done sharing earbuds with my partner, as long as I can get the feature to actually work",
+      "published": "2026-11-28T20:00:10+00:00",
+      "source_id": "androidpolice",
+      "source": "Android Police",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 10,
+      "reasons": [
+        "+3 official",
+        "+3 earbuds",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "44e7c4df9d1ed5c9",
+      "title": "Microsoft PowerToys, Lenovo Think Centre X Ultra, and the Motorola T900 Pager Becomes A Modern Communicator: Liliputing News Roundup",
+      "url": "https://liliputing.com/microsoft-powertoys-lenovo-think-centre-x-ultra-and-the-motorola-t900-pager-becomes-a-modern-communicator-liliputing-news-roundup/",
+      "canonical": "https://liliputing.com/microsoft-powertoys-lenovo-think-centre-x-ultra-and-the-motorola-t900-pager-becomes-a-modern-communicator-liliputing-news-roundup",
+      "summary": "The Lenovo ThinkCentre X Ultra is a mini PC with support for up to Ryzen AI Max+ PRO 495 • This DIY project turns classic Motorola T900 pager with a QWERTY keyboard and monochrome LCD display into a modern communications device with an ES32-S3 for WiF, Bluetooth, and eventually LoRa and Meshtastic • MindRove taking pre-orders for a TypeAir \"wearable keyboard\" that's a Bluetooth input device for se",
+      "published": "2026-10-21T19:10:41+00:00",
+      "source_id": "liliputing",
+      "source": "Liliputing",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 9,
+      "reasons": [
+        "+4 pre-order",
+        "+4 mini pc",
+        "+3 keyboard",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "9f0963a35ff0fd39",
+      "title": "GTA Outside the USA Seems Unlikely: \"We Have Not Had a Lot of Conversations Over Doing It Anywhere Else\"",
+      "url": "https://www.techpowerup.com/355284/gta-outside-the-usa-seems-unlikely-we-have-not-had-a-lot-of-conversations-over-doing-it-anywhere-else",
+      "canonical": "https://www.techpowerup.com/355284/gta-outside-the-usa-seems-unlikely-we-have-not-had-a-lot-of-conversations-over-doing-it-anywhere-else",
+      "summary": "During the lead-up to the launch of the immensely successful GTA VI , it was revealed that Rockstar had previously considered setting a GTA game in Tokyo but had ultimately shelved the game, with former studio executive, Obbe Vermeij, commenting that part of the reason for backing out of an international GTA was the potential risk associated with such a high-budget game—Rockstar was effectively pl",
+      "published": "2026-11-28T01:03:08+00:00",
+      "source_id": "techpowerup",
+      "source": "TechPowerUp",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 9,
+      "reasons": [
+        "+3 launch",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "df4f31c5fec0fcb1",
+      "title": "EA's Iron Man Game Could Be Revealed at The Game Awards",
+      "url": "https://www.techpowerup.com/355285/eas-iron-man-game-could-be-revealed-at-the-game-awards",
+      "canonical": "https://www.techpowerup.com/355285/eas-iron-man-game-could-be-revealed-at-the-game-awards",
+      "summary": "It was recently revealed in an accidental post by the publisher itself that EA is preparing to reveal gameplay for an Iron Man game, with Motive Studios, the studio behind Star Wars Squadrons and the recent Dead Space remake, heading the development efforts. Beyond that, however, that first leak didn't really provide much information as to an expected launch date. However, a recent leak by MUTLeak",
+      "published": "2026-11-28T04:09:12+00:00",
+      "source_id": "techpowerup",
+      "source": "TechPowerUp",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 9,
+      "reasons": [
+        "+3 launch",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "f78f262ea5625f6e",
+      "title": "Samsung is working on Vision mode and Auto portrait for its Camera app",
+      "url": "https://www.gsmarena.com/samsung_is_working_on_vision_mode_and_auto_portrait_for_its_camera_app-news-75679.php",
+      "canonical": "https://www.gsmarena.com/samsung_is_working_on_vision_mode_and_auto_portrait_for_its_camera_app-news-75679.php",
+      "summary": "Samsung recently launched the One UI 9.5 beta for the Galaxy S26 series. Today some strings in that software point to two new Camera app features in the works, called Vision mode and Auto portrait. Vision would be a new mode sitting alongside Photo, Video, and the rest. It appears to show an AI-written summary of what's in front of you, along with tappable keywords and two buttons next to the shut",
+      "published": "2026-11-28T06:07:02+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 9,
+      "reasons": [
+        "+3 launch",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "58054d557cbb9aa2",
+      "title": "Citizen launches eight new Eco-Drive Axiom watches with ultra-clean dials & diamond accents",
+      "url": "https://www.gizmochina.com/2026/11/28/citizen-axiom-watches-launched-in-the-us-specs-price/",
+      "canonical": "https://www.gizmochina.com/2026/11/28/citizen-axiom-watches-launched-in-the-us-specs-price",
+      "summary": "Citizen has updated its US catalog with eight new variations of its Axiom watch. The new models are currently listed on the company&#8217;s website, though inventory levels vary depending on the specific configuration. This release does not introduce any new internal hardware; instead, it expands the existing Axiom design with different case colors, strap materials, [&#8230;] The post Citizen laun",
+      "published": "2026-11-28T10:39:17+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 9,
+      "reasons": [
+        "+3 launch",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "e4089926f253e2f5",
+      "title": "DJI Mini 6 Pro real-life images and service packaging leak ahead of launch",
+      "url": "https://www.gizmochina.com/2026/11/28/dji-mini-6-pro-real-life-images-and-service-packaging-leak-ahead-of-launch/",
+      "canonical": "https://www.gizmochina.com/2026/11/28/dji-mini-6-pro-real-life-images-and-service-packaging-leak-ahead-of-launch",
+      "summary": "On a positive note, none carry Google’s SynthID watermark that often appears in AI-generated content, which at least rules out one common form of fabrication. The post DJI Mini 6 Pro real-life images and service packaging leak ahead of launch appeared first on Gizmochina .",
+      "published": "2026-11-28T16:30:39+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 9,
+      "reasons": [
+        "+3 launch",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "2ee9ade7eba8cc70",
+      "title": "A new computer-in-a-keyboard debuts, Apple brings M6 chips to MacBook Pro and iMac, and Acer’s handheld gaming PC with Intel Arc G3 Extreme is coming next month: Liliputing News Roundup",
+      "url": "https://liliputing.com/a-new-keyboard-in-a-computer-debuts-apple-brings-m6-chips-to-macbook-pro-and-imac-and-acers-handheld-gaming-pc-with-intel-arc-g3-extreme-is-coming-next-month-liliputing-news-roundup/",
+      "canonical": "https://liliputing.com/a-new-keyboard-in-a-computer-debuts-apple-brings-m6-chips-to-macbook-pro-and-imac-and-acers-handheld-gaming-pc-with-intel-arc-g3-extreme-is-coming-next-month-liliputing-news-roundup",
+      "summary": "You can launch and control apps, check your calendar, scroll, and even type using the mouse’s 3-inch screen • Acer says the Predator Atlas 8 handheld gaming PC with an Intel Arc G3 Extreme processor, an 8 inch, 1200 Hz display, and an 80 Wh battery should be available for $1300 at Best Buy starting Nov 1 • Apple is also bringing the M6 processor to the iMac family with a new line of colorful all-i",
+      "published": "2026-10-27T17:19:47+00:00",
+      "source_id": "liliputing",
+      "source": "Liliputing",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 8,
+      "reasons": [
+        "+3 launch",
+        "+4 handheld",
+        "+3 keyboard",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "a5a67daf48a360e9",
+      "title": "Huawei unveils flagship tablet with 2.8K 144Hz display, 10,100mAh battery and 66W charging",
+      "url": "https://www.notebookcheck.net/Huawei-unveils-flagship-tablet-with-2-8K-144Hz-display-10-100mAh-battery-and-66W-charging.1461459.0.html",
+      "canonical": "https://www.notebookcheck.net/Huawei-unveils-flagship-tablet-with-2-8K-144Hz-display-10-100mAh-battery-and-66W-charging.1461459.0.html",
+      "summary": "Huawei has showcased its third-generation Qingyun C7 business tablet in China with a 12-inch 2.8K 144Hz display, a 10,100mAh battery and 66W charging. It runs HarmonyOS 7 and supports Wi-Fi 7+ and AI-powered office features.",
+      "published": "2026-11-27T21:13:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 8,
+      "reasons": [
+        "+4 unveil",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "34b7eac16f0362fe",
+      "title": "Oppo unveils large-screen Android tablet with 2.4K display, 11,000mAh battery and stylus support",
+      "url": "https://www.notebookcheck.net/Oppo-unveils-large-screen-Android-tablet-with-2-4K-display-11-000mAh-battery-and-stylus-support.1461512.0.html",
+      "canonical": "https://www.notebookcheck.net/Oppo-unveils-large-screen-Android-tablet-with-2-4K-display-11-000mAh-battery-and-stylus-support.1461512.0.html",
+      "summary": "Oppo has listed the Pad 6 F Lite Edition in Romania with a 12.6-inch 2.4K 90Hz display, an 11,000mAh battery and 45W charging. It features a MediaTek Helio G200-Ultra processor, Android 17 and active stylus support.",
+      "published": "2026-11-28T06:57:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 8,
+      "reasons": [
+        "+4 unveil",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "229ce505de03103f",
+      "title": "Makita power tool battery pack adapter tested as portable laptop power solution",
+      "url": "https://www.tomshardware.com/peripherals/usb/makita-power-tool-battery-pack-adapter-tested-as-portable-laptop-power-solution-usd44-adp15-charges-a-thinkpad-at-60w-and-iphone-17-pro-max-at-37w",
+      "canonical": "https://www.tomshardware.com/peripherals/usb/makita-power-tool-battery-pack-adapter-tested-as-portable-laptop-power-solution-usd44-adp15-charges-a-thinkpad-at-60w-and-iphone-17-pro-max-at-37w",
+      "summary": "Leading power tool firm Makita has released an adapter for its battery packs, allowing them to be used for charging phones, tablets, and even laptops. A Japanese PC magazine has tested its laptop companion prowess.",
+      "published": "2026-11-28T11:30:00+00:00",
+      "source_id": "tomshardware",
+      "source": "Tom's Hardware",
+      "category": "pc",
+      "tier": 2,
+      "kind": "news",
+      "score": 8,
+      "reasons": [
+        "+4 japan",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "6104a9cb08156092",
+      "title": "Realme 17 Ultra leaks with cooling fan, 200MP camera, and 9000mAh battery",
+      "url": "https://www.gizmochina.com/2026/11/28/realme-17-ultra-leaks-with-cooling-fan-200mp-camera-and-9000mah-battery/",
+      "canonical": "https://www.gizmochina.com/2026/11/28/realme-17-ultra-leaks-with-cooling-fan-200mp-camera-and-9000mah-battery",
+      "summary": "Built-in cooling fans are no longer limited to dedicated gaming phones. Realme could soon bring one to its numbered series with a new model called the Realme 17 Ultra. A fresh leak says it will have a Snapdragon 8 Gen 5 chip, a 185Hz OLED display, and a 9,000mAh battery. Interestingly, the Realme 17 Ultra [&#8230;] The post Realme 17 Ultra leaks with cooling fan, 200MP camera, and 9000mAh battery ",
+      "published": "2026-11-28T11:40:04+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 8,
+      "reasons": [
+        "+2 snapdragon",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "5163b702d708dcea",
+      "title": "I turned my old Android phone into a retro handheld that beats anything on Amazon",
+      "url": "https://www.xda-developers.com/i-turned-my-old-android-phone-into-a-retro-handheld-that-beats-anything-on-amazon/",
+      "canonical": "https://www.xda-developers.com/i-turned-my-old-android-phone-into-a-retro-handheld-that-beats-anything-on-amazon",
+      "summary": "Your old Android phone can run PS2 and Game Boy games, and a telescopic controller makes it work",
+      "published": "2026-11-28T18:30:20+00:00",
+      "source_id": "xda",
+      "source": "XDA Developers",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 8,
+      "reasons": [
+        "+4 handheld",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "ed16baf190dfc921",
+      "title": "Apple MacBook Air M6 preview - What to expect from the performance in 2027",
+      "url": "https://www.notebookcheck.net/Apple-MacBook-Air-M6-preview-What-to-expect-from-the-performance-in-2027.1462284.0.html",
+      "canonical": "https://www.notebookcheck.net/Apple-MacBook-Air-M6-preview-What-to-expect-from-the-performance-in-2027.1462284.0.html",
+      "summary": "Apple’s MacBook Air delivers impressive performance despite its passive cooling. The MacBook Pro 14 with the new M6 chip gives us a clear idea of what to expect from the upcoming MacBook Air M6.",
+      "published": "2026-11-28T19:48:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 8,
+      "reasons": [
+        "+4 review",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    }
+  ],
+  "japan_launch": []
+}
