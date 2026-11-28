@@ -30,6 +30,11 @@ images:
 - url: "https://ceretone.com/cdn/shop/files/Ceretone-Synvix-OTC-Hearing-Aids-3.jpg?v=1790110490&width=1946"
   caption: 画面の切り替え例。聞こえ方のモード（室内・レストラン・屋外・音楽）、Bluetooth、明るさ、通話の終了、音量
 credit: Ceretone 公式製品ページ
+clips:
+- file: ceretone-synvix-touchscreen-hearing-aid/open.mp4
+  caption: "補聴器の操作はケースの画面で（Ceretone Synvix）"
+  credit: "Ceretone 公式 YouTube"
+  source: "https://youtu.be/Ve97XksdSr4"
 sources:
 - title: "Synvix Bluetooth OTC Hearing Aids（メーカー公式。価格は2026年11月29日時点）"
   url: https://ceretone.com/products/synvix-otc-hearing-aids-bluetooth-touchscreen
