@@ -1,0 +1,39 @@
+今週は「あたりまえの道具の、決まりごとを外した」製品が並びました。
+
+・本の形に畳める84鍵の電子鍵盤（Pliavo）
+・ヘッドを付け替えず、4本が並んで動く3Dプリンター（Co Print Quadro）
+・写真が出る画面を付けた、鍵用の紛失防止タグ（Kodak SlideTag）
+・耳をふさいだまま外国語を訳して聞かせるイヤホン（Timekettle LiveTalk）
+・キッチンに置く、見守りもできるビデオ通話端末（Tapo C825）
+
+気になるものから読んでください。日本で買えるか・使えるかも、それぞれ書いています。
+
+1. Pliavo（99ドル〜、約1.5万円）
+7枚の板が折りたたまれて長さ16cmになり、内蔵音源とスピーカー、USB・Bluetooth MIDIを備えます。鍵盤は強弱に反応しないので、練習やアイデア出し向きです。
+日本の販売元は確認できておらず、Bluetoothの技適も型番が未公表で確認できていません。
+https://gadgetterminal.com/posts/pliavo-folding-piano-kickstarter.html
+
+2. Co Print Quadro（899ドル、約13万円）
+4本のヘッドが最初から並んで独立して動くので、色替えは約1秒とメーカーは説明しています。同じ物を4個同時に刷ることもできます。
+日本の販売元は確認できておらず、Wi-Fiを使うなら技適が要りますが、無線の仕様は未公表です。
+https://gadgetterminal.com/posts/coprint-quadro-4-toolhead-3d-printer.html
+
+3. Kodak SlideTag（34.99ドル、約5,000円）
+1.54インチの6色電子ペーパーに写真を12枚まで出せて、Appleの「探す」とGoogleの「Find Hub」の両方で探せます。
+国内の販売元は確認できておらず、技適もこの製品のものとして確認できていません。
+https://gadgetterminal.com/posts/kodak-slidetag-eink-tracker.html
+
+4. Timekettle LiveTalk（129ドル、約2万円。国内は2万1,580円）
+片耳約6.9gのオープンイヤー型で、対面・通話・動画など4つの翻訳モードがあります。海外のレビューは、遅れと文脈の誤訳を指摘しています。
+2026年10月9日に国内発売済みで、技適も総務省のデータベースで確認できました。
+https://gadgetterminal.com/posts/timekettle-livetalk-open-ear-translation-earbuds.html
+
+5. Tapo C825（149.99ドル、約2.3万円）
+4インチのタッチ画面で家族とビデオ通話でき、通話中は首を振って人を追います。通話のないときは見守りカメラです。
+技適の登録は総務省のデータベースにあり、国内公式サイトにも製品ページがありますが、日本での価格と販売店は確認できていません。
+https://gadgetterminal.com/posts/tapo-c825-video-call-camera.html
+
+Pliavo と Co Print Quadro はクラウドファンディングで、出資は購入ではありません。価格は記事掲載時点です。
+
+毎朝の記事はサイトで読めます。 https://gadgetterminal.com/
+#ガジェット #海外ガジェット
