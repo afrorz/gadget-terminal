@@ -45,6 +45,20 @@ faq:
   a: 掲載時点で国内の販売元や国内発売の告知は確認できていません。Kickstarterのリターンは世界中への発送で、リターンの説明には関税とVATを含むと書かれています。
 - q: 技適は取得していますか
   a: 確認できていません。付属のワイヤレス3Dタッチプローブの無線方式が公表されておらず、型番も出ていないため、総務省のデータベースでは特定できませんでした。
+modified: 2026-11-29
+videos_after:
+  - id: 6Y8JQHLEgog
+    title: "ToolDance X1 CNC Review – Is This the Future of Desktop CNC?"
+    channel: "CNC BRATAN"
+    published: 2026-10-08
+    added: 2026-11-29
+    note: "ToolDance X1 の実機レビュー（英語）"
+  - id: XKDA8gWCS98
+    title: "ToolDance X1 Review (2026) A Powerful CNC Machine for Your Desk?"
+    channel: "Marisol Vega Daily"
+    published: 2026-10-23
+    added: 2026-11-29
+    note: "ToolDance X1 の実機レビュー（英語）"
 ---
 
 ToolDance X1は、ステンレスやチタンまで削れることを売りにした、机の上に置ける卓上のCNCフライスだ。Kickstarterの調達額は2026年11月15日時点で17,649,974ドル、支援者は3,433人。目標の5万ドルの約350倍で、募集は11月30日（日本時間0時）まで。作り手のToolDanceは米国カリフォルニア州サンノゼの会社とされる。

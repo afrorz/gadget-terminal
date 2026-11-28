@@ -56,6 +56,20 @@ faq:
   a: 掲載時点で国内の販売元や国内発売の告知は確認できていません。Kickstarterのリターンは世界中への発送で、日本からも支援できる見込みです。
 - q: 技適は必要ですか
   a: 無線機能のない機械式の三脚なので、技適の対象外です。
+modified: 2026-11-29
+videos_after:
+  - id: Tcvnd6ZG0oE
+    title: "This Compact Tripod Has Surprisingly Few Compromises - COMAN T1 Mini Tripod"
+    channel: "Connor McCaskill"
+    published: 2026-10-28
+    added: 2026-11-29
+    note: "COMAN T1 Mini の実機レビュー（英語）"
+  - id: eLWHA77MUN8
+    title: "This Travel Tripod Does What Others Can't! (COMAN T1 Mini)"
+    channel: "PhotoJoseph"
+    published: 2026-10-28
+    added: 2026-11-29
+    note: "COMAN T1 Mini を使ったレビュー（英語）"
 ---
 
 COMAN T1 MINIは、三脚の脚の伸縮ロックを「ワンクリック」で外せるようにした、カーボンファイバー製のトラベル三脚だ。Kickstarterの調達額は2026年11月15日時点で2,476,166香港ドル、支援者は980人。目標は100,000香港ドルで、募集は11月28日（日本時間0時3分）まで。作り手のCOMANは香港のメーカーで、T1、T2、M1と同じ一発ロックの仕組みを今回は26mmの細い脚に収めた、としている。
