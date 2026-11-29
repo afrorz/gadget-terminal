@@ -27,6 +27,10 @@
   "id": "lI0_CilHfIg",
   "title": "Apeer2 ITX Case｜モニターを本体の前に掛けて、PCがスタンドになるケース"
  },
+ "asus-nuc-16-pro-panther-lake-us-store": {
+  "id": "YZRHLsmVreI",
+  "title": "ASUS NUC 16 Pro｜底板が工具なしで開く、有線LANが2つのミニPC"
+ },
  "aurzen-zip-pro-tri-fold-projector": {
   "id": "NYrJiX7DEJI",
   "title": "Aurzen ZIP Pro｜Z字に開くと、そのままスタンドになるプロジェクター"
@@ -110,6 +114,10 @@
  "framework-wireless-touchpad-keyboard": {
   "id": "O0woYLZ6GO4",
   "title": "Framework Wireless Touchpad Keyboard｜回路図とケースのCADまで公開される、ソファ用キーボード"
+ },
+ "genspark-secondbrain-voicepad-kickstarter": {
+  "id": "kSOE5eqVJ4s",
+  "title": "SecondBrain VoicePad｜押して話すと、カーソルの位置に文章が入る5キーのパッド"
  },
  "hackergadgets-rtl-sdr-lora-gps-rtc-pi-hat": {
   "id": "mbfHAI1P8vU",
@@ -298,6 +306,10 @@
  "unihertz-titan-2-elite-white": {
   "id": "x9P1aqLN9CQ",
   "title": "Unihertz Titan 2 Elite｜キーをなぞるとスクロールする、キーボード付き5Gスマホ"
+ },
+ "vivifocal-s1-autofocus-glasses-kickstarter": {
+  "id": "zJoVyaTti8o",
+  "title": "VIVIFoCAL S1｜見る距離に合わせて、レンズの度数が勝手に変わる眼鏡"
  },
  "xiaomi-watch-s5-41mm-global": {
   "id": "NoXwUVwN0Xc",
