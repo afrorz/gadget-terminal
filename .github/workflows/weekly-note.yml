@@ -119,12 +119,15 @@ jobs:
             (1本あたり2〜3文。誰が・いつ・いくらで。最後に記事のURL)
 
             ## Gadget Terminal について
-            海外で発表されたばかりのガジェットを毎朝3本、日本で買えるか・使えるか(技適)まで
-            調べて紹介しています。
+            海外で発表されたばかりのガジェットを毎朝3本、日本で買えるか・使えるか(技適)まで調べて紹介しています。
+
             サイト: https://gadgetterminal.com/
+
             X: https://x.com/GadgetTerminal2
+
             Threads: https://www.threads.com/@gadgetterminal
             ```
+            (この節は行ごとに空行を入れる。改行1つだと note で1つの段落につながる。2026-11-29 本人指摘)
 
             ## 見出し画像の一言(header_hook / header_sub、2026-11-01 本人決定)
             - header_hook は1本目の製品の「今までにない所」を言い切る。例「腕時計の裏に貼るだけ」
