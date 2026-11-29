@@ -50,6 +50,15 @@ images:
 - url: "https://i.kickstarter.com/assets/055/948/824/e9f8ed702aed982814fb1e853161e425_original.png?fit=scale-down&origin=ugc&q=100&v=1795082557&width=700&sig=cptb932QljpeINPD4G4YQxugMwZZjLWLVY%2FxZgnvOqc%3D"
   caption: 声の使い道4つ。英語への翻訳、文章の整え直し、ターミナルのコマンド生成、画面を読んでの入力
 credit: Genspark（Kickstarter プロジェクトページ）
+clips:
+- file: genspark-secondbrain-voicepad-kickstarter/top.mp4
+  caption: "文字キー無しで文章が打てる（VoicePad）"
+  credit: "Genspark 公式 YouTube"
+  source: "https://www.youtube.com/watch?v=FjyItdGJAvQ"
+- file: genspark-secondbrain-voicepad-kickstarter/talk.mp4
+  caption: "押しながら話すと文章になる"
+  credit: "Genspark 公式 YouTube"
+  source: "https://www.youtube.com/watch?v=FjyItdGJAvQ"
 sources:
 - title: "SecondBrain VoicePad: Fully Customizable AI Gadget（Kickstarter。金額・支援者数は2026年11月30日時点）"
   url: https://www.kickstarter.com/projects/genspark/secondbrain-voicepad-ai-voice-controller

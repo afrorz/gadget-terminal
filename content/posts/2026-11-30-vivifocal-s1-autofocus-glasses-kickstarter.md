@@ -46,6 +46,15 @@ images:
   - url: "https://i.kickstarter.com/assets/055/855/924/30cf94d4de448b24e33b3e2d9eb57c5c_original.png?fit=scale-down&origin=ugc&q=100&v=1794389630&width=700&sig=m3tNwASzh%2FNXWQzdAJuE%2F5fAUQMwahXYwq2dM8uaI8E%3D"
     caption: 重さ約40g、近視・遠視・乱視の度付きに対応、焦点の切り替えは0.1秒未満、カメラは無いことを示す図
 credit: VIVIFoCAL（Kickstarter プロジェクトページ）
+clips:
+- file: vivifocal-s1-autofocus-glasses-kickstarter/turn.mp4
+  caption: "眼鏡が自分でピントを合わす（VIVIFoCAL S1）"
+  credit: "VIVIFoCAL 公式 YouTube"
+  source: "https://www.youtube.com/watch?v=eYy0RgOk6aM"
+- file: vivifocal-s1-autofocus-glasses-kickstarter/beam.mp4
+  caption: "見ている距離をセンサーで測る"
+  credit: "VIVIFoCAL 公式 YouTube"
+  source: "https://www.youtube.com/watch?v=eYy0RgOk6aM"
 sources:
   - title: "VIVIFoCAL S1: All-Sight Smart Adaptive Eyewear（Kickstarter。金額・支援者数は2026年11月30日時点）"
     url: https://www.kickstarter.com/projects/vivifocal/vivifocal-s1-all-sight-smart-adaptive-eyewear
