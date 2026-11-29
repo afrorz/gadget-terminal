@@ -157,8 +157,10 @@ def check_x_long(text: str) -> list[str]:
         for m in pat.finditer(text):
             errs.append(f"X長文 {label}: …{text[max(0, m.start() - 15):m.end() + 15]}…")
     n = len(text.strip())
-    if not 600 <= n <= 2000:
-        errs.append(f"X長文: 長さが範囲外です({n}字。600〜2000字)")
+    # 10選の週は3,000字まで(2026-11-29 本人「そうしようぜ」。2,000字だと1本1文まで削ることになった)
+    upper = 3000 if len(re.findall(r"(?m)^\d+\. ", text)) > 5 else 2000
+    if not 600 <= n <= upper:
+        errs.append(f"X長文: 長さが範囲外です({n}字。600〜{upper}字)")
     m = X_NEGATIVE_IN_HOOK.search(text.strip()[:140])
     if m:
         errs.append(f"X長文: 冒頭140字に否定の結論があります: {m.group(0)}")
