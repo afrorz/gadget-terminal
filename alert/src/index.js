@@ -30,7 +30,7 @@ const EMAIL_RE = /^[^\s@]{1,64}@[^\s@]{1,255}\.[^\s@]{2,}$/;
 const SLUG_RE = /^[a-z0-9][a-z0-9-]{1,120}$/;
 const MAX_PER_IP_PER_HOUR = 10;
 const WEEKLY = "weekly";
-const WEEKLY_CRON = "0 1 * * 0";
+const WEEKLY_CRON = "0 1 * * SUN";
 const WEEKLY_ITEM = { title: "週1回の海外ガジェット5選", landed: false };
 
 export default {
