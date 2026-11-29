@@ -50,20 +50,15 @@ def header_base(stem: str) -> str:
     png = ROOT / "public" / "note" / f"{stem}.png"
     md = (ROOT / "data" / "note" / f"{stem}.md").read_text(encoding="utf-8")
     fm = yaml.safe_load(re.match(r"^---\r?\n(.*?)\r?\n---", md, re.S).group(1)) or {}
+    import ogp  # main で sys.path に scripts を足してある
     if fm.get("header_hook"):
-        sys.path.insert(0, str(ROOT / "scripts"))
-        import ogp
-        site = yaml.safe_load((ROOT / "config" / "site.yaml").read_text(encoding="utf-8"))
+        site =yaml.safe_load((ROOT / "config" / "site.yaml").read_text(encoding="utf-8"))
         ogp.render_note_header(str(fm.get("title") or ""), str(fm.get("label") or "WEEKLY"),
                                str(fm["header_hook"]), str(fm.get("header_sub") or ""),
                                site["site"]["title"], png)
     if not png.exists():
         # ビルド全体は重いので、見出し画像だけ作る
-        sys.path.insert(0, str(ROOT / "scripts"))
-        import ogp
-        md = (ROOT / "data" / "note" / f"{stem}.md").read_text(encoding="utf-8")
-        fm = yaml.safe_load(re.match(r"^---\r?\n(.*?)\r?\n---", md, re.S).group(1)) or {}
-        site = yaml.safe_load((ROOT / "config" / "site.yaml").read_text(encoding="utf-8"))
+        site =yaml.safe_load((ROOT / "config" / "site.yaml").read_text(encoding="utf-8"))
         ogp.render(str(fm.get("title") or ""), str(fm.get("label") or "WEEKLY"), site["site"]["title"], png,
                    photo_credit="製品画像: 各メーカー公式サイト・クラウドファンディングページより")
     if not png.exists():
@@ -86,6 +81,12 @@ def main() -> int:
         return 0
     fm = yaml.safe_load(m.group(1)) or {}
     body = m.group(2).strip()
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import ogp
+    # 本数は note_weekly.py の検査(header_hook の字数)と同じく「## N.」の数で数える。
+    # 写真の正規表現で数えると、1本だけ「画像:」の形が崩れた週に検査と食い違う(2026-11-29 レビュー)
+    n_items = len(re.findall(r"(?m)^## \d+\.", body))
+    grid = bool(fm.get("header_hook")) and n_items > 5
     site = yaml.safe_load((ROOT / "config" / "site.yaml").read_text(encoding="utf-8"))
     base = site["site"]["base_url"].rstrip("/")
     payload = {
@@ -103,30 +104,31 @@ def main() -> int:
         "headerImage": f"{base}/note/{path.stem}.png",
         # 見出し画像の元(文字だけ)。TamakoStock がここに製品写真を合成する(2026-10-18)。
         # 下書きを送る時点ではサイトの公開がまだなので、URL ではなく中身を送る。
-        "headerBase": header_base(path.stem),
+        # 10選の週は下で重ね絵に差し替えるので、旧い形の見出しは描かない
+        "headerBase": "" if grid else header_base(path.stem),
     }
-    n_items = len(payload["images"])
-    if fm.get("header_hook") and n_items > 5:
+    # x-poster が受け取る写真・枠は10まで(noteHeaderSlots)。11本以上書かれても10本で切る
+    payload["images"] = payload["images"][:10]
+    if grid:
         # 2026-11-29〜 10選の週: 写真を 5×2 に敷き詰め、暗い帯と題を上に重ねる形(BF バナーの形)。
-        # 文字は透明な重ね絵で送り、TamakoStock が白い台紙に写真を入れてから重ねる(headerLayout "grid")
-        sys.path.insert(0, str(ROOT / "scripts"))
-        import ogp
+        # 文字は透明な重ね絵で送り、TamakoStock が白い台紙に写真を入れてから重ねる(headerLayout "grid")。
+        # 枠の数は写真の数(写真は payload["images"] の順に枠へ入る)
+        n_slots = len(payload["images"]) or min(n_items, 10)
         title, hook = str(fm.get("title") or ""), str(fm["header_hook"])
         ov = ROOT / "public" / "note" / f"{path.stem}-grid.png"
         xov = ROOT / "public" / "note" / f"{path.stem}-grid-x.png"
-        if ogp.render_note_grid(title, hook, ov, "note", n_items) and \
-                ogp.render_note_grid(title, hook, xov, "x", n_items):
+        if ogp.render_note_grid(title, hook, ov, "note", n_slots) and \
+                ogp.render_note_grid(title, hook, xov, "x", n_slots):
             payload["headerLayout"] = "grid"
             payload["headerBase"] = base64.b64encode(ov.read_bytes()).decode("ascii")
-            payload["headerSlots"] = ogp.grid_slots("note", n_items)
+            payload["headerSlots"] = ogp.grid_slots("note", n_slots)
             payload["xCoverBase"] = base64.b64encode(xov.read_bytes()).decode("ascii")
-            payload["xCoverSlots"] = ogp.grid_slots("x", n_items)
+            payload["xCoverSlots"] = ogp.grid_slots("x", n_slots)
         else:
             print("⚠ 10選の見出し画像の重ね絵を作れませんでした(日本語フォントが無い?)")
+            payload["headerBase"] = header_base(path.stem)
     elif fm.get("header_hook"):
         # 写真を重ねる場所(1つ目が主役=「## 1.」の製品)。TamakoStock がこの位置に記事の順で入れる
-        sys.path.insert(0, str(ROOT / "scripts"))
-        import ogp
         payload["headerSlots"] = ogp.NOTE_SLOTS
         # X 記事の表紙(5:2)も同じ形で。文字だけの元を送り、TamakoStock が X_SLOTS に写真を重ねる
         xpng = ROOT / "public" / "note" / f"{path.stem}-x.png"
