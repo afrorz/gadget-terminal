@@ -426,7 +426,13 @@ scoring:
     "handheld": 4
     "e ink": 4
     "foldable": 3
-    "smartwatch": 3
+    # 2026-11-29 本人「ウェアラブル端末とかも紹介ネタに入れていいんだよ」。自作・ラズパイ系に偏っていたので足した
+    "smartwatch": 4
+    "wearable": 4
+    "smart ring": 4
+    "smart glasses": 4
+    "ai glasses": 4
+    "fitness tracker": 3
     "earbuds": 3
     "keyboard": 3
     "projector": 3
@@ -454,6 +460,9 @@ scoring:
     "イヤホン": 3
     "ヘッドホン": 3
     "スマートウォッチ": 4
+    "ウェアラブル": 4
+    "スマートリング": 4
+    "スマートグラス": 4
     "モバイルバッテリー": 4
     "ミニPC": 4
     "キーボード": 3
