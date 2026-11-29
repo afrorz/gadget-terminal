@@ -1,39 +1,59 @@
-今週は「あたりまえの道具の、決まりごとを外した」製品が並びました。
+今週は、いつもの道具に「もうひとつの役目」を足した製品が並びました。
 
-・本の形に畳める84鍵の電子鍵盤（Pliavo）
-・ヘッドを付け替えず、4本が並んで動く3Dプリンター（Co Print Quadro）
+・ケースが会話を録って、要約までするイヤホン（Nothing Ear (note)）
+・厚さ6.9mm、27gのチタン製スマートウォッチ（Huawei Watch Air）
 ・写真が出る画面を付けた、鍵用の紛失防止タグ（Kodak SlideTag）
-・耳をふさいだまま外国語を訳して聞かせるイヤホン（Timekettle LiveTalk）
-・キッチンに置く、見守りもできるビデオ通話端末（Tapo C825）
+・ホイールをなぞって曲を選ぶ音楽プレーヤー（Innioasis Y2）
+・スマホの背中に付けて育てるデジタルペット（Beambox Polly）
+・耳をふさがずに外国語を訳すイヤホン（Timekettle LiveTalk）
+・見守りもできるビデオ通話端末（Tapo C825）
+・再生速度を変えられるCDプレーヤー（Teenage Engineering EP/BC-1）
+・内側8.2型、本のように開く折りたたみスマホ（Huawei Mate X8）
+・黒電話をスマホにつなぐ小箱（RetroLine）
 
-気になるものから読んでください。日本で買えるか・使えるかも、それぞれ書いています。
+今週は10本です。
 
-1. Pliavo（99ドル〜、約1.5万円）
-7枚の板が折りたたまれて長さ16cmになり、内蔵音源とスピーカー、USB・Bluetooth MIDIを備えます。鍵盤は強弱に反応しないので、練習やアイデア出し向きです。
-日本の販売元は確認できておらず、Bluetoothの技適も型番が未公表で確認できていません。
-https://gadgetterminal.com/posts/pliavo-folding-piano-kickstarter.html
+1. Nothing Ear (note)（価格は12月8日に発表）
+対面の会話はケースで、電話や会議はイヤホンで録り、文字起こしと要約までします。
+https://gadgetterminal.com/posts/nothing-ear-note-ai-recorder.html
 
-2. Co Print Quadro（899ドル、約13万円）
-4本のヘッドが最初から並んで独立して動くので、色替えは約1秒とメーカーは説明しています。同じ物を4個同時に刷ることもできます。
-日本の販売元は確認できておらず、Wi-Fiを使うなら技適が要りますが、無線の仕様は未公表です。
-https://gadgetterminal.com/posts/coprint-quadro-4-toolhead-3d-printer.html
+2. Huawei Watch Air（2,499元〜、約5.3万円〜）
+部品の配置を作り直して6.9mmに収め、電池は最大5日(公称)です。
+https://gadgetterminal.com/posts/huawei-watch-air.html
 
 3. Kodak SlideTag（34.99ドル、約5,000円）
-1.54インチの6色電子ペーパーに写真を12枚まで出せて、Appleの「探す」とGoogleの「Find Hub」の両方で探せます。
-国内の販売元は確認できておらず、技適もこの製品のものとして確認できていません。
+1.54インチの6色電子ペーパーに写真を12枚まで出せて、iPhoneでもAndroidでも探せます。
 https://gadgetterminal.com/posts/kodak-slidetag-eink-tracker.html
 
-4. Timekettle LiveTalk（129ドル、約2万円。国内は2万1,580円）
-片耳約6.9gのオープンイヤー型で、対面・通話・動画など4つの翻訳モードがあります。海外のレビューは、遅れと文脈の誤訳を指摘しています。
-2026年10月9日に国内発売済みで、技適も総務省のデータベースで確認できました。
+4. Innioasis Y2（79.99ドル、約1.2万円）
+回らないホイールを、親指でなぞって選びます。
+https://gadgetterminal.com/posts/innioasis-y2-click-wheel-player.html
+
+5. Beambox Polly（Makuakeで10,999円〜）
+直径61mmの丸いペットで、ごはんやお風呂の世話の仕方で育ち方が変わります。
+https://gadgetterminal.com/posts/beambox-polly-digital-pet-makuake.html
+
+6. Timekettle LiveTalk（129ドル、約2万円。国内は2万1,580円）
+片耳約6.9gのオープンイヤー型で、対面・通話・動画など4つの翻訳モードがあります。
 https://gadgetterminal.com/posts/timekettle-livetalk-open-ear-translation-earbuds.html
 
-5. Tapo C825（149.99ドル、約2.3万円）
-4インチのタッチ画面で家族とビデオ通話でき、通話中は首を振って人を追います。通話のないときは見守りカメラです。
-技適の登録は総務省のデータベースにあり、国内公式サイトにも製品ページがありますが、日本での価格と販売店は確認できていません。
+7. Tapo C825（149.99ドル、約2.3万円）
+4インチの画面でビデオ通話でき、通話中は首を振って人を追います。
 https://gadgetterminal.com/posts/tapo-c825-video-call-camera.html
 
-Pliavo と Co Print Quadro はクラウドファンディングで、出資は購入ではありません。価格は記事掲載時点です。
+8. Teenage Engineering EP/BC-1（299ドル、約4.6万円）
+再生速度を50〜150%で変えられ、CDのテンポにドラムマシンを合わせる出力も持ちます。
+https://gadgetterminal.com/posts/teenage-engineering-ep-bc-1-cd-player.html
+
+9. Huawei Mate X8（12,999元〜、約28万円〜）
+開くと厚さ4.2mm。1インチのカメラモジュールを後付けできます。
+https://gadgetterminal.com/posts/huawei-mate-x8.html
+
+10. RetroLine（Kickstarterで12月11日まで募集）
+昔の電話機をつなぐと、呼び出し音まで本物の回線のように鳴らします。
+https://gadgetterminal.com/posts/retroline-rotary-phone-bluetooth-adapter.html
+
+Polly と RetroLine はクラファンで、出資は購入ではありません。価格は記事掲載時点です。
 
 毎朝の記事はサイトで読めます。 https://gadgetterminal.com/
 #ガジェット #海外ガジェット
