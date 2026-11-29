@@ -44,8 +44,11 @@ export default {
       if (url.pathname === "/confirm" && request.method === "GET") return await confirm(url, env);
       if (url.pathname === "/unsubscribe" && request.method === "GET") return await unsubscribe(url, env);
       if (url.pathname === "/pending" && request.method === "GET") return await pending(env);
-      if (url.pathname === "/" || url.pathname === "/health") return new Response("gt-alert ok", { headers: { "content-type": "text/plain; charset=utf-8" } });
-      return new Response("not found", { status: 404 });
+      // トップは人が見るページが無い。「gt-alert ok」の文字だけを 200 で返していたら、
+      // Google にソフト 404 と判定された(2026-11-30 Search Console)。サイトへ転送する
+      if (url.pathname === "/") return Response.redirect("https://gadgetterminal.com/", 301);
+      if (url.pathname === "/health") return new Response("gt-alert ok", { headers: { "content-type": "text/plain; charset=utf-8", "x-robots-tag": "noindex" } });
+      return new Response("not found", { status: 404, headers: { "x-robots-tag": "noindex" } });
     } catch (e) {
       console.error("fetch error", e && e.stack || e);
       return page("エラー", "処理できませんでした。時間をおいてもう一度お試しください。", env, 500);
