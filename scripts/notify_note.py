@@ -105,7 +105,25 @@ def main() -> int:
         # 下書きを送る時点ではサイトの公開がまだなので、URL ではなく中身を送る。
         "headerBase": header_base(path.stem),
     }
-    if fm.get("header_hook"):
+    n_items = len(payload["images"])
+    if fm.get("header_hook") and n_items > 5:
+        # 2026-11-29〜 10選の週: 写真を 5×2 に敷き詰め、暗い帯と題を上に重ねる形(BF バナーの形)。
+        # 文字は透明な重ね絵で送り、TamakoStock が白い台紙に写真を入れてから重ねる(headerLayout "grid")
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import ogp
+        title, hook = str(fm.get("title") or ""), str(fm["header_hook"])
+        ov = ROOT / "public" / "note" / f"{path.stem}-grid.png"
+        xov = ROOT / "public" / "note" / f"{path.stem}-grid-x.png"
+        if ogp.render_note_grid(title, hook, ov, "note", n_items) and \
+                ogp.render_note_grid(title, hook, xov, "x", n_items):
+            payload["headerLayout"] = "grid"
+            payload["headerBase"] = base64.b64encode(ov.read_bytes()).decode("ascii")
+            payload["headerSlots"] = ogp.grid_slots("note", n_items)
+            payload["xCoverBase"] = base64.b64encode(xov.read_bytes()).decode("ascii")
+            payload["xCoverSlots"] = ogp.grid_slots("x", n_items)
+        else:
+            print("⚠ 10選の見出し画像の重ね絵を作れませんでした(日本語フォントが無い?)")
+    elif fm.get("header_hook"):
         # 写真を重ねる場所(1つ目が主役=「## 1.」の製品)。TamakoStock がこの位置に記事の順で入れる
         sys.path.insert(0, str(ROOT / "scripts"))
         import ogp

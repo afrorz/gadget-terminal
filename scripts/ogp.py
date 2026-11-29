@@ -329,3 +329,74 @@ def render_note_header(title: str, label: str, hook: str, sub: str, site_title: 
     out_path.parent.mkdir(parents=True, exist_ok=True)
     img.save(out_path, "PNG", optimize=True)
     return True
+
+
+# 2026-11-29〜 10選の週の見出し画像(本人「Amazon ブラックフライデーの画像が意外といい出来栄え」)。
+# 10本の写真を 5×2 に敷き詰め、真ん中に暗い帯を重ねて「海外ガジェット10選」を大きく出す。
+# 写真は TamakoStock(x-poster)が白い台紙の slots に入れ、その上にこの透明な重ね絵を載せる(headerLayout "grid")。
+_GRID = {
+    "note": {"size": (1200, 630), "band": (215, 420), "lead_y": 218, "sub_y": 352},
+    "x": {"size": (1500, 600), "band": (200, 400), "lead_y": 196, "sub_y": 332},
+}
+
+
+def grid_slots(layout: str = "note", n: int = 10) -> list[dict]:
+    """写真の場所。上の段と下の段に半分ずつ、記事の順に左から並べる。"""
+    w, h = _GRID[layout]["size"]
+    top_n = (n + 1) // 2
+    out = []
+    for r, cnt in enumerate([top_n, n - top_n]):
+        if not cnt:
+            continue
+        cw = w // cnt
+        for c in range(cnt):
+            out.append({"left": c * cw, "top": r * (h // 2), "width": (w - c * cw) if c == cnt - 1 else cw,
+                        "height": h // 2 if r == 0 else h - h // 2, "radius": 0})
+    return out
+
+
+def render_note_grid(title: str, hook: str, out_path: Path, layout: str = "note", n: int = 10) -> bool:
+    """10選の見出し画像の重ね絵(透明な PNG)。暗い帯・題・一言・枠の線・GADGET TERMINAL の札だけを描く。"""
+    if Image is None:
+        return False
+    import re
+    from PIL import ImageFilter
+    G = _GRID[layout]
+    w, h = G["size"]
+    head, _, week = title.partition("｜")
+    m = re.match(r"^.*?(\d+選)$", head.strip())
+    count = m.group(1) if m else f"{n}選"
+    f_lead, f_tag = _heavy(900, 104), _heavy(700, 20)
+    if not f_lead:
+        return False
+    # 暗い帯(上下はぼかして写真に溶かす)
+    alpha = Image.new("L", (w, h), 0)
+    ImageDraw.Draw(alpha).rectangle([0, G["band"][0], w, G["band"][1]], fill=200)
+    alpha = alpha.filter(ImageFilter.GaussianBlur(45))
+    img = Image.new("RGBA", (w, h), (10, 10, 14, 0))
+    img.putalpha(alpha)
+    d = ImageDraw.Draw(img)
+    # 枠の線(薄い灰色)
+    line = (225, 225, 225, 255)
+    for s in grid_slots(layout, n):
+        if s["left"]:
+            d.line([(s["left"], s["top"]), (s["left"], s["top"] + s["height"])], fill=line, width=3)
+    d.line([(0, h // 2), (w, h // 2)], fill=line, width=3)
+
+    def runs(y, parts, f):
+        x = (w - sum(d.textlength(t, font=f) for t, _ in parts)) / 2
+        for t, c in parts:
+            d.text((x + 3, y + 3), t, font=f, fill=(0, 0, 0, 255))
+            d.text((x, y), t, font=f, fill=c)
+            x += d.textlength(t, font=f)
+
+    runs(G["lead_y"], [("海外ガジェット", (255, 255, 255, 255)), (count, (255, 138, 0, 255))], f_lead)
+    sub = "｜".join(s for s in (week.strip(), hook.strip()) if s)
+    if sub:
+        runs(G["sub_y"], [(sub, (255, 255, 255, 255))], _fit(d, sub, w - 120, 36, 26, 700))
+    tag = "GADGET TERMINAL"
+    d.rectangle([0, h - 40, d.textlength(tag, font=f_tag) + 32, h], fill=(10, 10, 14, 255))
+    d.text((16, h - 37), tag, font=f_tag, fill=(255, 255, 255, 255))
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    img.save(out_path, "PNG", optimize=True)
+    return True

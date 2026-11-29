@@ -191,8 +191,10 @@ def cmd_check(args) -> int:
     hook, sub = str(fm.get("header_hook") or "").strip(), str(fm.get("header_sub") or "").strip()
     if not hook or not sub:
         errors.append("front matter に header_hook / header_sub がありません(見出し画像の一言)")
-    if len(hook) > 13:
-        errors.append(f"header_hook が長すぎます({len(hook)}字、13字まで): {hook}")
+    # 10選の週(2026-11-29〜)は一言が見出し画像の下の行に横長で出るので18字まで
+    hook_max = 18 if len(re.findall(r"(?m)^## \d+\.", body)) > 5 else 13
+    if len(hook) > hook_max:
+        errors.append(f"header_hook が長すぎます({len(hook)}字、{hook_max}字まで): {hook}")
     if len(sub) > 18:
         errors.append(f"header_sub が長すぎます({len(sub)}字、18字まで): {sub}")
     if NEGATIVE_IN_TITLE.search(hook + sub):
