@@ -1,0 +1,709 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T06:31:19.140468+09:00",
+  "stats": {
+    "fetched": 724,
+    "unique": 684,
+    "new": 246,
+    "clusters": 235,
+    "selected": 30
+  },
+  "items": [
+    {
+      "id": "dd10d22d38df22a6",
+      "title": "Xiaomi 18: Release Date, Price, Specs and Everything We Know",
+      "url": "https://www.gizmochina.com/2026/11/29/xiaomi-18-release-date-price-specs-and-everything-we-know/",
+      "canonical": "https://www.gizmochina.com/2026/11/29/xiaomi-18-release-date-price-specs-and-everything-we-know",
+      "summary": "Updated 25 Nov 2026 · Labels: Confirmed = official, a certification or a regulatory listing · Leak = supply chain, renders or a tipster · Rumour = a single unconfirmed report Looking for the Xiaomi 18 Pro or 18 Pro Max ? They launched on 23 Sep 2026. See the Xiaomi 18 Pro and Xiaomi [&#8230;] The post Xiaomi 18: Release Date, Price, Specs and Everything We Know appeared first on Gizmochina .",
+      "published": "2026-11-29T02:57:27+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 25,
+      "reasons": [
+        "+3 launch",
+        "+3 official",
+        "+3 price",
+        "+3 release date",
+        "+3 specs",
+        "+3 tier1",
+        "+3 fresh",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "Wccftech"
+      ],
+      "related_urls": [
+        "https://wccftech.com/roundup/metro-2039-everything-we-know-release-date-editions-pc-requirements/"
+      ]
+    },
+    {
+      "id": "21952e5fe82093a3",
+      "title": "Lenovo Debuts IdeaPad Vibe Laptops: 14-Inch Laptop With AMD Zen 4 CPUs and 120 Hz Display",
+      "url": "https://www.techpowerup.com/355300/lenovo-debuts-ideapad-vibe-laptops-14-inch-laptop-with-amd-zen-4-cpus-and-120-hz-display",
+      "canonical": "https://www.techpowerup.com/355300/lenovo-debuts-ideapad-vibe-laptops-14-inch-laptop-with-amd-zen-4-cpus-and-120-hz-display",
+      "summary": "Lenovo previously launched the IdeaPad Vibe 14 laptops featuring AMD Kracken and Gorgon Point and Qualcomm Snapdragon X-series processors, but the PC maker has just announced another expansion to the laptop line-up, now featuring AMD Hawk Point Ryzen 200-series CPUs. The new IdeaPad Vibe 14 laptops will be available with either the AMD Ryzen 3 205, Ryzen 5 216, or Ryzen 7 217 CPUs with their AMD R",
+      "published": "2026-11-29T19:12:17+00:00",
+      "source_id": "techpowerup",
+      "source": "TechPowerUp",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 18,
+      "reasons": [
+        "+3 announced",
+        "+3 launch",
+        "+2 snapdragon",
+        "+3 tier1",
+        "+3 fresh",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "Notebookcheck (Smartphone)"
+      ],
+      "related_urls": [
+        "https://www.notebookcheck.net/Lenovo-launches-new-14-inch-laptop-with-dual-SSD-slots-and-120-Hz-display.1462239.0.html"
+      ]
+    },
+    {
+      "id": "8ecc510df592460e",
+      "title": "A modular smartphone with a de-Googled OS, a $25 E Ink Dev Kit, and a Cyberdeck that runs on power tool batteries: Liliputing News Roundup",
+      "url": "https://liliputing.com/a-modular-smartphone-with-a-de-googled-os-a-25-e-ink-dev-kit-and-a-cyberdeck-that-runs-on-power-tool-batteries-liliputing-news-roundup/",
+      "canonical": "https://liliputing.com/a-modular-smartphone-with-a-de-googled-os-a-25-e-ink-dev-kit-and-a-cyberdeck-that-runs-on-power-tool-batteries-liliputing-news-roundup",
+      "summary": "The new AYN Odin3 Portal is a 1 pound (450 gram) Android gaming handheld with a Qualcomm Dragonwing Q8 processor, 9,000 mAh battery, active cooling, hall-effect joysticks • The Arduino VENTUNO Q launched for a $299 promo price in August, but it's getting a price hike to $399 for its retail price • This custom cyberdeck takes the guts of a mini PC and stuffs them into a 3D printed case with a custo",
+      "published": "2026-10-20T19:26:05+00:00",
+      "source_id": "liliputing",
+      "source": "Liliputing",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 16,
+      "reasons": [
+        "+3 launch",
+        "+3 price",
+        "+4 mini pc",
+        "+4 handheld",
+        "+4 e ink",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "b5738a5a06943c52",
+      "title": "This iPhone Duo rival will give the Samsung Galaxy Z Fold 9 a run for its money",
+      "url": "https://www.notebookcheck.net/This-iPhone-Duo-rival-will-give-the-Samsung-Galaxy-Z-Fold-9-a-run-for-its-money.1462709.0.html",
+      "canonical": "https://www.notebookcheck.net/This-iPhone-Duo-rival-will-give-the-Samsung-Galaxy-Z-Fold-9-a-run-for-its-money.1462709.0.html",
+      "summary": "A crease even less visible than the iPhone Duo’s, a 14:10 aspect ratio, a huge battery, a versatile Arri camera system and a 2 nm chip: Honor has officially revealed the launch window and some key specs for its next foldable. The iPhone Duo rival, which could be called the Magic V7, might make the Galaxy Z Fold 9 look quite dated.",
+      "published": "2026-11-29T08:25:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 16,
+      "reasons": [
+        "+3 launch",
+        "+3 official",
+        "+3 specs",
+        "+3 foldable",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "4e9e3a3079691bbf",
+      "title": "Weekly poll results: Xiaomi 18 Pro support surges, Xiaomi 18 Pro Max loses ground",
+      "url": "https://www.gsmarena.com/weekly_poll_results_xiaomi_18_pro_support_surges_xiaomi_18_pro_max_loses_ground-news-75658.php",
+      "canonical": "https://www.gsmarena.com/weekly_poll_results_xiaomi_18_pro_support_surges_xiaomi_18_pro_max_loses_ground-news-75658.php",
+      "summary": "Last week, we asked you what you think of the Xiaomi 18 Pro and the 18 Pro Max. That was the second time we had asked you about these two phones – the first time was after their launch in China, the second time came after the global pricing was announced and after we had published our reviews. Xiaomi 18 Pro Max and Xiaomi 18 Pro This gives us an interesting opportunity – we can see how people’s fe",
+      "published": "2026-11-29T09:04:02+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 16,
+      "reasons": [
+        "+4 review",
+        "+3 announced",
+        "+3 launch",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "9f321345bac62c76",
+      "title": "Motorola Razr Flex: What we know so far",
+      "url": "https://www.gizmochina.com/2026/11/29/motorola-razr-flex-what-we-know-so-far/",
+      "canonical": "https://www.gizmochina.com/2026/11/29/motorola-razr-flex-what-we-know-so-far",
+      "summary": "Motorola is preparing the Razr Flex, its first wide, book-style foldable, as a rival to the Galaxy Z Fold 8 and iPhone Duo. Leaks and certifications have outlined most of the hardware, while a Motorola support page points to a 2027 launch. Nothing is official yet, so every detail below is unconfirmed. What the Razr [&#8230;] The post Motorola Razr Flex: What we know so far appeared first on Gizmoc",
+      "published": "2026-11-29T04:56:54+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 15,
+      "reasons": [
+        "+3 launch",
+        "+3 official",
+        "+3 foldable",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "f5bc81d7b7869e3c",
+      "title": "AMD Gorgon Point mini PC launches with eGPU and 96GB RAM support",
+      "url": "https://www.notebookcheck.net/AMD-Gorgon-Point-mini-PC-launches-with-eGPU-and-96GB-RAM-support.1462642.0.html",
+      "canonical": "https://www.notebookcheck.net/AMD-Gorgon-Point-mini-PC-launches-with-eGPU-and-96GB-RAM-support.1462642.0.html",
+      "summary": "The Asus ExpertCenter PN55 was unveiled at CES 2026, and the configuration with the Ryzen AI 7 450 is now available for purchase. It comes with 16GB of RAM, but supports up to 96GB of DDR5 memory. There's a USB4 port as well, which brings eGPU support.",
+      "published": "2026-11-29T19:25:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 15,
+      "reasons": [
+        "+4 unveil",
+        "+3 launch",
+        "+4 mini pc",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "adaba542aca7b956",
+      "title": "Panther Lake-equipped Asus NUC 16 Pro with up to Arc B390 iGPU gets expanded availability",
+      "url": "https://www.notebookcheck.net/Panther-Lake-equipped-Asus-NUC-16-Pro-with-up-to-Arc-B390-iGPU-gets-expanded-availability.1462641.0.html",
+      "canonical": "https://www.notebookcheck.net/Panther-Lake-equipped-Asus-NUC-16-Pro-with-up-to-Arc-B390-iGPU-gets-expanded-availability.1462641.0.html",
+      "summary": "The Asus NUC 16 Pro with Intel Panther Lake processors is now available to purchase through the official US online store. This mini PC can be equipped with up to the Core Ultra X9 378H, and the starting price is $559.",
+      "published": "2026-11-29T06:29:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 14,
+      "reasons": [
+        "+3 official",
+        "+3 price",
+        "+4 mini pc",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "44e7c4df9d1ed5c9",
+      "title": "Microsoft PowerToys, Lenovo Think Centre X Ultra, and the Motorola T900 Pager Becomes A Modern Communicator: Liliputing News Roundup",
+      "url": "https://liliputing.com/microsoft-powertoys-lenovo-think-centre-x-ultra-and-the-motorola-t900-pager-becomes-a-modern-communicator-liliputing-news-roundup/",
+      "canonical": "https://liliputing.com/microsoft-powertoys-lenovo-think-centre-x-ultra-and-the-motorola-t900-pager-becomes-a-modern-communicator-liliputing-news-roundup",
+      "summary": "The Lenovo ThinkCentre X Ultra is a mini PC with support for up to Ryzen AI Max+ PRO 495 • This DIY project turns classic Motorola T900 pager with a QWERTY keyboard and monochrome LCD display into a modern communications device with an ES32-S3 for WiF, Bluetooth, and eventually LoRa and Meshtastic • MindRove taking pre-orders for a TypeAir \"wearable keyboard\" that's a Bluetooth input device for se",
+      "published": "2026-10-21T19:10:41+00:00",
+      "source_id": "liliputing",
+      "source": "Liliputing",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 13,
+      "reasons": [
+        "+4 pre-order",
+        "+4 mini pc",
+        "+4 wearable",
+        "+3 keyboard",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "2b47373bd8ef75c1",
+      "title": "Xiaomi launches affordable water purifier with 11-stage filtration and a 5-year RO filter",
+      "url": "https://www.gizmochina.com/2026/11/28/xiaomi-mijia-water-purifier-3c-1000-launched-specs-price/",
+      "canonical": "https://www.gizmochina.com/2026/11/28/xiaomi-mijia-water-purifier-3c-1000-launched-specs-price",
+      "summary": "Xiaomi has added another under-sink water purifier to its smart home lineup. The Mijia Water Purifier 3C 1000 is currently available on the company&#8217;s Youpin platform in China for an introductory price of 999 yuan ($150), with a standard retail price set at 1,099 yuan ($164). It is a straightforward RO system designed to filter [&#8230;] The post Xiaomi launches affordable water purifier with",
+      "published": "2026-11-28T23:14:22+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 12,
+      "reasons": [
+        "+3 launch",
+        "+3 price",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "f89d8262f04041c2",
+      "title": "Realme 17 Ultra's specs and image surface",
+      "url": "https://www.gsmarena.com/realme_17_ultra_specs_design-news-75684.php",
+      "canonical": "https://www.gsmarena.com/realme_17_ultra_specs_design-news-75684.php",
+      "summary": "We recently heard about the Realme 17 Ultra, said to launch as the first Ultra smartphone in Realme's number series. It's tipped to have model code RMX5341, come with 12GB RAM and up to 512GB of storage, and have two color options: Ultra Silver and Ultra Red. Now, the same source has shared more details about the Realme 17 Ultra. According to this source, the Realme 17 Ultra will be powered by a S",
+      "published": "2026-11-29T03:09:02+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 12,
+      "reasons": [
+        "+3 launch",
+        "+3 specs",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "f14bf7a3905a65ff",
+      "title": "The return of the Xenon flash bug – Radxa Dragon Q8B edition",
+      "url": "https://www.cnx-software.com/2026/11/29/the-return-of-the-xenon-flash-bug-radxa-dragon-q8b-edition/",
+      "canonical": "https://www.cnx-software.com/2026/11/29/the-return-of-the-xenon-flash-bug-radxa-dragon-q8b-edition",
+      "summary": "As I&#8217;m reviewing the Radxa Dragon Q8B single board computer, I noticed the board would hang (black screen, no SSH access) every time I took a photo with my DSLR camera. Let&#8217;s investigate. After running sbc-bench.sh on the board successfully, I switched to the glmark2-es2-wayland 3D graphics benchmark. It ran well for a while, but I noticed the board would just hang after a while&#8230;",
+      "published": "2026-11-29T04:13:25+00:00",
+      "source_id": "cnx_software",
+      "source": "CNX Software",
+      "category": "weird",
+      "tier": 2,
+      "kind": "news",
+      "score": 12,
+      "reasons": [
+        "+4 review",
+        "+4 benchmark",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "a435893721e3025d",
+      "title": "DJI Neo 3’s pocket-sized RC Mini controller surfaces in FCC database with 1.97″ display, 1,950mAh battery",
+      "url": "https://www.gizmochina.com/2026/11/29/dji-neo-3s-pocket-sized-rc-mini-controller-surfaces-in-fcc-database-with-1-97-display-1950mah-battery/",
+      "canonical": "https://www.gizmochina.com/2026/11/29/dji-neo-3s-pocket-sized-rc-mini-controller-surfaces-in-fcc-database-with-1-97-display-1950mah-battery",
+      "summary": "Details from regulatory filings now confirm key specs for the RC Mini, the controller expected to pair with the upcoming Neo 3 drone. The post DJI Neo 3&#8217;s pocket-sized RC Mini controller surfaces in FCC database with 1.97&#8243; display, 1,950mAh battery appeared first on Gizmochina .",
+      "published": "2026-11-29T04:36:55+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 12,
+      "reasons": [
+        "+3 specs",
+        "+3 drone",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "ada25c3adfa486a8",
+      "title": "Galaxy Tab S12+ vs Tab S12 Ultra: Which One Should You Buy??",
+      "url": "https://www.gizmochina.com/2026/11/29/galaxy-tab-s12-vs-tab-s12-ultra-which-one-should-you-buy/",
+      "canonical": "https://www.gizmochina.com/2026/11/29/galaxy-tab-s12-vs-tab-s12-ultra-which-one-should-you-buy",
+      "summary": "Updated 29 Nov 2026 At a glance Galaxy Tab S12+ Galaxy Tab S12 Ultra Launched 30 Sep 2026 · on sale from 7 Oct 30 Sep 2026 · on sale from 7 Oct US launch price $1,199 (12GB + 256GB) $1,399 (12GB + 256GB) Display 12.6-inch Dynamic AMOLED 2X, 2800 × 1752, 120Hz 14.6-inch [&#8230;] The post Galaxy Tab S12+ vs Tab S12 Ultra: Which One Should You Buy?? appeared first on Gizmochina .",
+      "published": "2026-11-29T16:28:11+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 12,
+      "reasons": [
+        "+3 launch",
+        "+3 price",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "7cdc3cb919238da1",
+      "title": "Gigabyte Launches AMD Radeon RX 9060 Gaming OC 8 GB GPU",
+      "url": "https://www.techpowerup.com/355301/gigabyte-launches-amd-radeon-rx-9060-gaming-oc-8-gb-gpu",
+      "canonical": "https://www.techpowerup.com/355301/gigabyte-launches-amd-radeon-rx-9060-gaming-oc-8-gb-gpu",
+      "summary": "Gigabyte has officially released the AMD Radeon RX 9060 Gaming OC 8 GB, a new factory-overclocked gaming graphics card featuring AMD's RX 9060 GPU in a triple-fan setup. Compared to the reference design, the 28-CU GPU in the Gigabyte Gaming OC is running 130 MHz faster (2990 MHz compared to 3120 MHz Boost Clock), and it has a 120 MHz faster base clock, coming in at 2520 MHz. The card features Giga",
+      "published": "2026-11-29T19:34:51+00:00",
+      "source_id": "techpowerup",
+      "source": "TechPowerUp",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 12,
+      "reasons": [
+        "+3 launch",
+        "+3 official",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "768884b20babfa45",
+      "title": "Edifier launches Hecate G2 Max gaming headset with 60mm drivers, THX Spatial Audio+ & 252h battery",
+      "url": "https://www.gizmochina.com/2026/11/29/edifier-hecate-g2-max-gaming-headset-launched-specs-price/",
+      "canonical": "https://www.gizmochina.com/2026/11/29/edifier-hecate-g2-max-gaming-headset-launched-specs-price",
+      "summary": "Edifier has released the Hecate G2 Max wireless over-ear gaming headset in China. The device is currently listed on JD.com with a retail price of 221 yuan ($33), alongside an introductory price of 199 yuan ($30). The headset is built around high-capacity battery specifications, multiple connectivity modes, and hardware-level EQ profiles. Edifier Hecate G2 Max [&#8230;] The post Edifier launches He",
+      "published": "2026-11-29T20:06:48+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 12,
+      "reasons": [
+        "+3 launch",
+        "+3 price",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "da46d89a09feab15",
+      "title": "Intel Moon Lake could replace Intel N100/N150, crowdfunding begins for a USB dock made of Framework Expansion cards, and Tuxedo launches a Linux mini PC with Intel Panther Lake: Liliputing News Roundup",
+      "url": "https://liliputing.com/intel-moon-lake-could-replace-intel-n100-n150-crowdfunding-begins-for-a-usb-dock-made-of-framework-expansion-cards-and-tuxedo-launches-a-linux-mini-pc-with-intel-panther-lake-liliputing-news-roundu/",
+      "canonical": "https://liliputing.com/intel-moon-lake-could-replace-intel-n100-n150-crowdfunding-begins-for-a-usb-dock-made-of-framework-expansion-cards-and-tuxedo-launches-a-linux-mini-pc-with-intel-panther-lake-liliputing-news-roundu",
+      "summary": "DockFrame is a modular USB-C dock that uses Framework Laptop Expansion cards • Intel's upcoming 6-watt \"Moon Lake\" chips with 4 LPE (Low Power Efficiency) cores could be the true successor to Alder Lake-N and Twin Lake, while Wildcat Lake Refresh will bring more performance to budget 15W chips • The new Tuxedo Nano Pro Gen 15 mini PC features an Intel Core X7 358H Panther Lake chip with Arc B390 g",
+      "published": "2026-10-29T19:04:45+00:00",
+      "source_id": "liliputing",
+      "source": "Liliputing",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 11,
+      "reasons": [
+        "+6 crowdfunding",
+        "+3 launch",
+        "+4 mini pc",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "3a5b807b5a244ff1",
+      "title": "Japanese brand releases 13.3-inch laptops with 32 GB RAM and up to 14.5 hours of video playback",
+      "url": "https://www.notebookcheck.net/Japanese-brand-releases-13-3-inch-laptops-with-32-GB-RAM-and-up-to-14-5-hours-of-video-playback.1462651.0.html",
+      "canonical": "https://www.notebookcheck.net/Japanese-brand-releases-13-3-inch-laptops-with-32-GB-RAM-and-up-to-14-5-hours-of-video-playback.1462651.0.html",
+      "summary": "Vaio has released its updated S13 and Pro PG laptops in Japan. Both feature Intel Wildcat Lake processors, 13.3-inch displays and optional cellular connectivity, with a starting weight of 976 g (2.15 lb). Prices start at JPY 201,300 (approximately $1,262).",
+      "published": "2026-11-29T08:08:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 11,
+      "reasons": [
+        "+3 price",
+        "+4 japan",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "bbb9b110a53bc0f7",
+      "title": "The Amazon Fire TV Stick HD is $15.99, an all-time low that makes 1080p streaming cheap",
+      "url": "https://www.xda-developers.com/amazon-fire-tv-stick-hd-is-1599-an-all-time-low/",
+      "canonical": "https://www.xda-developers.com/amazon-fire-tv-stick-hd-is-1599-an-all-time-low",
+      "summary": "The lowest price we've has tracked",
+      "published": "2026-11-29T17:46:21+00:00",
+      "source_id": "xda",
+      "source": "XDA Developers",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 11,
+      "reasons": [
+        "+3 price",
+        "+1 tier2",
+        "+3 fresh",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "Gadget Flow"
+      ],
+      "related_urls": [
+        "https://thegadgetflow.com/product/amazon-all-new-fire-tv-cube-alexa-streaming-box-has-wifi-6e-4k-ultra-hd-quality/"
+      ]
+    },
+    {
+      "id": "67627e5f294c6346",
+      "title": "How a Galaxy S26 FE suddenly becomes a great buy for Samsung fans in our review",
+      "url": "https://www.notebookcheck.net/How-a-Galaxy-S26-FE-suddenly-becomes-a-great-buy-for-Samsung-fans-in-our-review.1456412.0.html",
+      "canonical": "https://www.notebookcheck.net/How-a-Galaxy-S26-FE-suddenly-becomes-a-great-buy-for-Samsung-fans-in-our-review.1456412.0.html",
+      "summary": "At €799, we wouldn’t recommend the Samsung Galaxy S26 FE. At around €500, it’s a different story. Our review explains what makes the Fan Edition appealing at the lower price and which shortcomings might steer you toward other Android phones.",
+      "published": "2026-11-29T18:46:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 11,
+      "reasons": [
+        "+4 review",
+        "+3 price",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "c7e0330e66f16f4f",
+      "title": "Ugreen’s new 100W 3-port GaN charger packs 2.69 feet retractable cable, smart display",
+      "url": "https://www.gizmochina.com/2026/11/29/ugreens-new-100w-3-port-gan-charger-packs-2-69-feet-retractable-cable-smart-display/",
+      "canonical": "https://www.gizmochina.com/2026/11/29/ugreens-new-100w-3-port-gan-charger-packs-2-69-feet-retractable-cable-smart-display",
+      "summary": "Like its bigger sibling, this model embeds a retractable USB-C cable that extends to 2.69 feet (roughly 82 cm) and delivers up to 100W on its own, which is sufficient for most laptops, tablets, and gaming handhelds. The post Ugreen&#8217;s new 100W 3-port GaN charger packs 2.69 feet retractable cable, smart display appeared first on Gizmochina .",
+      "published": "2026-11-29T08:37:41+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 10,
+      "reasons": [
+        "+4 handheld",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "b224c1d22e90839c",
+      "title": "Xiaomi reportedly developing a compact OLED tablet to rival Oppo iPad Mini",
+      "url": "https://www.gizmochina.com/2026/11/29/xiaomi-reportedly-developing-a-compact-oled-tablet-to-rival-oppo-ipad-mini/",
+      "canonical": "https://www.gizmochina.com/2026/11/29/xiaomi-reportedly-developing-a-compact-oled-tablet-to-rival-oppo-ipad-mini",
+      "summary": "The existing Xiaomi Pad Mini uses an 8.8\" LCD panel, so an OLED successor would represent a clear upgrade in contrast, color, and potential power efficiency for media consumption and note-taking on the go. The post Xiaomi reportedly developing a compact OLED tablet to rival Oppo iPad Mini appeared first on Gizmochina .",
+      "published": "2026-11-29T15:15:55+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 10,
+      "reasons": [
+        "+3 tier1",
+        "+3 fresh",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "Notebookcheck (Smartphone)"
+      ],
+      "related_urls": [
+        "https://www.notebookcheck.net/Xiaomi-reportedly-working-on-a-compact-OLED-tablet-to-rival-the-new-Apple-iPad-Mini-2026.1462652.0.html"
+      ]
+    },
+    {
+      "id": "b2cdcc6aebcce0e2",
+      "title": "Warhammer 40,000: Dawn of War IV release times and preload details",
+      "url": "https://www.notebookcheck.net/Warhammer-40-000-Dawn-of-War-IV-release-times-and-preload-details.1462906.0.html",
+      "canonical": "https://www.notebookcheck.net/Warhammer-40-000-Dawn-of-War-IV-release-times-and-preload-details.1462906.0.html",
+      "summary": "Warhammer 40,000: Dawn of War IV is set for a simultaneous Steam launch on Windows PC, with confirmed global unlock times, early access, preload, and system specs.",
+      "published": "2026-11-29T16:57:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 10,
+      "reasons": [
+        "+3 launch",
+        "+3 specs",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "22083a45220c8437",
+      "title": "Dell Pro P3426WEV USB-C Hub Webcam Monitor Review",
+      "url": "https://www.servethehome.com/dell-pro-p3426wev-usb-c-hub-webcam-monitor-review/",
+      "canonical": "https://www.servethehome.com/dell-pro-p3426wev-usb-c-hub-webcam-monitor-review",
+      "summary": "We review the Dell Pro Monitor P3426WEV a sweet 34\" monitor with a Windows Hello compatible webcam and solid connectivity The post Dell Pro P3426WEV USB-C Hub Webcam Monitor Review appeared first on ServeTheHome .",
+      "published": "2026-11-29T18:41:38+00:00",
+      "source_id": "servethehome",
+      "source": "ServeTheHome",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 10,
+      "reasons": [
+        "+4 review",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "c144228cc8eebad7",
+      "title": "AMD Reportedly Stops Taking RX 7650 GRE Orders From Board Partners",
+      "url": "https://www.techpowerup.com/355304/amd-reportedly-stops-taking-rx-7650-gre-orders-from-board-partners",
+      "canonical": "https://www.techpowerup.com/355304/amd-reportedly-stops-taking-rx-7650-gre-orders-from-board-partners",
+      "summary": "The Radeon RX 7650 GRE was the center of some discontinuation rumors recently, but AMD has reportedly denied them. It started with a Board Channels report on November 25, which claimed that AMD had cut off the RX 7650 GRE chip supply to China. It also mentioned that no new chips would arrive after January 2027. However, a day later, another Board Channels source disputed that claim. Apparently, th",
+      "published": "2026-11-29T21:01:00+00:00",
+      "source_id": "techpowerup",
+      "source": "TechPowerUp",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 10,
+      "reasons": [
+        "+3 tier1",
+        "+3 fresh",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "Wccftech"
+      ],
+      "related_urls": [
+        "https://wccftech.com/board-channels-refute-radeon-rx-7650-gre-discontinuation-rumors/"
+      ]
+    },
+    {
+      "id": "dc30db47bd8cdafb",
+      "title": "Motorola Edge 70 Neo, Honor 700 series arrive, Week 48 in review",
+      "url": "https://www.gsmarena.com/motorola_edge_70_neo_honor_700_series_arrive_week_48_in_review-news-75675.php",
+      "canonical": "https://www.gsmarena.com/motorola_edge_70_neo_honor_700_series_arrive_week_48_in_review-news-75675.php",
+      "summary": "Motorola announced the Edge 70 Neo this week. The phone abandons the compact form factor of its predecessor in favor of a 6.8-inch 144Hz AMOLED display and a much larger 7,000mAh battery with 45W charging. It features a Snapdragon 7s Gen 3 SoC, a 50MP main camera, a 2MP macro camera, and IP64 protection. The Edge 70 Neo goes on sale in India on December 1, priced at INR 40,999 (€450) for the 8/128",
+      "published": "2026-11-29T21:01:02+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 10,
+      "reasons": [
+        "+4 review",
+        "+3 announced",
+        "+3 price",
+        "+2 snapdragon",
+        "-8 in india",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "216bdb0d7d1aaf23",
+      "title": "XGIMI’s book-sized Elfin Flip Plus projector falls to $293",
+      "url": "https://www.androidauthority.com/xgimi-elfin-flip-plus-deal-3740620/",
+      "canonical": "https://www.androidauthority.com/xgimi-elfin-flip-plus-deal-3740620",
+      "summary": "XGIMI's compact Elfin Flip Plus is $86 off on Amazon, with Google TV, 500 ISO lumens, and a flip-up stand.",
+      "published": "2026-11-29T11:35:08+00:00",
+      "source_id": "androidauthority",
+      "source": "Android Authority",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 9,
+      "reasons": [
+        "+3 projector",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "ffe995512adcb723",
+      "title": "Samsung Galaxy A58's chipset leaks",
+      "url": "https://www.gsmarena.com/samsung_galaxy_a58s_chipset_leaks-news-75680.php",
+      "canonical": "https://www.gsmarena.com/samsung_galaxy_a58s_chipset_leaks-news-75680.php",
+      "summary": "A few days ago a rumor told us to expect the Galaxy A58 to launch with the same exact cameras as its predecessor, and now a new rumor claims this will also be the case with the chipset. According to a tipster on X, the Galaxy A58 will be powered by the Exynos 1680, just like the Galaxy A57. However, the upcoming device's SoC will allegedly have a CPU with higher clock speeds than the one used in t",
+      "published": "2026-11-29T12:02:02+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 9,
+      "reasons": [
+        "+3 launch",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "99e030245551f0df",
+      "title": "Save 35% on the 512GB SanDisk Extreme microSD card",
+      "url": "https://www.androidauthority.com/sandisk-extreme-512gb-microsd-deal-3741057/",
+      "canonical": "https://www.androidauthority.com/sandisk-extreme-512gb-microsd-deal-3741057",
+      "summary": "The 512GB SanDisk Extreme microSD card with 245MB/s read speeds is down to $119.99, $65 off and its best price in six months.",
+      "published": "2026-11-29T13:07:49+00:00",
+      "source_id": "androidauthority",
+      "source": "Android Authority",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 9,
+      "reasons": [
+        "+3 price",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "a27a4b84829ee841",
+      "title": "What was the best phone of 2026? Vote for your favorites",
+      "url": "https://www.gsmarena.com/what_was_the_best_phone_of_2026_vote_for_your_favorites-news-75635.php",
+      "canonical": "https://www.gsmarena.com/what_was_the_best_phone_of_2026_vote_for_your_favorites-news-75635.php",
+      "summary": "We handed out the GSMArena End-of-Year Awards – we selected the best phones in multiple categories based on our experiences while reviewing them and our expert panel of judges decided on the winners. Now it’s your turn – which phones do you think were the standouts this year? We picked out the most eligible candidates in three categories – Best Flagship, Best Foldable and Best Compact Flagship – a",
+      "published": "2026-11-29T18:02:02+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 9,
+      "reasons": [
+        "+4 review",
+        "+3 foldable",
+        "-4 judge",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    }
+  ],
+  "japan_launch": []
+}
