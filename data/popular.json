@@ -1,37 +1,32 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "days": 7,
  "source": "GA4",
  "paths": [
   {
    "path": "/posts/figurobot-fr-nia.html",
-   "visits": 126,
-   "views": 169
-  },
-  {
-   "path": "/posts/hackergadgets-rtl-sdr-lora-gps-rtc-pi-hat.html",
-   "visits": 30,
-   "views": 29
+   "visits": 131,
+   "views": 181
   },
   {
    "path": "/posts/kodak-slidetag-eink-tracker.html",
-   "visits": 25,
-   "views": 22
+   "visits": 27,
+   "views": 24
   },
   {
-   "path": "/posts/teenage-engineering-ep-bc-1-cd-player.html",
-   "visits": 20,
-   "views": 19
-  },
-  {
-   "path": "/posts/lofree-flow-lite-2-low-profile-keyboard.html",
-   "visits": 19,
-   "views": 18
+   "path": "/posts/hackergadgets-rtl-sdr-lora-gps-rtc-pi-hat.html",
+   "visits": 21,
+   "views": 20
   },
   {
    "path": "/posts/pliavo-folding-piano-kickstarter.html",
-   "visits": 18,
-   "views": 19
+   "visits": 20,
+   "views": 21
+  },
+  {
+   "path": "/posts/innioasis-y2-click-wheel-player.html",
+   "visits": 17,
+   "views": 18
   },
   {
    "path": "/posts/unihertz-titan-2-elite-white.html",
@@ -39,14 +34,14 @@
    "views": 16
   },
   {
+   "path": "/posts/teenage-engineering-ep-bc-1-cd-player.html",
+   "visits": 15,
+   "views": 15
+  },
+  {
    "path": "/posts/huawei-watch-air.html",
    "visits": 15,
    "views": 14
-  },
-  {
-   "path": "/posts/lucy-ai-studio-agent-workstation.html",
-   "visits": 14,
-   "views": 17
   },
   {
    "path": "/posts/coprint-quadro-4-toolhead-3d-printer.html",
@@ -54,34 +49,19 @@
    "views": 15
   },
   {
-   "path": "/posts/m5stack-paperdiy-eink-kit.html",
-   "visits": 13,
-   "views": 12
-  },
-  {
-   "path": "/posts/aawireless-nexus-nano-wireless-android-auto.html",
-   "visits": 12,
+   "path": "/posts/lofree-flow-lite-2-low-profile-keyboard.html",
+   "visits": 14,
    "views": 13
-  },
-  {
-   "path": "/posts/innioasis-y2-click-wheel-player.html",
-   "visits": 12,
-   "views": 13
-  },
-  {
-   "path": "/posts/color-eink-devices-roundup.html",
-   "visits": 11,
-   "views": 26
-  },
-  {
-   "path": "/posts/glinet-mango-2.html",
-   "visits": 10,
-   "views": 12
   },
   {
    "path": "/posts/nothing-ear-note-ai-recorder.html",
-   "visits": 10,
-   "views": 11
+   "visits": 13,
+   "views": 13
+  },
+  {
+   "path": "/posts/m5stack-paperdiy-eink-kit.html",
+   "visits": 13,
+   "views": 12
   },
   {
    "path": "/posts/motorola-signature-27.html",
@@ -89,8 +69,13 @@
    "views": 10
   },
   {
-   "path": "/posts/insta360-toast-color-epaper-photo-frame.html",
+   "path": "/posts/color-eink-devices-roundup.html",
    "visits": 9,
+   "views": 9
+  },
+  {
+   "path": "/posts/glinet-mango-2.html",
+   "visits": 8,
    "views": 10
   },
   {
@@ -99,9 +84,24 @@
    "views": 8
   },
   {
-   "path": "/posts/fosi-audio-dap-neo-ipod-style-player.html",
+   "path": "/posts/huawei-mate-x8.html",
    "visits": 8,
-   "views": 8
+   "views": 7
+  },
+  {
+   "path": "/posts/dinooh-digital-film-camera-kickstarter.html",
+   "visits": 7,
+   "views": 7
+  },
+  {
+   "path": "/posts/insta360-toast-color-epaper-photo-frame.html",
+   "visits": 7,
+   "views": 7
+  },
+  {
+   "path": "/posts/lucy-ai-studio-agent-workstation.html",
+   "visits": 7,
+   "views": 7
   }
  ]
 }

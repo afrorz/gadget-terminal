@@ -772,6 +772,25 @@
  "https://dfimg.dfrobot.com/enshop/image/data/DFR1316/DFR1316_Back_03.jpg": null,
  "https://dfimg.dfrobot.com/enshop/image/data/DFR1316/DFR1316_Dim_02.jpg": null,
  "https://dfimg.dfrobot.com/enshop/image/data/DFR1316/DFR1316_Main_01.jpg": null,
+ "https://dlcdnwebimgs.asus.com/files/media/202512/61637bcb-4aaa-4a1f-a35d-ba97011a86c9/v1/img/14_ASUS-NUC-16.png": [
+  25,
+  27,
+  782,
+  758,
+  800,
+  771,
+  "#ffffff"
+ ],
+ "https://dlcdnwebimgs.asus.com/files/media/202512/61637bcb-4aaa-4a1f-a35d-ba97011a86c9/v1/img/connectivity-1.png": [
+  20,
+  209,
+  605,
+  461,
+  630,
+  600,
+  "#ffffff"
+ ],
+ "https://dlcdnwebimgs.asus.com/files/media/202512/61637bcb-4aaa-4a1f-a35d-ba97011a86c9/v1/img/cooling-design.jpg": null,
  "https://dlcdnwebimgs.asus.com/files/media/202605/c3379200-8584-4929-b246-ac81e169d1ce/V3/img/design-main-dark.png": null,
  "https://dlcdnwebimgs.asus.com/files/media/202605/c3379200-8584-4929-b246-ac81e169d1ce/V3/img/design-main-light.png": null,
  "https://dlcdnwebimgs.asus.com/files/media/202605/c3379200-8584-4929-b246-ac81e169d1ce/V3/img/spec-main.png": null,
@@ -1211,6 +1230,8 @@
  "https://i.kickstarter.com/assets/055/799/538/00d6bbbe57a20ac895b092733f10cbc6_original.jpg?fit=scale-down&origin=ugc&q=92&v=1793953651&width=700&sig=BhCjASiFv3Xbq%2Fj7Ie%2FC%2FaOhc4dbdGoMO8He%2FHdmKng%3D": null,
  "https://i.kickstarter.com/assets/055/823/954/a3d7c2a47c3927a471067bfd3831a852_original.gif?fit=scale-down&origin=ugc&q=92&v=1794189024&width=700&sig=cdbd9abul7Lq0F6RwOMjVq1d0Iz7ETC%2FDulQIJ4GTbI%3D": null,
  "https://i.kickstarter.com/assets/055/826/138/1e97ae30aee97fbaaaddab0e3d01cd4a_original.jpg?fit=scale-down&origin=ugc&q=92&v=1794206203&width=700&sig=b%2FAtOfu4L6kIC8ZYdoxC52vqbYzTmjKbnbvM1P0ZHIs%3D": null,
+ "https://i.kickstarter.com/assets/055/854/686/72a0d802611ca54a754b06ebf0c68381_original.png?fit=scale-down&origin=ugc&q=100&v=1794382304&width=700&sig=IAQ9cTsTps4RI%2BcFZ2bibGqjk0o49TgqeZSfLJ6746c%3D": null,
+ "https://i.kickstarter.com/assets/055/855/924/30cf94d4de448b24e33b3e2d9eb57c5c_original.png?fit=scale-down&origin=ugc&q=100&v=1794389630&width=700&sig=m3tNwASzh%2FNXWQzdAJuE%2F5fAUQMwahXYwq2dM8uaI8E%3D": null,
  "https://i.kickstarter.com/assets/055/869/394/8139f078bb864a1ea6ab4ba5475f3db5_original.jpg?fit=scale-down&origin=ugc&q=92&v=1794475896&width=700&sig=I7U35UquVnpCqvqJdnZ3yRdTIoqWCJtPu8m3TcUvP60%3D": null,
  "https://i.kickstarter.com/assets/055/881/633/a7cdeb286c874559172456548e753275_original.webp?fit=scale-down&origin=ugc&q=92&v=1794563831&width=700&sig=%2BedIWRXB5qQFVa5h8jbXILCtnEKRuR1H%2F931Mk5WouQ%3D": null,
  "https://i.kickstarter.com/assets/055/900/568/5d29b6e6a9d2178aa791a37722dde329_original.jpg?fit=scale-down&origin=ugc&q=92&v=1794761313&width=1360&sig=q5yG3GyGe96A8ok0%2B1Nib3RAf7OPi0sEl%2Bg67swsPhk%3D": null,
@@ -1228,6 +1249,17 @@
   "#ffffff"
  ],
  "https://i.kickstarter.com/assets/055/939/725/4326fd5539ed202e9e57ef2ef9f61e27_original.png?fit=scale-down&origin=ugc&q=100&v=1795019346&width=700&sig=hUFjaq%2BquXG%2BtrzIFybJ4MX2ix4%2FMWzCcT1mf71XEGU%3D": null,
+ "https://i.kickstarter.com/assets/055/948/823/1b743806aaa405c882ae391bc09b98f7_original.png?fit=scale-down&origin=ugc&q=100&v=1795082554&width=700&sig=mdA2lNcXexZc%2BFIfHC2jgVfDCqXruhOut0OMAPnpyfg%3D": null,
+ "https://i.kickstarter.com/assets/055/948/824/e9f8ed702aed982814fb1e853161e425_original.png?fit=scale-down&origin=ugc&q=100&v=1795082557&width=700&sig=cptb932QljpeINPD4G4YQxugMwZZjLWLVY%2FxZgnvOqc%3D": [
+  0,
+  0,
+  700,
+  564,
+  700,
+  589,
+  "#ffffff"
+ ],
+ "https://i.kickstarter.com/assets/056/043/119/1cb8f6f7c65485d1d63e47ea48b6a3c9_original.png?fit=scale-down&origin=ugc&q=100&v=1795937469&width=700&sig=W%2BSkmspd4Tj4TNURwI0PY33fpN9GJTa7mBlPEVqgT3E%3D": null,
  "https://i.ytimg.com/vi/9ku21poiSdM/maxresdefault.jpg": null,
  "https://i02.appmifile.com/mi-com-product/fly-birds/poco-x8/pc/bg-screen01-2.jpg": null,
  "https://i02.appmifile.com/mi-com-product/fly-birds/poco-x8/pc/bg-screen07-2.jpg": null,
