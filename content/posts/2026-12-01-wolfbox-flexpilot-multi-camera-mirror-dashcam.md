@@ -46,6 +46,11 @@ images:
   - url: "https://i.kickstarter.com/assets/055/234/371/6bc7ced0dc9ff18e9c09cd4b897bb961_original.png?fit=scale-down&origin=ugc&q=100&v=1790150053&width=700&sig=eJK685VNiL%2BF1ETvVhrTgAu4LDtP%2F0RqjDmlNDDWH3c%3D"
     caption: 車体に番号を振ったカメラの取り付け位置の例と、5種類のカメラ。最大で4K×2と1080p×2を組み合わせる
 credit: Wolfbox（Kickstarter プロジェクトページ）
+clips:
+- file: wolfbox-flexpilot-multi-camera-mirror-dashcam/mirror.mp4
+  caption: "ドラレコなのにカメラが4台（Wolfbox FlexPilot）"
+  credit: "Wolfbox 公式 YouTube"
+  source: "https://www.youtube.com/watch?v=LJO-mMKAxWQ"
 sources:
   - title: "Wolfbox FlexPilot: Multi-Angle Monitoring with Dash Cam（Kickstarter。金額・支援者数は2026年12月1日時点）"
     url: https://www.kickstarter.com/projects/wolfbox/wolfbox-flexpilot-multi-angle-monitoring-with-dash-cam

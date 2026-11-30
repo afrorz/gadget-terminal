@@ -47,6 +47,11 @@ images:
   - url: "https://i.kickstarter.com/assets/055/688/936/60da134cbac1bb5bae4eb735b1475f1f_original.png?fit=scale-down&origin=ugc&q=100&v=1793174869&width=700&sig=N374NIj6l4VWjbMTesEUsxtxtO5P7WCsUnt8dejeC18%3D"
     caption: AIモードの図。アプリが全身を自動でスキャンし、筋肉の部位を示して回復の動きを提案する
 credit: RheoFit（Kickstarter プロジェクトページ）
+clips:
+- file: rheofit-a1-lite-auto-foam-roller-kickstarter/under.mp4
+  caption: "ローラーが勝手に往復する（RheoFit A1 Lite）"
+  credit: "RheoFit 公式 YouTube"
+  source: "https://www.youtube.com/watch?v=PMTRs28gsf4"
 sources:
   - title: "RheoFit A1 Lite: The Hands-Free Automatic Foam Roller（Kickstarter。金額・支援者数は2026年12月1日時点）"
     url: https://www.kickstarter.com/projects/rheofit-a1/rheofit-a1-lite-fully-automatic-foam-roller
