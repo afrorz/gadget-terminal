@@ -1,0 +1,782 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T06:31:29.695662+09:00",
+  "stats": {
+    "fetched": 765,
+    "unique": 724,
+    "new": 459,
+    "clusters": 418,
+    "selected": 30
+  },
+  "items": [
+    {
+      "id": "ada319b4afdad3f7",
+      "title": "Samsung ends free foldable screen protector replacements starting December 1, also raises the cost",
+      "url": "https://www.gizmochina.com/2026/11/30/samsung-ends-free-foldable-screen-protector-replacements-starting-december-1-also-raises-the-cost/",
+      "canonical": "https://www.gizmochina.com/2026/11/30/samsung-ends-free-foldable-screen-protector-replacements-starting-december-1-also-raises-the-cost",
+      "summary": "The change was quietly posted on the company’s official US support page, with discussion following on Reddit. No formal press announcement accompanied the update. The post Samsung ends free foldable screen protector replacements starting December 1, also raises the cost appeared first on Gizmochina .",
+      "published": "2026-11-30T15:21:42+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 28,
+      "reasons": [
+        "+3 official",
+        "+3 foldable",
+        "+3 tier1",
+        "+3 fresh",
+        "+16 5媒体が報道"
+      ],
+      "also_covered_by": [
+        "9to5Google",
+        "Android Police",
+        "GSMArena",
+        "Notebookcheck (Smartphone)"
+      ],
+      "related_urls": [
+        "https://www.androidpolice.com/samsung-quietly-kills-free-galaxy-z-screen-protector-perk/",
+        "https://www.notebookcheck.net/Bad-news-for-Samsung-foldable-owners-Free-screen-protector-replacements-to-end-on-Dec-1.1463512.0.html",
+        "https://9to5google.com/2026/11/30/samsung-galaxy-free-screen-protector-replacement-ends/",
+        "https://www.gsmarena.com/samsung_drops_free_galaxy_z_screen_protector_replacements_in_us-news-75693.php"
+      ]
+    },
+    {
+      "id": "d13ce56cac9bafc0",
+      "title": "Apple’s MacBook Neo drops to $599 for Cyber Monday",
+      "url": "https://www.androidauthority.com/macbook-neo-deal-3741435/",
+      "canonical": "https://www.androidauthority.com/macbook-neo-deal-3741435",
+      "summary": "Apple's most affordable MacBook is $100 off on Amazon, within $10 of its lowest price ever.",
+      "published": "2026-11-30T21:12:32+00:00",
+      "source_id": "androidauthority",
+      "source": "Android Authority",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 25,
+      "reasons": [
+        "+3 price",
+        "+3 tier1",
+        "+3 fresh",
+        "+16 5媒体が報道"
+      ],
+      "also_covered_by": [
+        "9to5Mac",
+        "Gadget Flow",
+        "IT之家（中国）",
+        "Tom's Hardware"
+      ],
+      "related_urls": [
+        "https://9to5mac.com/2026/11/30/cyber-monday-deals-apple-watch-macbook-earpods/",
+        "https://9to5mac.com/2026/11/30/apple-watch-cyber-monday-deals-150-off-ultra-4-100-off-series-12-more/",
+        "https://9to5mac.com/2026/11/30/best-2026-apple-cyber-monday-deals/",
+        "https://www.tomshardware.com/live/news/best-cyber-monday-2026-monitor-deals"
+      ]
+    },
+    {
+      "title": "Makuake｜必要なものは、ティッシュのそばに。日本製の掛けるポケット「ポケッチ」｜Makuake（マクアケ）",
+      "url": "https://www.makuake.com/project/mirasona-pokechi/",
+      "summary": "家の中で、探しものが見つからない。机の脇なら、ペンやはさみ、充電ケーブル。玄関なら、鍵やハンコ、マスク。片づけているつもりでも、出番の多い小物ほど置き場所が定まらない。手に取ったあと、つい近くに置いてしまうから、どこに置いたか忘れてしまう。一方で、絆創膏や常備薬のように、出番は少なくとも、必要なときはすぐに欲しいものもある。・使おうと思ったペンが、机の上のどこにもない・出かける間際、鍵がいつもの場",
+      "image": "https://static.makuake.com/upload/project/54570/main_54570.png?version=1796024381&amp;width=690&amp;height=388",
+      "published": "2026-12-01T00:00:00+00:00",
+      "source_id": "makuake",
+      "source": "Makuake",
+      "category": "weird",
+      "tier": 1,
+      "kind": "crowdfunding",
+      "id": "5b6e05d9bb12bbbb",
+      "canonical": "https://www.makuake.com/project/mirasona-pokechi",
+      "score": 20,
+      "reasons": [
+        "+6 makuake",
+        "+8 クラファン発",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "f5900e34fee53aba",
+      "title": "Best Motorola phones for every budget: Our picks from $300 to $1,600",
+      "url": "https://www.gizmochina.com/2026/11/30/best-motorola-phones-budget/",
+      "canonical": "https://www.gizmochina.com/2026/11/30/best-motorola-phones-budget",
+      "summary": "Motorola sells phones at nearly every price in the US, from a rugged $299.99 Moto G Power (2026) to the $1,599.99 Signature 27 with its 200-megapixel periscope camera. Between those two sit a stylus phone, a compact Edge and the Razr Ultra flip foldable. We picked one phone for each budget using Motorola&#8217;s official specs [&#8230;] The post Best Motorola phones for every budget: Our picks fro",
+      "published": "2026-11-30T18:25:59+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 18,
+      "reasons": [
+        "+3 official",
+        "+3 price",
+        "+3 specs",
+        "+3 foldable",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "5fe506a809da1d54",
+      "title": "Radxa Dragon Q8B Review – A Qualcomm Snapdragon 8cx Gen 3 SBC tested with Armbian Ubuntu 26.04",
+      "url": "https://www.cnx-software.com/2026/11/30/radxa-dragon-q8b-review-a-qualcomm-snapdragon-8cx-gen-3-sbc-tested-with-armbian-ubuntu-26-04/",
+      "canonical": "https://www.cnx-software.com/2026/11/30/radxa-dragon-q8b-review-a-qualcomm-snapdragon-8cx-gen-3-sbc-tested-with-armbian-ubuntu-26-04",
+      "summary": "I&#8217;ve had the Radxa Dragon Q8B on my desk for a few months, and I finally had time to review the Qualcomm Snapdragon 8cx Gen 3 single board computer. So I&#8217;ll report my experience in this article with an unboxing, Armbian Ubuntu 26.04 installation to an SSD, benchmarks, feature testing, and power consumption measurements. Radxa Dragon Q8B unboxing The Dragon Q8B board ships in a plastic ",
+      "published": "2026-11-30T04:00:48+00:00",
+      "source_id": "cnx_software",
+      "source": "CNX Software",
+      "category": "weird",
+      "tier": 2,
+      "kind": "news",
+      "score": 17,
+      "reasons": [
+        "+4 review",
+        "+4 benchmark",
+        "+3 ships",
+        "+2 snapdragon",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "1e4d3abe294aec71",
+      "title": "Arduview's transparent OLED gaming handheld attracts 500 Kickstarter backers",
+      "url": "https://www.notebookcheck.net/Arduview-s-transparent-OLED-gaming-handheld-attracts-500-Kickstarter-backers.1463203.0.html",
+      "canonical": "https://www.notebookcheck.net/Arduview-s-transparent-OLED-gaming-handheld-attracts-500-Kickstarter-backers.1463203.0.html",
+      "summary": "The 90’s and 2000s are back! The pocket-sized Arduview, featuring a transparent OLED display, circuit board and casing, has attracted so far 500 Kickstarter backers. A Cyber Monday offer brings the pledge price down to approximately $77.",
+      "published": "2026-11-30T14:27:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 17,
+      "reasons": [
+        "+6 kickstarter",
+        "+3 price",
+        "+4 handheld",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "87851690c47ba1f5",
+      "title": "(PR) Apple Unveils All-New (RED) Collection of Products",
+      "url": "https://www.techpowerup.com/355325/apple-unveils-all-new-red-collection-of-products",
+      "canonical": "https://www.techpowerup.com/355325/apple-unveils-all-new-red-collection-of-products",
+      "summary": "Apple today announced an all-new (RED) collection—including HomePod mini 2, Apple Watch Series 12, AirTag with AirTag FineWoven Key Ring, AirPods Pro 3 with Wrist Strap, and AirPods Max 2—to mark World AIDS Day and 20 years of partnership with (RED) in the fight to end AIDS. Since 2006, Apple and its customers have been part of this worldwide effort, supporting the Global Fund through (RED). The G",
+      "published": "2026-11-30T16:17:31+00:00",
+      "source_id": "techpowerup",
+      "source": "TechPowerUp",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 17,
+      "reasons": [
+        "+4 unveil",
+        "+3 announced",
+        "+3 tier1",
+        "+3 fresh",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "9to5Mac"
+      ],
+      "related_urls": [
+        "https://9to5mac.com/2026/11/30/here-are-all-the-new-apple-red-products-airtag-apple-watch-homepod-and-more/"
+      ]
+    },
+    {
+      "id": "15933dbb3925b112",
+      "title": "Lenovo launches Watch Sport 2 with AMOLED display, eSIM, dual-frequency GPS and 10-day battery life",
+      "url": "https://www.gizmochina.com/2026/11/30/lenovo-watch-sport-2-launched-specs-price/",
+      "canonical": "https://www.gizmochina.com/2026/11/30/lenovo-watch-sport-2-launched-specs-price",
+      "summary": "Lenovo has quietly added a new smartwatch to its lineup in China. The Watch Sport 2, currently listed on JD.com for 1,199 yuan ($180), is a midrange wearable that focuses heavily on standalone cellular connectivity and outdoor navigation rather than trying to act as a full-fledged wrist computer. Lenovo Watch Sport 2 Specifications In terms [&#8230;] The post Lenovo launches Watch Sport 2 with AMO",
+      "published": "2026-11-30T16:54:30+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 17,
+      "reasons": [
+        "+3 launch",
+        "+4 smartwatch",
+        "+4 wearable",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "8ecc510df592460e",
+      "title": "A modular smartphone with a de-Googled OS, a $25 E Ink Dev Kit, and a Cyberdeck that runs on power tool batteries: Liliputing News Roundup",
+      "url": "https://liliputing.com/a-modular-smartphone-with-a-de-googled-os-a-25-e-ink-dev-kit-and-a-cyberdeck-that-runs-on-power-tool-batteries-liliputing-news-roundup/",
+      "canonical": "https://liliputing.com/a-modular-smartphone-with-a-de-googled-os-a-25-e-ink-dev-kit-and-a-cyberdeck-that-runs-on-power-tool-batteries-liliputing-news-roundup",
+      "summary": "The new AYN Odin3 Portal is a 1 pound (450 gram) Android gaming handheld with a Qualcomm Dragonwing Q8 processor, 9,000 mAh battery, active cooling, hall-effect joysticks • The Arduino VENTUNO Q launched for a $299 promo price in August, but it's getting a price hike to $399 for its retail price • This custom cyberdeck takes the guts of a mini PC and stuffs them into a 3D printed case with a custo",
+      "published": "2026-10-20T19:26:05+00:00",
+      "source_id": "liliputing",
+      "source": "Liliputing",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 16,
+      "reasons": [
+        "+3 launch",
+        "+3 price",
+        "+4 mini pc",
+        "+4 handheld",
+        "+4 e ink",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "6b4172f9b04b3294",
+      "title": "Galaxy S27 Ultra and S27 Pro could get upgraded front camera, Open Gate video recording",
+      "url": "https://www.gsmarena.com/galaxy_s27_ultra_and_s27_pro_could_get_upgraded_front_camera_open_gate_video_recording-news-75690.php",
+      "canonical": "https://www.gsmarena.com/galaxy_s27_ultra_and_s27_pro_could_get_upgraded_front_camera_open_gate_video_recording-news-75690.php",
+      "summary": "More details about the camera setup on the Samsung Galaxy S27 lineup have surfaced online. According to a new leak, the upcoming phones could support Open Gate video recording. Well-known tipster Ice Universe claims that a teardown of the latest One UI 9.5 Camera APK has revealed configurations for four cameras. Leaked Galaxy S27 Ultra render (Source: Android Headlines) The tipster says Open Gate ",
+      "published": "2026-11-30T08:55:02+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 15,
+      "reasons": [
+        "+5 teardown",
+        "+3 tier1",
+        "+3 fresh",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "Gizmochina"
+      ],
+      "related_urls": [
+        "https://www.gizmochina.com/2026/11/29/galaxy-s27-series-could-get-open-gate-video-recording-across-all-four-models/"
+      ]
+    },
+    {
+      "id": "cf74d1f03f8e8db5",
+      "title": "Gaming mini PC with Nvidia RTX 5080 and 128GB RAM support launches in white colorway",
+      "url": "https://www.notebookcheck.net/Gaming-mini-PC-with-Nvidia-RTX-5080-and-128GB-RAM-support-launches-in-white-colorway.1463267.0.html",
+      "canonical": "https://www.notebookcheck.net/Gaming-mini-PC-with-Nvidia-RTX-5080-and-128GB-RAM-support-launches-in-white-colorway.1463267.0.html",
+      "summary": "Initially unveiled in May 2026 in China and later released globally in June, the white variant of the Asus ROG NUC 16 NUC16JNK is now available for purchase. Only one configuration is available, and it comes with the Intel Core Ultra 9 290HX Plus, an Nvidia RTX 5080 laptop GPU, and 64GB of installed RAM.",
+      "published": "2026-11-30T13:52:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 15,
+      "reasons": [
+        "+4 unveil",
+        "+3 launch",
+        "+4 mini pc",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "eecc688c8acd32dc",
+      "title": "New Japan-made limited-edition chronograph debuts with cyberpunk theme",
+      "url": "https://www.notebookcheck.net/New-Japan-made-limited-edition-chronograph-debuts-with-cyberpunk-theme.1463234.0.html",
+      "canonical": "https://www.notebookcheck.net/New-Japan-made-limited-edition-chronograph-debuts-with-cyberpunk-theme.1463234.0.html",
+      "summary": "Kentex has opened pre-orders for a 300-piece Ghost in the Shell chronograph priced at ¥42,900. The Japan-made watch has a half-transparent dial, a rainbow inner ring inspired by optical camouflage, a plug-shaped seconds hand and a Fuchikoma caseback.",
+      "published": "2026-11-30T17:43:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 15,
+      "reasons": [
+        "+3 price",
+        "+4 pre-order",
+        "+4 japan",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "b2732048d67418f9",
+      "title": "Huawei Watch Air vs Galaxy Watch 9: Huawei Wins on Hardware, But Is Samsung Better?",
+      "url": "https://www.gizmochina.com/2026/11/30/huawei-watch-air-vs-samsung-galaxy-watch-9/",
+      "canonical": "https://www.gizmochina.com/2026/11/30/huawei-watch-air-vs-samsung-galaxy-watch-9",
+      "summary": "Huawei Watch Air and Samsung Galaxy Watch 9 are two premium smartwatches that take different approaches to wearable technology. Huawei focuses on an ultra-slim titanium design, a large AMOLED display, and advanced health monitoring, while Samsung combines a powerful wearable platform with a comprehensive health-tracking package and a more traditional smartwatch design.&#160; Interestingly, both si",
+      "published": "2026-11-30T08:55:44+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 14,
+      "reasons": [
+        "+4 smartwatch",
+        "+4 wearable",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "b4a7a8b32bb09e44",
+      "title": "联想拯救者游戏台式机现身，搭载 Z990“Nova Lake”主板",
+      "url": "https://www.ithome.com/1/034/731.htm",
+      "canonical": "https://www.ithome.com/1/034/731.htm",
+      "summary": "IT之家 11 月 30 日消息，爆料人士 @94G8LA 今日在 X 平台发文，曝光一款尚未公布的联想拯救者游戏台式机， 其主板上标有「IZ990AL」字样 ，支持 Nova Lake 处理器。这可能预示着联想已经准备好推出 Nova Lake 平台的台式整机。 IT之家注意到，这款台式整机搭载 ATX 主板，CPU 插槽为 LGA1954，可兼容为 LGA1851 和 LGA1700 设计的散热器。内存插槽上安装着一条 DDR5 内存，以及一张联想定制的 NVIDIA GeForce RTX 5070 Ti 显卡。 结合科技媒体 TechPower Up 报道，英特尔和 AMD 预计将在新一期 CES 展示下一代桌面处理器。英特尔预计将发布 Core Ultra Series 4「Nova Lake」处理器，AMD 则推出采用 Zen 6 架构的 Ryzen「Olympic Ridge",
+      "published": "2026-11-30T15:13:33+00:00",
+      "source_id": "ithome_cn",
+      "source": "IT之家（中国）",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 14,
+      "reasons": [
+        "+3 tier1",
+        "+3 fresh",
+        "+8 3媒体が報道"
+      ],
+      "also_covered_by": [
+        "TechPowerUp",
+        "Wccftech"
+      ],
+      "related_urls": [
+        "https://wccftech.com/lenovo-z990-motherboard-makes-appearance-online/",
+        "https://www.techpowerup.com/355317/lenovo-legion-gaming-desktop-with-z990-nova-lake-motherboard-spied"
+      ]
+    },
+    {
+      "id": "9f2655ba4d0eeb68",
+      "title": "Apple (RED) collection returns, Watch Series 12, AirPods Max 2, HomePod mini 2",
+      "url": "https://www.gizmochina.com/2026/11/30/apple-red-collection-returns-watch-series-12-airpods-max-2-homepod-mini-2/",
+      "canonical": "https://www.gizmochina.com/2026/11/30/apple-red-collection-returns-watch-series-12-airpods-max-2-homepod-mini-2",
+      "summary": "Apple has unveiled a five-product (RED) collection ahead of World AIDS Day on December 1, 20 years after the partnership began in 2006. A share of each sale supports Global Fund programs. With its buyers, the company has now sent over $250 million into HIV work aimed at sub-Saharan Africa. The five (RED) products and [&#8230;] The post Apple (RED) collection returns, Watch Series 12, AirPods Max 2",
+      "published": "2026-11-30T15:20:07+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 14,
+      "reasons": [
+        "+4 unveil",
+        "+3 tier1",
+        "+3 fresh",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "PhoneArena"
+      ],
+      "related_urls": [
+        "https://www.phonearena.com/news/apple-red-collection-is-officially-back-with-homepod-mini-2-watch-series-12-airpods-max-2_id185249"
+      ]
+    },
+    {
+      "id": "44e7c4df9d1ed5c9",
+      "title": "Microsoft PowerToys, Lenovo Think Centre X Ultra, and the Motorola T900 Pager Becomes A Modern Communicator: Liliputing News Roundup",
+      "url": "https://liliputing.com/microsoft-powertoys-lenovo-think-centre-x-ultra-and-the-motorola-t900-pager-becomes-a-modern-communicator-liliputing-news-roundup/",
+      "canonical": "https://liliputing.com/microsoft-powertoys-lenovo-think-centre-x-ultra-and-the-motorola-t900-pager-becomes-a-modern-communicator-liliputing-news-roundup",
+      "summary": "The Lenovo ThinkCentre X Ultra is a mini PC with support for up to Ryzen AI Max+ PRO 495 • This DIY project turns classic Motorola T900 pager with a QWERTY keyboard and monochrome LCD display into a modern communications device with an ES32-S3 for WiF, Bluetooth, and eventually LoRa and Meshtastic • MindRove taking pre-orders for a TypeAir \"wearable keyboard\" that's a Bluetooth input device for se",
+      "published": "2026-10-21T19:10:41+00:00",
+      "source_id": "liliputing",
+      "source": "Liliputing",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 13,
+      "reasons": [
+        "+4 pre-order",
+        "+4 mini pc",
+        "+4 wearable",
+        "+3 keyboard",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "7feeda577bd1b74c",
+      "title": "Tensor G6 vs. Tensor G5: Benchmarks, specs, and real-world gains",
+      "url": "https://www.gizmochina.com/2026/11/30/tensor-g6-vs-tensor-g5-benchmarks-specs-and-real-world-gains/",
+      "canonical": "https://www.gizmochina.com/2026/11/30/tensor-g6-vs-tensor-g5-benchmarks-specs-and-real-world-gains",
+      "summary": "Compare Google Tensor G6 vs Tensor G5: see Geekbench and AnTuTu benchmark gains, 4.11 GHz CPU speeds, new MediaTek modem, and camera upgrades. The post Tensor G6 vs. Tensor G5: Benchmarks, specs, and real-world gains appeared first on Gizmochina .",
+      "published": "2026-11-30T10:43:02+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 13,
+      "reasons": [
+        "+4 benchmark",
+        "+3 specs",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "d111fe5e951daaec",
+      "title": "Honor X90 Pro Max specifications and launch timeline leak",
+      "url": "https://www.gsmarena.com/honor_x90_pro_max_specifications_and_launch_timeline_leak-news-75692.php",
+      "canonical": "https://www.gsmarena.com/honor_x90_pro_max_specifications_and_launch_timeline_leak-news-75692.php",
+      "summary": "Earlier this month, a leak revealed that Honor was preparing a new X-series smartphone with a massive 13,500mAh battery. Now, the same tipster has revealed that the phone will be called the Honor X90 Pro Max and shared its key specifications and expected launch timeline. According to tipster Digital Chat Station, the Honor X90 Pro Max will launch in China in December. The phone will reportedly fea",
+      "published": "2026-11-30T11:58:02+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 13,
+      "reasons": [
+        "+3 launch",
+        "+3 tier1",
+        "+3 fresh",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "Gizmochina"
+      ],
+      "related_urls": [
+        "https://www.gizmochina.com/2026/11/30/honor-x90-pro-max-leak-reveals-13500mah-cell-6-96-inch-1-5k-screen-and-launch-timeframe/"
+      ]
+    },
+    {
+      "id": "1d1c3c9f587e87af",
+      "title": "Official: New ultra-premium foldable launching globally in December",
+      "url": "https://www.notebookcheck.net/Official-New-ultra-premium-foldable-launching-globally-in-December.1463272.0.html",
+      "canonical": "https://www.notebookcheck.net/Official-New-ultra-premium-foldable-launching-globally-in-December.1463272.0.html",
+      "summary": "Huawei has finally confirmed when it will be launching its latest compact foldable globally. Arriving in December, the Pura X Max will go toe-to-toe with rivals like the iPhone Duo and the Galaxy Z Fold8.",
+      "published": "2026-11-30T16:30:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 13,
+      "reasons": [
+        "+3 launch",
+        "+3 official",
+        "+3 foldable",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "76306de535e9e669",
+      "title": "Fairphone 6 and 6+ Android 17 rollout starts, Fairphone 5 will skip Android 16",
+      "url": "https://www.gsmarena.com/fairphone_starts_rolling_out_android_17_fairphone_5_will_skip_android_16-news-75698.php",
+      "canonical": "https://www.gsmarena.com/fairphone_starts_rolling_out_android_17_fairphone_5_will_skip_android_16-news-75698.php",
+      "summary": "Today Fairphone has started a staged rollout of Android 17 to the Fairphone 6 and Fairphone 6+. The company says this is the fastest it's ever delivered a new Android version, arriving only six months after Google released it. Interestingly, the Fairphone 5 was originally slated to get Android 16, but it will now skip that and go straight to Android 17 in the first half of 2027. [#InlinePriceWidge",
+      "published": "2026-11-30T18:33:02+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 13,
+      "reasons": [
+        "+3 price",
+        "+3 tier1",
+        "+3 fresh",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "9to5Google"
+      ],
+      "related_urls": [
+        "https://9to5google.com/2026/11/30/fairphone-android-17-update/"
+      ]
+    },
+    {
+      "id": "35f7a7269ded7bcb",
+      "title": "Samsung’s Galaxy Tab S10 FE drops to $349.99, S Pen included",
+      "url": "https://www.androidauthority.com/galaxy-tab-s10-fe-cyber-monday-deal-3741432/",
+      "canonical": "https://www.androidauthority.com/galaxy-tab-s10-fe-cyber-monday-deal-3741432",
+      "summary": "Samsung's IP68-rated Galaxy Tab S10 FE is $200 off on Amazon, its lowest price in almost a year.",
+      "published": "2026-11-30T20:34:11+00:00",
+      "source_id": "androidauthority",
+      "source": "Android Authority",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 13,
+      "reasons": [
+        "+3 price",
+        "+3 tier1",
+        "+3 fresh",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "SamMobile"
+      ],
+      "related_urls": [
+        "https://www.sammobile.com/news/samsung-updates-galaxy-tab-s9-fe-with-one-ui-9-0/"
+      ]
+    },
+    {
+      "id": "7db38beab90d4ebd",
+      "title": "Lenovo launches new gaming desktop with Ryzen 7 9700X and up to RTX 5060 Ti graphics",
+      "url": "https://www.gizmochina.com/2026/11/29/lenovo-lecoo-bellator-feng-7000-ryzen-edition-desktop-launched/",
+      "canonical": "https://www.gizmochina.com/2026/11/29/lenovo-lecoo-bellator-feng-7000-ryzen-edition-desktop-launched",
+      "summary": "Lenovo has released a new prebuilt desktop PC in China under its Lecoo Bellator brand. The new system, called the Feng 7000 Ryzen Edition, pairs AMD’s Zen 5 desktop processors with Nvidia’s RTX 50-series graphics cards. Lenovo Lecoo Bellator 7000 Ryzen Edition Specs The desktop is powered by the AMD Ryzen 7 9700X, an eight-core, [&#8230;] The post Lenovo launches new gaming desktop with Ryzen 7 97",
+      "published": "2026-11-29T21:39:53+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 12,
+      "reasons": [
+        "+3 launch",
+        "+3 specs",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "5b270b7dc0cd6617",
+      "title": "ZenSMU Launches for AMD Ryzen Overclocking on Linux",
+      "url": "https://www.techpowerup.com/355327/zensmu-launches-for-amd-ryzen-overclocking-on-linux",
+      "canonical": "https://www.techpowerup.com/355327/zensmu-launches-for-amd-ryzen-overclocking-on-linux",
+      "summary": "Linux users have long been hurting for a proper GUI-based overclocking utility, like Ryzen Master on Windows, and, while AMD has previously been stated to be working on a first-party overclocking utility, a community project, ZenSMU, has officially beaten the chip-maker to the punch. ZenSMU was recently published on GitHub as an overclocking utility for Linux, with support for adjusting things lik",
+      "published": "2026-11-30T18:19:08+00:00",
+      "source_id": "techpowerup",
+      "source": "TechPowerUp",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 12,
+      "reasons": [
+        "+3 launch",
+        "+3 official",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "947efa2856dc0110",
+      "title": "JMGO’s N1S 4K triple laser projector hits a record-low $629",
+      "url": "https://www.androidauthority.com/jmgo-n1s-projector-deal-3741434/",
+      "canonical": "https://www.androidauthority.com/jmgo-n1s-projector-deal-3741434",
+      "summary": "JMGO's 4K triple laser N1S projector with Google TV is $200 off on Amazon, its lowest price yet.",
+      "published": "2026-11-30T20:56:39+00:00",
+      "source_id": "androidauthority",
+      "source": "Android Authority",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 12,
+      "reasons": [
+        "+3 price",
+        "+3 projector",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "066e70a5a824edf3",
+      "title": "Status Pro X triple-driver earbuds are half price on Amazon",
+      "url": "https://www.androidauthority.com/status-pro-x-deal-3741438/",
+      "canonical": "https://www.androidauthority.com/status-pro-x-deal-3741438",
+      "summary": "Status Audio's triple-driver Pro X earbuds with LDAC are $150 off on Amazon, their lowest price yet.",
+      "published": "2026-11-30T21:10:10+00:00",
+      "source_id": "androidauthority",
+      "source": "Android Authority",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 12,
+      "reasons": [
+        "+3 price",
+        "+3 earbuds",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "da46d89a09feab15",
+      "title": "Intel Moon Lake could replace Intel N100/N150, crowdfunding begins for a USB dock made of Framework Expansion cards, and Tuxedo launches a Linux mini PC with Intel Panther Lake: Liliputing News Roundup",
+      "url": "https://liliputing.com/intel-moon-lake-could-replace-intel-n100-n150-crowdfunding-begins-for-a-usb-dock-made-of-framework-expansion-cards-and-tuxedo-launches-a-linux-mini-pc-with-intel-panther-lake-liliputing-news-roundu/",
+      "canonical": "https://liliputing.com/intel-moon-lake-could-replace-intel-n100-n150-crowdfunding-begins-for-a-usb-dock-made-of-framework-expansion-cards-and-tuxedo-launches-a-linux-mini-pc-with-intel-panther-lake-liliputing-news-roundu",
+      "summary": "DockFrame is a modular USB-C dock that uses Framework Laptop Expansion cards • Intel's upcoming 6-watt \"Moon Lake\" chips with 4 LPE (Low Power Efficiency) cores could be the true successor to Alder Lake-N and Twin Lake, while Wildcat Lake Refresh will bring more performance to budget 15W chips • The new Tuxedo Nano Pro Gen 15 mini PC features an Intel Core X7 358H Panther Lake chip with Arc B390 g",
+      "published": "2026-10-29T19:04:45+00:00",
+      "source_id": "liliputing",
+      "source": "Liliputing",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 11,
+      "reasons": [
+        "+6 crowdfunding",
+        "+3 launch",
+        "+4 mini pc",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "cc385e9c9ea28215",
+      "title": "UK may ban smart glasses as worldwide backlash continues ahead of Apple’s launch",
+      "url": "https://9to5mac.com/2026/11/30/uk-may-ban-smart-glasses-as-worldwide-backlash-continues-ahead-of-apples-launch/",
+      "canonical": "https://9to5mac.com/2026/11/30/uk-may-ban-smart-glasses-as-worldwide-backlash-continues-ahead-of-apples-launch",
+      "summary": "The UK government is considering calls to ban the use of smart glasses with cameras like Meta Ray-Ban after growing concern about abuse of the ability to film people without their knowledge. A growing number of organizations around the world have already banned the use of the devices, but it’s unclear whether next year’s Apple Glasses would be affected … more…",
+      "published": "2026-11-30T12:54:34+00:00",
+      "source_id": "9to5mac",
+      "source": "9to5Mac",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 11,
+      "reasons": [
+        "+3 launch",
+        "+4 smart glasses",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "dd3187e16c2c928b",
+      "title": "Huawei announces global launch for thinnest titanium smartwatch with 3,500-nit AMOLED display",
+      "url": "https://www.notebookcheck.net/Huawei-announces-global-launch-for-thinnest-titanium-smartwatch-with-3-500-nit-AMOLED-display.1463273.0.html",
+      "canonical": "https://www.notebookcheck.net/Huawei-announces-global-launch-for-thinnest-titanium-smartwatch-with-3-500-nit-AMOLED-display.1463273.0.html",
+      "summary": "Huawei has confirmed that its ultra-thin smartwatch is set to receive a global launch. Featuring a titanium build and a 3,500-nit AMOLED display, the Huawei Watch Air also contains a titanium alloy body in three colours.",
+      "published": "2026-11-30T17:35:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 11,
+      "reasons": [
+        "+3 launch",
+        "+4 smartwatch",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "c3f453070042eea7",
+      "title": "Govee developing new dual-headed outdoor smart light",
+      "url": "https://www.notebookcheck.net/Govee-developing-new-dual-headed-outdoor-smart-light.1463416.0.html",
+      "canonical": "https://www.notebookcheck.net/Govee-developing-new-dual-headed-outdoor-smart-light.1463416.0.html",
+      "summary": "The Govee Outdoor Dual-Headed Floodlight is on the way. This unreleased smart light has been certified by the CSA as a Matter compatible product and could be officially unveiled in the coming weeks.",
+      "published": "2026-11-30T17:58:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 11,
+      "reasons": [
+        "+4 unveil",
+        "+3 official",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "3de4cbcbe87fdc4e",
+      "title": "Citizen's 1970s-inspired Tsuno chronograph gets a sleek monochromatic makeover",
+      "url": "https://www.notebookcheck.net/Citizen-s-quirky-Tsuno-chronograph-is-back-in-three-sleek-new-colors.1463166.0.html",
+      "canonical": "https://www.notebookcheck.net/Citizen-s-quirky-Tsuno-chronograph-is-back-in-three-sleek-new-colors.1463166.0.html",
+      "summary": "Citizen’s new Metallic Tsuno chronographs pair the classic bullhead layout with monochromatic finishes in black, silver, and gold. The 38mm quartz models launch in Japan in early December for ¥35,200, with international availability unconfirmed.",
+      "published": "2026-11-30T18:04:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 11,
+      "reasons": [
+        "+3 launch",
+        "+4 japan",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    }
+  ],
+  "japan_launch": [
+    {
+      "title": "【12月1日は映画の日】クリスマスや年末年始は自宅を映画館に！最大120インチの大画面を楽しめるコンパクトプロジェクター【APJ-100】新発売",
+      "url": "https://prtimes.jp/main/html/rd/p/000000041.000050277.html",
+      "summary": "",
+      "published": "2026-11-30T11:03:10+00:00",
+      "source": "PR TIMES",
+      "source_id": "prtimes",
+      "kind": "japan_launch",
+      "id": "ca617c3d8c71bd48"
+    },
+    {
+      "title": "最新機種「SONY Xperia 10 VIII」に対応したスマホケースが、caseplayにて販売開始。5,000以上の豊富なデザインから、自分にぴったりのスマホケースを見つけよう！",
+      "url": "https://prtimes.jp/main/html/rd/p/000000917.000058495.html",
+      "summary": "",
+      "published": "2026-11-30T08:40:01+00:00",
+      "source": "PR TIMES",
+      "source_id": "prtimes",
+      "kind": "japan_launch",
+      "id": "ceb1267b7fef0970"
+    },
+    {
+      "title": "【フィジカルAI対応】上半身はヒューマノイド、足元は4輪独立ステアリング。双腕ロボット「AirZero（エアゼロ）」販売開始",
+      "url": "https://prtimes.jp/main/html/rd/p/000000116.000038478.html",
+      "summary": "",
+      "published": "2026-11-30T08:00:14+00:00",
+      "source": "PR TIMES",
+      "source_id": "prtimes",
+      "kind": "japan_launch",
+      "id": "4d40489e54b36b35"
+    },
+    {
+      "title": "産業用位置決め・検査・計測を支える、Aiming Laser Technology社製 レーザーモジュール 販売開始のお知らせ",
+      "url": "https://prtimes.jp/main/html/rd/p/000000317.000049537.html",
+      "summary": "",
+      "published": "2026-11-30T07:12:32+00:00",
+      "source": "PR TIMES",
+      "source_id": "prtimes",
+      "kind": "japan_launch",
+      "id": "4c24417af5a9cbd6"
+    }
+  ]
+}
