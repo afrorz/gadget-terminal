@@ -57,6 +57,20 @@ faq:
   a: 掲載時点で国内の販売元は確認できていません。Kickstarterのリターンは世界中へ発送とされ、リターンの説明には関税とVATは作り手が負担すると書かれています。
 - q: 技適は取得していますか
   a: 確認できていません。Wi-Fi 7を内蔵しますが、型番が公表されておらず、総務省のデータベースでは特定できませんでした。
+modified: 2026-12-01
+videos_after:
+  - id: Toz7Gry0jxk
+    title: "Lucy AI Studio (2026) - Is a Home AI Server Worth It?"
+    channel: "Daniel Davidson"
+    published: 2026-11-08
+    added: 2026-12-01
+    note: "Lucy AI Studio を取り上げたレビュー動画（英語）"
+  - id: 9OWKnVn9mDM
+    title: "I Texted My Computer and It Cleaned Up My Footage — Lucy AI Studio"
+    channel: "Jeff Springer"
+    published: 2026-10-20
+    added: 2026-12-01
+    note: "Lucy AI Studio を使った映像整理の動画（英語）"
 ---
 
 Lucy AI Studioは、AIエージェントやローカルのAIモデルを動かし続けるための小型の専用コンピューターだ。作り手のCephalon AIは香港の会社。Kickstarterの調達額は2026年11月17日時点で2,852,632香港ドル、支援者は179人。目標は10,000香港ドルで、募集は11月24日（日本時間23時59分）まで。金額は香港ドル建てで表示されている。

@@ -52,6 +52,20 @@ faq:
   a: 掲載時点で国内の販売元や国内発売の告知は確認できていません。Kickstarterのリターンの発送先は「一部の国のみ」とされ、日本が含まれるかは本記事では確認できていません。
 - q: 録画や配信にパソコンは要りますか
   a: 要ります。作り手のFAQは、録画や配信にはOBSなどのキャプチャソフトを動かすパソコンが必要と答えています。
+modified: 2026-12-01
+videos_after:
+  - id: FU_FY8nVMtw
+    title: "This Dock Blew Me Away! Chizha Mount Ling 2 Pro by Dockcase"
+    channel: "Game Tech Talk"
+    published: 2026-11-03
+    added: 2026-12-01
+    note: "個人の YouTuber による実機のレビュー（英語）"
+  - id: LzLW9V9ItY0
+    title: "The ultimate handheld dock! Switch 2 included! Chizha Mount Ling 2 Pro review!"
+    channel: "NL Tech"
+    published: 2026-11-16
+    added: 2026-12-01
+    note: "個人の YouTuber による実機のレビュー（英語）"
 ---
 
 Mount Ling 2 Proは、携帯ゲーム機をテレビやモニターにつなぐドックに、ゲームのキャプチャとM.2 SSDの増設を載せたものだ。作り手のDockcaseは2017年からUSB-Cハブ、SSDケースなどを出しており、過去に16件のKickstarterを手がけたとしている。調達額は2026年11月17日時点で48,378ドル、支援者は274人。目標5,000ドルの約9.7倍で、募集は12月3日（日本時間23時）まで。
