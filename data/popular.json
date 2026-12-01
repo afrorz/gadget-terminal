@@ -1,75 +1,75 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "days": 7,
  "source": "GA4",
  "paths": [
   {
    "path": "/posts/figurobot-fr-nia.html",
-   "visits": 131,
-   "views": 181
+   "visits": 134,
+   "views": 186
   },
   {
    "path": "/posts/kodak-slidetag-eink-tracker.html",
-   "visits": 27,
-   "views": 24
-  },
-  {
-   "path": "/posts/hackergadgets-rtl-sdr-lora-gps-rtc-pi-hat.html",
-   "visits": 21,
-   "views": 20
-  },
-  {
-   "path": "/posts/pliavo-folding-piano-kickstarter.html",
-   "visits": 20,
+   "visits": 24,
    "views": 21
   },
   {
+   "path": "/posts/pliavo-folding-piano-kickstarter.html",
+   "visits": 21,
+   "views": 22
+  },
+  {
    "path": "/posts/innioasis-y2-click-wheel-player.html",
-   "visits": 17,
-   "views": 18
+   "visits": 19,
+   "views": 22
   },
   {
    "path": "/posts/unihertz-titan-2-elite-white.html",
-   "visits": 15,
-   "views": 16
-  },
-  {
-   "path": "/posts/teenage-engineering-ep-bc-1-cd-player.html",
-   "visits": 15,
-   "views": 15
+   "visits": 18,
+   "views": 19
   },
   {
    "path": "/posts/huawei-watch-air.html",
+   "visits": 17,
+   "views": 16
+  },
+  {
+   "path": "/posts/nothing-ear-note-ai-recorder.html",
+   "visits": 16,
+   "views": 16
+  },
+  {
+   "path": "/posts/lofree-flow-lite-2-low-profile-keyboard.html",
    "visits": 15,
    "views": 14
   },
   {
    "path": "/posts/coprint-quadro-4-toolhead-3d-printer.html",
-   "visits": 14,
-   "views": 15
-  },
-  {
-   "path": "/posts/lofree-flow-lite-2-low-profile-keyboard.html",
-   "visits": 14,
-   "views": 13
-  },
-  {
-   "path": "/posts/nothing-ear-note-ai-recorder.html",
-   "visits": 13,
-   "views": 13
-  },
-  {
-   "path": "/posts/m5stack-paperdiy-eink-kit.html",
-   "visits": 13,
+   "visits": 11,
    "views": 12
   },
   {
+   "path": "/posts/hackergadgets-rtl-sdr-lora-gps-rtc-pi-hat.html",
+   "visits": 11,
+   "views": 11
+  },
+  {
    "path": "/posts/motorola-signature-27.html",
+   "visits": 11,
+   "views": 11
+  },
+  {
+   "path": "/posts/teenage-engineering-ep-bc-1-cd-player.html",
    "visits": 10,
+   "views": 9
+  },
+  {
+   "path": "/posts/fosi-audio-dap-neo-ipod-style-player.html",
+   "visits": 9,
    "views": 10
   },
   {
-   "path": "/posts/color-eink-devices-roundup.html",
+   "path": "/posts/m5stack-paperdiy-eink-kit.html",
    "visits": 9,
    "views": 9
   },
@@ -79,7 +79,12 @@
    "views": 10
   },
   {
-   "path": "/posts/amoeba-one-keychain-phone-kickstarter.html",
+   "path": "/posts/nitecore-utl19-flashlight-utility-blade.html",
+   "visits": 8,
+   "views": 9
+  },
+  {
+   "path": "/posts/color-eink-devices-roundup.html",
    "visits": 8,
    "views": 8
   },
@@ -89,18 +94,13 @@
    "views": 7
   },
   {
-   "path": "/posts/dinooh-digital-film-camera-kickstarter.html",
-   "visits": 7,
+   "path": "/posts/enough-phone-small-5g-removable-battery.html",
+   "visits": 6,
    "views": 7
   },
   {
-   "path": "/posts/insta360-toast-color-epaper-photo-frame.html",
-   "visits": 7,
-   "views": 7
-  },
-  {
-   "path": "/posts/lucy-ai-studio-agent-workstation.html",
-   "visits": 7,
+   "path": "/posts/kickstarter-odd-gadgets-roundup.html",
+   "visits": 6,
    "views": 7
   }
  ]
