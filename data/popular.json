@@ -1,22 +1,32 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "days": 7,
  "source": "GA4",
  "paths": [
   {
    "path": "/posts/figurobot-fr-nia.html",
-   "visits": 134,
-   "views": 186
+   "visits": 133,
+   "views": 165
   },
   {
-   "path": "/posts/kodak-slidetag-eink-tracker.html",
-   "visits": 24,
-   "views": 21
+   "path": "/posts/insta360-ace-pro-3-lens-mod-autofocus.html",
+   "visits": 38,
+   "views": 36
   },
   {
    "path": "/posts/pliavo-folding-piano-kickstarter.html",
-   "visits": 21,
-   "views": 22
+   "visits": 25,
+   "views": 26
+  },
+  {
+   "path": "/posts/nothing-ear-note-ai-recorder.html",
+   "visits": 20,
+   "views": 20
+  },
+  {
+   "path": "/posts/kodak-slidetag-eink-tracker.html",
+   "visits": 20,
+   "views": 17
   },
   {
    "path": "/posts/innioasis-y2-click-wheel-player.html",
@@ -25,41 +35,26 @@
   },
   {
    "path": "/posts/unihertz-titan-2-elite-white.html",
-   "visits": 18,
-   "views": 19
+   "visits": 19,
+   "views": 20
   },
   {
    "path": "/posts/huawei-watch-air.html",
-   "visits": 17,
-   "views": 16
-  },
-  {
-   "path": "/posts/nothing-ear-note-ai-recorder.html",
-   "visits": 16,
-   "views": 16
-  },
-  {
-   "path": "/posts/lofree-flow-lite-2-low-profile-keyboard.html",
    "visits": 15,
-   "views": 14
-  },
-  {
-   "path": "/posts/coprint-quadro-4-toolhead-3d-printer.html",
-   "visits": 11,
-   "views": 12
-  },
-  {
-   "path": "/posts/hackergadgets-rtl-sdr-lora-gps-rtc-pi-hat.html",
-   "visits": 11,
-   "views": 11
+   "views": 16
   },
   {
    "path": "/posts/motorola-signature-27.html",
-   "visits": 11,
-   "views": 11
+   "visits": 13,
+   "views": 13
   },
   {
-   "path": "/posts/teenage-engineering-ep-bc-1-cd-player.html",
+   "path": "/posts/lofree-flow-lite-2-low-profile-keyboard.html",
+   "visits": 13,
+   "views": 12
+  },
+  {
+   "path": "/posts/color-eink-devices-roundup.html",
    "visits": 10,
    "views": 9
   },
@@ -69,9 +64,9 @@
    "views": 10
   },
   {
-   "path": "/posts/m5stack-paperdiy-eink-kit.html",
+   "path": "/posts/tacit-founder-edition-silent-speech-headphones.html",
    "visits": 9,
-   "views": 9
+   "views": 8
   },
   {
    "path": "/posts/glinet-mango-2.html",
@@ -79,29 +74,34 @@
    "views": 10
   },
   {
+   "path": "/posts/aawireless-nexus-nano-wireless-android-auto.html",
+   "visits": 8,
+   "views": 9
+  },
+  {
+   "path": "/posts/asus-nuc-16-pro-panther-lake-us-store.html",
+   "visits": 8,
+   "views": 9
+  },
+  {
    "path": "/posts/nitecore-utl19-flashlight-utility-blade.html",
    "visits": 8,
    "views": 9
   },
   {
-   "path": "/posts/color-eink-devices-roundup.html",
+   "path": "/posts/coprint-quadro-4-toolhead-3d-printer.html",
    "visits": 8,
    "views": 8
   },
   {
-   "path": "/posts/huawei-mate-x8.html",
-   "visits": 8,
-   "views": 7
+   "path": "/posts/genspark-secondbrain-voicepad-kickstarter.html",
+   "visits": 7,
+   "views": 6
   },
   {
-   "path": "/posts/enough-phone-small-5g-removable-battery.html",
-   "visits": 6,
-   "views": 7
-  },
-  {
-   "path": "/posts/kickstarter-odd-gadgets-roundup.html",
-   "visits": 6,
-   "views": 7
+   "path": "/posts/insta360-toast-color-epaper-photo-frame.html",
+   "visits": 7,
+   "views": 6
   }
  ]
 }
