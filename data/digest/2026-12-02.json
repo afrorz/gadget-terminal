@@ -1,105 +1,27 @@
 {
   "date": "2026-12-02",
-  "generated_at": "2026-12-02T06:31:14.426396+09:00",
+  "generated_at": "2026-12-02T23:36:19.628257+09:00",
   "stats": {
-    "fetched": 755,
-    "unique": 714,
-    "new": 403,
-    "clusters": 380,
+    "fetched": 737,
+    "unique": 697,
+    "new": 276,
+    "clusters": 265,
     "selected": 30
   },
   "items": [
     {
-      "id": "69a5e89d5e7c95d2",
-      "title": "Intel Posts First Teaser Video of Core Ultra Series 4 Processors",
-      "url": "https://www.techpowerup.com/355383/intel-posts-first-teaser-video-of-core-ultra-series-4-processors",
-      "canonical": "https://www.techpowerup.com/355383/intel-posts-first-teaser-video-of-core-ultra-series-4-processors",
-      "summary": "Intel on its X channel posted the first official teaser video of its upcoming Core Ultra Series 4 processors. There's nothing much to the video itself, besides a countdown from 10 that stops at a stylized 4. The caption in the post reads Intel Core Ultra Series 4 arriving soon, confirming what the post is about. The Core Ultra Series 4 is expected to see 4-digit processor model numbering, with man",
-      "published": "2026-12-01T18:26:09+00:00",
-      "source_id": "techpowerup",
-      "source": "TechPowerUp",
-      "category": "pc",
-      "tier": 1,
-      "kind": "news",
-      "score": 21,
-      "reasons": [
-        "+3 official",
-        "+3 tier1",
-        "+3 fresh",
-        "+12 4媒体が報道"
-      ],
-      "also_covered_by": [
-        "Notebookcheck (Smartphone)",
-        "Tom's Hardware",
-        "Wccftech"
-      ],
-      "related_urls": [
-        "https://www.notebookcheck.net/Official-Intel-launching-first-Nova-Lake-processors-soon-with-Core-Ultra-Series-4-branding.1464600.0.html",
-        "https://www.tomshardware.com/pc-components/cpus/intel-teases-next-gen-nova-lake-cpus-as-intel-core-ultra-series-4-chips-are-arriving-soon-expected-to-be-revealed-in-january",
-        "https://wccftech.com/intel-posts-its-first-official-core-ultra-series-4-teaser-on-x/"
-      ]
-    },
-    {
-      "id": "176e5b219072fb0b",
-      "title": "Casio launches stunning gold-tone G-Shock GBM-2100CXG-9A to celebrate the 2027 Year of the Goat",
-      "url": "https://www.gizmochina.com/2026/12/01/casio-g-shock-gbm-2100cxg-9a-launched-specs-price/",
-      "canonical": "https://www.gizmochina.com/2026/12/01/casio-g-shock-gbm-2100cxg-9a-launched-specs-price",
-      "summary": "Casio has just listed a new G-Shock for pre-order in Japan. The GBM-2100CXG-9A is a metal-clad watch from the 2100 series, priced at 42,900 yen ($268). It is scheduled to ship in December 2026. Because the model is already showing up on Casio&#8217;s global website, it will likely see a wider international release later this [&#8230;] The post Casio launches stunning gold-tone G-Shock GBM-2100CXG-",
-      "published": "2026-12-01T14:30:29+00:00",
-      "source_id": "gizmochina",
-      "source": "Gizmochina",
-      "category": "weird",
-      "tier": 1,
-      "kind": "news",
-      "score": 20,
-      "reasons": [
-        "+3 launch",
-        "+3 price",
-        "+4 pre-order",
-        "+4 japan",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "1ec3a41b3ed06aa2",
-      "title": "Casio launches sea lion and flamingo-inspired G-Shocks with unique backlight designs",
-      "url": "https://www.gizmochina.com/2026/12/01/casio-gw-b5600cdf-4-and-ga-b2100cdf-2a-watches-launched-specs-price/",
-      "canonical": "https://www.gizmochina.com/2026/12/01/casio-gw-b5600cdf-4-and-ga-b2100cdf-2a-watches-launched-specs-price",
-      "summary": "Casio has announced two new G-Shock watches in collaboration with the Charles Darwin Foundation, a nonprofit organization focused on environmental conservation in the Galápagos Islands. The new models, the GA-B2100CDF-2A and GW-B5600CDF-4, are currently available for preorder in Japan and are scheduled to ship later this month. Pricing and Design Details Also Read G-Shock Buying [&#8230;] The post",
-      "published": "2026-12-01T18:30:45+00:00",
-      "source_id": "gizmochina",
-      "source": "Gizmochina",
-      "category": "weird",
-      "tier": 1,
-      "kind": "news",
-      "score": 20,
-      "reasons": [
-        "+3 announced",
-        "+3 launch",
-        "+4 preorder",
-        "+4 japan",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "title": "Makuake｜【マウスが、流れを変える】AI搭載・着脱式マウス「Cheerdots2Pro」｜Makuake（マクアケ）",
-      "url": "https://www.makuake.com/project/cheerdots2pro/",
-      "summary": "リターン品配送が完了するまで、エスイレブン合同会社は【マウスが、流れを変える】AI搭載・着脱式マウス「Cheerdots2Pro」の日本における独占販売権を有する正規代理店です。詳細に関しては、ページ下部のリスク＆チャレンジをご確認ください。いつものマウスに、AI進化。会議で交わした言葉。ふと浮かんだアイデア。あとから読み返したい、大切な話。残した記録を、次の仕事に活かすために。Cheerdots",
-      "image": "https://static.makuake.com/upload/project/54740/main_54740.png?version=1795767855&amp;width=690&amp;height=388",
-      "published": "2026-12-03T00:00:00+00:00",
+      "title": "Makuake｜180度LED×流れる光で夜道も安心。テールライト搭載の自転車用ヘルメット｜Makuake（マクアケ）",
+      "url": "https://www.makuake.com/project/ezbike0004/",
+      "summary": "180度LED×流れる光　テールライト搭載で快適なサイクリングライフはじめまして。私たちは、サイクリング利用する方々が、夜間でも視認性を高めて走行できるプロダクトの開発に取り組んでいます。日々の通勤や通学、デリバリー業務などで夜間に走る際、後続車への意思表示や目視確認にやりづらさを感じている多くの方へ「これまでにない使いやすさと機能性」をお届けするため、今回のプロジェクトを立ち上げまし",
+      "image": "https://static.makuake.com/upload/project/54670/main_54670.png?version=1795597114&amp;width=690&amp;height=388",
+      "published": "2026-12-04T00:00:00+00:00",
       "source_id": "makuake",
       "source": "Makuake",
       "category": "weird",
       "tier": 1,
       "kind": "crowdfunding",
-      "id": "a7a2ac17fa55bfff",
-      "canonical": "https://www.makuake.com/project/cheerdots2pro",
+      "id": "9d5689ca7febbce3",
+      "canonical": "https://www.makuake.com/project/ezbike0004",
       "score": 20,
       "reasons": [
         "+6 makuake",
@@ -111,12 +33,58 @@
       "related_urls": []
     },
     {
-      "id": "644c66b1be2b808f",
-      "title": "Antigravity A1 hands-on: New controller and smartwatch-style follow-me kit cut entry price",
-      "url": "https://www.notebookcheck.net/Antigravity-A1-hands-on-New-controller-and-smartwatch-style-follow-me-kit-cut-entry-price.1464559.0.html",
-      "canonical": "https://www.notebookcheck.net/Antigravity-A1-hands-on-New-controller-and-smartwatch-style-follow-me-kit-cut-entry-price.1464559.0.html",
-      "summary": "The Antigravity A1 has two new accessories: a traditional controller and a smartwatch-like device. We tested both and found they significantly expand how the drone can be used.",
-      "published": "2026-12-01T15:42:00+00:00",
+      "title": "Makuake｜4つのポケットを身につける。バッグストラップにもなる日本製ポケットショルダー。｜Makuake（マクアケ）",
+      "url": "https://www.makuake.com/project/pocketshoulder/",
+      "summary": "休日は必要なものだけ身につけてポケットショルダーは、収納ポケットとスマートフォンを下げるストラップが一体化した、ポケット付きスマホショルダーです。週末の散歩、近所のカフェ、ちょっとした買い物。なるべく荷物を少なくして、気軽に出かけたい。そんな休日に、スマホと必要な小物をまとめて持ち歩けるアイテムを考えました。スマホと一緒に持ち歩く小物の居場所をスマートフォンだけでなく、家の鍵やカード類も持っていき",
+      "image": "https://static.makuake.com/upload/project/54574/main_54574.png?version=1794980012&amp;width=690&amp;height=388",
+      "published": "2026-12-04T00:00:00+00:00",
+      "source_id": "makuake",
+      "source": "Makuake",
+      "category": "weird",
+      "tier": 1,
+      "kind": "crowdfunding",
+      "id": "fd2ea277a6cae0e7",
+      "canonical": "https://www.makuake.com/project/pocketshoulder",
+      "score": 20,
+      "reasons": [
+        "+6 makuake",
+        "+8 クラファン発",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "title": "Makuake｜書くだけじゃない，一本で会議の常識を覆す魔法の【 iPad 対応AIスタイラス】｜Makuake（マクアケ）",
+      "url": "https://www.makuake.com/project/ai-stylus-pen-omori03/",
+      "summary": "リターン品の配送が完了するまで、大森株式会社は深圳市睿電科技有限公司の製品「iPad 対応AIスタイラス」日本における独占販売権を有する正規代理店です。詳細に関しては、ページ下部のリスク＆チャレンジをご確認ください。普通のタッチペンは「書くだけ」。本製品は書く・録音・翻訳・文字起こし・議事録・マインドマップ生成、全てを一台に集約。仕事・会議・学習を劇的に効率化するスマートiPadペンです。※文字起",
+      "image": "https://static.makuake.com/upload/project/54746/main_54746.png?version=1796008468&amp;width=690&amp;height=388",
+      "published": "2026-12-05T00:00:00+00:00",
+      "source_id": "makuake",
+      "source": "Makuake",
+      "category": "weird",
+      "tier": 1,
+      "kind": "crowdfunding",
+      "id": "b7c2dc2852323871",
+      "canonical": "https://www.makuake.com/project/ai-stylus-pen-omori03",
+      "score": 20,
+      "reasons": [
+        "+6 makuake",
+        "+8 クラファン発",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "1a291a16ade0d2e0",
+      "title": "Oppo launches new 6.52mm metal tablet with a massive 11,000mAh battery",
+      "url": "https://www.notebookcheck.net/Oppo-launches-new-6-52mm-metal-tablet-with-a-massive-11-000mAh-battery.1465341.0.html",
+      "canonical": "https://www.notebookcheck.net/Oppo-launches-new-6-52mm-metal-tablet-with-a-massive-11-000mAh-battery.1465341.0.html",
+      "summary": "Oppo has officially listed the Pad 6F on its UK website. The new tablet has a 12.6-inch 2.4K display, an 11,000mAh battery and a 6.52mm metal body. Its price and release date have not been announced yet.",
+      "published": "2026-12-02T12:11:00+00:00",
       "source_id": "notebookcheck_smart",
       "source": "Notebookcheck (Smartphone)",
       "category": "smartphone",
@@ -124,34 +92,11 @@
       "kind": "news",
       "score": 19,
       "reasons": [
-        "+5 hands-on",
-        "+3 price",
-        "+4 smartwatch",
-        "+3 drone",
-        "+1 tier2",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "62c39e6aa0717e67",
-      "title": "Samsung Galaxy Fit4 leaks with battery upgrade",
-      "url": "https://www.notebookcheck.net/Samsung-Galaxy-Fit4-leaks-with-battery-upgrade.1464552.0.html",
-      "canonical": "https://www.notebookcheck.net/Samsung-Galaxy-Fit4-leaks-with-battery-upgrade.1464552.0.html",
-      "summary": "Samsung is expected to launch an affordable wearable, the Galaxy Fit4, very soon. A certification has now revealed that the smartwatch alternative will have a larger battery, after earlier leaks revealed the Galaxy Fit4's design and price.",
-      "published": "2026-12-01T14:43:00+00:00",
-      "source_id": "notebookcheck_smart",
-      "source": "Notebookcheck (Smartphone)",
-      "category": "smartphone",
-      "tier": 2,
-      "kind": "news",
-      "score": 18,
-      "reasons": [
+        "+3 announced",
         "+3 launch",
+        "+3 official",
         "+3 price",
-        "+4 smartwatch",
-        "+4 wearable",
+        "+3 release date",
         "+1 tier2",
         "+3 fresh"
       ],
@@ -159,58 +104,32 @@
       "related_urls": []
     },
     {
-      "id": "84cb9c2c3a2299ec",
-      "title": "(PR) Samsung Display to Supply QD-OLED Panels to EIZO",
-      "url": "https://www.techpowerup.com/355363/samsung-display-to-supply-qd-oled-panels-to-eizo",
-      "canonical": "https://www.techpowerup.com/355363/samsung-display-to-supply-qd-oled-panels-to-eizo",
-      "summary": "Samsung Display has announced today that it will supply its 31.5-inch QD-OLED panels to EIZO, a Japanese manufacturer renowned for its professional monitors with exceptional picture quality in the market. The panel is to be featured in CG3200X , the first self-emissive monitor in EIZO's ColorEdge lineup, designed for precise color calibration. Samsung Display began mass production of the QD panels",
-      "published": "2026-12-01T12:46:49+00:00",
-      "source_id": "techpowerup",
-      "source": "TechPowerUp",
-      "category": "pc",
+      "id": "76cc4608a011531f",
+      "title": "Samsung Galaxy S26 series receives second One UI 9.5 beta update",
+      "url": "https://www.gsmarena.com/samsung_galaxy_s26_series_one_ui_9_5_beta_2_update-news-75731.php",
+      "canonical": "https://www.gsmarena.com/samsung_galaxy_s26_series_one_ui_9_5_beta_2_update-news-75731.php",
+      "summary": "The Samsung Galaxy S26 series is now receiving its second One UI 9.5 beta update, following last month's first beta update. [#InlinePriceWidget,14320,1#] The One UI 9.5 Beta 2 update is rolling out for the Galaxy S26, Galaxy S26+, and Galaxy S26 Ultra in Germany, India, Poland, South Korea, the UK, and the US, where the One UI 9.5 beta program is currently available. Samsung Galaxy S26 The One UI ",
+      "published": "2026-12-02T14:03:02+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
       "tier": 1,
       "kind": "news",
       "score": 17,
       "reasons": [
-        "+3 announced",
-        "+4 japan",
+        "+3 price",
         "+3 tier1",
         "+3 fresh",
-        "+4 2媒体が報道"
+        "+8 3媒体が報道"
       ],
       "also_covered_by": [
-        "Wccftech"
+        "Android Authority",
+        "Gizmochina"
       ],
       "related_urls": [
-        "https://wccftech.com/samsung-to-supply-its-qd-oled-panels-to-eizo/"
-      ]
-    },
-    {
-      "id": "714318d4f597b0d4",
-      "title": "Kirby and the World Beyond gets pricey Joy-Con 2 Edition",
-      "url": "https://www.notebookcheck.net/Kirby-and-the-World-Beyond-gets-pricey-Joy-Con-2-Edition.1464581.0.html",
-      "canonical": "https://www.notebookcheck.net/Kirby-and-the-World-Beyond-gets-pricey-Joy-Con-2-Edition.1464581.0.html",
-      "summary": "Nintendo has announced a March 4, 2027 Switch 2 launch for Kirby and the World Beyond, detailing digital and physical pricing, Game-Key Card format, and Joy-Con 2.",
-      "published": "2026-12-01T18:22:00+00:00",
-      "source_id": "notebookcheck_smart",
-      "source": "Notebookcheck (Smartphone)",
-      "category": "smartphone",
-      "tier": 2,
-      "kind": "news",
-      "score": 17,
-      "reasons": [
-        "+3 announced",
-        "+3 launch",
-        "+3 price",
-        "+1 tier2",
-        "+3 fresh",
-        "+4 2媒体が報道"
-      ],
-      "also_covered_by": [
-        "TechEBlog"
-      ],
-      "related_urls": [
-        "https://www.techeblog.com/kirby-and-the-world-beyond-launch-trailer-release-date/"
+        "https://www.gizmochina.com/2026/12/02/one-ui-9-5-beta-2-rolling-out-to-galaxy-s26-series/",
+        "https://www.androidauthority.com/samsung-galaxy-s26-one-ui-9-5-beta-2-3742096/",
+        "https://www.gsmarena.com/samsung_galaxy_tab_s9_fe_tab_s9_fe_plus_one_ui_9_update-news-75712.php"
       ]
     },
     {
@@ -239,95 +158,70 @@
       "related_urls": []
     },
     {
-      "id": "11b307960e9e1844",
-      "title": "Huawei schedules a global launch event for the Pura X Max",
-      "url": "https://www.gsmarena.com/huawei_schedules_a_global_launch_event_for_the_pura_x_max-news-75709.php",
-      "canonical": "https://www.gsmarena.com/huawei_schedules_a_global_launch_event_for_the_pura_x_max-news-75709.php",
-      "summary": "Huawei launched the Pura X Max wide foldable smartphone in China in April, and released it in May. It's somehow taken this long for the company to schedule a global launch event for the device, but here we are. The Pura X Max will be unveiled for global markets at an event in Istanbul, Türkiye on December 10. As you can see below, the event's tagline is \"Widen the Wow\", and it's a not-so-subtle re",
-      "published": "2026-12-01T08:07:02+00:00",
+      "id": "4a730832ac6f3b46",
+      "title": "MelGeek launches MADE90 keyboard with 8000Hz polling, Codex integration & AI controls",
+      "url": "https://www.gizmochina.com/2026/12/01/melgeek-made90-keyboard-launched-specs-price/",
+      "canonical": "https://www.gizmochina.com/2026/12/01/melgeek-made90-keyboard-launched-specs-price",
+      "summary": "MelGeek has launched the MADE90, a new tri-mode mechanical keyboard featuring a compact 97-key layout, a dedicated numeric keypad, and integrated AI controls. It is priced at around 696 yuan ($104) and is now available for purchase on JD.com. MelGeek MADE90 Specifications Also Read The Best Budget Mechanical Keyboards of 2025 The MADE90 measures 410 [&#8230;] The post MelGeek launches MADE90 keybo",
+      "published": "2026-12-01T23:04:42+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 15,
+      "reasons": [
+        "+3 launch",
+        "+3 price",
+        "+3 keyboard",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "f438a6c61dce6d33",
+      "title": "OnePlus Pad Go 2r Geekbench listing reveals its chip and memory",
+      "url": "https://www.gizmochina.com/2026/12/02/oneplus-pad-go-2r-geekbench-helio-g99/",
+      "canonical": "https://www.gizmochina.com/2026/12/02/oneplus-pad-go-2r-geekbench-helio-g99",
+      "summary": "We have already covered the OnePlus Pad Go 2 extensively, from its India launch last December and its later arrival in the US and Europe to a hands-on review of the mid-range tablet. A new Geekbench listing now offers the first look at the hardware inside a related model in that family, the OnePlus Pad Go 2r. The post OnePlus Pad Go 2r Geekbench listing reveals its chip and memory appeared first o",
+      "published": "2026-12-02T07:12:58+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 14,
+      "reasons": [
+        "+5 hands-on",
+        "+4 review",
+        "+4 first look",
+        "+3 launch",
+        "-8 india launch",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "05cc55b4cab0a978",
+      "title": "Global Oppo Reno17 and OnePlus Pad Go 2r appear on Geekbench",
+      "url": "https://www.gsmarena.com/global_oppo_reno17_and_oneplus_pad_go_2r_appear_on_geekbench-news-75728.php",
+      "canonical": "https://www.gsmarena.com/global_oppo_reno17_and_oneplus_pad_go_2r_appear_on_geekbench-news-75728.php",
+      "summary": "Oppo made the Reno17 official in China last month and today a tipster on X has spotted the global version of the phone on Geekbench, with the model number CPH2975. The listing shows the Snapdragon 7 Gen 4 chipset at the helm, paired with 12GB of RAM, and Android 17 running the show. That's in line with the Chinese model, which launched with the same chip, up to 12GB of RAM, and ColorOS 17 based on",
+      "published": "2026-12-02T08:43:02+00:00",
       "source_id": "gsmarena",
       "source": "GSMArena",
       "category": "smartphone",
       "tier": 1,
       "kind": "news",
-      "score": 16,
-      "reasons": [
-        "+4 unveil",
-        "+3 launch",
-        "+3 foldable",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "5587c67f8f31a99f",
-      "title": "Timex brings back its black Marlin Automatic Day-Date smartwatch in the US",
-      "url": "https://www.gizmochina.com/2026/12/01/timex-brings-back-its-black-marlin-automatic-day-date-smartwatch-in-the-us/",
-      "canonical": "https://www.gizmochina.com/2026/12/01/timex-brings-back-its-black-marlin-automatic-day-date-smartwatch-in-the-us",
-      "summary": "The black Timex Marlin Automatic Day-Date is back on the company&#8217;s US website under a new reference number, TWH6Z9010. However, the specifications match the TW2U11700 model that launched in 2020, so it&#8217;s unclear whether Timex has made any changes to the watch. The new listing shows a price of $194.25, down from $259, although the [&#8230;] The post Timex brings back its black Marlin Au",
-      "published": "2026-12-01T10:16:59+00:00",
-      "source_id": "gizmochina",
-      "source": "Gizmochina",
-      "category": "weird",
-      "tier": 1,
-      "kind": "news",
-      "score": 16,
-      "reasons": [
-        "+3 launch",
-        "+3 price",
-        "+4 smartwatch",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "12d6de8ff3e20a59",
-      "title": "(PR) NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX",
-      "url": "https://www.techpowerup.com/355366/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
-      "canonical": "https://www.techpowerup.com/355366/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
-      "summary": "NVIDIA today announced NVIDIA Space Computing , a full-stack accelerated computing platform featuring NVIDIA Kyber Galaxy AI infrastructure for orbital data centers. The platform helps expand computing capacity to orbit and turn satellite data into insights about Earth that support disaster response, climate monitoring and geospatial research. Ian Buck, vice president of hyperscale and high-perfor",
-      "published": "2026-12-01T13:24:21+00:00",
-      "source_id": "techpowerup",
-      "source": "TechPowerUp",
-      "category": "pc",
-      "tier": 1,
-      "kind": "news",
-      "score": 16,
-      "reasons": [
-        "+3 announced",
-        "+3 launch",
-        "+3 tier1",
-        "+3 fresh",
-        "+4 2媒体が報道"
-      ],
-      "also_covered_by": [
-        "Wccftech"
-      ],
-      "related_urls": [
-        "https://wccftech.com/nvidias-radiation-hardened-kyber-space-platform-packs-a-vera-rubin-nvl72-into-one-third-the-space-of-its-terrestrial-counterpart-for-spacexs-satellites/"
-      ]
-    },
-    {
-      "id": "dc426e366d951004",
-      "title": "Nubia Z90 Ultra: Release Date and Everything Leaked So Far",
-      "url": "https://www.gizmochina.com/2026/12/01/nubia-z90-ultra-release-date-and-everything-leaked-so-far/",
-      "canonical": "https://www.gizmochina.com/2026/12/01/nubia-z90-ultra-release-date-and-everything-leaked-so-far",
-      "summary": "Updated 1 Dec 2026 · Labels: Confirmed = official, a certification or a regulatory listing · Leak = supply chain, renders or a tipster · Rumour = a single unconfirmed report At a glance Nubia Z90 Ultra What it is Nubia&#8217;s next camera-focused flagship, the successor to the Z80 Ultra (Leak) Expected launch Not [&#8230;] The post Nubia Z90 Ultra: Release Date and Everything Leaked So Far appeare",
-      "published": "2026-12-01T13:55:51+00:00",
-      "source_id": "gizmochina",
-      "source": "Gizmochina",
-      "category": "weird",
-      "tier": 1,
-      "kind": "news",
-      "score": 15,
+      "score": 14,
       "reasons": [
         "+3 launch",
         "+3 official",
-        "+3 release date",
+        "+2 snapdragon",
         "+3 tier1",
         "+3 fresh"
       ],
@@ -335,35 +229,12 @@
       "related_urls": []
     },
     {
-      "id": "99490a410d798ed9",
-      "title": "Ugreen’s 20,000mAh power bank with a 70cm retractable cable hits the US",
-      "url": "https://www.gizmochina.com/2026/12/01/ugreens-20000mah-power-bank-with-a-70cm-retractable-cable-hits-the-us/",
-      "canonical": "https://www.gizmochina.com/2026/12/01/ugreens-20000mah-power-bank-with-a-70cm-retractable-cable-hits-the-us",
-      "summary": "Ugreen has brought its 20,000mAh 45W Power Bank with Retractable Cable to the US, where it is currently available for $90.99 during the company&#8217;s Cyber Monday sale. The power bank is the US version of the Ugreen P7 (PB792), which launched in China in October for 269 yuan (~$40). The US price is considerably higher, [&#8230;] The post Ugreen&#8217;s 20,000mAh power bank with a 70cm retractabl",
-      "published": "2026-12-01T15:41:27+00:00",
-      "source_id": "gizmochina",
-      "source": "Gizmochina",
-      "category": "weird",
-      "tier": 1,
-      "kind": "news",
-      "score": 15,
-      "reasons": [
-        "+3 launch",
-        "+3 price",
-        "+3 power bank",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "bd284f5c935e5936",
-      "title": "Mushroom-shaped earbuds launch with Qualcomm aptX, translate 74 languages",
-      "url": "https://www.notebookcheck.net/Mushroom-shaped-earbuds-launch-with-Qualcomm-aptX-translate-74-languages.1464557.0.html",
-      "canonical": "https://www.notebookcheck.net/Mushroom-shaped-earbuds-launch-with-Qualcomm-aptX-translate-74-languages.1464557.0.html",
-      "summary": "The latest true wireless earbuds from Japan look like mushrooms, but reportedly offer high-end features. The Mushroom Mountain Wireless Earphones Pro can translate 74 languages in near real time, and their sound quality and battery life are said to have improved significantly.",
-      "published": "2026-12-01T15:14:00+00:00",
+      "id": "b210eb9a285f25f9",
+      "title": "New budget-friendly mini PC lineup launching globally with 96GB RAM support and USB4 port",
+      "url": "https://www.notebookcheck.net/New-budget-friendly-mini-PC-lineup-launching-globally-with-96GB-RAM-support-and-USB4-port.1465241.0.html",
+      "canonical": "https://www.notebookcheck.net/New-budget-friendly-mini-PC-lineup-launching-globally-with-96GB-RAM-support-and-USB4-port.1465241.0.html",
+      "summary": "Gigabyte has added a new mini PC lineup to its global website, and while the models haven't been formally launched, all the specs are online. Per the spec sheets, they appear to be budget-friendly models powered by the Intel Wildcat Lake processors.",
+      "published": "2026-12-02T13:06:00+00:00",
       "source_id": "notebookcheck_smart",
       "source": "Notebookcheck (Smartphone)",
       "category": "smartphone",
@@ -372,39 +243,13 @@
       "score": 14,
       "reasons": [
         "+3 launch",
-        "+3 earbuds",
-        "+4 japan",
+        "+3 specs",
+        "+4 mini pc",
         "+1 tier2",
         "+3 fresh"
       ],
       "also_covered_by": [],
       "related_urls": []
-    },
-    {
-      "id": "3bd8bf2014057fe7",
-      "title": "Insta360 Ace Pro 3 arrives with a bigger sensor and swappable lenses",
-      "url": "https://www.gsmarena.com/insta360_ace_pro_3_arrives_with_a_bigger_sensor_and_swappable_lenses-news-75726.php",
-      "canonical": "https://www.gsmarena.com/insta360_ace_pro_3_arrives_with_a_bigger_sensor_and_swappable_lenses-news-75726.php",
-      "summary": "Insta360 just unveiled the Ace Pro 3 in China, capable of recording 8K videos. It uses Sony's square 50MP 1/1.1-inch sensor, while the default lens is Leica Summicron with variable f/1.77-4 aperture and 22mm equivalent focal length. The square sensor allows you to shoot in various orientations and aspect ratios while retaining the 4K resolution. The longer 22mm focal length, on the other hand, tur",
-      "published": "2026-12-01T19:11:02+00:00",
-      "source_id": "gsmarena",
-      "source": "GSMArena",
-      "category": "smartphone",
-      "tier": 1,
-      "kind": "news",
-      "score": 14,
-      "reasons": [
-        "+4 unveil",
-        "+3 tier1",
-        "+3 fresh",
-        "+4 2媒体が報道"
-      ],
-      "also_covered_by": [
-        "Gizmochina"
-      ],
-      "related_urls": [
-        "https://www.gizmochina.com/2026/12/01/insta360-ace-pro-3-square-sensor-interchangeable-lens-launch-specs-price/"
-      ]
     },
     {
       "id": "44e7c4df9d1ed5c9",
@@ -431,34 +276,12 @@
       "related_urls": []
     },
     {
-      "id": "2fb285e79a1a96f4",
-      "title": "Citizen launches four compact open-heart mechanical watches with a 24-hour sub-dial",
-      "url": "https://www.gizmochina.com/2026/12/01/citizen-collection-open-heart-mechanical-watches/",
-      "canonical": "https://www.gizmochina.com/2026/12/01/citizen-collection-open-heart-mechanical-watches",
-      "summary": "We recently covered Citizen's limited-edition Series8 mechanical models and the Japanese automatic watches that have gone on sale in the United States. Fresh Eco-Drive options have arrived as well, including new Axiom models and a Promaster Land GMT. The company has now introduced four compact open-heart mechanical watches in the Citizen Collection, with a smaller case and a revised dial layout. T",
-      "published": "2026-12-01T10:40:46+00:00",
-      "source_id": "gizmochina",
-      "source": "Gizmochina",
-      "category": "weird",
-      "tier": 1,
-      "kind": "news",
-      "score": 13,
-      "reasons": [
-        "+3 launch",
-        "+4 japan",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "5ade36fb6727a1f0",
-      "title": "(PR) Tacit Launches the World's First Platform for Silent Speech",
-      "url": "https://www.techpowerup.com/355364/tacit-launches-the-worlds-first-platform-for-silent-speech",
-      "canonical": "https://www.techpowerup.com/355364/tacit-launches-the-worlds-first-platform-for-silent-speech",
-      "summary": "Tacit, the world's first platform for silent speech, today emerged from stealth with $93.5 million in funding and unveiled its first product: Tacit Founder Edition headphones, which turn any words a person silently lip syncs into text on a phone or computer. Tacit investors include Khosla Ventures, General Catalyst, Celesta Capital, Greylock Partners, N47, KdT Ventures, Indicator Ventures, Obvious",
-      "published": "2026-12-01T13:02:11+00:00",
+      "id": "db4c5902217c4daf",
+      "title": "MSI Teases MAG Z990 Tomahawk Motherboard for Intel Nova Lake",
+      "url": "https://www.techpowerup.com/355394/msi-teases-mag-z990-tomahawk-motherboard-for-intel-nova-lake",
+      "canonical": "https://www.techpowerup.com/355394/msi-teases-mag-z990-tomahawk-motherboard-for-intel-nova-lake",
+      "summary": "Intel's Nova Lake-S desktop processors are just around the corner, as Intel has even started officially teasing them for CES 2027. MSI looks to have jumped the gun by making its MAG Z990 Tomahawk WIFI7 motherboard official with a 16-second teaser on X . This board will, of course, support the upcoming Core Ultra Series 4 Nova Lake-S processors. The clip ends with Intel's Core Ultra Series 4 badge ",
+      "published": "2026-12-01T23:52:20+00:00",
       "source_id": "techpowerup",
       "source": "TechPowerUp",
       "category": "pc",
@@ -466,90 +289,28 @@
       "kind": "news",
       "score": 13,
       "reasons": [
-        "+4 unveil",
-        "+3 launch",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "83a010f4a358978b",
-      "title": "(PR) FinalWire Releases AIDA64 v8.50",
-      "url": "https://www.techpowerup.com/355370/finalwire-releases-aida64-v8-50",
-      "canonical": "https://www.techpowerup.com/355370/finalwire-releases-aida64-v8-50",
-      "summary": "FinalWire Ltd. today announced the immediate availability of AIDA64 Extreme v8.50, a streamlined diagnostic and benchmarking tool for home users; AIDA64 Engineer v8.50, a professional diagnostic and benchmarking solution for corporate IT technicians and engineers; AIDA64 Business v8.50, an essential network management solution for small and medium-sized enterprises; and AIDA64 Network Audit v8.50,",
-      "published": "2026-12-01T15:17:24+00:00",
-      "source_id": "techpowerup",
-      "source": "TechPowerUp",
-      "category": "pc",
-      "tier": 1,
-      "kind": "news",
-      "score": 13,
-      "reasons": [
-        "+4 benchmark",
-        "+3 announced",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "657c7cef68f7ec4a",
-      "title": "Adafruit’s Top 10 Blog Posts November 2026",
-      "url": "https://blog.adafruit.com/2026/12/01/adafruits-top-10-blog-posts-november-2026/",
-      "canonical": "https://blog.adafruit.com/2026/12/01/adafruits-top-10-blog-posts-november-2026",
-      "summary": "Study reveals data centers’ long-distance damage to air quality Tektronix unveils low cost scope with 12-bit ADC and built-in Bode plots DIY ESP32 Flipper Zero alternative custom cybersecurity multi-tool Build Your Own E-Reader for $40 An ESP32 LiDAR scanner with Benewake NOVA20 multi-point lidar https://www.youtube.com/watch?v=r8egFYK296M Commodore officially launches the Callback 8020 flip phone",
-      "published": "2026-12-01T15:30:25+00:00",
-      "source_id": "adafruit",
-      "source": "Adafruit Blog",
-      "category": "weird",
-      "tier": 3,
-      "kind": "news",
-      "score": 13,
-      "reasons": [
-        "+4 unveil",
-        "+3 launch",
         "+3 official",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "6a8c1b9d9b06d982",
-      "title": "(PR) ASUS Unveils NVIDIA Vera RTX PRO Server with New XA P8N-E2X at NVIDIA GTC 2026",
-      "url": "https://www.techpowerup.com/355382/asus-unveils-nvidia-vera-rtx-pro-server-with-new-xa-p8n-e2x-at-nvidia-gtc-2026",
-      "canonical": "https://www.techpowerup.com/355382/asus-unveils-nvidia-vera-rtx-pro-server-with-new-xa-p8n-e2x-at-nvidia-gtc-2026",
-      "summary": "ASUS today announced the XA P8N-E2X, a groundbreaking new 4U NVIDIA Vera RTX PRO Server, revealed at ASUS booth #527 during NVIDIA GTC Washington, D.C. 2026. Powered by dual NVIDIA Vera CPUs and up to eight NVIDIA RTX PRO 6000 Blackwell Server Edition GPUs, this next-generation platform unites high-efficiency agentic CPU orchestration with accelerated multi-GPU compute to run the specialized tools",
-      "published": "2026-12-01T17:38:27+00:00",
-      "source_id": "techpowerup",
-      "source": "TechPowerUp",
-      "category": "pc",
-      "tier": 1,
-      "kind": "news",
-      "score": 13,
-      "reasons": [
-        "+4 unveil",
-        "+3 announced",
         "+3 tier1",
-        "+3 fresh"
+        "+3 fresh",
+        "+4 2媒体が報道"
       ],
-      "also_covered_by": [],
-      "related_urls": []
+      "also_covered_by": [
+        "Tom's Hardware"
+      ],
+      "related_urls": [
+        "https://www.tomshardware.com/pc-components/motherboards/msi-teases-new-z990-motherboard-ahead-of-intel-nova-lake-cpu-reveal-confirming-lga-1954-branding-motherboard-showcases-2l-ilm-double-cpu-retention-arm-design"
+      ]
     },
     {
-      "id": "3ca7d7cb6bd8c4b7",
-      "title": "iPhone 18e dummy unit shows updated front design",
-      "url": "https://www.gsmarena.com/iphone_18e_dummy_unit_shows_updated_front_design-news-75714.php",
-      "canonical": "https://www.gsmarena.com/iphone_18e_dummy_unit_shows_updated_front_design-news-75714.php",
-      "summary": "Apple is expected to launch three iPhone models come springtime with the iPhone 18, iPhone 18e and iPhone Air. We’ve already seen plenty of leaks regarding the trio and the latest addition is a case mold for the 18e shared by Sonny Dickson on X. The CNC-machined metal case mold shows the phone’s shape which aligns with previous rumors about its design. The back looks just like the iPhone 17e with ",
-      "published": "2026-12-01T17:48:02+00:00",
-      "source_id": "gsmarena",
-      "source": "GSMArena",
-      "category": "smartphone",
+      "id": "14210b2c2b6efcdf",
+      "title": "OnePlus teases new smartphone tipped to feature massive 9,000 mAh+ battery and cooling fan",
+      "url": "https://www.notebookcheck.net/OnePlus-teases-new-smartphone-tipped-to-feature-massive-9-000-mAh-battery-and-cooling-fan.1465155.0.html",
+      "canonical": "https://www.notebookcheck.net/OnePlus-teases-new-smartphone-tipped-to-feature-massive-9-000-mAh-battery-and-cooling-fan.1465155.0.html",
+      "summary": "The upcoming OnePlus Turbo 7 series is set to launch in December. Earlier leaks point to a high-refresh-rate display and a battery exceeding 9,000 mAh, while the latest teaser hints at an active cooling system.",
+      "published": "2026-12-02T12:45:00+00:00",
+      "source_id": "notebookcheck",
+      "source": "Notebookcheck",
+      "category": "pc",
       "tier": 1,
       "kind": "news",
       "score": 13,
@@ -563,25 +324,75 @@
         "Notebookcheck (Smartphone)"
       ],
       "related_urls": [
-        "https://www.notebookcheck.net/iPhone-18e-dummy-unit-reiterates-design-change-RAM-upgrade-surfaces-again.1464592.0.html"
+        "https://www.notebookcheck.net/OnePlus-teases-new-smartphone-rumored-to-feature-9-000-mAh-battery-and-built-in-cooling-fan.1465155.0.html"
       ]
     },
     {
-      "id": "2a02ff5dbb9b1381",
-      "title": "NVIDIA RTX Spark Desktops Don't Have to be NUC-sized, Can be Larger",
-      "url": "https://www.techpowerup.com/355386/nvidia-rtx-spark-desktops-dont-have-to-be-nuc-sized-can-be-larger",
-      "canonical": "https://www.techpowerup.com/355386/nvidia-rtx-spark-desktops-dont-have-to-be-nuc-sized-can-be-larger",
-      "summary": "NVIDIA RTX Spark desktops don't have to be mini PCs. The company's big bet on local AI, the RTX Spark, is a client-segment processor based on the 3 nm GB10 silicon that combines a 20-core Grace CPU with a powerful Blackwell iGPU that has 6,144 CUDA cores. The chip supports up to 128 GB of LPDDR5X memory, letting users inference AI models as large as DeepSeek V4 Flash (2-bit) locally. NVIDIA launch",
-      "published": "2026-12-01T19:35:59+00:00",
-      "source_id": "techpowerup",
-      "source": "TechPowerUp",
+      "id": "c0241a9cac2372bb",
+      "title": "Microsoft DirectStorage 1.4 Officially Launches, Promising Smaller PC Games With Up To 50% Smaller Compressed Texture Assets",
+      "url": "https://wccftech.com/microsoft-directstorage-1-4-officially-launches-promising-smaller-pc-games-with-up-to-50-smaller-compressed-texture-assets/",
+      "canonical": "https://wccftech.com/microsoft-directstorage-1-4-officially-launches-promising-smaller-pc-games-with-up-to-50-smaller-compressed-texture-assets",
+      "summary": "With AAA PC games increasingly demanding hundreds of gigabytes of precious SSD storage, Microsoft is looking to tackle the problem at its source. The company has officially released DirectStorage 1.4 alongside its Game Asset Conditioning Library (GACL) 1.2, bringing Zstandard (or Zstd) compression and more efficient texture compression techniques out of preview. The technologies, which we previous",
+      "published": "2026-12-02T12:49:08+00:00",
+      "source_id": "wccftech",
+      "source": "Wccftech",
       "category": "pc",
-      "tier": 1,
+      "tier": 3,
       "kind": "news",
       "score": 13,
       "reasons": [
+        "+4 review",
         "+3 launch",
-        "+4 mini pc",
+        "+3 official",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "cddd0e3c9859750c",
+      "title": "GPD Win Mini Ultra (mini-laptop with Intel Panther Lake), the first Touchscreen MacBook, and a new RISC-V Handheld: Liliputing News Roundup",
+      "url": "https://liliputing.com/gpd-win-mini-ultra-mini-laptop-with-intel-panther-lake-the-first-touchscreen-macbook-and-a-new-risc-v-handheld-liliputing-news-roundup/",
+      "canonical": "https://liliputing.com/gpd-win-mini-ultra-mini-laptop-with-intel-panther-lake-the-first-touchscreen-macbook-and-a-new-risc-v-handheld-liliputing-news-roundup",
+      "summary": "The XREAL AURA wired smart glasses with Android XR connect to a \"portable compute puck\" with a battery and Snapdragon Reality Elite chip • A new GPD Win Mini Ultra mini-laptop could be on the way, with an Intel Arc G3 Extreme chip based on Intel Panther Lake architecture with Arc Pro graphics • The new MacBook pro with PROLED XDR Display is Apple's first touchscreen MacBook The post GPD Win Mini U",
+      "published": "2026-10-28T18:56:32+00:00",
+      "source_id": "liliputing",
+      "source": "Liliputing",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 12,
+      "reasons": [
+        "+4 handheld",
+        "+4 smart glasses",
+        "+2 snapdragon",
+        "+3 tier1",
+        "-5 stale",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "Yanko Design"
+      ],
+      "related_urls": [
+        "https://www.yankodesign.com/2026/12/02/gpd-win-mini-ultra-takes-typing-off-the-touchscreen/?utm_source=rss&utm_medium=rss&utm_campaign=gpd-win-mini-ultra-takes-typing-off-the-touchscreen"
+      ]
+    },
+    {
+      "id": "d047eecf7f3336ce",
+      "title": "Anker launches 160W 6-in-1 capsule desktop charging station with retractable cables & smart display",
+      "url": "https://www.gizmochina.com/2026/12/01/anker-160w-capsule-desktop-charging-station-launched-specs-price/",
+      "canonical": "https://www.gizmochina.com/2026/12/01/anker-160w-capsule-desktop-charging-station-launched-specs-price",
+      "summary": "Anker has launched a new 160W desktop charging station (model A120D) in China, featuring multiple USB ports, built-in retractable cables, and a smart color display in a compact design. It is priced at 559 yuan ($84) and is now available on JD.com. Anker 160W Charging Station Specifications Also Read Baseus Nomos 245W 6-in-1 Charging Station [&#8230;] The post Anker launches 160W 6-in-1 capsule des",
+      "published": "2026-12-01T23:41:21+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 12,
+      "reasons": [
+        "+3 launch",
+        "+3 price",
         "+3 tier1",
         "+3 fresh"
       ],
@@ -589,12 +400,60 @@
       "related_urls": []
     },
     {
-      "id": "d819765523dca4c2",
-      "title": "Leak reveals the camera specs of the vivo X500s",
-      "url": "https://www.gsmarena.com/leak_reveals_the_camera_specs_of_the_vivo_x500s-news-75715.php",
-      "canonical": "https://www.gsmarena.com/leak_reveals_the_camera_specs_of_the_vivo_x500s-news-75715.php",
-      "summary": "The first details about the vivo X500s began surfacing online in October, with a more recent leak suggesting that the phone will be powered by the Dimensity 9600 Pro chipset. Now, a new rumor has shed light on its camera specifications. Well-known tipster Digital Chat Station shared the details on Weibo. According to the leak, the vivo X500s engineering prototype features a 50MP Sony LYT828 primar",
-      "published": "2026-12-01T12:19:02+00:00",
+      "id": "7650c9feb6a347d6",
+      "title": "Google Messages is getting a much-needed redesign, and here's the first look",
+      "url": "https://www.phonearena.com/news/google-messages-settings-menu-redesign_id185298",
+      "canonical": "https://www.phonearena.com/news/google-messages-settings-menu-redesign_id185298",
+      "summary": "Google is on a roll of messaging app makeovers.",
+      "published": "2026-12-02T03:29:06+00:00",
+      "source_id": "phonearena",
+      "source": "PhoneArena",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 12,
+      "reasons": [
+        "+4 first look",
+        "+1 tier2",
+        "+3 fresh",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "9to5Google"
+      ],
+      "related_urls": [
+        "https://9to5google.com/2026/12/01/google-messages-settings-redesign-26/"
+      ]
+    },
+    {
+      "id": "94f2d5417c61f93e",
+      "title": "Rockstar Games and Take-Two Crack Down on Unofficial Grand Theft Auto VI PC Ports, Taking Down Victory-NVIDIA and Its 3,400-Fork Network",
+      "url": "https://wccftech.com/rockstar-games-take-two-crack-down-unofficial-grand-theft-auto-vi-pc-ports/",
+      "canonical": "https://wccftech.com/rockstar-games-take-two-crack-down-unofficial-grand-theft-auto-vi-pc-ports",
+      "summary": "Grand Theft Auto VI launched on November 19 on PlayStation 5 and Xbox Series X&#124;S, but PC&#160;players still have to wait, as&#160;Rockstar Games&#160;and&#160;Take-Two Interactive&#160;have yet to announce a release date (though the game could launch earlier than anticipated). As such, the only hope&#160;PC&#160;players have of enjoying Jason and Lucia's story is one of the many unofficial PC",
+      "published": "2026-12-02T11:14:51+00:00",
+      "source_id": "wccftech",
+      "source": "Wccftech",
+      "category": "pc",
+      "tier": 3,
+      "kind": "news",
+      "score": 12,
+      "reasons": [
+        "+3 launch",
+        "+3 official",
+        "+3 release date",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "028dffe9adbf3d7d",
+      "title": "Oppo Pad 6 F is official with 12.6-inch screen, 11,000 mAh battery, and 4G",
+      "url": "https://www.gsmarena.com/oppo_pad_6_f_is_official_with_126inch_screen_11000_mah_battery_and_4g-news-75735.php",
+      "canonical": "https://www.gsmarena.com/oppo_pad_6_f_is_official_with_126inch_screen_11000_mah_battery_and_4g-news-75735.php",
+      "summary": "The Oppo Pad 6 came out in May and now the company is launching the Pad 6 F. It's been listed on Oppo's official website for the UK, though it doesn't appear to be available for purchase just yet. The Oppo Pad 6 F comes with 4G support baked in, a 12.6-inch LCD screen with 2400x1600 resolution, a 90Hz refresh rate, and 720-nit peak brightness, the MediaTek Helio G200-Ultra chipset at the helm, 6GB",
+      "published": "2026-12-02T13:02:02+00:00",
       "source_id": "gsmarena",
       "source": "GSMArena",
       "category": "smartphone",
@@ -602,8 +461,30 @@
       "kind": "news",
       "score": 12,
       "reasons": [
-        "+3 specs",
-        "+3 prototype",
+        "+3 launch",
+        "+3 official",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "79e416c393686a36",
+      "title": "(PR) Club3D Launches Certified Ultra96 HDMI 2.2 Cables",
+      "url": "https://www.techpowerup.com/355409/club3d-launches-certified-ultra96-hdmi-2-2-cables",
+      "canonical": "https://www.techpowerup.com/355409/club3d-launches-certified-ultra96-hdmi-2-2-cables",
+      "summary": "Club 3D, a Dutch technology innovator specializing in advanced computer connectivity solutions since 1997, announced the launch of its new Ultra96 HDMI 2.2 Certified cable lineup. Introducing the new Ultra96 HDMI 2.2 Certified Cable lineup across three lengths: CAC-2371 (1 m / 3.28ft), CAC-2372 (2 m / 6.56ft), and CAC-2373 (3 m / 9.84ft). Engineered to deliver up to 96 Gbps of bandwidth, the new s",
+      "published": "2026-12-02T13:54:00+00:00",
+      "source_id": "techpowerup",
+      "source": "TechPowerUp",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 12,
+      "reasons": [
+        "+3 announced",
+        "+3 launch",
         "+3 tier1",
         "+3 fresh"
       ],
@@ -634,12 +515,34 @@
       "related_urls": []
     },
     {
-      "id": "e17676d8b7c103fc",
-      "title": "New entry-level tablet launches globally with 10.95-inch screen, 8,800mAh battery, and microSD slot",
-      "url": "https://www.notebookcheck.net/New-entry-level-tablet-launches-globally-with-10-95-inch-screen-8-800mAh-battery-and-microSD-slot.1464162.0.html",
-      "canonical": "https://www.notebookcheck.net/New-entry-level-tablet-launches-globally-with-10-95-inch-screen-8-800mAh-battery-and-microSD-slot.1464162.0.html",
-      "summary": "The Alldocube iPlay 80E, which was recently released in China and Japan, is now available globally. This affordable tablet comes with a 10.95-inch 90Hz display, a large battery, a quad-speaker setup, and a microSD slot for up to 1TB of storage expansion.",
-      "published": "2026-12-01T14:23:00+00:00",
+      "id": "7bee8a644101e4a5",
+      "title": "Japanese brand announces 8K laser projector with 7,000 lumens and 40,000-hour lifespan",
+      "url": "https://www.notebookcheck.net/Japanese-brand-announces-8K-laser-projector-with-7-000-lumens-and-40-000-hour-lifespan.1465250.0.html",
+      "canonical": "https://www.notebookcheck.net/Japanese-brand-announces-8K-laser-projector-with-7-000-lumens-and-40-000-hour-lifespan.1465250.0.html",
+      "summary": "JVC's DLA-VS7000 is a professional D-ILA projector with a 7,000-lumen BLU-Escent laser and 8K output via e-shiftX. It takes 8K60 and 4K240 over four DisplayPort 1.4 inputs and is due in Japan in late March 2027.",
+      "published": "2026-12-02T09:27:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 11,
+      "reasons": [
+        "+3 projector",
+        "+4 japan",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "0a25fc7cd21ef98c",
+      "title": "Japanese brand launches up to dual RTX 5080 PCs with 10 GbE, Wi-Fi 7, and 1,200 W PSU",
+      "url": "https://www.notebookcheck.net/Japanese-brand-launches-up-to-dual-RTX-5080-PCs-with-10-GbE-Wi-Fi-7-and-1-200-W-PSU.1465259.0.html",
+      "canonical": "https://www.notebookcheck.net/Japanese-brand-launches-up-to-dual-RTX-5080-PCs-with-10-GbE-Wi-Fi-7-and-1-200-W-PSU.1465259.0.html",
+      "summary": "Unitcom's iiyama PC Solution workstations pair a Ryzen 7 7700 with two Nvidia GPUs, from dual RTX 3060 to dual RTX 5080, for local AI and rendering work. All use a 1,200 W Platinum PSU and X870 board. Pricing starts from ¥599,800 (~$3,825) in Japan.",
+      "published": "2026-12-02T10:20:00+00:00",
       "source_id": "notebookcheck_smart",
       "source": "Notebookcheck (Smartphone)",
       "category": "smartphone",
@@ -656,34 +559,12 @@
       "related_urls": []
     },
     {
-      "id": "8a297fc5d80049bf",
-      "title": "Xiaomi Ear Clip Review: Open Earbuds I’d Wear for the Sound Alone",
-      "url": "https://www.yankodesign.com/2026/12/01/xiaomi-ear-clip-review-open-earbuds-id-wear-for-the-sound-alone/?utm_source=rss&utm_medium=rss&utm_campaign=xiaomi-ear-clip-review-open-earbuds-id-wear-for-the-sound-alone",
-      "canonical": "https://www.yankodesign.com/2026/12/01/xiaomi-ear-clip-review-open-earbuds-id-wear-for-the-sound-alone",
-      "summary": "Xiaomi Ear Clip Review: Open Earbuds I’d Wear for the Sound Alone The Xiaomi Clip is the brand’s first pair of clip-on open earbuds, and it arrives as more brands are adopting the design. The appeal is...",
-      "published": "2026-12-01T16:20:01+00:00",
-      "source_id": "yankodesign",
-      "source": "Yanko Design",
-      "category": "weird",
-      "tier": 2,
-      "kind": "news",
-      "score": 11,
-      "reasons": [
-        "+4 review",
-        "+3 earbuds",
-        "+1 tier2",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "39bd68a202751941",
-      "title": "Fans slam 9.7 GB Kirby and the World Beyond, an $80 Nintendo Switch 2 Game-Key Card",
-      "url": "https://www.notebookcheck.net/Fans-slam-9-7-GB-Kirby-and-the-World-Beyond-an-80-Switch-2-Game-Key-Card.1464555.0.html",
-      "canonical": "https://www.notebookcheck.net/Fans-slam-9-7-GB-Kirby-and-the-World-Beyond-an-80-Switch-2-Game-Key-Card.1464555.0.html",
-      "summary": "When the Kirby and the World Beyond release date arrives, all players will download the Switch 2 game. Despite being a first-party title, Nintendo opted for a controversial Game-Key Card. Pre-order buyers also won’t save money, since the physical option costs $79.99.",
-      "published": "2026-12-01T16:55:00+00:00",
+      "id": "2fab2359013fe7f7",
+      "title": "Steam Deck: Free plugin aims to solve an annoying travel problem",
+      "url": "https://www.notebookcheck.net/Steam-Deck-Free-plugin-aims-to-solve-an-annoying-travel-problem.1465247.0.html",
+      "canonical": "https://www.notebookcheck.net/Steam-Deck-Free-plugin-aims-to-solve-an-annoying-travel-problem.1465247.0.html",
+      "summary": "For those who struggle with motion sickness when playing on their Steam Deck during car journeys, DeckLevel could offer a solution. The plugin uses the handheld's built-in motion sensors to help alleviate nausea.",
+      "published": "2026-12-02T12:51:00+00:00",
       "source_id": "notebookcheck_smart",
       "source": "Notebookcheck (Smartphone)",
       "category": "smartphone",
@@ -691,8 +572,8 @@
       "kind": "news",
       "score": 11,
       "reasons": [
-        "+4 pre-order",
-        "+3 release date",
+        "+4 handheld",
+        "+3 steam deck",
         "+1 tier2",
         "+3 fresh"
       ],
@@ -700,41 +581,238 @@
       "related_urls": []
     },
     {
-      "id": "2779fa9edee06812",
-      "title": "Chromatic OS takes you and your handheld back to 1984",
-      "url": "https://blog.adafruit.com/2026/12/01/chromatic-os-takes-you-and-your-handheld-back-to-1984/",
-      "canonical": "https://blog.adafruit.com/2026/12/01/chromatic-os-takes-you-and-your-handheld-back-to-1984",
-      "summary": "Sebastian Santabarbara at Retro Dodo writes about Chromatic OS, a cartridge that turns the ModRetro Chromatic handheld into a small 1984 Macintosh. Shaun Ralston made it and posted about it on X. The cartridge boots to a Mac-style desktop with a working calculator. There&#8217;s also a notepad that saves what&#8217;s typed into it, and the [&#8230;]",
-      "published": "2026-12-01T20:00:24+00:00",
-      "source_id": "adafruit",
-      "source": "Adafruit Blog",
-      "category": "weird",
-      "tier": 3,
+      "id": "6fbeda6bc8fa0994",
+      "title": "iPhone 18 and iPhone 18e RAM details surface in new leak",
+      "url": "https://www.gsmarena.com/iphone_18_and_iphone_18e_ram_details_surface_in_new_leak-news-75722.php",
+      "canonical": "https://www.gsmarena.com/iphone_18_and_iphone_18e_ram_details_surface_in_new_leak-news-75722.php",
+      "summary": "Apple is expected to unveil the iPhone 18 and iPhone 18e in Spring 2027. A recent leak suggested that the two models could share a similar design and use Apple's A20 chip. Now, a new leak has revealed how much RAM the upcoming iPhones could pack. Tipster Fixed Focus Digital claims that both the iPhone 18 and iPhone 18e will pack 9GB of RAM, paired with Apple's A20 chipset. iPhone 17e has a 60Hz di",
+      "published": "2026-12-01T23:31:02+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
       "kind": "news",
-      "score": 11,
+      "score": 10,
       "reasons": [
-        "+4 handheld",
+        "+4 unveil",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "170bea036b90c088",
+      "title": "(PR) Giga Computing Unveils New NVIDIA Vera RTX PRO Server at NVIDIA GTC D.C.",
+      "url": "https://www.techpowerup.com/355398/giga-computing-unveils-new-nvidia-vera-rtx-pro-server-at-nvidia-gtc-d-c",
+      "canonical": "https://www.techpowerup.com/355398/giga-computing-unveils-new-nvidia-vera-rtx-pro-server-at-nvidia-gtc-d-c",
+      "summary": "Giga Computing, a subsidiary of GIGABYTE and a global provider of advanced computing solutions that power the next generation of HPC, AI inference, 5G/edge, and cloud computing, today debuted the XV45-VC0-AS1 at NVIDIA GTC Washington, D.C., one of the first 4U NVIDIA RTX PRO Servers featuring NVIDIA Vera CPUs and RTX PRO 6000 Blackwell Server Edition GPUs. As one of the first server providers for ",
+      "published": "2026-12-01T23:44:21+00:00",
+      "source_id": "techpowerup",
+      "source": "TechPowerUp",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 10,
+      "reasons": [
+        "+4 unveil",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "3f4aba7e9d6dfa9c",
+      "title": "Top 10 fastest Android phones in November 2026: Honor Win 2 leads AnTuTu ranking",
+      "url": "https://www.gizmochina.com/2026/12/02/top-10-fastest-android-phones-in-november-2026-honor-win-2-leads-antutu-ranking/",
+      "canonical": "https://www.gizmochina.com/2026/12/02/top-10-fastest-android-phones-in-november-2026-honor-win-2-leads-antutu-ranking",
+      "summary": "The Honor Win 2 has held on to the top spot in AnTuTu&#8217;s Android flagship performance chart for a second month. The benchmarking platform published its November ranking, where Win 2 scored an average of 4,991,072 points to stay on top. The Xiaomi 18 Fold is second with 4,983,465 points, followed closely by the Red [&#8230;] The post Top 10 fastest Android phones in November 2026: Honor Win 2 ",
+      "published": "2026-12-02T03:00:17+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 10,
+      "reasons": [
+        "+4 benchmark",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "e5e791dd13fd9c50",
+      "title": "Pixel 11 Pro owners get Priority notifications with HiLight support in latest Android 17 beta",
+      "url": "https://www.androidauthority.com/pixel-11-pro-hilight-priority-notifications-3742025/",
+      "canonical": "https://www.androidauthority.com/pixel-11-pro-hilight-priority-notifications-3742025",
+      "summary": "HiLight is getting more useful on the Pixel 11 Pro series, thanks to the latest QPR3 beta release.",
+      "published": "2026-12-02T06:58:53+00:00",
+      "source_id": "androidauthority",
+      "source": "Android Authority",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 10,
+      "reasons": [
+        "+3 tier1",
         "+3 fresh",
         "+4 2媒体が報道"
       ],
       "also_covered_by": [
-        "Retro Dodo"
+        "9to5Google"
       ],
       "related_urls": [
-        "https://retrododo.com/chromatic-os-takes-you-and-your-handheld-back-to-1984/"
+        "https://9to5google.com/2026/12/01/pixel-11-hilight-priority-notifications/",
+        "https://9to5google.com/2026/12/01/android-17-qpr3-beta-5-pixel/"
       ]
+    },
+    {
+      "id": "ec5cacaddeecbd63",
+      "title": "Claude arrives on Apple Watch for all plans, here’s how to set it up",
+      "url": "https://www.gizmochina.com/2026/12/02/claude-apple-watch-voice/",
+      "canonical": "https://www.gizmochina.com/2026/12/02/claude-apple-watch-voice",
+      "summary": "Anthropic&#8217;s Claude has been in our coverage for more than the usual chatbot news, including a recent warning about fake Claude Code plugins that steal passwords and GitHub credentials. AI assistants have also been landing on wearables, most recently with Meta&#8217;s Muse Charm. The company has now put Claude on the Apple Watch, so you [&#8230;] The post Claude arrives on Apple Watch for all",
+      "published": "2026-12-02T07:17:56+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 10,
+      "reasons": [
+        "+4 wearable",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "892b6748c86d169d",
+      "title": "BMW i3 launches with 10 percent lower production costs",
+      "url": "https://www.notebookcheck.net/BMW-i3-launches-with-10-percent-lower-production-costs.1465375.0.html",
+      "canonical": "https://www.notebookcheck.net/BMW-i3-launches-with-10-percent-lower-production-costs.1465375.0.html",
+      "summary": "The first retail customers have officially taken delivery of the Neue Klasse BMW i3 in Munich. Following an extensive factory overhaul, BMW has cut vehicle manufacturing costs by ten percent ahead of the upcoming US market launch.",
+      "published": "2026-12-02T10:05:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 10,
+      "reasons": [
+        "+3 launch",
+        "+3 official",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
     }
   ],
   "japan_launch": [
     {
-      "title": "【新発売】INNOCN、27インチ4K QD-OLEDモニター「GA27W1Q」を日本発売｜3840×2160・240Hz・0.03ms・Type-C 65W給電を一台に",
-      "url": "https://prtimes.jp/main/html/rd/p/000000404.000090223.html",
+      "title": "スマホで機体目線の映像を見ながら、部屋の中で飛ばせる「DIGI+LEDライト付きミニドローン　DGP-DRN02」12月2日（水）新発売",
+      "url": "https://prtimes.jp/main/html/rd/p/000000832.000035169.html",
       "summary": "",
-      "published": "2026-12-01T07:47:27+00:00",
+      "published": "2026-12-02T02:27:05+00:00",
       "source": "PR TIMES",
       "source_id": "prtimes",
       "kind": "japan_launch",
-      "id": "139e5bb1219f927b"
+      "id": "4b4ac9284f0b68dd"
+    },
+    {
+      "title": "20GBのクラウドストレージ付き！USB Type-C/USB-Aの2コネクターを搭載し、スマートフォンでもパソコンでも使えるUSBメモリを新発売",
+      "url": "https://prtimes.jp/main/html/rd/p/000001630.000026881.html",
+      "summary": "",
+      "published": "2026-12-02T02:00:03+00:00",
+      "source": "PR TIMES",
+      "source_id": "prtimes",
+      "kind": "japan_launch",
+      "id": "ae54dd8bd8caa3cf"
+    },
+    {
+      "title": "【GRAPHT】「どこでもいっしょ」「アストロボット」「サルゲッチュ」の新作アイテムを12月2日発売　新宿・東京ソラマチ(R)・成田空港、GRAPHT公式ECで販売開始",
+      "url": "https://prtimes.jp/main/html/rd/p/000000146.000162957.html",
+      "summary": "",
+      "published": "2026-12-02T02:00:03+00:00",
+      "source": "PR TIMES",
+      "source_id": "prtimes",
+      "kind": "japan_launch",
+      "id": "018079c1c884e292"
+    },
+    {
+      "title": "AI解析機能を搭載したスタンドアロンネットワークビデオレコーダー「GV-GNVRC1620-P」の販売開始！",
+      "url": "https://prtimes.jp/main/html/rd/p/000000048.000131205.html",
+      "summary": "",
+      "published": "2026-12-02T01:30:02+00:00",
+      "source": "PR TIMES",
+      "source_id": "prtimes",
+      "kind": "japan_launch",
+      "id": "939ac1c45377b8aa"
+    },
+    {
+      "title": "MAXWINからMUFUの3カメラドラレコ「MF-T3-B」バイク用モデル、Makuakeで先行販売開始　振り向けない左右後方まで記録",
+      "url": "https://prtimes.jp/main/html/rd/p/000000656.000085678.html",
+      "summary": "",
+      "published": "2026-12-02T01:00:02+00:00",
+      "source": "PR TIMES",
+      "source_id": "prtimes",
+      "kind": "japan_launch",
+      "id": "b586732bbbc87429"
+    },
+    {
+      "title": "MAXWINからMUFUの3カメラドラレコ「MF-T3-C」車用モデル、Makuakeで先行販売開始　左右後方の死角まで記録",
+      "url": "https://prtimes.jp/main/html/rd/p/000000655.000085678.html",
+      "summary": "",
+      "published": "2026-12-02T01:00:02+00:00",
+      "source": "PR TIMES",
+      "source_id": "prtimes",
+      "kind": "japan_launch",
+      "id": "4f914c6341605571"
+    },
+    {
+      "title": "TVアニメ『あかね噺』より、新規描き下ろしイラスト、新規描き起こしミニキャライラストを使用したグッズが、ビックカメラグループにて先行販売決定！",
+      "url": "https://prtimes.jp/main/html/rd/p/000000371.000066407.html",
+      "summary": "",
+      "published": "2026-12-02T01:00:02+00:00",
+      "source": "PR TIMES",
+      "source_id": "prtimes",
+      "kind": "japan_launch",
+      "id": "b512ddb935bb8ea7"
+    },
+    {
+      "title": "QNAP製NASサーバのデータ読み書きを高速化 「キャッシュ用SSD」を公式ストアで販売開始",
+      "url": "https://prtimes.jp/main/html/rd/p/000000139.000005204.html",
+      "summary": "",
+      "published": "2026-12-02T00:50:02+00:00",
+      "source": "PR TIMES",
+      "source_id": "prtimes",
+      "kind": "japan_launch",
+      "id": "fdf88820c67b81c0"
+    },
+    {
+      "title": "【テックは、ファッションだ】日本発ブランド REMA 、レンズの色をスライドで切り替えるスマートグラス『REMA Switch Classic』予約受付中",
+      "url": "https://prtimes.jp/main/html/rd/p/000000002.000195759.html",
+      "summary": "",
+      "published": "2026-12-02T00:43:03+00:00",
+      "source": "PR TIMES",
+      "source_id": "prtimes",
+      "kind": "japan_launch",
+      "id": "f9db9a0a2a5c072c"
+    },
+    {
+      "title": "宮崎県都城市の町工場が開発したスマートフォンスタンド「タテオキ。」12月1日より道の駅 都城NIQLLで販売開始！",
+      "url": "https://prtimes.jp/main/html/rd/p/000000005.000151130.html",
+      "summary": "",
+      "published": "2026-12-02T00:00:02+00:00",
+      "source": "PR TIMES",
+      "source_id": "prtimes",
+      "kind": "japan_launch",
+      "id": "401078751b0c4f40"
     }
   ]
 }
