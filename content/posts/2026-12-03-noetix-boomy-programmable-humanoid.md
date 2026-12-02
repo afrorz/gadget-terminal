@@ -11,7 +11,6 @@ x_hook: |
 keyword: Noetix Boomy
 category: weird
 date: 2026-12-03
-modified: 2026-12-03
 kicker: 中国のNoetix Roboticsが、身長97cm・21自由度の二足歩行ヒューマノイド「Noetix Boomy」のKickstarterを進めている。ビジュアルプログラミング・Python・C++で動きを作れるのが売りで、支援額は先着の早割でStandardが3,599ドル、開発向けのEDUが5,999ドル。12月3日時点で目標の約8倍を集めている。
 tags:
 - Noetix Robotics
@@ -29,6 +28,26 @@ images:
 - url: "https://i.kickstarter.com/assets/056/036/157/f373a5a4200a894aa1fceec3ac94d6d5_original.png?anim=false&fit=cover&gravity=auto&height=873&origin=ugc&q=92&v=1795831335&width=1552&sig=Mc06uZeQzopnfVjNl27vVCBIngdD2k87mPTDB%2BG5vSA%3D"
   caption: Kickstarterの告知画像。21自由度・二足歩行・公開SDK・Python/C++対応を掲げる
 credit: Noetix Robotics 公式Kickstarterプロジェクトページ
+embeds:
+  - type: youtube
+    id: O-ZAtWdYSSY
+    caption: "Noetix公式の紹介動画「Meet Noetix Boomy」。プログラミング・手で教える動作・音声・アプリ操作・非常停止まで一通り映る（Noetix Robotics）"
+  - type: youtube
+    id: gydXYWt0k1o
+    caption: "Noetix公式の開封動画。箱から出したBoomyと付属品（Noetix Robotics）"
+clips:
+- file: noetix-boomy-programmable-humanoid/walk.mp4
+  caption: "21自由度で、蹴り上げるような大きな動きもこなす"
+  credit: "Noetix Robotics 公式 YouTube"
+  source: "https://www.youtube.com/watch?v=O-ZAtWdYSSY"
+- file: noetix-boomy-programmable-humanoid/teach.mp4
+  caption: "腕を手で動かして動作を覚えさせる「Teaching mode」"
+  credit: "Noetix Robotics 公式 YouTube"
+  source: "https://www.youtube.com/watch?v=O-ZAtWdYSSY"
+- file: noetix-boomy-programmable-humanoid/dance.mp4
+  caption: "何台もそろえて同じダンスを踊らせる"
+  credit: "Noetix Robotics 公式 YouTube"
+  source: "https://www.youtube.com/watch?v=O-ZAtWdYSSY"
 sources:
 - title: "Noetix Boomy: Your First Programmable Humanoid Robot（Kickstarterプロジェクトページ）"
   url: https://www.kickstarter.com/projects/noetixrobotics/noetix-boomy-your-first-programmable-humanoid-robot
@@ -52,6 +71,32 @@ faq:
   a: Kickstarterのリワードは世界各国へ発送するとしていて、日本からも支援できます。募集は2027年1月8日23時（日本時間）までで、お届けは2027年1月からの予定です。日本の店での販売は発表されていません。
 - q: 技適は取得していますか
   a: 確認できていません。アプリで操作でき、OTA更新にも対応しますが、仕様表に無線の方式が書かれていません。2026年12月3日に総務省のデータベースで「Noetix」を引いても登録は見つかりませんでした。
+modified: 2026-12-03
+videos_after:
+  - id: 6cbdl5iDC1U
+    title: "My FIRST Programmable Humanoid Robot! | Noetix Boomy Full Test"
+    channel: "Eric’s Tech World"
+    published: 2026-11-22
+    added: 2026-12-03
+    note: "実機を受け取って、動き・音声のやりとり・カスタマイズを試すレビュー（英語）"
+  - id: QlUEYOBTXf0
+    title: "Detailed video about programmable humanoid robot: Noetix Boomy"
+    channel: "Skyentific"
+    published: 2026-11-24
+    added: 2026-12-03
+    note: "PythonのSDKで関節のデータを読み、柔らかい床や坂で歩かせて安定を試す（英語）"
+  - id: 1ygSQnhBxXI
+    title: "Noetix Boomy Experience: The First Full-body Programmable Humanoid Robot We Want to Bring Home"
+    channel: "gizmochina"
+    published: 2026-11-24
+    added: 2026-12-03
+    note: "手で教える動作、音声のやりとり、SDKで作った操作画面を試す（英語）"
+  - id: y0fwRo_bxn8
+    title: "Train Your Own Humanoid Robot Policy: Noetix Boomy"
+    channel: "Brogan M. Pratt"
+    published: 2026-11-26
+    added: 2026-12-03
+    note: "16時間試して、腕の動きのまねや関節の直接制御、Isaac Simで学習した歩き方を実機で動かす（英語）"
 ---
 
 中国のNoetix Roboticsが、二足歩行のヒューマノイド「Noetix Boomy」のKickstarterを進めている（プロジェクトは香港から）。12月3日時点で支援額は1,905,119香港ドル、目標の約8倍で、支援者は45人。募集は2027年1月8日23時（日本時間）まで続く。KickstarterのスタッフおすすめのProject We Loveにも選ばれている。

@@ -28,7 +28,34 @@ giteki:
 images:
 - url: "https://lookaside.fbsbx.com/elementpath/media/?media_id=1164476429457589&version=1796169825&transcode_extension=webp"
   caption: 画面にMuseのキャラクターが映ったMuse Charm。黒い半透明の外装から中の部品が透けて見える
+- url: "https://lookaside.fbsbx.com/elementpath/media/?media_id=2353239218829697&version=1795042361&transcode_extension=webp"
+  caption: ひもでバッグに下げたところ。キーホルダーのように持ち歩く前提の大きさ
+- url: "https://lookaside.fbsbx.com/elementpath/media/?media_id=2603005560186575&version=1795651074&transcode_extension=webp"
+  caption: 画面に映ったMuseの姿の一つ（キツネ）。画面の上に前面カメラがある
+- url: "https://lookaside.fbsbx.com/elementpath/media/?media_id=1151788367397632&version=1795651074&transcode_extension=webp"
+  caption: 角のボタンに指を置いてロックを解く。指紋のデータは端末の中だけに保存される
+- url: "https://lookaside.fbsbx.com/elementpath/media/?media_id=2473803636482870&version=1796135099&transcode_extension=webp"
+  caption: 別売りのクリアケースを付け、カラビナでトートバッグに留めた例
+- url: "https://lookaside.fbsbx.com/elementpath/media/?media_id=1692387742494244&version=1796135099&transcode_extension=webp"
+  caption: 声（左）と画面のテーマカラー（右）を選ぶ画面
 credit: Meta 公式製品ページ
+embeds:
+  - type: youtube
+    id: glt_1nrGtRE
+    caption: "Meta公式の紹介動画「Get to know Muse Charm」。箱の中身とボタン・カメラ・ストラップの付け方が分かる（Meta Store Support）"
+clips:
+- file: meta-muse-charm-on-sale/button.mp4
+  caption: "角の丸いボタン。1回押すとMuseを呼び出す"
+  credit: "Meta Store Support（Meta公式）YouTube"
+  source: "https://www.youtube.com/watch?v=glt_1nrGtRE"
+- file: meta-muse-charm-on-sale/back.mp4
+  caption: "黒い半透明の外装で、裏側から中の部品が透けて見える"
+  credit: "Meta Store Support（Meta公式）YouTube"
+  source: "https://www.youtube.com/watch?v=glt_1nrGtRE"
+- file: meta-muse-charm-on-sale/strap.mp4
+  caption: "付属のストラップを本体の穴に通して、鍵やバッグに下げる"
+  credit: "Meta Store Support（Meta公式）YouTube"
+  source: "https://www.youtube.com/watch?v=glt_1nrGtRE"
 sources:
 - title: Muse Charm（Meta 日本語の製品ページ）
   url: https://www.meta.com/jp/muse-charm/
@@ -72,6 +99,12 @@ Muse Charmは9月下旬に発表され、そのときは価格を明かさず、
 - 値下げ情報の検知
 - 忘れそうな予定のリマインド
 
+| ワンプッシュで呼び出し | 天気と予定の提案 | 会議のメモ | 値下げの知らせ |
+|---|---|---|---|
+| ![1回押すとMuseが聞き取りを始める](https://lookaside.fbsbx.com/elementpath/media/?media_id=1660416895781579&version=1796074565&transcode_extension=webp) | ![雨の週末の天気予報と、屋内で楽しめることの提案](https://lookaside.fbsbx.com/elementpath/media/?media_id=1460681668762335&version=1796074565&transcode_extension=webp) | ![会議のメモをその場で取っている画面](https://lookaside.fbsbx.com/elementpath/media/?media_id=2029038981385184&version=1796074565&transcode_extension=webp) | ![ローマ行きの安い便を見つけて予約を提案する画面](https://lookaside.fbsbx.com/elementpath/media/?media_id=29383518884666663&version=1796074565&transcode_extension=webp) |
+
+画面の例はMetaの製品ページから。値下げの知らせは、見つけるだけでなく予約まで提案する形になっている。
+
 リサーチや価格のチェック、日程の調整は、Museが裏で進めて結果を知らせる。持ち主が昼食をとっている間も、Museは作業を続けるという考え方だ。
 
 Museの名前・姿・声は選べて、使うほど持ち主の好みを学ぶとMetaは説明している。TechCrunchによると、Museは今年の夏に始まったアプリで、月間の利用者はすでに1,000万人を超えた。Muse Charmは、そのMuseをスマートフォンから切り離して持ち歩く端末という位置づけになる。
@@ -96,7 +129,7 @@ Muse Charmは、スマートフォンにつながなくても単独で通信で�
 | 電池 | 最大24時間 |
 | 対象 | 米国の18歳以上 |
 
-画面の大きさ、重さ、カメラの有無などの詳しい仕様は、Metaの製品ページに載っていない。9月の発表時に一部で報じられた画面やカメラの数字も、Metaは確かめられる形で公表していないため、ここには書いていない。
+画面の大きさ、重さ、カメラの画素数などの詳しい仕様は、Metaの製品ページに載っていない。Metaの紹介動画では、本体に角の丸いボタン、音量ボタン、前面カメラ、ストラップを通す穴があると示している。9月の発表時に一部で報じられた画面やカメラの数字は、Metaが確かめられる形で公表していないため、ここには書いていない。
 
 ## 日本で買える？使える？
 
