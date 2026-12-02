@@ -292,6 +292,10 @@ japan:
     merchant: amazon          # Amazon・楽天なら書く(アフィリエイト変換される)
     price: 1万9,584円から(掲載時点)
     giteki: 対象外            # buy と同じ3値。書けないならこの販売先を載せない
+  routes:                     # 任意。まだ「買う」とは言えない入口(日本向けクラファンの告知・海外の公式予約・Late Pledge)
+  - name: GREEN FUNDING の告知ページ
+    url: https://greenfunding.jp/xxx
+    note: 開始・締切・値段・技適の注意をここに書く(技適の札は付かない。広告リンクにしない)
   source:
     title: 国内販売元のプレスリリース等
     url: https://...

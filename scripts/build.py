@@ -862,6 +862,17 @@ def japan_section(s: dict, p: dict) -> tuple[str, bool]:
             f'rel="{"nofollow sponsored noopener" if is_aff else "nofollow noopener"}" target="_blank">'
             f'{html.escape(name)}</a><p class="buy-meta">{price}'
             f'<span class="buy-giteki gi-{gi_kind}">{gi_label}</span></p>{warn}{note}</li>')
+    # 手に入れる道(japan.routes)。日本向けクラファンの告知・海外の公式予約・Kickstarter の
+    # 後払い支援など、まだ「買う」とは言えない入口を、締切や値段と一緒に並べる(2026-12-02〜 FR-NIA)。
+    # 読者が知りたいのは「どうすれば手に入るか」なのに、記事末の代替品しか道が無かったため。
+    # 購入リンク(buy)ではないので技適の札は付けず、注意は note に書く。広告リンクにはしない
+    for x in (j.get("routes") or []):
+        if not x.get("url") or not x.get("name"):
+            continue
+        note = f'<p class="buy-note">{html.escape(str(x["note"]))}</p>' if x.get("note") else ""
+        rows.append(
+            f'<li class="buy-item"><a href="{html.escape(str(x["url"]))}" rel="nofollow noopener" '
+            f'target="_blank">{html.escape(str(x["name"]))}</a>{note}</li>')
     checked = str(j.get("checked") or "")
     src = j.get("source") or {}
     src_html = (f'<p class="jp-src">出典: <a href="{html.escape(str(src["url"]))}" rel="nofollow noopener" '

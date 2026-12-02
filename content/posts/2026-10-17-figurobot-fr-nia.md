@@ -10,12 +10,22 @@ x_hook: |
 keyword: FR-NIA
 category: weird
 date: 2026-10-17
-modified: 2026-11-22
+modified: 2026-12-02
 kicker: 中国・杭州のFigurobotの卓上型AIロボット「FR-NIA」のKickstarterが、目標額の9倍を集めて11月19日に成立した。高さ約28cmの本体に顔7・首3の計10自由度のマイクロモーターを積み、LLMとの会話に合わせて1,000通り以上の表情を作る。日本向けのクラウドファンディングは、GREEN FUNDINGで12月上旬に始まる予定だ。
 japan:
   status: 発売予定
-  checked: 2026-11-22
+  checked: 2026-12-02
   summary: 日本向けのクラウドファンディングを、GREEN FUNDINGで2026年12月上旬に始める予定（GREEN FUNDINGの「これから始まる」の掲載）。価格・リターン・お届け時期は公開時に案内するとしている。日本法人の株式会社フィグロボット（東京・丸の内）は2026年11月18日設立予定と告知されている。技適は、11月22日に総務省のデータベースを「Figurobot」「フィグロボット」「FR-NIA」で引き直しても見つからず、確認できていない。
+  routes:
+  - name: GREEN FUNDING の日本語の告知ページ
+    url: https://greenfunding.jp/figurobot
+    note: 日本向けのクラウドファンディングは12月上旬に始まる予定（12月2日時点でまだ始まっていない）。ページからLINEの友だち登録をすると、開始の知らせと先行割引の案内が届く。価格・リターン・技適の扱いは開始時に案内される。
+  - name: Figurobot 公式サイトの予約（海外）
+    url: https://us.figurobot.com/products/fr-nia
+    note: Proを799ドル（希望小売価格999ドル）で予約できる（12月2日時点）。お届けは2027年3月から順次の予定。海外からの発送で、届く個体に技適の表示があるかは確認できていない。
+  - name: Kickstarter のプロジェクトページ（Late Pledge）
+    url: https://www.kickstarter.com/projects/figurobot-nia/fr-nia-the-worlds-first-portable-expressive-robot
+    note: 募集は11月19日に終わったが、終了後に支援できる「Late Pledge」の案内が出ている。出資は購入ではなく、技適の扱いは公式サイトの予約と同じく確認できていない。
   source:
     title: これから始まる（GREEN FUNDING）
     url: https://greenfunding.jp/portals/pages/teaser
@@ -63,6 +73,12 @@ sources:
   url: https://greenfunding.jp/figurobot
   publisher: FIGUROBOT（公式・GREEN FUNDING告知ページ）
 alternatives:
+- name: MIXI Romi（Lacatanモデル）
+  why: MIXIの日本製の会話AIロボットで、ミクシィの楽天市場店で買える。生成AIで日本語の会話をし、画面の目で表情を変える。FR-NIAのように顔そのものが動くわけではないが、机の上で毎日話しかける相手という使い方がいちばん近い。本体のほかに月会費がかかる。
+  url: https://item.rakuten.co.jp/mixiofficial/romi-l01/
+  merchant: rakuten
+  image: "https://shop.r10s.jp/mixiofficial/cabinet/08590311/12083940/imgrc0095808841.jpg"
+  picked: 2026-12-02
 - name: Energize Lab Eiliko（AIチャームロボット）
   why: 国内の家電量販店系ショップで買える。ChatGPTによる会話と、画面のアニメーションによる感情表現という方向性が近い。70gのチャーム型で、FR-NIAよりずっと小さく安い。
   url: https://item.rakuten.co.jp/biccamera/6975240500198/
