@@ -1,6 +1,6 @@
 ---
 title: スマホ型E Ink端末「BOOX Palma 3」が319.99ドルから、日本ではSKT株式会社が10月末に54,800円で発売予定
-seo_title: BOOX Palma 3は319.99ドルから、国内発売あり
+seo_title: BOOX Palma 3は319.99ドルから、国内では54,800円で発売済み
 slug: boox-palma-3-eink-phone
 category: smartphone
 date: 2026-09-28
@@ -12,13 +12,14 @@ tags:
   - E Ink
   - Android
 giteki:
-  status: 確認できない
-  number: []
-  checked: 2026-10-01
+  status: 取得済み
+  number:
+  - 211-260608
+  checked: 2026-12-02
   radio: ""
-  note: 国内代理店の商品ページに技適の記載なし
+  note: 総務省データベースにOnyx International Inc.のPalma 3として掲載(2026-10-28付)
 origin: CAN 広州
-x_hook: スマホの形をした電子ペーパー端末「BOOX Palma 3」が、シリーズで初めてペン入力に対応した。フレームはアルミに刷新され、日本でもSKT株式会社が10月末に54,800円で発売すると予告している
+x_hook: スマホの形をした電子ペーパー端末「BOOX Palma 3」が、日本でSKT株式会社から11月16日に発売された。シリーズで初めてペン入力に対応し、フレームはアルミに刷新。価格は54,800円
 images:
   - url: "https://shop.boox.com/cdn/shop/files/1_a6390e33-7a57-4381-a09a-e1b821a60405_900x.jpg"
     caption: 前面。6.13インチのE Ink画面に「Palma 3」のロゴとスケッチ風のイラストを表示
@@ -37,18 +38,24 @@ faq:
   - q: 日本で買えますか
     a: 掲載時点で日本の正規代理店SKT株式会社が2026年10月末に54,800円で発売すると予告しています。米国の公式ストアからの個人輸入も可能です。
   - q: 技適は取得していますか
-    a: SKT株式会社の商品ページには掲載時点で技適マークや認証番号の記載がなく、確認できていません。同社は前モデルのPalma 2シリーズを国内正規販売しており、Palma 3についても発売までに情報が更新される可能性があります。
+    a: 総務省データベースにOnyx International Inc.の「Palma 3」として認証番号211-260608(2026年10月28日付)が載っています。国内正規品であれば技適の面で問題ありません。
   - q: いくらですか
-    a: 米国公式ストアで319.99〜339.99ドル(構成により変動、掲載時点)。日本ではSKT株式会社が54,800円での発売を予告しています。
+    a: 米国公式ストアで319.99〜339.99ドル(構成により変動、掲載時点)。日本ではSKT株式会社が54,800円(税込・市場想定売価)で発売済みです。
   - q: いつ発売されますか
-    a: 米国では一部構成が公式ストアで既に注文可能です。日本ではSKT株式会社が2026年10月末の発売を予告しています。
+    a: 米国では一部構成が公式ストアで既に注文可能です。日本では2026年11月16日にSKT株式会社が発売しました。
 japan:
-  status: 発売予定
-  checked: 2026-10-01
-  summary: 国内正規代理店のSKT株式会社が、商品ページ(SKTNETSHOP・楽天市場・Yahoo!ショッピング向け)で「商品情報及び発売は10月後半」と案内している。日本語の初期設定マニュアル付き。価格は54,800円と報じられているが、SKT側の商品ページで価格と技適の記載は確認できていない。販売開始までに情報が更新される見込み。
+  status: 発売済み
+  checked: 2026-12-02
+  summary: 国内正規代理店のSKT株式会社が2026年11月16日に発売した。市場想定売価は税込54,800円。技適は総務省データベースにOnyx International Inc.の「Palma 3」ほか(認証番号 211-260608、2026年10月28日付)として載っており、国内正規品なら技適の面で使える。SIMには非対応でWi-FiとBluetoothのみ。購入先は SKT のネットショップ楽天市場店(掲載時点)。
+  buy:
+  - name: SKTネットショップ 楽天市場店(SKT株式会社)
+    url: https://item.rakuten.co.jp/sktn/boox-palma3/
+    merchant: rakuten
+    price: 54,800円(市場想定売価・掲載時点)
+    giteki: 取得済み
   source:
-    title: SKT株式会社 BOOX Palma3 商品ページ
-    url: https://sktgroup.co.jp/palma3/
+    title: BOOX、電子ペーパーのスマホ型電子書籍リーダー「Palma 3」(Impress Watch)
+    url: https://www.watch.impress.co.jp/docs/news/2157037.html
 sources:
   - title: "スマホ型電子ペーパーBOOX「Palma 3」発表！アルミ筐体・ペン入力・Android 16で319ドルから"
     url: https://daily-gadget.net/smartphone_tablet/120452/
