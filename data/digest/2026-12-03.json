@@ -1,0 +1,702 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T06:31:22.057069+09:00",
+  "stats": {
+    "fetched": 754,
+    "unique": 714,
+    "new": 234,
+    "clusters": 225,
+    "selected": 30
+  },
+  "items": [
+    {
+      "id": "ecc1df899116e3cc",
+      "title": "OpenAI expands its Dots agents to ChatGPT Plus users worldwide",
+      "url": "https://www.gsmarena.com/openai_expands_its_dots_agents_to_chatgpt_plus_users_worldwide-news-75744.php",
+      "canonical": "https://www.gsmarena.com/openai_expands_its_dots_agents_to_chatgpt_plus_users_worldwide-news-75744.php",
+      "summary": "OpenAI introduced Dots in ChatGPT back in late September, calling them proactive personal assistants that can take on ongoing responsibilities. Today, the company is expanding them to ChatGPT Plus subscribers worldwide, and thus it's also making them available on more plans in the European Economic Area, the UK, and Switzerland. So they're now available globally on ChatGPT Plus, Pro, Business Stan",
+      "published": "2026-12-02T20:31:02+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 18,
+      "reasons": [
+        "+3 tier1",
+        "+3 fresh",
+        "+12 4媒体が報道"
+      ],
+      "also_covered_by": [
+        "9to5Google",
+        "Android Authority",
+        "IT之家（中国）"
+      ],
+      "related_urls": [
+        "https://www.androidauthority.com/chatgpt-plus-dots-rollout-3742219/",
+        "https://9to5google.com/2026/12/02/openai-expands-chatgpt-dots-to-europe-as-new-capabilities-arrive/",
+        "https://www.ithome.com/1/036/035.htm"
+      ]
+    },
+    {
+      "id": "8f1ea89196477e0a",
+      "title": "Rollme launches MaxView AI smart glasses with a 20MP Sony camera and real-time translation",
+      "url": "https://www.gizmochina.com/2026/12/02/rollme-maxview-smart-glasses-launched-specs-price/",
+      "canonical": "https://www.gizmochina.com/2026/12/02/rollme-maxview-smart-glasses-launched-specs-price",
+      "summary": "Rollme has released the MaxView, a pair of smart glasses that puts a camera and some AI software into a standard glasses frame. It is a budget-friendly option in the wearable space that focuses on hands-free photos and language translation rather than augmented reality displays. Rollme MaxView Specifications The MaxView uses a 20-megapixel Sony IMX388D [&#8230;] The post Rollme launches MaxView AI",
+      "published": "2026-12-02T16:48:40+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 17,
+      "reasons": [
+        "+3 launch",
+        "+4 wearable",
+        "+4 smart glasses",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "8ecc510df592460e",
+      "title": "A modular smartphone with a de-Googled OS, a $25 E Ink Dev Kit, and a Cyberdeck that runs on power tool batteries: Liliputing News Roundup",
+      "url": "https://liliputing.com/a-modular-smartphone-with-a-de-googled-os-a-25-e-ink-dev-kit-and-a-cyberdeck-that-runs-on-power-tool-batteries-liliputing-news-roundup/",
+      "canonical": "https://liliputing.com/a-modular-smartphone-with-a-de-googled-os-a-25-e-ink-dev-kit-and-a-cyberdeck-that-runs-on-power-tool-batteries-liliputing-news-roundup",
+      "summary": "The new AYN Odin3 Portal is a 1 pound (450 gram) Android gaming handheld with a Qualcomm Dragonwing Q8 processor, 9,000 mAh battery, active cooling, hall-effect joysticks • The Arduino VENTUNO Q launched for a $299 promo price in August, but it's getting a price hike to $399 for its retail price • This custom cyberdeck takes the guts of a mini PC and stuffs them into a 3D printed case with a custo",
+      "published": "2026-10-20T19:26:05+00:00",
+      "source_id": "liliputing",
+      "source": "Liliputing",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 16,
+      "reasons": [
+        "+3 launch",
+        "+3 price",
+        "+4 mini pc",
+        "+4 handheld",
+        "+4 e ink",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "4f17c00a2cea9347",
+      "title": "Citizen launches CB1160-63E watch with Super Titanium case, Eco-Drive & atomic timekeeping",
+      "url": "https://www.gizmochina.com/2026/12/02/citizen-cb1160-63e-watch-launched-specs-price/",
+      "canonical": "https://www.gizmochina.com/2026/12/02/citizen-cb1160-63e-watch-launched-specs-price",
+      "summary": "Citizen is adding a new solar-powered, radio-controlled watch to its Japanese lineup. The CB1160-63E officially launches on December 10th for ¥70,400 ($438), including tax. The watch is currently listed only on Citizen’s Japanese storefront, and the company has not yet shared any details regarding a broader global release. Design Details From a hardware perspective, the [&#8230;] The post Citizen ",
+      "published": "2026-12-02T15:45:27+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 16,
+      "reasons": [
+        "+3 launch",
+        "+3 official",
+        "+4 japan",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "e094ed94ffe93c55",
+      "title": "《腐烂国度 3》游戏 2027 年 3 月 2 日开启抢先体验，开发商 Undead Labs 已找到新发行商",
+      "url": "https://www.ithome.com/1/036/043.htm",
+      "canonical": "https://www.ithome.com/1/036/043.htm",
+      "summary": "IT之家 12 月 2 日消息，据游戏媒体 IGN 今天报道，今年早些时候，曾是微软 XBOX 旗下工作室之一的 Undead Labs 在重组计划中剥离，《腐烂国度 3》一度陷入停滞。 如今 Undead Labs 宣布， 《腐烂国度 3》游戏将于 2027 年 3 月 2 日开启抢先体验 ，登陆 Steam 和 XBOX PC Gaming Preview 平台。本作将由英国公司 Secret Mode 负责发行。 IT之家从原报道获悉，Undead Labs 承诺， 《腐烂国度 3》将在 1.0 正式版推出时登陆 PS5 和 XBOX Series X|S 平台 。这款续作将延续系列的丧尸生存玩法，支持 1 至 4 名玩家合作游玩。 对于发行商 Secret Mode 而言，此次合作还意味着其将获得《腐烂国度》和《腐烂国度 2》发行权。",
+      "published": "2026-12-02T15:20:58+00:00",
+      "source_id": "ithome_cn",
+      "source": "IT之家（中国）",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 14,
+      "reasons": [
+        "+4 review",
+        "+3 tier1",
+        "+3 fresh",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "Wccftech"
+      ],
+      "related_urls": [
+        "https://wccftech.com/state-of-decay-3-secret-mode-pc-early-access-march-2027/"
+      ]
+    },
+    {
+      "id": "ee8cd5a8cd4db1bc",
+      "title": "Acer launches 990g Swift Lite 14 budget laptops",
+      "url": "https://www.notebookcheck.net/Acer-launches-990g-Swift-Lite-14-budget-laptops.1465486.0.html",
+      "canonical": "https://www.notebookcheck.net/Acer-launches-990g-Swift-Lite-14-budget-laptops.1465486.0.html",
+      "summary": "Acer has expanded its Swift Lite lineup with two 14-inch laptops weighing just 990 grams. Both models feature Intel processors and 16:10 IPS displays. Currently available in Japan, the new laptops are priced from approximately $621",
+      "published": "2026-12-02T16:00:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 14,
+      "reasons": [
+        "+3 launch",
+        "+3 price",
+        "+4 japan",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "2354b7ee89697250",
+      "title": "New Xbox wireless gaming headset leaks, previewing Project Helix console features",
+      "url": "https://www.notebookcheck.net/New-Xbox-wireless-gaming-headset-leaks-previewing-Project-Helix-console-features.1465663.0.html",
+      "canonical": "https://www.notebookcheck.net/New-Xbox-wireless-gaming-headset-leaks-previewing-Project-Helix-console-features.1465663.0.html",
+      "summary": "Microsoft could launch a first-party wireless gaming headset before or on the Project Helix release date. A device labeled “Waterloo” appeared in an article about the leaked Elite Series 3 controller. The headset generates sound cues that may match tones played on the upcoming Xbox console.",
+      "published": "2026-12-02T17:14:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 14,
+      "reasons": [
+        "+4 review",
+        "+3 launch",
+        "+3 release date",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "25d463f1bd75b8b0",
+      "title": "Fujifilm unveils first 180 MP medium-format camera",
+      "url": "https://www.notebookcheck.net/Fujifilm-unveils-first-180-MP-medium-format-camera.1465709.0.html",
+      "canonical": "https://www.notebookcheck.net/Fujifilm-unveils-first-180-MP-medium-format-camera.1465709.0.html",
+      "summary": "At the Fujifilm X Summit in Paris, Fujifilm not only announced the Fujifilm X-T6 but also officially confirmed for the first time that it is developing a camera with a 180-megapixel sensor. A first image already shows what is believed to be the Fujifilm GFX180.",
+      "published": "2026-12-02T18:46:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 14,
+      "reasons": [
+        "+4 unveil",
+        "+3 announced",
+        "+3 official",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "a87baaf91c417883",
+      "title": "Nikon Z70: Last-minute leaks reveal extremely fast camera with OLED EVF",
+      "url": "https://www.notebookcheck.net/Nikon-Z70-Last-minute-leaks-reveal-extremely-fast-camera-with-OLED-EVF.1465716.0.html",
+      "canonical": "https://www.notebookcheck.net/Nikon-Z70-Last-minute-leaks-reveal-extremely-fast-camera-with-OLED-EVF.1465716.0.html",
+      "summary": "The Nikon Z70, a brand-new mirrorless camera, is expected to be unveiled in just a few hours. It is said to feature a newly developed 41 MP sensor, IBIS, extremely fast performance, and a particularly high-resolution viewfinder. Leaks have revealed the price, design, and key specs ahead of the announcement.",
+      "published": "2026-12-02T19:46:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 14,
+      "reasons": [
+        "+4 unveil",
+        "+3 price",
+        "+3 specs",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "44e7c4df9d1ed5c9",
+      "title": "Microsoft PowerToys, Lenovo Think Centre X Ultra, and the Motorola T900 Pager Becomes A Modern Communicator: Liliputing News Roundup",
+      "url": "https://liliputing.com/microsoft-powertoys-lenovo-think-centre-x-ultra-and-the-motorola-t900-pager-becomes-a-modern-communicator-liliputing-news-roundup/",
+      "canonical": "https://liliputing.com/microsoft-powertoys-lenovo-think-centre-x-ultra-and-the-motorola-t900-pager-becomes-a-modern-communicator-liliputing-news-roundup",
+      "summary": "The Lenovo ThinkCentre X Ultra is a mini PC with support for up to Ryzen AI Max+ PRO 495 • This DIY project turns classic Motorola T900 pager with a QWERTY keyboard and monochrome LCD display into a modern communications device with an ES32-S3 for WiF, Bluetooth, and eventually LoRa and Meshtastic • MindRove taking pre-orders for a TypeAir \"wearable keyboard\" that's a Bluetooth input device for se",
+      "published": "2026-10-21T19:10:41+00:00",
+      "source_id": "liliputing",
+      "source": "Liliputing",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 13,
+      "reasons": [
+        "+4 pre-order",
+        "+4 mini pc",
+        "+4 wearable",
+        "+3 keyboard",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "66fbcba4f691aa65",
+      "title": "(PR) Micron Unveils Industry's First 1-Gamma 64 GB DDR5 CSODIMM and CUDIMM Modules",
+      "url": "https://www.techpowerup.com/355411/micron-unveils-industrys-first-1-gamma-64-gb-ddr5-csodimm-and-cudimm-modules",
+      "canonical": "https://www.techpowerup.com/355411/micron-unveils-industrys-first-1-gamma-64-gb-ddr5-csodimm-and-cudimm-modules",
+      "summary": "Micron Technology, Inc. (Nasdaq: MU) today announced it is sampling the industry's first 64 GB DDR5 CSODIMM and CUDIMM modules built on its 1γ (1-gamma) DRAM technology. The 1γ node delivers higher DDR5 speeds, with data rates scaling up to 9,200 MT/s to provide greater memory bandwidth for demanding on-device AI workloads. Mark Montierth, senior vice president and general manager of Micron's Mobi",
+      "published": "2026-12-02T15:12:14+00:00",
+      "source_id": "techpowerup",
+      "source": "TechPowerUp",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 13,
+      "reasons": [
+        "+4 unveil",
+        "+3 announced",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "d2f23ef7af9b828b",
+      "title": "Vivo unveils flagship killer with 50 MP tele camera and 7,650 mAh battery",
+      "url": "https://www.notebookcheck.net/Vivo-unveils-flagship-killer-with-50-MP-tele-camera-and-7-650-mAh-battery.1465708.0.html",
+      "canonical": "https://www.notebookcheck.net/Vivo-unveils-flagship-killer-with-50-MP-tele-camera-and-7-650-mAh-battery.1465708.0.html",
+      "summary": "With the iQOO 16s, Vivo unveils a new flagship killer with impressive specs, including a speedy Snapdragon 8s Gen 4, a 5,000-nit AMOLED display, and a 7,650 mAh battery.",
+      "published": "2026-12-02T18:25:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 13,
+      "reasons": [
+        "+4 unveil",
+        "+3 specs",
+        "+2 snapdragon",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "108677ef87b9aa64",
+      "title": "Leaker Names Intel's Dual-Tile Nova Lake-S Chips: 4990X BFC and 4980X BFC",
+      "url": "https://www.techpowerup.com/355419/leaker-names-intels-dual-tile-nova-lake-s-chips-4990x-bfc-and-4980x-bfc",
+      "canonical": "https://www.techpowerup.com/355419/leaker-names-intels-dual-tile-nova-lake-s-chips-4990x-bfc-and-4980x-bfc",
+      "summary": "Intel's Nova Lake-S desktop lineup is almost here, and we have some more information about its flagship processors. We have long heard that Intel is planning a dual-tile, 52-core part at the very top of the Nova Lake desktop lineup, but information around that has been scarce. Leaker OneRaichu posted two names on X today, the 4990X BFC and the 4980X BFC, without any specs attached. When Videocardz",
+      "published": "2026-12-02T18:43:44+00:00",
+      "source_id": "techpowerup",
+      "source": "TechPowerUp",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 13,
+      "reasons": [
+        "+3 specs",
+        "+3 tier1",
+        "+3 fresh",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "Wccftech"
+      ],
+      "related_urls": [
+        "https://wccftech.com/intels-flagship-nova-lake-s-to-carry-dual-compute-tiles-with-52-cores/"
+      ]
+    },
+    {
+      "id": "e6a3307ead961b98",
+      "title": "Casio unveils G-Shock DW-5600CLOT26-2 with colorful gradient dial & custom backlight",
+      "url": "https://www.gizmochina.com/2026/12/02/casio-g-shock-dw5600clot262-unveiled-specs-price/",
+      "canonical": "https://www.gizmochina.com/2026/12/02/casio-g-shock-dw5600clot262-unveiled-specs-price",
+      "summary": "Casio is partnering with the streetwear label CLOT for a new version of its standard G-Shock DW-5600. The new model, officially named the DW-5600CLOT26-2, marks the first collaboration between the two companies in five years. It is currently listed on Casio’s global and Hong Kong storefronts and is scheduled to go on sale later this [&#8230;] The post Casio unveils G-Shock DW-5600CLOT26-2 with col",
+      "published": "2026-12-02T18:50:54+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 13,
+      "reasons": [
+        "+4 unveil",
+        "+3 official",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "13ec812f3f1ad115",
+      "title": "(PR) Hator Launches the Phoenix 3 Wireless and Hypergang 3 EVO Wireless Gaming Headsets",
+      "url": "https://www.techpowerup.com/355410/hator-launches-the-phoenix-3-wireless-and-hypergang-3-evo-wireless-gaming-headsets",
+      "canonical": "https://www.techpowerup.com/355410/hator-launches-the-phoenix-3-wireless-and-hypergang-3-evo-wireless-gaming-headsets",
+      "summary": "Hator Gaming B.V. a pioneering gaming brand proudly born in Ukraine, announced today the shipping of a stunning range of advanced Wireless Gaming Headsets with next-generation features, high-resolution audio, and performance designed for uncompromising, competitive grade gaming. Shipping now across the UK, the new range consists of five distinct wireless headsets and represents the culmination of ",
+      "published": "2026-12-02T14:45:02+00:00",
+      "source_id": "techpowerup",
+      "source": "TechPowerUp",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 12,
+      "reasons": [
+        "+3 announced",
+        "+3 launch",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "fd9121e6186708f7",
+      "title": "Keychron Launches F6 Ultra Wireless Gaming Macro Pad in Collaboration With KAZ Roguelite Indie Game",
+      "url": "https://www.techpowerup.com/355423/keychron-launches-f6-ultra-wireless-gaming-macro-pad-in-collaboration-with-kaz-roguelite-indie-game",
+      "canonical": "https://www.techpowerup.com/355423/keychron-launches-f6-ultra-wireless-gaming-macro-pad-in-collaboration-with-kaz-roguelite-indie-game",
+      "summary": "Keychron has expanded its macro pad line-up, introducing the F6 Ultra, a new wireless five-key (and a rotary knob) keypad designed in collaboration with the indie game KAZ . The F6 Ultra KAZ SE has a plastic housing with KAZ branding printed on the front of the case and on its dye-sublimated Cherry profile keycaps. The F6 Ultra KAZ SE is officially available on the Keychron online shop for $34.99 ",
+      "published": "2026-12-02T20:44:03+00:00",
+      "source_id": "techpowerup",
+      "source": "TechPowerUp",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 12,
+      "reasons": [
+        "+3 launch",
+        "+3 official",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "da46d89a09feab15",
+      "title": "Intel Moon Lake could replace Intel N100/N150, crowdfunding begins for a USB dock made of Framework Expansion cards, and Tuxedo launches a Linux mini PC with Intel Panther Lake: Liliputing News Roundup",
+      "url": "https://liliputing.com/intel-moon-lake-could-replace-intel-n100-n150-crowdfunding-begins-for-a-usb-dock-made-of-framework-expansion-cards-and-tuxedo-launches-a-linux-mini-pc-with-intel-panther-lake-liliputing-news-roundu/",
+      "canonical": "https://liliputing.com/intel-moon-lake-could-replace-intel-n100-n150-crowdfunding-begins-for-a-usb-dock-made-of-framework-expansion-cards-and-tuxedo-launches-a-linux-mini-pc-with-intel-panther-lake-liliputing-news-roundu",
+      "summary": "DockFrame is a modular USB-C dock that uses Framework Laptop Expansion cards • Intel's upcoming 6-watt \"Moon Lake\" chips with 4 LPE (Low Power Efficiency) cores could be the true successor to Alder Lake-N and Twin Lake, while Wildcat Lake Refresh will bring more performance to budget 15W chips • The new Tuxedo Nano Pro Gen 15 mini PC features an Intel Core X7 358H Panther Lake chip with Arc B390 g",
+      "published": "2026-10-29T19:04:45+00:00",
+      "source_id": "liliputing",
+      "source": "Liliputing",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 11,
+      "reasons": [
+        "+6 crowdfunding",
+        "+3 launch",
+        "+4 mini pc",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "c2924b31006e7d90",
+      "title": "Gemini could soon work offline, build skills on its own, and reply in a chat bubble",
+      "url": "https://www.gsmarena.com/gemini_could_soon_work_offline_build_skills_on_its_own_and_reply_in_a_chat_bubble-news-75736.php",
+      "canonical": "https://www.gsmarena.com/gemini_could_soon_work_offline_build_skills_on_its_own_and_reply_in_a_chat_bubble-news-75736.php",
+      "summary": "Today an APK teardown of the latest version of the Google app for Android has revealed that the company is working on several new Gemini features, starting with some offline improvements. One of them is a \"Save recent chats and images for offline use\" toggle, which would keep recent chats and images on your device so you can view them later without an internet connection. Google also appears to be",
+      "published": "2026-12-02T16:17:02+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 11,
+      "reasons": [
+        "+5 teardown",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "648f059e8c486b63",
+      "title": "Japanese brand debuts affordable Bluetooth 6.0 ANC headphones with up to 132-hour battery",
+      "url": "https://www.notebookcheck.net/Japanese-brand-debuts-affordable-Bluetooth-6-0-ANC-headphones-with-up-to-132-hour-battery.1465384.0.html",
+      "canonical": "https://www.notebookcheck.net/Japanese-brand-debuts-affordable-Bluetooth-6-0-ANC-headphones-with-up-to-132-hour-battery.1465384.0.html",
+      "summary": "Nitori's life+audio brand has launched three over-ear Bluetooth headphones in Japan, from the ¥2,990 HST-11 to the ¥9,990 (~$62) HST-31 with ANC and spatial audio. A ¥9,990 SNP-11 neck pillow with two built-in 40 mm speakers joins the lineup as well.",
+      "published": "2026-12-02T17:56:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 11,
+      "reasons": [
+        "+3 launch",
+        "+4 japan",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "809560d33928512e",
+      "title": "AOC's 1,050 Hz gaming monitor hits Asian retailers ahead of European launch",
+      "url": "https://www.notebookcheck.net/AOC-s-1-050-Hz-gaming-monitor-hits-Asian-retailers-ahead-of-European-launch.1465650.0.html",
+      "canonical": "https://www.notebookcheck.net/AOC-s-1-050-Hz-gaming-monitor-hits-Asian-retailers-ahead-of-European-launch.1465650.0.html",
+      "summary": "AOC's Agon Pro AGP257FT gaming monitor has appeared at Asian retailers, with Japanese pricing set at ¥179,800. The 24.5-inch Fast IPS display pushes refresh rates beyond the 1,000 Hz barrier while retaining its native Full HD resolution.",
+      "published": "2026-12-02T19:53:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 11,
+      "reasons": [
+        "+3 launch",
+        "+4 japan",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "6803ae462b2956ad",
+      "title": "Ultra-compact fanless mini PCs arrive with up to 128 GB of RAM and plenty of ports",
+      "url": "https://www.notebookcheck.net/Ultra-compact-fanless-mini-PCs-arrive-with-up-to-128-GB-of-RAM-and-plenty-of-ports.1464620.0.html",
+      "canonical": "https://www.notebookcheck.net/Ultra-compact-fanless-mini-PCs-arrive-with-up-to-128-GB-of-RAM-and-plenty-of-ports.1464620.0.html",
+      "summary": "Gigabyte subsidiary GIGAIPC has launched three new mini PCs that are impressively compact. The most powerful in the lineup comes equipped with a 16-core Intel Core Ultra 7 366H CPU paired with up to 128 GB RAM.",
+      "published": "2026-12-02T20:21:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 11,
+      "reasons": [
+        "+3 launch",
+        "+4 mini pc",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "1a9ae767045efdfa",
+      "title": "Apple pulls 19 fake Meta Ads Manager apps from the App Store following security investigation",
+      "url": "https://9to5mac.com/2026/12/02/apple-pulls-19-fake-meta-ads-manager-apps-from-the-app-store-following-security-investigation/",
+      "canonical": "https://9to5mac.com/2026/12/02/apple-pulls-19-fake-meta-ads-manager-apps-from-the-app-store-following-security-investigation",
+      "summary": "After security researcher Hussein Saleh published an investigation detailing how fake Meta Ads Manager apps had slipped past App Review, Apple removed all 19 from the App Store, including two that had appeared as paid advertisements above Meta’s official apps in search results. Here are the details. more…",
+      "published": "2026-12-02T20:46:25+00:00",
+      "source_id": "9to5mac",
+      "source": "9to5Mac",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 11,
+      "reasons": [
+        "+4 review",
+        "+3 official",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "b9318b8f79a37c4a",
+      "title": "Pokémon developer sets date for weather-based game",
+      "url": "https://www.notebookcheck.net/Pokemon-developer-sets-date-for-weather-based-game.1465717.0.html",
+      "canonical": "https://www.notebookcheck.net/Pokemon-developer-sets-date-for-weather-based-game.1465717.0.html",
+      "summary": "Game Freak's latest mobile game, Ame Nochi Hare Onna, launches on December 17 in Japan. The free-to-play title combines real-world weather forecasts, turn-based battles and an unusual laundry mechanic. The project marks another departure from the Pokémon franchise for the Japanese developer.",
+      "published": "2026-12-02T20:47:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 11,
+      "reasons": [
+        "+3 launch",
+        "+4 japan",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "7538998008fbe044",
+      "title": "Anthropic 与亚马逊推出 Claude Managed Agents，支持在 AWS 环境中运行自主 AI 智能体",
+      "url": "https://www.ithome.com/1/036/008.htm",
+      "canonical": "https://www.ithome.com/1/036/008.htm",
+      "summary": "IT之家 12 月 2 日消息，亚马逊 AWS 今天宣布，Amazon Bedrock 现已联合 Anthropic 推出 Claude Managed Agents 全托管服务，用户可在信任的 AWS 环境中运行 Claude 智能体。 IT之家了解到， 开发者可借助这项服务构建长期运行的自主 Claude 智能体 ，让它们自主规划任务、编写和运行代码、调用工具，并处理耗时较长的多步骤任务。智能体的输入和输出数据均保留在 AWS 环境中，访问权限则由用户现有的 AWS 身份认证和权限管理体系控制。 通过 Claude Managed Agents，企业可以自动化处理多种工作，例如改造旧有系统、管理安全事件、开展研究实验以及收集审计证据，同时继续沿用现有的安全控制机制。 Claude Managed Agents for Amazon Bedrock 目前已在 14 个 AWS 区域提供服",
+      "published": "2026-12-02T14:24:45+00:00",
+      "source_id": "ithome_cn",
+      "source": "IT之家（中国）",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 10,
+      "reasons": [
+        "+3 tier1",
+        "+3 fresh",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "The Register"
+      ],
+      "related_urls": [
+        "https://www.theregister.com/ai-and-ml/2026/12/02/aws-will-let-you-run-claude-on-prem-so-you-dont-have-to-trust-anthropic-with-your-data/5314063"
+      ]
+    },
+    {
+      "id": "cea2048f1c12f3c1",
+      "title": "(PR) NACON Racing RevoSim RS Lite Steering Wheel Is Now Available",
+      "url": "https://www.techpowerup.com/355417/nacon-racing-revosim-rs-lite-steering-wheel-is-now-available",
+      "canonical": "https://www.techpowerup.com/355417/nacon-racing-revosim-rs-lite-steering-wheel-is-now-available",
+      "summary": "NACON, a leading designer of gaming peripherals and video game publisher, is proud to announce the availability of the RS Lite for XBOX and PC, the new racing kit in the REVOSIM range. Previewed at News From The Pits last August, the RS Lite marks the arrival of REVOSIM on XBOX, ahead of the RS Pure 10Nm and RS Initiale 6Nm models arriving in early 2027. It is available now for XBOX and PC. The RS",
+      "published": "2026-12-02T16:11:29+00:00",
+      "source_id": "techpowerup",
+      "source": "TechPowerUp",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 10,
+      "reasons": [
+        "+4 review",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "f84a5132254b0f59",
+      "title": "At Long Last, Marvel’s Iron Man Teaser Sets Its Full Reveal for December 3, Over Four Years After Motive First Teased the Game",
+      "url": "https://wccftech.com/marvels-iron-man-teaser-full-reveal-december-3-motive/",
+      "canonical": "https://wccftech.com/marvels-iron-man-teaser-full-reveal-december-3-motive",
+      "summary": "Well over four years after its original announcement, it appears that Electronic Arts and Motive Studio are finally ready to unveil Marvel's Iron Man. Today, the official X account posted a teaser trailer that offers a brief look at the titular armor and gives fans the date and time for the full reveal: tomorrow, Thursday, December 3, at 8 AM Pacific Time / 11 AM Eastern Time. Back then, Olivier P",
+      "published": "2026-12-02T17:00:00+00:00",
+      "source_id": "wccftech",
+      "source": "Wccftech",
+      "category": "pc",
+      "tier": 3,
+      "kind": "news",
+      "score": 10,
+      "reasons": [
+        "+4 unveil",
+        "+3 official",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "99149be8069abdcd",
+      "title": "Mercedes-Benz is turning Meta’s smart glasses into a private in-car audio channel",
+      "url": "https://www.androidauthority.com/meta-smart-glasses-mercedes-benz-integration-3742226/",
+      "canonical": "https://www.androidauthority.com/meta-smart-glasses-mercedes-benz-integration-3742226",
+      "summary": "You’ll soon be able to pipe your calls or car’s navigation straight into Meta’s smart glasses.",
+      "published": "2026-12-02T17:11:12+00:00",
+      "source_id": "androidauthority",
+      "source": "Android Authority",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 10,
+      "reasons": [
+        "+4 smart glasses",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "2d691c694f9225c6",
+      "title": "CachyOS vs. Pop!_OS vs. Ubuntu On The System76 Thelio Prime",
+      "url": "https://www.phoronix.com/review/pop-os-2604-cachyos",
+      "canonical": "https://www.phoronix.com/review/pop-os-2604-cachyos",
+      "summary": "With the brand new System76 Thelio Prime launched alongside Pop!_OS 26.04 LTS, I recently ran some benchmarks looking at Pop!_OS 24.04 vs. Pop!_OS 26.04 on this AMD Ryzen powered desktop. To put those results into more perspective, here is a look at the Thelio Prime performance on Ubuntu 26.04 LTS for which Pop!_OS 26.04 is based, the latest Ubuntu 26.10 release, and also the performance-optimized",
+      "published": "2026-12-02T19:00:00+00:00",
+      "source_id": "phoronix",
+      "source": "Phoronix",
+      "category": "pc",
+      "tier": 3,
+      "kind": "news",
+      "score": 10,
+      "reasons": [
+        "+4 benchmark",
+        "+3 launch",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "4b34d5656e2935fd",
+      "title": "Google rolls out Gemini 4 Live, cutting voice response times by over 3x",
+      "url": "https://www.androidauthority.com/gemini-4-live-and-live-translate-launch-3742277/",
+      "canonical": "https://www.androidauthority.com/gemini-4-live-and-live-translate-launch-3742277",
+      "summary": "Gemini 4 Live and Live Translate are here to cut down latency.",
+      "published": "2026-12-02T19:09:10+00:00",
+      "source_id": "androidauthority",
+      "source": "Android Authority",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 10,
+      "reasons": [
+        "+3 tier1",
+        "+3 fresh",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "XDA Developers"
+      ],
+      "related_urls": [
+        "https://www.xda-developers.com/google-says-new-gemini-4-live-responds-to-voice-queries-over-3x-faster/"
+      ]
+    },
+    {
+      "id": "5363e9b26d008696",
+      "title": "Mercedes-Benz and Meta Team Up to Send Calls and Directions to AI Glasses",
+      "url": "https://www.techeblog.com/mercedes-benz-meta-ai-glasses-integration-experience/",
+      "canonical": "https://www.techeblog.com/mercedes-benz-meta-ai-glasses-integration-experience",
+      "summary": "Mercedes-Benz and Meta announced a strategic collaboration that routes selected audio streams between a vehicle cabin and a driver’s Meta AI glasses. Mercedes-Benz becomes the first automaker to integrate Meta AI glasses directly into its in-car software through the MB.OS platform. The Mercedes-Benz Virtual Assistant allows drivers to transmit music, navigation directions, and messages to [...]",
+      "published": "2026-12-02T19:12:46+00:00",
+      "source_id": "techeblog",
+      "source": "TechEBlog",
+      "category": "weird",
+      "tier": 3,
+      "kind": "news",
+      "score": 10,
+      "reasons": [
+        "+3 announced",
+        "+4 ai glasses",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    }
+  ],
+  "japan_launch": []
+}
