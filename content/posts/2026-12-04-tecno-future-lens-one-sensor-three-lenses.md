@@ -32,6 +32,11 @@ images:
 - url: "https://mmx.prnewswire.com/media/MS2046375/20261202044251EST_image_3.jpg?id=OA3110607&p=facebook"
   caption: 360度パノラマ用の単一カメラ。ドーム状のカバーの下に特殊なレンズが入っている
 credit: TECNO プレスリリース（PR Newswire 配信の公式画像）
+clips:
+- file: tecno-future-lens-one-sensor-three-lenses/turret.mp4
+  caption: "レンズは3つセンサーは1枚（TECNOのカメラ構想）"
+  credit: "TECNO Mobile 公式 YouTube"
+  source: "https://www.youtube.com/watch?v=B21M646Uefc"
 sources:
 - title: TECNO's new camera concept rotates 3 lenses over a single 200MP sensor
   url: https://www.androidauthority.com/tecno-camera-concepts-future-lens-3741565/

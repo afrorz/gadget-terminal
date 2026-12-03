@@ -29,6 +29,15 @@ images:
 - url: "https://www.wobkey.com/cdn/shop/t/32/assets/rainy75-v2-kickstarter.webp?v=104460424990903918571794993743"
   caption: Rainy 75 V2の本体。75%配列のアルミ筐体で、淡い青とクリーム系のキーキャップ
 credit: WOBKEY 公式サイト
+clips:
+- file: wobkey-rainy75-v2-8k-keyboard/screen.mp4
+  caption: "キーボードに1万mAhの電池（WOBKEY Rainy 75 V2）"
+  credit: "WOBKEY 公式 YouTube"
+  source: "https://www.youtube.com/watch?v=S_zdxlitzOI"
+- file: wobkey-rainy75-v2-8k-keyboard/open.mp4
+  caption: "工具なしでケースが開く（ガスケットは3種）"
+  credit: "WOBKEY 公式 YouTube"
+  source: "https://www.youtube.com/watch?v=S_zdxlitzOI"
 sources:
 - title: Rainy 75 V2 - Kickstarter（Keeb Inc.）
   url: https://www.kickstarter.com/projects/keeb/rainy75v2
