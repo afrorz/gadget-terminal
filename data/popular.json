@@ -1,37 +1,27 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "days": 7,
  "source": "GA4",
  "paths": [
   {
    "path": "/posts/figurobot-fr-nia.html",
-   "visits": 133,
-   "views": 165
+   "visits": 143,
+   "views": 177
   },
   {
    "path": "/posts/insta360-ace-pro-3-lens-mod-autofocus.html",
-   "visits": 38,
-   "views": 36
+   "visits": 45,
+   "views": 42
   },
   {
    "path": "/posts/pliavo-folding-piano-kickstarter.html",
-   "visits": 25,
-   "views": 26
-  },
-  {
-   "path": "/posts/nothing-ear-note-ai-recorder.html",
-   "visits": 20,
-   "views": 20
-  },
-  {
-   "path": "/posts/kodak-slidetag-eink-tracker.html",
-   "visits": 20,
-   "views": 17
+   "visits": 24,
+   "views": 25
   },
   {
    "path": "/posts/innioasis-y2-click-wheel-player.html",
-   "visits": 19,
-   "views": 22
+   "visits": 21,
+   "views": 24
   },
   {
    "path": "/posts/unihertz-titan-2-elite-white.html",
@@ -39,9 +29,24 @@
    "views": 20
   },
   {
-   "path": "/posts/huawei-watch-air.html",
-   "visits": 15,
+   "path": "/posts/nothing-ear-note-ai-recorder.html",
+   "visits": 16,
    "views": 16
+  },
+  {
+   "path": "/posts/kodak-slidetag-eink-tracker.html",
+   "visits": 15,
+   "views": 13
+  },
+  {
+   "path": "/posts/huawei-watch-air.html",
+   "visits": 14,
+   "views": 16
+  },
+  {
+   "path": "/posts/keychron-f6-ultra-se-kaz-keypad.html",
+   "visits": 14,
+   "views": 14
   },
   {
    "path": "/posts/motorola-signature-27.html",
@@ -49,59 +54,54 @@
    "views": 13
   },
   {
+   "path": "/posts/fosi-audio-dap-neo-ipod-style-player.html",
+   "visits": 12,
+   "views": 13
+  },
+  {
    "path": "/posts/lofree-flow-lite-2-low-profile-keyboard.html",
-   "visits": 13,
-   "views": 12
+   "visits": 11,
+   "views": 11
   },
   {
    "path": "/posts/color-eink-devices-roundup.html",
+   "visits": 11,
+   "views": 10
+  },
+  {
+   "path": "/posts/asus-nuc-16-pro-panther-lake-us-store.html",
+   "visits": 10,
+   "views": 11
+  },
+  {
+   "path": "/posts/tacit-founder-edition-silent-speech-headphones.html",
    "visits": 10,
    "views": 9
   },
   {
-   "path": "/posts/fosi-audio-dap-neo-ipod-style-player.html",
-   "visits": 9,
-   "views": 10
-  },
-  {
-   "path": "/posts/tacit-founder-edition-silent-speech-headphones.html",
-   "visits": 9,
-   "views": 8
-  },
-  {
-   "path": "/posts/glinet-mango-2.html",
-   "visits": 8,
-   "views": 10
-  },
-  {
    "path": "/posts/aawireless-nexus-nano-wireless-android-auto.html",
-   "visits": 8,
-   "views": 9
-  },
-  {
-   "path": "/posts/asus-nuc-16-pro-panther-lake-us-store.html",
-   "visits": 8,
-   "views": 9
+   "visits": 9,
+   "views": 10
   },
   {
    "path": "/posts/nitecore-utl19-flashlight-utility-blade.html",
-   "visits": 8,
-   "views": 9
+   "visits": 9,
+   "views": 10
   },
   {
-   "path": "/posts/coprint-quadro-4-toolhead-3d-printer.html",
+   "path": "/posts/insta360-toast-color-epaper-photo-frame.html",
    "visits": 8,
    "views": 8
   },
   {
-   "path": "/posts/genspark-secondbrain-voicepad-kickstarter.html",
+   "path": "/posts/abxylute-m5-m6-magnetic-controllers.html",
    "visits": 7,
-   "views": 6
+   "views": 8
   },
   {
-   "path": "/posts/insta360-toast-color-epaper-photo-frame.html",
+   "path": "/posts/vivifocal-s1-autofocus-glasses-kickstarter.html",
    "visits": 7,
-   "views": 6
+   "views": 8
   }
  ]
 }
