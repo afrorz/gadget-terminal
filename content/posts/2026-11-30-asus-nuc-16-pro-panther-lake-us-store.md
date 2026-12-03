@@ -1,13 +1,20 @@
 ---
 title: ASUS「NUC 16 Pro」が米公式ストアで全CPU構成そろう。Panther Lake搭載で、ベアボーンは559ドルから
 slug: asus-nuc-16-pro-panther-lake-us-store
-seo_title: ASUS NUC 16 Proは559ドルから、国内で買える？
+seo_title: ASUS NUC 16 Pro、国内はAmazonで11月27日発売。34万8,120円から
 x_hook: |
   ミニPCの内蔵GPUが、RTX 4050に迫るらしい。
   ASUS「NUC 16 Pro」のCore Ultra X9は、Arc B390を内蔵（性能比較はNotebookcheckの評価）。2.5GbE×2とThunderbolt 4×2を備える。
   ・ベアボーン559ドル（約8万8千円）から
   ・SSD2基、Wi-Fi 7
 keyword: NUC 16 Pro
+japan:
+  status: 発売済み
+  checked: 2026-12-04
+  summary: "ASUS JAPANが2026年11月26日に「ASUS NUC 16 Pro」3モデルの国内発売を発表し、11月27日からAmazonで販売している。価格は、Core Ultra 5 325・32GBメモリ・1TB SSDが34万8,120円、Core Ultra 7 356Hが37万7,820円、Core Ultra X7 358H・Windows 11 Proが48万420円（PC Watchの報道。税込かは記載なし）。いずれも米国のベアボーンや本記事の米国価格とは構成が違い、メモリ32GBとSSD 1TBを積んだ完成品。公開時点（11月30日）で既に国内発表があり、見落としていた。技適は、総務省のデータベースを型番「NUC16」「RNUC16」で引き直しても見つからず、本体の技適は確認できていない（搭載のWi-Fi 7モジュールIntel BE211単体には登録がある）。"
+  source:
+    title: ASUS NUC 16 Pro・NUC 15 Pro 計6モデルをAmazonにて発売開始（PR TIMES転載）
+    url: https://www.techno-edge.net/release/prtimes2/20261126/25570.html
 category: pc
 date: 2026-11-30
 kicker: ASUSのミニPC「NUC 16 Pro」が、米国の公式オンラインストアでCore Ultra X9 378Hまでの全プロセッサー構成を買えるようになった。ベアボーンは559ドルから、2.5GbE×2とThunderbolt 4×2、Wi-Fi 7を備える。
@@ -31,9 +38,9 @@ alternatives:
   image: "https://thumbnail.image.rakuten.co.jp/@0_mall/electricunagi/cabinet/amayahoo/14257667/1311-007944.jpg"
 faq:
 - q: ASUS NUC 16 Proの価格はいくらですか
-  a: Notebookcheckによると、米国の公式ストアでCore Ultra X9 378H・32GBメモリ（SSDなし）が1,799ドル、Core Ultra X7 358H・32GBメモリが1,699ドル、ベアボーンは559ドルと699ドルです。掲載時点の米国価格で、国内の価格は確認できていません。
+  a: 国内ではAmazonで34万8,120円から（上の日本上陸の枠）。米国の公式ストアはNotebookcheckによると、Core Ultra X9 378H・32GBメモリ（SSDなし）が1,799ドル、Core Ultra X7 358H・32GBメモリが1,699ドル、ベアボーンは559ドルと699ドルです。いずれも掲載時点の米国価格です。
 - q: 日本で買えますか
-  a: ASUS Japanに「NUC 16 Pro」の製品ページはありますが、掲載時点で国内の販売価格や取扱店は確認できていません。一世代前のNUC 15 Proは国内のショップで買えます。
+  a: 買えます（発売済み）。ASUS JAPANが11月27日からAmazonで販売しています。34万8,120円（Core Ultra 5 325）、37万7,820円（Core Ultra 7 356H）、48万420円（Core Ultra X7 358H）の3モデルで、すべてメモリ32GB・SSD 1TBの完成品です（PC Watchの報道、2026年12月4日時点）。
 - q: 技適は取得していますか
   a: 掲載時点で、NUC 16 Pro本体の技適は総務省の登録情報で確認できていません。搭載のWi-Fi 7モジュール（Intel BE211）単体には登録があります。
 - q: メモリやSSDは増設できますか
