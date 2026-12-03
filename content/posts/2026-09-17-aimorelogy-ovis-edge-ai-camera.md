@@ -51,6 +51,14 @@ alternatives:
     image: "https://assets.raspberrypi.com/static/opengraph-eaa2fae5c4a457267dc374b13518c643.jpg"
     url: https://www.amazon.co.jp/RaspberryPi-AI-12MP%E3%80%81IMX500-%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BC%E3%80%81IMX500-78-3%C2%B0FOV%E3%80%81Pi5/dp/B0DSBTHNKT
     merchant: amazon
+modified: 2026-12-04
+videos_after:
+  - id: JTGDSCIOM2U
+    title: "Smallest SBC I've Ever Reviewed: Aimorelogy Ovis Edge AI Camera"
+    channel: "Platima Tinkers"
+    published: 2026-11-02
+    added: 2026-12-04
+    note: "個人のレビュアーによる Ovis の実機レビュー（英語）"
 ---
 
 香港のエッジAI企業AIMORELOGYが、CVITEK(SOPHGO系列)製SoC「CV1842H-P」を搭載したAIカメラモジュール「Ovis」をKickstarterで公開した。Arm Cortex-A53とRISC-V C906のデュアルコアに1.5TOPSのNPUを組み合わせ、暗所でもモノクロにならずフルカラーのまま1080p/30fpsで映像を出力する「AI-ISP」処理をカメラ単体で完結させるのが売りだ。掲載時点の支援額はHK$4,928で、目標のHK$30,000に対し16.4%、支援者は8人にとどまる。募集は2026年11月9日まで。
