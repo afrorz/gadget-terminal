@@ -63,8 +63,11 @@ def main() -> None:
     if a.spec:
         spec = json.loads(Path(a.spec).read_text(encoding="utf-8"))
         credit = spec["credit"]
+        # "provided": true は、メーカー・国内の販売元から記事用にメールで受け取った動画(2026-12-03 本人了承、
+        # PEYAKO の販売元 Minoaka Trading の素材が最初)。YouTube ではないので url は元の製品ページを書く
+        provided = bool(spec.get("provided"))
         picks = [(c["src"], Path(c["src"]).name, c["url"], c["caption"]) for c in spec["clips"]
-                 if "youtube.com" in c["url"] or "youtu.be" in c["url"]][:MAX_CLIPS]
+                 if provided or "youtube.com" in c["url"] or "youtu.be" in c["url"]][:MAX_CLIPS]
         return write(a.slug, post, text, fm, fm_end, credit, picks, lambda photo: Path(photo))
     w = json.loads((SHORTS / "videos" / sslug / "wide.json").read_text(encoding="utf-8"))
     credit_m = re.search(r"映像：([^／/]+)", w.get("imageCredit") or "")
