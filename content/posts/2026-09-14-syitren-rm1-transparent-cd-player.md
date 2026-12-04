@@ -67,6 +67,14 @@ sources:
   - title: "SYITREN RM1: Frame Your Music, A Living Art CD Player"
     url: https://www.kickstarter.com/projects/syitrenaudio/syitren-rm1-frame-your-music-live-art-cd-player
     publisher: Kickstarter
+modified: 2026-12-05
+videos_after:
+  - id: FmXR7wpTGJk
+    title: "SYITREN RM1 - Something Doesn't Add Up? #SyitrenRM1 #Syitren #AudioReview #HiFiReviewHUB #techalert"
+    channel: "HiFi Review HUB"
+    published: 2026-11-12
+    added: 2026-12-05
+    note: "Syitren RM1 を取り上げたオーディオ系チャンネルのレビュー動画（英語）"
 ---
 
 中国・瀋陽のSyitrenが、CDプレーヤー「RM1」をKickstarterで展開している。**もっとも特徴的なのは、電子基板・光学ピックアップ・CDそのものを透明なアクリルフレームの中にそのまま収め、壁に掛けても卓上に置いても中身が見える構造にした点だ。** キャンペーンの目標額は3,000ドルとごく小さく設定されていたが、Tom's Hardwareが報じた2026年9月13日時点で540,000ドルを超え、目標の180倍以上まで積み上がっている。価格は同時点で109ドル。**クラウドファンディングであり、出資は購入ではない。** Kickstarterのプロジェクトページ自体はアクセス制限のため確認できず、支援者数や正確な締切日は本稿執筆時点で裏付けが取れていない。
