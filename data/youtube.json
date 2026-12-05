@@ -95,6 +95,10 @@
   "id": "3ag7Hlm4PYo",
   "title": "Enough Phone｜5.3インチで、電池は自分でネジを外して替えるスマホ"
  },
+ "est900-motorola-t900-pager-esp32-meshtastic": {
+  "id": "pjVKwchD93o",
+  "title": "2000年のポケベルの中身を替えて、スマホのSMSが打てる｜EST900"
+ },
  "fiio-snowsky-mage-gaming-dac": {
   "id": "XcziPz_lB3k",
   "title": "FiiO SNOWSKY MAGE｜十字キーで音を切り替える、ゲームパッド形のUSB DAC"
@@ -198,6 +202,10 @@
  "m5stack-core-matrix-esp32-c61-led-matrix": {
   "id": "bs9doiyc8m4",
   "title": "M5Stack Core Matrix｜画面の代わりに、白いLED256個で文字やアイコンを出すマイコン"
+ },
+ "m5stack-corep4x-esp32-p4x-touch-controller": {
+  "id": "OncAWM0NHT0",
+  "title": "M5Stack CoreP4X｜54mm角の箱に、タッチ画面と有線LANとマイク"
  },
  "minisforum-elite-mini-m2-slim-304": {
   "id": "s4UzWLDsLhQ",
@@ -338,6 +346,10 @@
  "twelve-south-cablesnap-65w": {
   "id": "9lVMWTLPRxI",
   "title": "Twelve South Cablesnap 65W｜ケーブルが本体から生えてくる充電器"
+ },
+ "typixdeck-pro-palm-linux-pc-kickstarter": {
+  "id": "7uHKlJ_pliM",
+  "title": "親指で61キーを打てる、手のひらサイズのLinux PC｜TypixDeck Pro"
  },
  "ulefone-atom-4-palm-size-windows-mini-pc": {
   "id": "36IBlp-yIzE",
