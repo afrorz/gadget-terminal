@@ -2112,7 +2112,7 @@ def feature_product(s: dict, item: dict, n: int = 0) -> tuple[str, bool]:
                f'<p class="fp-cta-note">価格・在庫・ポイントは変わることがあります。リンク先で確かめてください。</p></div></div>')
 
     return f"""
-<section class="fp fp-{tone}">
+<section class="fp fp-{tone}" id="p{n:02d}">
   <header class="fp-head">
     <p class="fp-kicker"><span class="fp-no">{n:02d}</span><span class="fp-brand">{brand}</span></p>
     <h2 class="fp-name">{name}</h2>
@@ -2131,11 +2131,61 @@ def feature_product(s: dict, item: dict, n: int = 0) -> tuple[str, bool]:
 </section>""", is_aff
 
 
+def feature_compare(s: dict, f: dict) -> str:
+    """特集の比べ表(2026-12-05 本人「Cozy Desk の特集みたいに比較表があるといい」)。
+
+    front matter の compare: {heading, columns} と、各製品の spec: {列の名前: 値} から作る。
+    1列目は写真と名前(押すとその製品の節へ飛ぶ)、最後の列は値段と購入先へのリンク。
+    数字や判定を並べるだけの表で、判断の理由は今までどおり製品ごとの本文に書く。"""
+    cmp = f.get("compare") or {}
+    cols = [str(c) for c in (cmp.get("columns") or [])]
+    if not cols:
+        return ""
+    head_cells = "".join(f"<th>{html.escape(c)}</th>" for c in cols)
+    rows = []
+    for n, x in enumerate(f["products"], 1):
+        spec = x.get("spec") or {}
+        name = html.escape(str(x.get("name") or ""))
+        brand = html.escape(str(x.get("brand") or ""))
+        img = str(x.get("image") or "").strip()
+        pic = (f'<span class="fc-img"><img src="{html.escape(img)}" alt="" loading="lazy" decoding="async" '
+               f'referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></span>') if img else ""
+        label, tone = AVAIL_STYLE.get(str(x.get("availability") or "").strip(), ("判定なし", "bad"))
+        cells = "".join(f"<td>{bold_em(str(spec.get(c) or '—'))}</td>" for c in cols)
+        pm = re.match(r"^([^(（]+?)\s*([(（].*)?$", str(x.get("price") or "").strip())
+        price = html.escape(pm.group(1)) if pm else "—"
+        buy = ""
+        url = str(x.get("url") or "").strip()
+        if url:
+            mer = merchant_of(url)
+            href, aff = affiliate_url(s, url, mer)
+            rel = "nofollow sponsored noopener" if aff else "noopener nofollow"
+            buy = f'<a class="fc-buy" href="{html.escape(href)}" target="_blank" rel="{rel}">販売ページ</a>'
+        rows.append(
+            f'<tr><th scope="row"><a class="fc-item" href="#p{n:02d}">{pic}<span><small>{brand}</small>'
+            f'<b>{name}</b><i class="fp-badge fp-badge-{tone}">{label}</i></span></a></th>{cells}'
+            f'<td class="fc-price"><b>{price}</b>{buy}</td></tr>')
+    heading = html.escape(str(cmp.get("heading") or "比べ表"))
+    note = str(cmp.get("note") or "").strip()
+    note_html = f'<p class="fc-note">{bold_em(note)}</p>' if note else ""
+    return f"""
+<section class="fc">
+  <h2 class="fc-head">{heading}</h2>
+  <div class="tbl-wrap"><table class="fc-table">
+    <thead><tr><th>機種</th>{head_cells}<th>値段(掲載時点)</th></tr></thead>
+    <tbody>{''.join(rows)}</tbody>
+  </table></div>
+  {note_html}
+</section>"""
+
+
 def render_feature(site: dict, f: dict, posts: list[dict]) -> str:
     s = site["site"]
     parts = [feature_product(s, x, i) for i, x in enumerate(f["products"], 1)]
     items = "".join(h for h, _ in parts)
-    grid = f'<div class="fp-list">{items}</div>' if items else ""
+    # 写真の余白を白にする特集(白い背景の製品写真が多いページ。2026-12-05 本人「余白の色、白にして」)
+    white = " fp-white" if str(f.get("photo_bg") or "").strip() == "white" else ""
+    grid = f'<div class="fp-list{white}">{items}</div>' if items else ""
     # ステマ規制。記事と同じく、アフィリエイトリンクがある特集はページ上部で示す。
     cmp_html = campaign_block(s, "feature:" + str(f.get("slug") or ""))
     disclosure = ""
@@ -2189,6 +2239,7 @@ def render_feature(site: dict, f: dict, posts: list[dict]) -> str:
   {disclosure}
   <div class="prose feature-intro">{f['body']}</div>
   {grid}
+  {feature_compare(s, f)}
   {cmp_html}
   {excluded}
   {ad_unit(s, "article_end")}
@@ -4813,6 +4864,26 @@ h1,h2,h3{text-wrap:pretty}
 .pin-ft-imgs img{width:64px;height:64px;object-fit:cover;background:#fff;border-radius:4px;padding:0;box-sizing:border-box;flex:none;transform:scale(1.3);clip-path:inset(11.5% round 3px)}
 @media (max-width:620px){.pin-ft{flex-direction:column;align-items:stretch;gap:12px;padding:14px 16px}
   .pin-ft-imgs{max-width:100%}.pin-ft-imgs img{width:52px;height:52px}}
+/* 特集の比べ表(2026-12-05)。1列目を写真と名前にして、押すとその製品の節へ飛ぶ */
+.fc{margin:56px 0 56px;padding-top:44px;border-top:1px solid var(--rule)}
+.fc-head{font-size:1.25rem;margin:0 0 14px}
+.fc-table{width:100%;border-collapse:collapse;font-size:13.5px;font-variant-numeric:tabular-nums;min-width:760px}
+.fc-table th,.fc-table td{text-align:left;padding:10px 10px;border-bottom:1px solid var(--rule);vertical-align:middle}
+.fc-table thead th{font-size:11px;letter-spacing:.08em;color:var(--ink-3);font-weight:600;border-bottom:1px solid var(--rule-2);white-space:nowrap}
+.fc-table tbody tr:hover{background:var(--raised)}
+.fc-table tbody th{font-weight:400;min-width:190px}
+.fc-item{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none}
+.fc-item span{display:flex;flex-direction:column;gap:3px;align-items:flex-start}
+.fc-item small{font-size:10.5px;letter-spacing:.1em;color:var(--ink-3);text-transform:uppercase}
+.fc-item b{font-size:14px;line-height:1.3}
+.fc-item .fp-badge{font-style:normal;font-size:10.5px;padding:2px 7px}
+.fc-img{flex:0 0 56px;height:56px;border-radius:4px;background:#fff;border:1px solid var(--rule);overflow:hidden}
+.fc-img img{width:100%;height:100%;object-fit:contain;padding:3px;box-sizing:border-box;display:block}
+.fc-table td{white-space:nowrap}
+.fc-price b{display:block;font-size:14px}
+.fc-buy{display:inline-block;margin-top:4px;font-size:11.5px;color:var(--accent);text-decoration:none;border-bottom:1px solid currentColor}
+.fc-note{font-size:12.5px;color:var(--ink-3);margin:10px 0 0}
+@media (max-width:620px){.fc-table{font-size:12.5px}.fc-img{flex-basis:44px;height:44px}}
 .fp{padding:0 0 44px;margin-bottom:44px;border-bottom:1px solid var(--rule)}
 .fp:last-child{border-bottom:0;margin-bottom:0}
 .fp-head{position:relative;margin-bottom:20px}
@@ -4827,6 +4898,7 @@ h1,h2,h3{text-wrap:pretty}
 .fp-badge-bad{background:rgba(200,80,60,.14);color:#e0806c;border:1px solid rgba(200,80,60,.35)}
 .fp-shot{margin:0 0 22px;position:relative;border-radius:3px;overflow:hidden;background:var(--raised)}
 .fp-shot img{width:100%;height:auto;display:block}
+.fp-white .fp-shot,.fp-white .fp-gallery .fp-shot{background:#fff}
 .fp-gallery{margin:0 0 22px}
 .fp-gallery .fp-shot{margin:0 0 8px;background:#ecebe7}
 .fp-gallery .fp-shot img{aspect-ratio:3/2;object-fit:contain}

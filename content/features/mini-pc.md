@@ -7,10 +7,21 @@ description: GEEKOM・GMKtec・MINISFORUMの日本向け公式ストアで買え
 lede: 手のひらほどの箱で、デスクトップのパソコンの代わりになるミニPC。海外のメーカーが日本向けの公式ストアを開き、選択肢が一気に増えました。ただ、技適をきちんと確かめられる機種と、そうでない機種があります。使い方ごとに7台を選び、1台ずつ確かめた結果を並べました。
 updated: 2026-12-05
 japan_hint: この製品の日本上陸を待たずに、いま日本の公式ストアで買えるミニPCもあります。GEEKOM・GMKtec・MINISFORUMの7台を、技適まで確かめて使い方ごとにまとめました。
+photo_bg: white
+compare:
+  heading: 7台を比べる
+  columns: [使い方, CPU, メモリ（構成の例）, 大きさ・重さ, 技適]
+  note: メモリは値段の欄の構成のもの。「増やせない」は基板に付いたメモリで、あとから足せません。名前を押すと、その機種の説明に戻ります。
 products:
   - name: G10
     hook: "とにかく安く、事務とネットの1台目に"
     brand: GMKtec
+    spec:
+      使い方: "事務・ネット"
+      CPU: "Ryzen 5 3500U"
+      メモリ（構成の例）: "16GB（差し込み式）"
+      大きさ・重さ: "重さ284g"
+      技適: "総務省に登録あり"
     image: "https://cdn.shopify.com/s/files/1/0718/4518/3540/files/G10.png"
     credit: GMKtec 公式ストア（日本）
     images:
@@ -33,6 +44,12 @@ products:
   - name: M2 Slim
     hook: "0.47Lの薄い箱。モニターの裏に隠せる"
     brand: MINISFORUM
+    spec:
+      使い方: "事務・ネット"
+      CPU: "Core 3 304"
+      メモリ（構成の例）: "8GB（**増やせない**）"
+      大きさ・重さ: "0.47L"
+      技適: "本体は確認できず"
     image: "https://cdn.shopify.com/s/files/1/0498/1296/3494/files/M2_SLIM_HIU.jpg"
     credit: MINISFORUM 公式ストア（日本）
     images:
@@ -54,6 +71,12 @@ products:
   - name: A5 Pro（2026年版）
     hook: "3年保証が付く、手のひらサイズの事務用"
     brand: GEEKOM
+    spec:
+      使い方: "事務・ネット"
+      CPU: "Ryzen 5 7530U"
+      メモリ（構成の例）: "16GB（最大64GB）"
+      大きさ・重さ: "112×112×37mm・429g"
+      技適: "公式に記載"
     image: "https://cdn.shopify.com/s/files/1/0812/8377/6796/files/A5_pro_2026.jpg"
     credit: GEEKOM 公式ストア（日本）
     images:
@@ -76,6 +99,12 @@ products:
   - name: IT13 Max
     hook: "Core Ultra 9を0.9Lに。仕事の主力にする1台"
     brand: GEEKOM
+    spec:
+      使い方: "仕事の主力"
+      CPU: "Core Ultra 9 185H"
+      メモリ（構成の例）: "24GB（**増やせない**）"
+      大きさ・重さ: "136×132×50mm・832g"
+      技適: "公式に記載・総務省に登録"
     image: "https://cdn.shopify.com/s/files/1/0812/8377/6796/files/IT13MAX_3_56b2df6c-ec48-4ba6-9a8b-c0dbdd598b62.jpg"
     credit: GEEKOM 公式ストア（日本）
     images:
@@ -96,6 +125,12 @@ products:
   - name: K12
     hook: "あとからメモリを128GBまで。育てられる仕事用"
     brand: GMKtec
+    spec:
+      使い方: "仕事の主力"
+      CPU: "Ryzen 7 H 255"
+      メモリ（構成の例）: "16GB（最大128GB）"
+      大きさ・重さ: "重さ約920g"
+      技適: "総務省に登録あり"
     image: "https://cdn.shopify.com/s/files/1/0718/4518/3540/files/1.495_1.jpg"
     credit: GMKtec 公式ストア（日本）
     images:
@@ -118,6 +153,12 @@ products:
   - name: AI X1 Pro
     hook: "電源を内蔵し、指紋でログイン。AIも動画も1台で"
     brand: MINISFORUM
+    spec:
+      使い方: "AIと動画"
+      CPU: "Ryzen AI 9 HX 370"
+      メモリ（構成の例）: "32GB（最大128GB）"
+      大きさ・重さ: "195×195×43mm・1.5kg"
+      技適: "確認できず"
     image: "https://cdn.shopify.com/s/files/1/0498/1296/3494/files/X1_PRO_B.png"
     credit: MINISFORUM 公式ストア（日本）
     images:
@@ -141,6 +182,12 @@ products:
   - name: EVO-X2
     hook: "メモリ64GBをグラフィックにも回す、AI向けの最上位"
     brand: GMKtec
+    spec:
+      使い方: "AIと動画"
+      CPU: "Ryzen AI Max+ 395"
+      メモリ（構成の例）: "64GB（**増やせない**）"
+      大きさ・重さ: "193×186×77mm"
+      技適: "証明書を公開・総務省に登録"
     image: "https://cdn.shopify.com/s/files/1/0718/4518/3540/files/8_3.jpg"
     credit: GMKtec 公式ストア（日本）
     images:
