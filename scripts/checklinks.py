@@ -39,6 +39,7 @@ MERCHANT_HOSTS = {
     "a8_gmktec": ("jp.gmktec.com",),
     "a8_huawei": ("consumer.huawei.com",),
     "a8_switchbot": ("switchbot.jp",),
+    "a8_geekom": ("geekom.jp",),
 }
 
 # 海外メーカー直販（front matter の buy）。これも build.py と同じ表を持つ。
