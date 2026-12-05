@@ -1,0 +1,60 @@
+今週は「身につける端末」に、ひとひねりを加えた製品が並びました。
+
+・背面カメラを外し、マイクも塞いだiPhone（LISCHYNA STEALTH）
+・計算機も電池も眼鏡のフレームに収めた、単体で動くARグラス（Snap Specs）
+・椅子の脚を横に倒した形の据え置きスピーカー（IKEA KULTURELL）
+・アクションカメラで初めてピントを自動で合わせる新型（Insta360 Ace Pro 3）
+・買い物も、AIに頼んで済ませる小型端末（Meta Muse Charm）
+・重い部品を頭から外した、分離型のヘッドセット（PICO Space Pro）
+・見る距離に合わせて度数が変わる眼鏡（VIVIFoCAL S1）
+・レンズを付け替えられる、鍵につけるカメラ（LIT）
+・口パクが文字になるヘッドホン（Tacit Founder Edition）
+・ケースの画面で操作する耳あな型の補聴器（Ceretone Synvix）
+
+今週は10本です。気になるものから読んでください。
+
+1. LISCHYNA STEALTH（4,200ドルから、約63万円）
+iPhoneから背面カメラを撤去し、前面カメラとFace IDは物理的に覆い、マイクは音響的に隔離します。有線のデータ転送も基板の段階で止めるので、設定では戻せません。守りを足すのでなく、入口そのものを取り除く考え方です。
+https://gadgetterminal.com/posts/lischyna-stealth-iphone-no-camera.html
+
+2. Snap Specs（2,195ドル、約33万円）
+スマホにつながず、カメラも電池もディスプレイも眼鏡に収めたARグラスで、出荷が始まりました。操作はほぼ手の動きです。Engadgetは10点中6.9点で、表示の鮮明さを評価し、電池の短さを欠点に挙げています。
+https://gadgetterminal.com/posts/snap-specs-ar-glasses-ship.html
+
+3. IKEA KULTURELL（69.99ユーロ、約1万円）
+バウハウスの片持ち椅子のように、一本の筒を2回折り曲げた形のスピーカーです。曲げた内側には暖色のLEDが入り、棚の隙間に光だまりを作ります。再生はモノラルで、電源コードをつなぐ据え置き型です。
+https://gadgetterminal.com/posts/ikea-kulturell-bauhaus-chair-speaker.html
+
+4. Insta360 Ace Pro 3（中国で3,300元、約7万円）
+正方形の大きなセンサーを載せたので、向きを決めずに撮って、あとから横長にも縦長にも切り出せます。画角が狭くなったぶん、アクションカメラでは初めてのオートフォーカスを入れました。レンズは付け替え式です。
+https://gadgetterminal.com/posts/insta360-ace-pro-3-lens-mod-autofocus.html
+
+5. Meta Muse Charm（299ドル、約4万円）
+ボタンを1回押すと、AIエージェントのMuseに声で用件を頼めます。本体の注文も、Museのアプリで「1台注文して」と頼む形です。米国の18歳以上が対象です。
+https://gadgetterminal.com/posts/meta-muse-charm-on-sale.html
+
+6. PICO Space Pro（中国で15,999元から、約34万円）
+頭に載る部分は264gで、処理装置と電池はケーブルの先の別の本体に入れました。Apple Vision Proは電池だけを外していますが、こちらは両方を外した点が違います。持ち歩く合計は654gです。
+https://gadgetterminal.com/posts/pico-space-pro-china-launch.html
+
+7. VIVIFoCAL S1（2,268香港ドルから、約4万円）
+前方の距離をセンサーで測り、モーターでレンズの度数を切り替えます。近くを見るときの眼鏡のかけ替えが要らなくなる狙いです。性能は作り手の説明で、第三者の検証はまだありません。
+https://gadgetterminal.com/posts/vivifocal-s1-autofocus-glasses-kickstarter.html
+
+8. LIT（69ドルから、約1万円）
+66mm角ほどの小さな本体に、金属マウントでレンズとフィルターを付け替えられます。魚眼、広角、マクロの3種と、70年代から2000年代風のレトロフィルターが使えます。届くのは早くても2027年4月の見込みです。
+https://gadgetterminal.com/posts/lit-keyring-camera-kickstarter.html
+
+9. Tacit Founder Edition（予約金99ドル、約1万円）
+左右のイヤーカップの電波センサーが、舌や唇、顎の動きを読み取ります。声を出さずに、スマホやAIへの入力ができます。製品価格は未発表で、出荷は2027年秋の予定です。
+https://gadgetterminal.com/posts/tacit-founder-edition-silent-speech-headphones.html
+
+10. Ceretone Synvix（329ドル、約5万円）
+2.6gの耳あな型補聴器を、充電ケースの前面にあるタッチ画面で操作します。左右の音量を別々に6段階で変え、聞こえ方のモードを切り替えます。スマホのアプリは使いません。
+https://gadgetterminal.com/posts/ceretone-synvix-touchscreen-hearing-aid.html
+
+クラウドファンディングの製品は、出資が購入ではなく、仕様や納期が変わることがあります。
+
+ほかの記事は https://gadgetterminal.com/ にあります。
+
+#ガジェット #海外ガジェット
