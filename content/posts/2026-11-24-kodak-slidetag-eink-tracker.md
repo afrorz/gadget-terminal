@@ -1,12 +1,11 @@
 ---
 title: Kodak SlideTagは1.54インチのカラー電子ペーパーに写真を出せる紛失防止タグ。AppleとGoogleの両方で探せて、1個34.99ドル
 slug: kodak-slidetag-eink-tracker
-seo_title: Kodak SlideTagは34.99ドル、写真が出るタグ
+seo_title: Kodak SlideTagは国内6,400円、写真が出るタグ
 x_hook: |
-  鍵に付ける紛失防止タグに、写真を表示する画面が付いた。
-  Kodakの「SlideTag」は1.54インチのカラー電子ペーパー付きで、Apple「探す」とGoogle「Find Hub」の両方に対応する。
-  ・フィルムのスライドマウント風の外装
-  ・ランダム封入のブラインドボックス
+  写真を表示できる画面付きの紛失防止タグ「Kodak SlideTag」が、国内でも発売された。
+  1.54インチのカラー電子ペーパー付きで、Apple「探す」とGoogle「Find Hub」の両方に対応。
+  代理店のSAEDAが11月24日に発売し、単品6,400円でAmazon.co.jpで買える。
 keyword: Kodak SlideTag
 category: weird
 date: 2026-11-24
@@ -17,6 +16,19 @@ tags:
 - 電子ペーパー
 - 紛失防止タグ
 - Reto
+japan:
+  status: 発売済み
+  checked: 2026-12-06
+  summary: 国内代理店のSAEDAが2026年11月24日に発売した。価格は単品6,400円、全8種セット51,200円で、Amazon.co.jpで買える（掲載時点）。記事の公開時点で既に国内発売されていたのを見落としていた。技適は、総務省のデータベースにRETO Production Limitedの型式PDD-STK01（認証番号220-J12254、2026年11月6日）があるが、SlideTagのものと公式に確認できておらず、判定は確認できていないまま。
+  buy:
+  - name: Amazon.co.jp（国内代理店SAEDA取扱）
+    url: https://www.amazon.co.jp/dp/B0HLDJS9LV
+    merchant: amazon
+    price: 単品6,400円（掲載時点）
+    giteki: 国内正規
+  source:
+    title: Kodak、写真を表示できる紛失防止タグ「SLIDETAG」 電子ペーパー搭載（Impress Watch）
+    url: https://www.watch.impress.co.jp/docs/news/2161293.html
 giteki:
   status: 確認できない
   number: []
@@ -47,11 +59,11 @@ alternatives:
     image: "https://chipolo.net/assets/uploads/images/_1200x630_crop_center-center_82_none/ONE_Point_1pack.png?mtime=1683707725"
 faq:
 - q: Kodak SlideTagはいくらですか
-  a: 公式ストアのブラインドボックスは1個34.99ドルです。8種類が1個ずつ入った全種セットは280ドルで、1個ずつ買った場合と同額です。
+  a: 国内では単品6,400円、全8種セット51,200円です（SAEDA、掲載時点）。海外の公式ストアのブラインドボックスは1個34.99ドルです。8種類が1個ずつ入った全種セットは280ドルで、1個ずつ買った場合と同額です。
 - q: 何が表示できますか
   a: 6色の電子ペーパー（1.54インチ、240×240ピクセル）に、写真のスライドショー（12枚まで）、QRコード、カレンダー、ToDoリストなどを出せます。設定は専用アプリのKodak Memory Linkから行います。
 - q: 日本で買えますか
-  a: 掲載時点で国内の販売元は確認できていません。公式ストアは世界への発送をうたっていますが、日本への送料や条件は注文時に確認が必要です。
+  a: 買えます。国内代理店のSAEDAが2026年11月24日に発売し、単品6,400円、全8種セット51,200円でAmazon.co.jpで販売されています（掲載時点）。
 - q: 技適は取得していますか
   a: SlideTagのものとして確認できていません。無線はBluetooth 5.4です。総務省のデータベースには、同じ会社の型式PDD-STK01が2026年11月6日付で載っていますが、この製品のものかは公式に確認できていません。
 ---

@@ -24,11 +24,11 @@ tags:
 - 4K 120Hz
 japan:
   status: 発売予定
-  checked: 2026-11-25
-  summary: 2026年11月19日の Inter BEE 2026 のブースレポート（Saiganak）によると、AWOL Vision は LuxVision を日本で初公開し、国内発売を2027年第1四半期に予定しているという。価格は同媒体の見出しで「90万円超」とされるが、メーカー・販売元が示した正式な円の価格は確認できていない。国内の販売元（代理店）も確認できておらず、技適も確認できていない。
+  checked: 2026-12-06
+  summary: 12月5日から、オーディオ・ビジュアル販売店のアバックが、LuxVision の先行視聴体験会を新宿本店・名古屋店・梅田店・横浜店で週末ごとに開いている（12月26・27日の横浜店まで、Webフォームでの事前予約制。PHILE WEB）。ただしアバックが正規の輸入元かどうかは記事に書かれておらず、価格・発売日も未発表。あわせて、2026年11月19日の Inter BEE 2026 のブースレポート（Saiganak）によると、AWOL Vision は LuxVision を日本で初公開し、国内発売を2027年第1四半期に予定しているという。価格は同媒体の見出しで「90万円超」とされるが、メーカー・販売元が示した正式な円の価格は確認できていない。国内の販売元（代理店）も確認できておらず、技適も確認できていない。
   source:
-    title: Inter BEE 2026に出展した「AWOL Vision」ブースレポート（Saiganak）
-    url: https://saiganak.com/ja/event/inter-bee-2026-awolvision-booth-report/
+    title: アバック、AWOL Vision「LuxVision」先行視聴体験会。全国4店舗で開催（PHILE WEB）
+    url: https://www.phileweb.com/news/d-av/202612/02/66522.html
 giteki:
   status: 確認できない
   number: []
