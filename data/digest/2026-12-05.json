@@ -1,296 +1,14 @@
 {
   "date": "2026-12-05",
-  "generated_at": "2026-12-05T06:31:34.083718+09:00",
+  "generated_at": "2026-12-05T09:03:16.477380+09:00",
   "stats": {
-    "fetched": 757,
-    "unique": 717,
-    "new": 455,
-    "clusters": 434,
+    "fetched": 754,
+    "unique": 714,
+    "new": 81,
+    "clusters": 79,
     "selected": 30
   },
   "items": [
-    {
-      "title": "Makuake｜【アンコール】もう長傘はいらない 畳むイライラから解放！超特大折りたたみ傘｜Makuake（マクアケ）",
-      "url": "https://www.makuake.com/project/totonoimax_enc/",
-      "summary": "【本プロジェクトはアンコールプロジェクト（＊）です】（＊）アンコールプロジェクトとは、過去実施したプロジェクトが好評だった場合において、プロジェクト終了後から一般販売までに再び実施するプロジェクトを言います。\r\n世の中の折りたたみ傘は「もしもの備え」。totonoi MAXは「今日は本降りの雨」という日のためのメイン傘。だから、長傘を完全に過去にするスペックを詰め込みました。行き着いたのは、長傘を",
-      "image": "https://static.makuake.com/upload/project/54805/main_54805.jpg?version=1796278929&amp;width=690&amp;height=388",
-      "published": "2026-12-09T00:00:00+00:00",
-      "source_id": "makuake",
-      "source": "Makuake",
-      "category": "weird",
-      "tier": 1,
-      "kind": "crowdfunding",
-      "id": "ed155f2a87fae1ad",
-      "canonical": "https://www.makuake.com/project/totonoimax_enc",
-      "score": 23,
-      "reasons": [
-        "+6 makuake",
-        "+3 折りたたみ",
-        "+8 クラファン発",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "2ed6a6db053d1dc8",
-      "title": "Xiaomi 18 flagship shows up in benchmark leaks, first hands-on images and professional Leica portrait photos",
-      "url": "https://www.notebookcheck.net/Xiaomi-18-flagship-shows-up-in-benchmark-leaks-first-hands-on-images-and-professional-Leica-portrait-photos.1467928.0.html",
-      "canonical": "https://www.notebookcheck.net/Xiaomi-18-flagship-shows-up-in-benchmark-leaks-first-hands-on-images-and-professional-Leica-portrait-photos.1467928.0.html",
-      "summary": "Less than 24 hours after the Xiaomi 18 was officially announced, more camera samples have surfaced online. This time, two professional photographers used the new Leica camera to shoot portraits. Meanwhile, the Snapdragon 8 Elite Gen 6 flagship has appeared in leaked benchmark results and early hands-on photos.",
-      "published": "2026-12-04T12:41:00+00:00",
-      "source_id": "notebookcheck_smart",
-      "source": "Notebookcheck (Smartphone)",
-      "category": "smartphone",
-      "tier": 2,
-      "kind": "news",
-      "score": 21,
-      "reasons": [
-        "+5 hands-on",
-        "+4 benchmark",
-        "+3 announced",
-        "+3 official",
-        "+2 snapdragon",
-        "+1 tier2",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "17a8a592808a6d63",
-      "title": "vivo S70 series launch date is now official",
-      "url": "https://www.gsmarena.com/vivo_s70_series_launch_date_is_now_official-news-75774.php",
-      "canonical": "https://www.gsmarena.com/vivo_s70_series_launch_date_is_now_official-news-75774.php",
-      "summary": "vivo has confirmed the launch date of its S70 series in China, following the opening of blind pre-orders late last month. The company also shared a short teaser video on its social media channels, but kept the phones' designs under wraps. The vivo S70 series will debut in China on December 14, the company confirmed in a Weibo post. The lineup could include the standard vivo S70 and the S70 Flagshi",
-      "published": "2026-12-04T13:01:03+00:00",
-      "source_id": "gsmarena",
-      "source": "GSMArena",
-      "category": "smartphone",
-      "tier": 1,
-      "kind": "news",
-      "score": 20,
-      "reasons": [
-        "+3 launch",
-        "+3 official",
-        "+4 pre-order",
-        "+3 tier1",
-        "+3 fresh",
-        "+4 2媒体が報道"
-      ],
-      "also_covered_by": [
-        "Gizmochina"
-      ],
-      "related_urls": [
-        "https://www.gizmochina.com/2026/12/04/vivo-s70-series-launch-date-december-14/"
-      ]
-    },
-    {
-      "id": "4adc0010ff839def",
-      "title": "Mangmi reveals global launch date and price of new Air X Pro gaming handheld",
-      "url": "https://www.notebookcheck.net/Mangmi-reveals-global-launch-date-and-price-of-new-Air-X-Pro-gaming-handheld.1467994.0.html",
-      "canonical": "https://www.notebookcheck.net/Mangmi-reveals-global-launch-date-and-price-of-new-Air-X-Pro-gaming-handheld.1467994.0.html",
-      "summary": "The Mangmi Air X Pro now has a global launch date. Available in Retro GB and Black finishes, the Air X Pro combines a Snapdragon 865 chipset, a bright display and various upgrades over the Air X for less than $200.",
-      "published": "2026-12-04T14:44:00+00:00",
-      "source_id": "notebookcheck_smart",
-      "source": "Notebookcheck (Smartphone)",
-      "category": "smartphone",
-      "tier": 2,
-      "kind": "news",
-      "score": 20,
-      "reasons": [
-        "+3 launch",
-        "+3 price",
-        "+4 handheld",
-        "+2 snapdragon",
-        "+1 tier2",
-        "+3 fresh",
-        "+4 2媒体が報道"
-      ],
-      "also_covered_by": [
-        "Retro Dodo"
-      ],
-      "related_urls": [
-        "https://retrododo.com/mangmi-reveals-pricing-of-upcoming-air-x-pro-handheld/"
-      ]
-    },
-    {
-      "title": "Makuake｜【睡眠のプロ推薦】夜の「つい」から離れて、睡眠環境を整える１台４役の卓上時計。｜Makuake（マクアケ）",
-      "url": "https://www.makuake.com/project/auralis/",
-      "summary": "リターン品の配送が完了するまで、cotocoto.coはWILIT Auralisの日本における独占販売権を有する正規代理店です。詳細に関しては、ページ下部のリスク＆チャレンジをご確認ください。実際の音はこちらからご確認いただけます。",
-      "image": "https://static.makuake.com/upload/project/54712/main_54712.jpg?version=1795677791&amp;width=690&amp;height=388",
-      "published": "2026-12-09T00:00:00+00:00",
-      "source_id": "makuake",
-      "source": "Makuake",
-      "category": "weird",
-      "tier": 1,
-      "kind": "crowdfunding",
-      "id": "783484342b37bc41",
-      "canonical": "https://www.makuake.com/project/auralis",
-      "score": 20,
-      "reasons": [
-        "+6 makuake",
-        "+8 クラファン発",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "title": "Makuake｜丸くない、という選択。角印型のデザイン印鑑。｜Makuake（マクアケ）",
-      "url": "https://www.makuake.com/project/dezain07/",
-      "summary": "DEZAINでは初となる、シカクイ角印でのデザイン印鑑です。デジタルの便利さが当たり前になった今だからこそ、手に取れるものの価値をもう一度、見つめ直してみていただければと思います。印鑑の常識を、丸から四角へ。印鑑といえば、丸い形が当たり前。今回採用したのは、あえての四角いフォルム。印鑑は、単に名前を記すための道具ではありません。日々の仕事や暮らしの中で使うものだからこそ、手にしたときの印象や、持つ",
-      "image": "https://static.makuake.com/upload/project/54655/main_54655.png?version=1796033214&amp;width=690&amp;height=388",
-      "published": "2026-12-10T00:00:00+00:00",
-      "source_id": "makuake",
-      "source": "Makuake",
-      "category": "weird",
-      "tier": 1,
-      "kind": "crowdfunding",
-      "id": "6e9f8ab5496d227e",
-      "canonical": "https://www.makuake.com/project/dezain07",
-      "score": 20,
-      "reasons": [
-        "+6 makuake",
-        "+8 クラファン発",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "18cb5e5be662a61a",
-      "title": "Motorola's wide foldable appears in new official-looking renders",
-      "url": "https://www.gsmarena.com/motorolas_wide_foldable_appears_in_new_officiallooking_renders-news-75766.php",
-      "canonical": "https://www.gsmarena.com/motorolas_wide_foldable_appears_in_new_officiallooking_renders-news-75766.php",
-      "summary": "Late last month, the first renders of Motorola’s wide foldable surfaced online, showing the device in two color options. Live images of the handset leaked shortly afterward. Now, more official-looking renders of the Motorola Razr Flex 27 have emerged. Although we’ve been referring to it as the Razr Flex, Motorola’s first wide foldable could actually launch as the Razr Flex 27, according to the new",
-      "published": "2026-12-03T21:02:02+00:00",
-      "source_id": "gsmarena",
-      "source": "GSMArena",
-      "category": "smartphone",
-      "tier": 1,
-      "kind": "news",
-      "score": 19,
-      "reasons": [
-        "+3 launch",
-        "+3 official",
-        "+3 foldable",
-        "+3 tier1",
-        "+3 fresh",
-        "+4 2媒体が報道"
-      ],
-      "also_covered_by": [
-        "TechEBlog"
-      ],
-      "related_urls": [
-        "https://www.techeblog.com/motorola-razr-flex-renders-specs-release/"
-      ]
-    },
-    {
-      "id": "7cfdab0ad15444ba",
-      "title": "Samsung Galaxy S27 series prices for Europe leak",
-      "url": "https://www.gsmarena.com/samsung_galaxy_s27_series_specs_and_pricing_details_leak-news-75764.php",
-      "canonical": "https://www.gsmarena.com/samsung_galaxy_s27_series_specs_and_pricing_details_leak-news-75764.php",
-      "summary": "Today a new leak has detailed the rumored specs and Greek prices for Samsung's upcoming Galaxy S27 series. The phones are said to be announced in February and go on sale at the end of the same month, later than some recent rumors of a January reveal. That would be similar to the timing of this year's Galaxy S26 series, which was announced in late February. The Galaxy S27 Ultra is rumored to have a",
-      "published": "2026-12-04T05:02:02+00:00",
-      "source_id": "gsmarena",
-      "source": "GSMArena",
-      "category": "smartphone",
-      "tier": 1,
-      "kind": "news",
-      "score": 19,
-      "reasons": [
-        "+3 announced",
-        "+3 price",
-        "+3 specs",
-        "+3 tier1",
-        "+3 fresh",
-        "+4 2媒体が報道"
-      ],
-      "also_covered_by": [
-        "9to5Google"
-      ],
-      "related_urls": [
-        "https://9to5google.com/2026/12/04/samsung-galaxy-s27-price-leak/"
-      ]
-    },
-    {
-      "id": "e844ff17144d7552",
-      "title": "Playable LEGO PlayStation 1 Fully Funded on Kickstarter",
-      "url": "https://www.techpowerup.com/355492/playable-lego-playstation-1-fully-funded-on-kickstarter",
-      "canonical": "https://www.techpowerup.com/355492/playable-lego-playstation-1-fully-funded-on-kickstarter",
-      "summary": "LEGO's official PlayStation kit is ordinarily little more than a fun Sunday afternoon and a retro novelty, but a Kickstarter project called BrickStation, by Substance Labs, hopes to change that with a drop-in kit that makes the LEGO PlayStation fully functional, replete with compatibility for original PlayStation game discs. The project launched on Kickstarter on November 15 with a funding goal of",
-      "published": "2026-12-04T19:55:00+00:00",
-      "source_id": "techpowerup",
-      "source": "TechPowerUp",
-      "category": "pc",
-      "tier": 1,
-      "kind": "news",
-      "score": 18,
-      "reasons": [
-        "+6 kickstarter",
-        "+3 launch",
-        "+3 official",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "cc39eff5bae80db0",
-      "title": "Official YouTube app begins rolling out on Android Auto",
-      "url": "https://www.androidauthority.com/android-auto-youtube-app-3743098/",
-      "canonical": "https://www.androidauthority.com/android-auto-youtube-app-3743098",
-      "summary": "The background audio feature is missing, at least for now.",
-      "published": "2026-12-04T19:09:28+00:00",
-      "source_id": "androidauthority",
-      "source": "Android Authority",
-      "category": "smartphone",
-      "tier": 1,
-      "kind": "news",
-      "score": 17,
-      "reasons": [
-        "+3 official",
-        "+3 tier1",
-        "+3 fresh",
-        "+8 3媒体が報道"
-      ],
-      "also_covered_by": [
-        "9to5Google",
-        "XDA Developers"
-      ],
-      "related_urls": [
-        "https://www.xda-developers.com/official-youtube-support-rolling-out-android-auto-only-works-when-car-parked/",
-        "https://9to5google.com/2026/12/04/youtube-finally-begins-rolling-out-for-android-auto/"
-      ]
-    },
-    {
-      "id": "7868bcff57df7c80",
-      "title": "Mini PCs, E Ink tablets, and Purism’s next Linux phone will have a RISC-V RVA23 chip : Liliputing News Roundup",
-      "url": "https://liliputing.com/mini-pcs-e-ink-tablets-and-a-linux-laptop-with-ryzen-ai-9-hx-470-liliputing-news-roundup/",
-      "canonical": "https://liliputing.com/mini-pcs-e-ink-tablets-and-a-linux-laptop-with-ryzen-ai-9-hx-470-liliputing-news-roundup",
-      "summary": "After launching the Khadas Mind Pro mini PC with Core X7 358H and 64GB RAM earlier this year, Khadas is now selling a Core X9 388H model with 96GB of RAM. But it sells for $3799 ($1200 more than the 358H model) [plus 7 more news items in this roundup] The post Mini PCs, E Ink tablets, and Purism&#8217;s next Linux phone will have a RISC-V RVA23 chip : Liliputing News Roundup appeared first on Lili",
-      "published": "2026-12-04T21:07:29+00:00",
-      "source_id": "liliputing",
-      "source": "Liliputing",
-      "category": "weird",
-      "tier": 1,
-      "kind": "news",
-      "score": 17,
-      "reasons": [
-        "+3 launch",
-        "+4 mini pc",
-        "+4 e ink",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
     {
       "id": "8ecc510df592460e",
       "title": "A modular smartphone with a de-Googled OS, a $25 E Ink Dev Kit, and a Cyberdeck that runs on power tool batteries: Liliputing News Roundup",
@@ -317,209 +35,22 @@
       "related_urls": []
     },
     {
-      "id": "40f69b800c906866",
-      "title": "Casio launches four stunning Edifice watches inspired by classic Japanese sports cars",
-      "url": "https://www.gizmochina.com/2026/12/03/casio-efr109-watches-launched-in-the-us-specs-price/",
-      "canonical": "https://www.gizmochina.com/2026/12/03/casio-efr109-watches-launched-in-the-us-specs-price",
-      "summary": "Casio has expanded its US watch lineup this month with the release of the EFR-109 series, which debuted in the European market earlier this year. These are priced at $135 each and come in four three-hand analog variants inspired by classic sports cars, particularly the iconic Toyota 2000GT. Design Details Also Read The Best Casio [&#8230;] The post Casio launches four stunning Edifice watches insp",
-      "published": "2026-12-03T19:37:26+00:00",
-      "source_id": "gizmochina",
-      "source": "Gizmochina",
-      "category": "weird",
-      "tier": 1,
-      "kind": "news",
-      "score": 16,
-      "reasons": [
-        "+3 launch",
-        "+3 price",
-        "+4 japan",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "604b2666859909b3",
-      "title": "Xiaomi 18 makes its first benchmark debut days ahead of official launch",
-      "url": "https://www.gizmochina.com/2026/12/04/xiaomi-18-makes-its-first-benchmark-debut-days-ahead-of-official-launch/",
-      "canonical": "https://www.gizmochina.com/2026/12/04/xiaomi-18-makes-its-first-benchmark-debut-days-ahead-of-official-launch",
-      "summary": "Xiaomi showed off the Xiaomi 18 yesterday, also boasting about its camera hardware and images from it. The flagship has now made its first appearance on Geekbench, confirming the chip, memory, and OS details. The Xiaomi 18 carries the model code M261DB and scored 3,267 in single-core and 10,563 in multi-core tests. It runs Qualcomm&#8217;s [&#8230;] The post Xiaomi 18 makes its first benchmark deb",
-      "published": "2026-12-04T04:09:29+00:00",
-      "source_id": "gizmochina",
-      "source": "Gizmochina",
-      "category": "weird",
-      "tier": 1,
-      "kind": "news",
-      "score": 16,
-      "reasons": [
-        "+4 benchmark",
-        "+3 launch",
-        "+3 official",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "1a73d0ef588ee036",
-      "title": "XAIStack launches modular AI workstation NAS with GPU expansion and up to 224TB of storage￼",
-      "url": "https://www.gizmochina.com/2026/12/04/xaistack-launches-modular-ai-workstation-nas-with-gpu-expansion-and-up-to-224tb-of-storage%ef%bf%bc/",
-      "canonical": "https://www.gizmochina.com/2026/12/04/xaistack-launches-modular-ai-workstation-nas-with-gpu-expansion-and-up-to-224tb-of-storage%ef%bf%bc",
-      "summary": "XAIStack has launched its modular AI workstation and NAS on Kickstarter. The system is built for creators and small teams that want to store files and analyze them with local AI models — keeping data on the device and avoiding per-token cloud API fees for local inference. Local AI, on your own hardware For its [&#8230;] The post XAIStack launches modular AI workstation NAS with GPU expansion and u",
-      "published": "2026-12-04T05:57:46+00:00",
-      "source_id": "gizmochina",
-      "source": "Gizmochina",
-      "category": "weird",
-      "tier": 1,
-      "kind": "news",
-      "score": 15,
-      "reasons": [
-        "+6 kickstarter",
-        "+3 launch",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "bdb7efead8035dc3",
-      "title": "Realme 17 Ultra is getting Snapdragon 8 Gen 5, 12GB RAM onboard",
-      "url": "https://www.gizmochina.com/2026/12/04/realme-17-ultra-is-getting-snapdragon-8-gen-5-12gb-ram-onboard/",
-      "canonical": "https://www.gizmochina.com/2026/12/04/realme-17-ultra-is-getting-snapdragon-8-gen-5-12gb-ram-onboard",
-      "summary": "A Realme phone with the model number RMX5341 has appeared in the Geekbench database. It is expected to launch as the Realme 17 Ultra. The phone first surfaced in an earlier leak with a cooling fan, 200MP camera, and 9,000mAh battery. The new listing adds its first benchmark scores. In Geekbench 7.1.0, the device scored [&#8230;] The post Realme 17 Ultra is getting Snapdragon 8 Gen 5, 12GB RAM onbo",
-      "published": "2026-12-04T15:41:10+00:00",
-      "source_id": "gizmochina",
-      "source": "Gizmochina",
-      "category": "weird",
-      "tier": 1,
-      "kind": "news",
-      "score": 15,
-      "reasons": [
-        "+4 benchmark",
-        "+3 launch",
-        "+2 snapdragon",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "40387198b576c55a",
-      "title": "Kioxia XD8 E1.S 1.92TB SSD Review",
-      "url": "https://www.servethehome.com/kioxia-xd8-e1-s-1-92tb-ssd-review/",
-      "canonical": "https://www.servethehome.com/kioxia-xd8-e1-s-1-92tb-ssd-review",
-      "summary": "Today we are looking at Kioxia's XD8, a PCIe Gen5 data center drive in the tiny E1.S form factor that has been optimized for quick read performance The post Kioxia XD8 E1.S 1.92TB SSD Review appeared first on ServeTheHome .",
-      "published": "2026-12-03T21:35:58+00:00",
-      "source_id": "servethehome",
-      "source": "ServeTheHome",
-      "category": "pc",
-      "tier": 1,
-      "kind": "news",
-      "score": 14,
-      "reasons": [
-        "+4 review",
-        "+3 tier1",
-        "+3 fresh",
-        "+4 2媒体が報道"
-      ],
-      "also_covered_by": [
-        "Tom's Hardware"
-      ],
-      "related_urls": [
-        "https://www.tomshardware.com/pc-components/ssds/kioxia-cd9p-r-7-68tb-ssd-review"
-      ]
-    },
-    {
-      "id": "9ab35c6de8d72132",
-      "title": "Xiaomi is already taking reservations for its next-gen AI glasses",
-      "url": "https://www.gizmochina.com/2026/12/03/xiaomi-is-already-taking-reservations-for-its-next-gen-ai-glasses/",
-      "canonical": "https://www.gizmochina.com/2026/12/03/xiaomi-is-already-taking-reservations-for-its-next-gen-ai-glasses",
-      "summary": "Looks like Xiaomi is gearing up to release its next set of AI glasses. If you’re in China and want to get in line early, the company just opened up reservations on its website for a single yuan. It’s a pretty standard pre-order move for Xiaomi, and they’re throwing in a choice of three gifts [&#8230;] The post Xiaomi is already taking reservations for its next-gen AI glasses appeared first on Gizm",
-      "published": "2026-12-03T22:33:59+00:00",
-      "source_id": "gizmochina",
-      "source": "Gizmochina",
-      "category": "weird",
-      "tier": 1,
-      "kind": "news",
-      "score": 14,
-      "reasons": [
-        "+4 pre-order",
-        "+4 ai glasses",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "e65d228b7ed6bb21",
-      "title": "Omdia: wearable market rebounded in Q3, screen-less bands became the next big thing",
-      "url": "https://www.gsmarena.com/omdia_wearable_market_rebounded_in_q3_screenless_bands_became_the_next_big_thing-news-75756.php",
-      "canonical": "https://www.gsmarena.com/omdia_wearable_market_rebounded_in_q3_screenless_bands_became_the_next_big_thing-news-75756.php",
-      "summary": "The global wearable market has rebounded, reports Omdia. It had a rough start to the year with flat performance in the first quarter, then a 2% drop in the next quarter. But the third quarter brings a 2.9% increase year-on-year (YoY) to a total of 56.2 million units shipped across the three categories: basic bands, basic watches and smartwatches. Interestingly, the recent trend of screen-less band",
-      "published": "2026-12-04T03:04:02+00:00",
-      "source_id": "gsmarena",
-      "source": "GSMArena",
-      "category": "smartphone",
-      "tier": 1,
-      "kind": "news",
-      "score": 14,
-      "reasons": [
-        "+4 smartwatch",
-        "+4 wearable",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "d54ffdc76d628a8a",
-      "title": "Meta is considering a smartphone as part of its Muse hardware plans",
-      "url": "https://www.gsmarena.com/meta_is_considering_a_smartphone_as_part_of_its_muse_hardware_plans-news-75767.php",
-      "canonical": "https://www.gsmarena.com/meta_is_considering_a_smartphone_as_part_of_its_muse_hardware_plans-news-75767.php",
-      "summary": "Meta has spent years building a computing platform to cut its reliance on Apple and Google, investing heavily in AR and VR, and has shipped increasingly popular smart glasses. But it never managed to put together an ecosystem that could rival the big smartphone makers. Today, Bloomberg's Mark Gurman reports that Meta is now open to a \"smartphone-like\" device, with its Muse AI agent at its center. ",
-      "published": "2026-12-04T09:14:02+00:00",
-      "source_id": "gsmarena",
-      "source": "GSMArena",
-      "category": "smartphone",
-      "tier": 1,
-      "kind": "news",
-      "score": 14,
-      "reasons": [
-        "+4 smart glasses",
-        "+3 tier1",
-        "+3 fresh",
-        "+4 2媒体が報道"
-      ],
-      "also_covered_by": [
-        "9to5Google"
-      ],
-      "related_urls": [
-        "https://9to5google.com/2026/12/03/metas-muse-charm-is-so-popular-its-reportedly-reviving-the-companys-smartphone-and-smartwatch-plans/"
-      ]
-    },
-    {
-      "id": "8defb461d5041709",
-      "title": "Budget-oriented mini PC with 16 GB RAM and dual M.2 slots gets official reveal",
-      "url": "https://www.notebookcheck.net/Budget-oriented-mini-PC-with-16-GB-RAM-and-dual-M-2-slots-gets-official-reveal.1467200.0.html",
-      "canonical": "https://www.notebookcheck.net/Budget-oriented-mini-PC-with-16-GB-RAM-and-dual-M-2-slots-gets-official-reveal.1467200.0.html",
-      "summary": "Bmax has announced a new mini PC equipped with an aging Pentium CPU, paired with 16 GB of RAM. Tagged B7 Plus, the mini PC features a decent selection of ports, including five USB ports and gigabit Ethernet.",
-      "published": "2026-12-04T17:43:00+00:00",
+      "id": "a13e70e5725ba17c",
+      "title": "Japanese brand unveils 13.2-inch Windows tablet with 16 GB RAM, 1 TB SSD and detachable keyboard",
+      "url": "https://www.notebookcheck.net/Japanese-brand-unveils-13-2-inch-Windows-tablet-with-16-GB-RAM-1-TB-SSD-and-detachable-keyboard.1467896.0.html",
+      "canonical": "https://www.notebookcheck.net/Japanese-brand-unveils-13-2-inch-Windows-tablet-with-16-GB-RAM-1-TB-SSD-and-detachable-keyboard.1467896.0.html",
+      "summary": "The Tenku Aura 13 Pro is a Windows tablet with a 13.2-inch 2.4K touchscreen, an Intel Core i3-1215U processor, 16 GB of RAM and a 1 TB SSD. It weighs around 820 g (1.81 lb) and supports an optional detachable keyboard and USI 2.0 stylus.",
+      "published": "2026-12-04T23:10:00+00:00",
       "source_id": "notebookcheck_smart",
       "source": "Notebookcheck (Smartphone)",
       "category": "smartphone",
       "tier": 2,
       "kind": "news",
-      "score": 14,
+      "score": 15,
       "reasons": [
-        "+3 announced",
-        "+3 official",
-        "+4 mini pc",
+        "+4 unveil",
+        "+3 keyboard",
+        "+4 japan",
         "+1 tier2",
         "+3 fresh"
       ],
@@ -551,91 +82,42 @@
       "related_urls": []
     },
     {
-      "id": "1bff63872bc48e09",
-      "title": "AMD's New Ryzen 5 7525U Brings Handheld Z2 A Silicon to Laptops",
-      "url": "https://www.techpowerup.com/355458/amds-new-ryzen-5-7525u-brings-handheld-z2-a-silicon-to-laptops",
-      "canonical": "https://www.techpowerup.com/355458/amds-new-ryzen-5-7525u-brings-handheld-z2-a-silicon-to-laptops",
-      "summary": "AMD has listed the Ryzen 5 7525U on its website without an announcement. It is built on Zen 2, which is interesting since that architecture is 7 years old at this point. The chip has 4 cores and 8 threads, with a 2.8 GHz base clock and 3.8 GHz boost clock. There's an RDNA 2 iGPU with 8 compute units running up to 1.8 GHz. The default TDP is 15 W, with a configurable range of 6 W to 20 W. The specs",
-      "published": "2026-12-03T20:39:34+00:00",
-      "source_id": "techpowerup",
-      "source": "TechPowerUp",
-      "category": "pc",
+      "id": "da46d89a09feab15",
+      "title": "Intel Moon Lake could replace Intel N100/N150, crowdfunding begins for a USB dock made of Framework Expansion cards, and Tuxedo launches a Linux mini PC with Intel Panther Lake: Liliputing News Roundup",
+      "url": "https://liliputing.com/intel-moon-lake-could-replace-intel-n100-n150-crowdfunding-begins-for-a-usb-dock-made-of-framework-expansion-cards-and-tuxedo-launches-a-linux-mini-pc-with-intel-panther-lake-liliputing-news-roundu/",
+      "canonical": "https://liliputing.com/intel-moon-lake-could-replace-intel-n100-n150-crowdfunding-begins-for-a-usb-dock-made-of-framework-expansion-cards-and-tuxedo-launches-a-linux-mini-pc-with-intel-panther-lake-liliputing-news-roundu",
+      "summary": "DockFrame is a modular USB-C dock that uses Framework Laptop Expansion cards • Intel's upcoming 6-watt \"Moon Lake\" chips with 4 LPE (Low Power Efficiency) cores could be the true successor to Alder Lake-N and Twin Lake, while Wildcat Lake Refresh will bring more performance to budget 15W chips • The new Tuxedo Nano Pro Gen 15 mini PC features an Intel Core X7 358H Panther Lake chip with Arc B390 g",
+      "published": "2026-10-29T19:04:45+00:00",
+      "source_id": "liliputing",
+      "source": "Liliputing",
+      "category": "weird",
       "tier": 1,
       "kind": "news",
-      "score": 13,
+      "score": 11,
       "reasons": [
-        "+3 specs",
-        "+4 handheld",
+        "+6 crowdfunding",
+        "+3 launch",
+        "+4 mini pc",
         "+3 tier1",
-        "+3 fresh"
+        "-5 stale"
       ],
       "also_covered_by": [],
       "related_urls": []
     },
     {
-      "id": "814b5050dbc3e85e",
-      "title": "Apple Music Replay, iOS 27.3 beta 3, Ask9to5Mac",
-      "url": "https://9to5mac.com/2026/12/03/happy-hour-619/",
-      "canonical": "https://9to5mac.com/2026/12/03/happy-hour-619",
-      "summary": "Benjamin and Chance talk about the latest incarnation of Apple Music Replay, the new Apple Podcasts Replay, and the launch of the not-really-red PRODUCT(RED) range. Also, iOS 27.3 beta 3 is out and Apple announces news publication partnerships to improve Siri AI. Finally, we do some Ask9to5Mac questions covering Apple price rises and whether gaming on Apple platforms will ever be a serious thing. ",
-      "published": "2026-12-03T21:57:00+00:00",
-      "source_id": "9to5mac",
-      "source": "9to5Mac",
-      "category": "smartphone",
-      "tier": 2,
-      "kind": "news",
-      "score": 13,
-      "reasons": [
-        "+3 launch",
-        "+3 price",
-        "+3 ships",
-        "+1 tier2",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "c5d8b741793d4211",
-      "title": "New Samsung leak suggests Galaxy S27 and more could launch in January",
-      "url": "https://www.androidauthority.com/samsung-galaxy-s27-a18-5g-launch-rumor-3742875/",
-      "canonical": "https://www.androidauthority.com/samsung-galaxy-s27-a18-5g-launch-rumor-3742875",
-      "summary": "Samsung could kick-off 2027 by launching the Galaxy A18 5G before the Galaxy S27 series.",
-      "published": "2026-12-04T06:51:48+00:00",
-      "source_id": "androidauthority",
-      "source": "Android Authority",
-      "category": "smartphone",
+      "id": "3cb3c1189c6f6d94",
+      "title": "谷歌开始面向 Pixel 手机推送 Android 18 Beta 1，代号“daifuku”",
+      "url": "https://www.ithome.com/1/037/322.htm",
+      "canonical": "https://www.ithome.com/1/037/322.htm",
+      "summary": "IT之家 12 月 5 日消息，谷歌现已开始面向 Pixel 手机推送 Android 18 Beta 1，较外界预期提前数月，让开发者和用户能够抢先体验下一代 Android 系统。 Android 18 的内部代号为“daifuku”，取自亚洲传统甜点大福，通常指包裹甜馅的小型糯米糕，在日语中也有“大吉大利”的寓意。 目前，Android 18 Beta 1 引入的新功能主要面向开发者，谷歌计划会在第二或第三个测试版本中，逐步加入更多面向普通用户的功能和界面调整。 本次 Android 18 Beta 测试计划将采用每两周一次的更新节奏 。。 谷歌计划在明年 2 月实现 Android 18 的平台稳定性（Platform Stability）里程碑。届时，系统面向应用开发者的行为和 API 将基本定型，外界预计此前曝光的多项功能变化和界面改进也会在这一阶段陆续亮相。 此前有消息称，A",
+      "published": "2026-12-04T22:48:13+00:00",
+      "source_id": "ithome_cn",
+      "source": "IT之家（中国）",
+      "category": "weird",
       "tier": 1,
       "kind": "news",
-      "score": 13,
+      "score": 10,
       "reasons": [
-        "+3 launch",
-        "+3 tier1",
-        "+3 fresh",
-        "+4 2媒体が報道"
-      ],
-      "also_covered_by": [
-        "PhoneArena"
-      ],
-      "related_urls": [
-        "https://www.phonearena.com/news/samsung-will-likely-launch-one-more-phone-before-the-galaxy-s27_id185361"
-      ]
-    },
-    {
-      "id": "18b40654734d1f05",
-      "title": "Galaxy S27 prices may have leaked, and the Pro looks dangerously close to Ultra territory",
-      "url": "https://www.androidauthority.com/galaxy-s27-prices-leak-3742923/",
-      "canonical": "https://www.androidauthority.com/galaxy-s27-prices-leak-3742923",
-      "summary": "Prepare your wallets.",
-      "published": "2026-12-04T08:21:13+00:00",
-      "source_id": "androidauthority",
-      "source": "Android Authority",
-      "category": "smartphone",
-      "tier": 1,
-      "kind": "news",
-      "score": 13,
-      "reasons": [
-        "+3 price",
         "+3 tier1",
         "+3 fresh",
         "+4 2媒体が報道"
@@ -644,25 +126,49 @@
         "Android Police"
       ],
       "related_urls": [
-        "https://www.androidpolice.com/samsung-galaxy-s27-prices-allegedly-leak-pro-should-be-worried/"
+        "https://www.androidpolice.com/android-18-beta-1-rolls-out-to-pixel/"
       ]
     },
     {
-      "id": "f4eb8e406a8c6898",
-      "title": "(PR) ASRock All-in-One Liquid Coolers Fully Support the Upcoming Intel LGA1954 Socket",
-      "url": "https://www.techpowerup.com/355479/asrock-all-in-one-liquid-coolers-fully-support-the-upcoming-intel-lga1954-socket",
-      "canonical": "https://www.techpowerup.com/355479/asrock-all-in-one-liquid-coolers-fully-support-the-upcoming-intel-lga1954-socket",
-      "summary": "ASRock, the global leading manufacturer of motherboards, graphics cards, mini PCs, gaming monitors, power supply units, and AIO liquid coolers, today announced that its entire lineup of AIO (All-In-One) CPU liquid coolers for Intel LGA1700 and LGA1851 also supports the upcoming Intel LGA1954 socket. Supported models span the flagship Taichi series, the gaming-focused Phantom Gaming series, the dur",
-      "published": "2026-12-04T12:16:35+00:00",
+      "id": "fcde9bb650e250e7",
+      "title": "苹果联合 LG 为 Apple Home Collection 新增三款智能家居配件：含智能温控器、泛光灯摄像头等",
+      "url": "https://www.ithome.com/1/037/329.htm",
+      "canonical": "https://www.ithome.com/1/037/329.htm",
+      "summary": "IT之家 12 月 5 日消息，苹果今年 10 月宣布推出 Apple Home Collection 智能家居配件系列，该系列由苹果联合 LG 和施耐德电气共同开发，旨在为用户提供经过筛选和整合的智能家居产品，如今又有三款新品正式上架。 具体来看，这三款 LG 智能家居配件分别为智能温控器、泛光灯摄像头和温度传感器。其中，LG 智能温控器售价 199.95 美元 （IT之家注：现汇率约合 1,334 元人民币） ，LG 泛光灯摄像头售价 399.95 美元 （现汇率约合 2,669 元人民币） ，LG 温度传感器售价 39.95 美元 （现汇率约合 266.6 元人民币） 。 其中，LG 智能温控器支持苹果 Home App 中的自适应温度调节（Adaptive Temperature）和清洁能源指导（Clean Energy Guidance）功能。 据苹果介绍，自适应温度调节功能可以",
+      "published": "2026-12-04T23:11:20+00:00",
+      "source_id": "ithome_cn",
+      "source": "IT之家（中国）",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 10,
+      "reasons": [
+        "+3 tier1",
+        "+3 fresh",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "9to5Mac"
+      ],
+      "related_urls": [
+        "https://9to5mac.com/2026/12/04/three-new-apple-home-collection-accessories-now-available-to-order/"
+      ]
+    },
+    {
+      "id": "d2e96dfa19cbf8e3",
+      "title": "Ghostlights: Leak Predicts New FromSoftware Soulslike Coming To The Game Awards",
+      "url": "https://www.techpowerup.com/355503/ghostlights-leak-predicts-new-fromsoftware-soulslike-coming-to-the-game-awards",
+      "canonical": "https://www.techpowerup.com/355503/ghostlights-leak-predicts-new-fromsoftware-soulslike-coming-to-the-game-awards",
+      "summary": "In recent years, The Game Awards has become one of the biggest venues for game launches and announcements, and this year seems to be no exception, with CD Projekt Red all but confirming that The Witcher 4 will be making an appearance in some form or fashion at The Game Awards 2026 . Now, it also seems as though a new Elden Ring may be breaking cover at TGA 2026. The leak comes from a translated Bi",
+      "published": "2026-12-04T22:36:40+00:00",
       "source_id": "techpowerup",
       "source": "TechPowerUp",
       "category": "pc",
       "tier": 1,
       "kind": "news",
-      "score": 13,
+      "score": 9,
       "reasons": [
-        "+3 announced",
-        "+4 mini pc",
+        "+3 launch",
         "+3 tier1",
         "+3 fresh"
       ],
@@ -670,42 +176,258 @@
       "related_urls": []
     },
     {
-      "id": "c570beb38b6a650b",
-      "title": "Enthusiast Builds Fully Modular Intel-Powered Handheld PC With Swappable Controls, Windows & Linux Support; Kickstarter Goal Smashed",
-      "url": "https://wccftech.com/enthusiast-builds-fully-modular-intel-powered-handheld-pc-with-swappable-controls-windows-kickstarter-goal-smashed/",
-      "canonical": "https://wccftech.com/enthusiast-builds-fully-modular-intel-powered-handheld-pc-with-swappable-controls-windows-kickstarter-goal-smashed",
-      "summary": "While the handheld gaming PC market is becoming increasingly crowded, one enthusiast has taken matters into his own hands. Following nearly 12 months of development and prototyping, Mogozen's CG Deck, a retro-futuristic modular x86 handheld PC designed around customization, repairability, and hardware expandability, has successfully surpassed its Kickstarter funding goal. The device has already ra",
-      "published": "2026-12-04T13:57:17+00:00",
-      "source_id": "wccftech",
-      "source": "Wccftech",
-      "category": "pc",
-      "tier": 3,
+      "id": "2ee9ade7eba8cc70",
+      "title": "A new computer-in-a-keyboard debuts, Apple brings M6 chips to MacBook Pro and iMac, and Acer’s handheld gaming PC with Intel Arc G3 Extreme is coming next month: Liliputing News Roundup",
+      "url": "https://liliputing.com/a-new-keyboard-in-a-computer-debuts-apple-brings-m6-chips-to-macbook-pro-and-imac-and-acers-handheld-gaming-pc-with-intel-arc-g3-extreme-is-coming-next-month-liliputing-news-roundup/",
+      "canonical": "https://liliputing.com/a-new-keyboard-in-a-computer-debuts-apple-brings-m6-chips-to-macbook-pro-and-imac-and-acers-handheld-gaming-pc-with-intel-arc-g3-extreme-is-coming-next-month-liliputing-news-roundup",
+      "summary": "You can launch and control apps, check your calendar, scroll, and even type using the mouse’s 3-inch screen • Acer says the Predator Atlas 8 handheld gaming PC with an Intel Arc G3 Extreme processor, an 8 inch, 1200 Hz display, and an 80 Wh battery should be available for $1300 at Best Buy starting Nov 1 • Apple is also bringing the M6 processor to the iMac family with a new line of colorful all-i",
+      "published": "2026-10-27T17:19:47+00:00",
+      "source_id": "liliputing",
+      "source": "Liliputing",
+      "category": "weird",
+      "tier": 1,
       "kind": "news",
-      "score": 13,
+      "score": 8,
       "reasons": [
-        "+6 kickstarter",
+        "+3 launch",
         "+4 handheld",
+        "+3 keyboard",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "cddd0e3c9859750c",
+      "title": "GPD Win Mini Ultra (mini-laptop with Intel Panther Lake), the first Touchscreen MacBook, and a new RISC-V Handheld: Liliputing News Roundup",
+      "url": "https://liliputing.com/gpd-win-mini-ultra-mini-laptop-with-intel-panther-lake-the-first-touchscreen-macbook-and-a-new-risc-v-handheld-liliputing-news-roundup/",
+      "canonical": "https://liliputing.com/gpd-win-mini-ultra-mini-laptop-with-intel-panther-lake-the-first-touchscreen-macbook-and-a-new-risc-v-handheld-liliputing-news-roundup",
+      "summary": "The XREAL AURA wired smart glasses with Android XR connect to a \"portable compute puck\" with a battery and Snapdragon Reality Elite chip • A new GPD Win Mini Ultra mini-laptop could be on the way, with an Intel Arc G3 Extreme chip based on Intel Panther Lake architecture with Arc Pro graphics • The new MacBook pro with PROLED XDR Display is Apple's first touchscreen MacBook The post GPD Win Mini U",
+      "published": "2026-10-28T18:56:32+00:00",
+      "source_id": "liliputing",
+      "source": "Liliputing",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 8,
+      "reasons": [
+        "+4 handheld",
+        "+4 smart glasses",
+        "+2 snapdragon",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "512d7cc20f37cffa",
+      "title": "Researchers try and pin down exactly how fickle AI is with its changing answers",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/04/researchers-try-and-pin-down-exactly-how-fickle-ai-is-with-its-changing-answers/5314777",
+      "canonical": "https://www.theregister.com/ai-and-ml/2026/12/04/researchers-try-and-pin-down-exactly-how-fickle-ai-is-with-its-changing-answers/5314777",
+      "summary": "Embedding benchmark suggests self-hosting alone is no guarantee of reproducibility",
+      "published": "2026-12-04T20:46:21+00:00",
+      "source_id": "theregister",
+      "source": "The Register",
+      "category": "pc",
+      "tier": 2,
+      "kind": "news",
+      "score": 8,
+      "reasons": [
+        "+4 benchmark",
+        "+1 tier2",
         "+3 fresh"
       ],
       "also_covered_by": [],
       "related_urls": []
     },
     {
-      "id": "29ef5511479cdc76",
-      "title": "Xiaomi 18 seemingly shows up on Geekbench confirming its chipset",
-      "url": "https://www.gsmarena.com/xiaomi_18_seemingly_shows_up_on_geekbench_confirming_its_chipset-news-75773.php",
-      "canonical": "https://www.gsmarena.com/xiaomi_18_seemingly_shows_up_on_geekbench_confirming_its_chipset-news-75773.php",
-      "summary": "Xiaomi revealed the design and camera specs of the upcoming Xiaomi 18 yesterday, and confirmed it will be unveiled in China later this month. Today a device with the model number M261DB, which is being rumored to be the vanilla Xiaomi 18, has shown up on Geekbench. It has been tested twice in Geekbench 7 so far. One run scored 3,267 in single-core and 10,563 in multi-core, the other 3,263 and 10,4",
-      "published": "2026-12-04T14:06:02+00:00",
+      "id": "4dc547313eb38432",
+      "title": "One Key Module Developer Program Recap",
+      "url": "https://frame.work/blog/one-key-module-developer-program-recap",
+      "canonical": "https://frame.work/blog/one-key-module-developer-program-recap",
+      "summary": "Last year, we announced the One Key Module to enable development of custom ultra-low-profile keyboards and Input Modules for Framework Laptop 16. After around three years of design and prototyping along with an extensive Developer Program that we launched earlier this year, we’ve come to the conclusion that unfortunately we won’t be able to turn this into a sellable product. As a general rule, we ",
+      "published": "2026-09-10T20:41:46+00:00",
+      "source_id": "framework_blog",
+      "source": "Framework（公式ブログ）",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 7,
+      "reasons": [
+        "+3 announced",
+        "+3 launch",
+        "+3 keyboard",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "55f2eae679ea64c1",
+      "title": "First impressions: Meta Muse Charm, a $299 pocket pet that wants to babysit your phone",
+      "url": "https://thegadgetflow.com/blog/first-impressions-meta-muse-charm/",
+      "canonical": "https://thegadgetflow.com/blog/first-impressions-meta-muse-charm",
+      "summary": "Meta has spent years trying to own the device in your pocket, and the Muse Charm is its least threatening attempt yet. Picture a translucent pebble about twice as thick as a smartwatch, with a 2-inch OLED screen and a.. The post First impressions: Meta Muse Charm, a $299 pocket pet that wants to babysit your phone appeared first on Gadget Flow .",
+      "published": "2026-12-04T20:59:49+00:00",
+      "source_id": "gadgetflow",
+      "source": "Gadget Flow",
+      "category": "weird",
+      "tier": 3,
+      "kind": "news",
+      "score": 7,
+      "reasons": [
+        "+4 smartwatch",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "ade7c09668eae0a2",
+      "title": "Ugreen launches compact 65W travel charger that works in over 200 countries",
+      "url": "https://www.notebookcheck.net/Ugreen-s-new-compact-65W-travel-charger-works-in-over-200-countries.1467973.0.html",
+      "canonical": "https://www.notebookcheck.net/Ugreen-s-new-compact-65W-travel-charger-works-in-over-200-countries.1467973.0.html",
+      "summary": "Ugreen has launched the X575 travel adapter globally. Also with three USB ports and up to 65W output, the compact charger has a rotating plug design that lets you switch between US, AU, EU, and UK plugs, making it compatible with outlets in over 200 countries.",
+      "published": "2026-12-04T21:34:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 7,
+      "reasons": [
+        "+3 launch",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "640ccd2dbc8305d5",
+      "title": "Unofficial GTA 6 PC project targets crashes on 16 GB PCs as RTX 3050 performance improves",
+      "url": "https://www.notebookcheck.net/Unofficial-GTA-6-PC-project-targets-crashes-on-16-GB-PCs-as-RTX-3050-performance-improves.1467191.0.html",
+      "canonical": "https://www.notebookcheck.net/Unofficial-GTA-6-PC-project-targets-crashes-on-16-GB-PCs-as-RTX-3050-performance-improves.1467191.0.html",
+      "summary": "Unofficial GTA 6 PC compatibility project cool_fox (VIctory) has introduced dynamic GPU memory management in version v2026.12.02.01, targeting crashes on systems with 16 GB and 24 GB of RAM. Earlier developer tests also recorded a substantial reduction in GPU processing time on a 4 GB GeForce RTX 3050 Laptop GPU.",
+      "published": "2026-12-04T22:53:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 7,
+      "reasons": [
+        "+3 official",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "39bdbcb844cfb85d",
+      "title": "AppleCare+ for Mac gets multiple price hikes, but some plans are getting cheaper",
+      "url": "https://9to5mac.com/2026/12/04/applecare-for-mac-gets-multiple-price-hikes-but-some-plans-are-getting-cheaper/",
+      "canonical": "https://9to5mac.com/2026/12/04/applecare-for-mac-gets-multiple-price-hikes-but-some-plans-are-getting-cheaper",
+      "summary": "Apple has revised its AppleCare+ pricing for several Mac models, with monthly and annual plans seeing price increases of up to $5, while several fixed-term plans are now more affordable. Here are the details. more…",
+      "published": "2026-12-04T22:54:59+00:00",
+      "source_id": "9to5mac",
+      "source": "9to5Mac",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 7,
+      "reasons": [
+        "+3 price",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "dd4c86995fa3ece1",
+      "title": "iPad mini goes OLED, iPhone Duo gets torn apart, Logitech’s new mouse converts from horizontal to vertical, and an open source modular keyboard platform debuts: Liliputing News Roundup",
+      "url": "https://liliputing.com/ipad-mini-goes-oled-iphone-duo-gets-torn-apart-logitechs-new-mouse-converts-from-horizontal-to-vertical-and-an-open-source-modular-keyboard-platform-debuts-liliputing-news-roundup/",
+      "canonical": "https://liliputing.com/ipad-mini-goes-oled-iphone-duo-gets-torn-apart-logitechs-new-mouse-converts-from-horizontal-to-vertical-and-an-open-source-modular-keyboard-platform-debuts-liliputing-news-roundup",
+      "summary": "The Adafruit Metro ESP-32-P4 Hydra board with an ESP32-P4 microprocessor, ESP-32-C6 wireless chip, and a lot of wired and wireless I/O and expansion options • According to iFixit, the iPhone duo is the most repairable smartphone with a foldable display yet • This open source modular mechanical keyboard platform lets you build a custom keyboard one key at a time, since each has a tiny RISC-v microc",
+      "published": "2026-10-26T20:22:27+00:00",
+      "source_id": "liliputing",
+      "source": "Liliputing",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 6,
+      "reasons": [
+        "+3 foldable",
+        "+3 keyboard",
+        "+2 open source",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "3257059d247acbfd",
+      "title": "微软推出 Copilot Code 预览版：普通人也能为自己 AI 定制专属小工具",
+      "url": "https://www.ithome.com/1/037/319.htm",
+      "canonical": "https://www.ithome.com/1/037/319.htm",
+      "summary": "IT之家 12 月 5 日消息，微软昨天（12 月 4 日）发布博文，宣布面向美国和加拿大地区的 Windows Insider 项目成员推出 Copilot Code（预览版） 功能，该功能内置在 Windows Copilot 应用中，用户通过自然语言描述需求即可在本地电脑上自动生成对应工具，无需任何编程经验。 此前微软已向部分 Windows Insider 小范围推送该功能，本周开始正式面向美加地区、使用个人微软账户且订阅了 Microsoft 365 Premium 或 Pro 的 Insider 用户开放。 IT之家附 Windows 11 改进进展如下： 1、核心功能：自然语言生成定制工具 Copilot Code 支持用户描述想要的成果和适用对象，而非具体实现方式，可生成阅读追踪器、分类支出仪表盘、社区活动报名网站、下载文件夹自动整理脚本等各类工具；也支持用户上传电子表格、",
+      "published": "2026-12-04T18:08:42+00:00",
+      "source_id": "ithome_cn",
+      "source": "IT之家（中国）",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 6,
+      "reasons": [
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "466eabbfb019094d",
+      "title": "Attackers batter open source medical record system a day after bugs disclosed",
+      "url": "https://www.theregister.com/security/2026/12/04/attackers-batter-open-source-medical-record-system-a-day-after-bugs-disclosed/5314810",
+      "canonical": "https://www.theregister.com/security/2026/12/04/attackers-batter-open-source-medical-record-system-a-day-after-bugs-disclosed/5314810",
+      "summary": "If you use OpenEMR, update to the latest fixed version ASAP",
+      "published": "2026-12-04T21:50:23+00:00",
+      "source_id": "theregister",
+      "source": "The Register",
+      "category": "pc",
+      "tier": 2,
+      "kind": "news",
+      "score": 6,
+      "reasons": [
+        "+2 open source",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "aefbe5122325de33",
+      "title": "Here's why iPhone 18 production keeps getting delayed",
+      "url": "https://www.gsmarena.com/heres_why_iphone_18_production_keeps_getting_delayed-news-75779.php",
+      "canonical": "https://www.gsmarena.com/heres_why_iphone_18_production_keeps_getting_delayed-news-75779.php",
+      "summary": "Back in late November, a tipster on Weibo said mass production of the iPhone 18 and iPhone 18e had been pushed back to around New Year's Day. Today the same tipster says rising memory prices and some decisions by Apple's new CEO, John Ternus, have hit the standard model harder than expected. He says production of the standard iPhone 18 has been delayed several times, and the handset still hasn't e",
+      "published": "2026-12-04T22:28:02+00:00",
       "source_id": "gsmarena",
       "source": "GSMArena",
       "category": "smartphone",
       "tier": 1,
       "kind": "news",
-      "score": 13,
+      "score": 6,
       "reasons": [
-        "+4 unveil",
-        "+3 specs",
+        "+3 price",
+        "-3 ceo",
         "+3 tier1",
         "+3 fresh"
       ],
@@ -713,21 +435,219 @@
       "related_urls": []
     },
     {
-      "id": "6333d53dfecbcd70",
-      "title": "Minisforum Swaps Out Ryzen AI Max+ Pro 495 and Drops Price on Ryzen AI Max+ 495 Mini PC",
-      "url": "https://www.techpowerup.com/355501/minisforum-swaps-out-ryzen-ai-max-pro-495-and-drops-price-on-ryzen-ai-max-495-mini-pc",
-      "canonical": "https://www.techpowerup.com/355501/minisforum-swaps-out-ryzen-ai-max-pro-495-and-drops-price-on-ryzen-ai-max-495-mini-pc",
-      "summary": "The Minisforum MS-S1 Max mini PC has been available with the AMD Ryzen AI Max+ Pro 495 for since mid-October , with pricing on that model with 192 GB of unified memory and a 2 TB SSD reaching as high as $7,399. However, the mini PC maker has since updated its line-up to include the AMD Ryzen AI Max+ 495 (the non-Pro version of the same APU), simultaneously dropping the price of the mini PC with th",
-      "published": "2026-12-04T20:59:02+00:00",
-      "source_id": "techpowerup",
-      "source": "TechPowerUp",
-      "category": "pc",
+      "id": "534eef52bf5b5722",
+      "title": "微软发布 Win11 26320.10137 等预览版更新：重新推送自动隐藏任务栏功能",
+      "url": "https://www.ithome.com/1/037/318.htm",
+      "canonical": "https://www.ithome.com/1/037/318.htm",
+      "summary": "IT之家 12 月 5 日消息，微软昨天（12 月 4 日）发布博文，邀请 Beta 和 Experimental 频道的 Windows Insider 项目成员，测试适用于 Windows 11 的预览版更新。 本次推送的版本分别为： Beta 通道（26H2）：Build 26320.10137 Experimental 通道（26H2）：Build 26340.10147 Beta 通道（26H1）：Build 28020.3711 Experimental 通道（26H1）：Build 28120.3722 Experimental 通道（未来平台）：Build 29716.1001 IT之家附 Windows 11 改进进展如下： 1、重新推送自动隐藏任务栏功能 本次更新中， 改进后的自动隐藏任务栏功能重新面向用户推送 。该功能借助平板姿态任务栏支持，优化了动画效果与功能表现，",
+      "published": "2026-12-04T22:38:10+00:00",
+      "source_id": "ithome_cn",
+      "source": "IT之家（中国）",
+      "category": "weird",
       "tier": 1,
       "kind": "news",
-      "score": 13,
+      "score": 6,
       "reasons": [
-        "+3 price",
-        "+4 mini pc",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "135175447dfc5422",
+      "title": "派拉蒙遭黑客窃取 5.9TB 数据，员工认为公司信息保护不当对其发起集体诉讼",
+      "url": "https://www.ithome.com/1/037/321.htm",
+      "canonical": "https://www.ithome.com/1/037/321.htm",
+      "summary": "IT之家 12 月 5 日消息，据 Variety 报道，派拉蒙天空之舞（Paramount Skydancee，IT之家注：2025 年 8 月 7 日，全国娱乐、天空之舞传媒和派拉蒙全球合并后成立派拉蒙天空之舞公司）正面临一项拟议集体诉讼。相应诉讼指控该公司未能妥善保护员工个人信息，也没有及时通知数千名现任及前任员工其个人数据遭到泄露。 这起诉讼由一名前 CBS 新闻部门 IT 经理向纽约州联邦法院提起，涉及黑客组织 Inception 窃取派拉蒙天空之舞约 5.9 TB 数据一事。 诉讼文件指出，Inception 主要通过语音钓鱼（Voice Phishing）发动攻击，即冒充技术支持人员，通过电话诱骗受害者提供敏感信息，该组织此前还与针对 AMD、百事公司等企业的数据勒索事件有关联。 原告指控，派拉蒙未能建立足够完善的安全措施和管理体系，以应对其存在疏漏、甚至可能存在重大过失的信",
+      "published": "2026-12-04T22:38:51+00:00",
+      "source_id": "ithome_cn",
+      "source": "IT之家（中国）",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 6,
+      "reasons": [
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "09944af324465185",
+      "title": "Google AI Ultra users cry foul over 40% cut to usage limits",
+      "url": "https://www.androidauthority.com/gemini-ai-ultra-usage-reduction-3743159/",
+      "canonical": "https://www.androidauthority.com/gemini-ai-ultra-usage-reduction-3743159",
+      "summary": "Google appears to have quietly reduced Gemini usage limits for AI Ultra subscribers.",
+      "published": "2026-12-04T22:40:20+00:00",
+      "source_id": "androidauthority",
+      "source": "Android Authority",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 6,
+      "reasons": [
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "e14e09993ecb89c5",
+      "title": "消息称英特尔 Raptor Lake Next 处理器将与 Nova Lake-S 同场明年 2 月发布",
+      "url": "https://www.ithome.com/1/037/323.htm",
+      "canonical": "https://www.ithome.com/1/037/323.htm",
+      "summary": "IT之家 12 月 5 日消息，消息源 @jaykihn0 于 12 月 3 日在 X 平台发布推文，爆料称英特尔可能不会在 CES 2027 期间推出 Raptor Lake Next 桌面处理器， 可能会选择 2027 年 2 月随 Nova Lake-S 系列处理器一同发布。 Raptor Lake Next 被视作英特尔延续 LGA 1700 平台生命周期的重要举措。该系列将基于初代 Raptor Lake 设计，而非 Raptor Lake Refresh，最大亮点是同时支持 DDR4 与 DDR5 内存。在 DDR5 价格因全球内存供应紧张而大幅上涨的背景下，这一策略可为预算型装机用户和已有 DDR4 内存的用户提供更具性价比的升级选择。IT之家附上相关截图如下： 相比之下，Nova Lake-S 桌面平台仅支持 DDR5，英特尔自 Arrow Lake 起已全面转向 DDR5",
+      "published": "2026-12-04T22:50:16+00:00",
+      "source_id": "ithome_cn",
+      "source": "IT之家（中国）",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 6,
+      "reasons": [
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "ace7773f80255032",
+      "title": "Instagram 平台出现间歇性服务故障，用户无法正常发布内容",
+      "url": "https://www.ithome.com/1/037/324.htm",
+      "canonical": "https://www.ithome.com/1/037/324.htm",
+      "summary": "IT之家 12 月 5 日消息，据外媒 neowin 报道，近两天不少 Instagram 用户在网络上反映平台部分服务出现异常，导致用户无法正常发布帖子、上传快拍（Stories）等内容。 从故障监测平台的数据来看，截至报道发布时，Instagram 相关故障报告数量明显增加。 相比平时约 19 起的基准报告量，目前已有约 1000 起用户报告，表明此次异常具有一定影响范围 。 部分用户表示，虽然仍能正常浏览其他人的快拍和帖子，却无法查看或发布自己的内容。目前来看，此次故障呈现间歇性特征，尚未导致 Instagram 整个平台长时间无法访问。不过 Instagram 官方尚未就此进行回应。",
+      "published": "2026-12-04T22:54:06+00:00",
+      "source_id": "ithome_cn",
+      "source": "IT之家（中国）",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 6,
+      "reasons": [
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "a0f21c784ec04d28",
+      "title": "三星三折叠手机再进化，Galaxy Z Trifold2 研发提速",
+      "url": "https://www.ithome.com/1/037/325.htm",
+      "canonical": "https://www.ithome.com/1/037/325.htm",
+      "summary": "IT之家 12 月 5 日消息，科技媒体 sammyguru 昨日（12 月 4 日）发布博文 ，在贸易数据中挖掘发现 Galaxy Z TriFold 2 的踪迹，表明三星正在推进这款三折叠手机的研发。 记录日期为 2026 年 9 月 19 日，从韩国进口，内容为名为“Q9M MAIN LOWER PBA REV0.0”的手机用组装印刷电路板（PCB）。IT之家此前报道，Q9m 对应的就是三星三折叠手机 Galaxy Z Trifold 继任者，上市后预估名为 Galaxy Z Trifold2。 三星于 2025 年首次推出 Galaxy Z Trifold，采用三块屏幕面板和两个铰链。不过初代 Trifold 被视为较为实验性的产品，仅在韩国等少数市场发售，并未进入欧洲等更广泛的市场。 型号方面，初代 Trifold 的开发代号为 Q7m，基于 Galaxy Z Fold7（代号 ",
+      "published": "2026-12-04T22:58:50+00:00",
+      "source_id": "ithome_cn",
+      "source": "IT之家（中国）",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 6,
+      "reasons": [
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "bd6fbea0c6ef277d",
+      "title": "电脑硬件制造商芝奇官网遭黑客入侵，下载链接被篡改用于分发恶意软件",
+      "url": "https://www.ithome.com/1/037/326.htm",
+      "canonical": "https://www.ithome.com/1/037/326.htm",
+      "summary": "IT之家 12 月 5 日消息，据 BleepingComputer 报道，电脑硬件及外设制造商 G.SKILL （芝奇）官方网站昨日遭黑客入侵，攻击者篡改了网站上的软件下载链接，将用户引导至外部恶意域名以分发恶意软件。 据报道， G.SKILL 官方网站 gskill.com 上的部分软件下载链接遭到篡改，原本指向官方网站的下载地址被替换为外部域名 gskill [.]cfd。相应可疑域名于 2026 年 12 月 1 日通过 NiceNIC 注册，托管服务器位于匈牙利，对应 IP 地址为 91.219.238 [.]66。 具体来看，被篡改的下载链接指向 ZIP 压缩包，其中包含一个未经数字签名的 MSI 安装程序。该安装程序会将文件释放到名为“TechMaxliteTechSoft”的文件夹中，并配置为自动启动。 安全研究人员对一款伪装成 G.SKILL Trident Z Ligh",
+      "published": "2026-12-04T23:00:08+00:00",
+      "source_id": "ithome_cn",
+      "source": "IT之家（中国）",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 6,
+      "reasons": [
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "c95a692640b932e2",
+      "title": "德国慕尼黑医疗机构 Sonnen Gesundheitszentrum 遭黑客勒索软件攻击，22.5 万患者数据泄露",
+      "url": "https://www.ithome.com/1/037/327.htm",
+      "canonical": "https://www.ithome.com/1/037/327.htm",
+      "summary": "IT之家 12 月 5 日消息，据外媒 Borncity 报道，德国慕尼黑一家医疗机构 Sonnen Gesundheitszentrum（SOGZ）近日遭遇黑客网络攻击，攻击者窃取了约 22.5 万名患者的个人信息及医疗记录，并以此向运营方勒索赎金。 公开信息显示，慕尼黑 Sonnen Gesundheitszentrum 医疗中心提供血液凝固学、风湿病学、内分泌学、血液学及输血医学等医疗服务，该医疗中心还设有专门的血液凝固学实验室，并提供输血医学、脂质代谢异常等相关检查和诊疗服务。 综合《南德意志报》（Süddeutsche Zeitung），此次事件属于勒索软件攻击。攻击者成功入侵该医疗中心的 IT 系统，窃取内部数据，并以此向运营方实施勒索。不过目前尚不清楚攻击者的具体身份。 Sonnen Gesundheitszentrum 官方网站目前仅发布了一份日期为 2026 年 12 月",
+      "published": "2026-12-04T23:05:31+00:00",
+      "source_id": "ithome_cn",
+      "source": "IT之家（中国）",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 6,
+      "reasons": [
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "a864dd8ae9d4fea4",
+      "title": "OpenAI 布罗克曼内部发话：公司上市前要“向钱看”",
+      "url": "https://www.ithome.com/1/037/328.htm",
+      "canonical": "https://www.ithome.com/1/037/328.htm",
+      "summary": "IT之家 12 月 5 日消息，彭博社今天（12 月 5 日）发布博文，报道称 OpenAI 总裁格雷格 · 布罗克曼（Greg Brockman）当地时间本周四（12 月 3 日）向员工发送备忘录，表示公司将在 IPO 上市前调整重心， 不再把用户数量作为最重要的指标，转而优先推动近期营收增长，并将其作为“北极星”指标。 IT之家注：“北极星指标”（North Star Metric）是企业管理里的常用说法，指一家公司在特定阶段最看重的那一个核心指标。它像北极星一样，位置固定，能给团队指明方向，所有人的工作都要围绕它来判断对错、取舍优先级。 备忘录显示，OpenAI 今后将以“时间折现收入”作为最核心的考核指标。简单说，就是把未来能赚到的钱，按时间折算成现在的价值。布罗克曼要求，员工在启动任何项目之前，都要先算清楚这个项目会给公司带来多少收入。 他还指出，周活跃用户数这类指标只是“间接指",
+      "published": "2026-12-04T23:11:04+00:00",
+      "source_id": "ithome_cn",
+      "source": "IT之家（中国）",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 6,
+      "reasons": [
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "7ad5f2149d1d3479",
+      "title": "宝马拟推出手动挡 M2 CS Handschalter 汽车：2028 年 8 月投产、为现款 G87 系列车型收官",
+      "url": "https://www.ithome.com/1/037/330.htm",
+      "canonical": "https://www.ithome.com/1/037/330.htm",
+      "summary": "IT之家 12 月 5 日消息，近年来手动变速箱逐渐从普通家用车的常见配置，转变为高性能车型和小众驾驶爱好者的选择。如今，消费者仍可以在宝马 M3、保时捷 911 等车型上选择手动挡，但往往需要为此支付更高价格。 据 BMW BLOG 报道，宝马计划继续生产现款 M2（G87）至 2029 年 7 月，该公司同时计划推出一款搭载手动变速箱的 M2 CS Handschalter 车型，以此为现款 M2 车系画上句号。 这款车型预计将于 2028 年 8 月开始生产，定位类似于此前推出的 M3 CS Handschalter 。 目前，宝马已经为普通版 M2 提供 6 速手动变速箱，但性能更强、定位更加硬核的 M2 CS 暂时仅提供自动变速箱。此次传闻中的 M2 CS Handschalter，将延续宝马此前在 M3 CS 上采用的类似策略。 不过，这款 M2 CS Handschalter",
+      "published": "2026-12-04T23:18:17+00:00",
+      "source_id": "ithome_cn",
+      "source": "IT之家（中国）",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 6,
+      "reasons": [
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "3a0f1d482e99e890",
+      "title": "欧盟反垄断负责人力挺数字税：对科技巨头而言只是小钱，却能帮我们发展技术",
+      "url": "https://www.ithome.com/1/037/331.htm",
+      "canonical": "https://www.ithome.com/1/037/331.htm",
+      "summary": "IT之家 12 月 5 日消息，据路透社 4 日报道，欧盟反垄断事务负责人特雷莎 · 里韦拉力挺针对大型科技公司的数字税提案。她认为，这笔税款对科技巨头而言微不足道，却有望为欧洲技术投资提供助力。 欧洲理事会主席安东尼奥 · 科斯塔上个月重提欧盟委员会 2018 年提出的数字税方案。目前，欧盟各国政府正考虑将其作为一项新的收入来源，为欧盟政策提供资金。 欧盟各国对数字税意见不一。法国是最积极的支持者之一，苹果、谷歌、Meta 和微软均将欧洲总部设在爱尔兰，而爱尔兰反对征收数字税。 过去两年，里韦拉因谷歌、苹果和 Meta 违反欧盟竞争规则，对三家公司开出了 总额达数十亿欧元的罚款 。她认为，受益于欧盟单一市场的企业，也应为欧洲投资作出小额贡献，数字税正是这样的贡献。 里韦拉在领英发表博文称：“向大型科技公司征收 3% 的税？有人认为这是威胁。但对这些规模庞大的企业来说，这点钱 根本不算什么",
+      "published": "2026-12-04T23:21:15+00:00",
+      "source_id": "ithome_cn",
+      "source": "IT之家（中国）",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 6,
+      "reasons": [
         "+3 tier1",
         "+3 fresh"
       ],
@@ -735,156 +655,5 @@
       "related_urls": []
     }
   ],
-  "japan_launch": [
-    {
-      "title": "テュフ ラインランド ジャパン、国内初のPECB認定ISO/IEC 42001のトレーニングコースを開講",
-      "url": "https://prtimes.jp/main/html/rd/p/000000148.000005788.html",
-      "summary": "[テュフ ラインランド ジャパン株式会社] テュフ ラインランド ジャパン株式会社（本社：神奈川県横浜市、代表取締役社長：岡本 邦裕）は、AIマネジメントシステムの国際規格ISO/IEC 42001に対応した「PECB ISO/IEC 42001 Foundation」および「PECB ISO/I...",
-      "published": "2026-12-04T16:40:02+00:00",
-      "source": "PR TIMES",
-      "source_id": "prtimes",
-      "kind": "japan_launch",
-      "id": "7d4fb851167ae8a7"
-    },
-    {
-      "title": "【支援総額100万円突破！】自動調光バイザー×360°LEDライト搭載のスマートサイクルヘルメット「LinkedSafe S2」、CAMPFIREで好評公開中！",
-      "url": "https://prtimes.jp/main/html/rd/p/000000100.000184990.html",
-      "summary": "",
-      "published": "2026-12-04T09:00:02+00:00",
-      "source": "PR TIMES",
-      "source_id": "prtimes",
-      "kind": "japan_launch",
-      "id": "9e69f66afe8c2b57"
-    },
-    {
-      "title": "【受賞リリース】電動ワークチェアのLiberNovo、Makuake Award 2026にて「LiberNovo Omni」でMakuake Of The Year 2026を受賞",
-      "url": "https://prtimes.jp/main/html/rd/p/000000051.000168276.html",
-      "summary": "",
-      "published": "2026-12-04T07:00:07+00:00",
-      "source": "PR TIMES",
-      "source_id": "prtimes",
-      "kind": "japan_launch",
-      "id": "a2032e79a6034d76"
-    },
-    {
-      "title": "THULE、【Thule EnRoute】から、通常モデル比約9％の容量アップを実現した大容量48Lの軽量機内持ち込みスーツケースを新発売！（ブルーサイン認証）",
-      "url": "https://prtimes.jp/main/html/rd/p/000000609.000017505.html",
-      "summary": "",
-      "published": "2026-12-04T05:37:59+00:00",
-      "source": "PR TIMES",
-      "source_id": "prtimes",
-      "kind": "japan_launch",
-      "id": "381c85c7eda41a9b"
-    },
-    {
-      "title": "6色対応電子ペーパーのiPhoneケース「LogCase Full Colour」、Makuakeで12月15日から先行販売",
-      "url": "https://prtimes.jp/main/html/rd/p/000000001.000195940.html",
-      "summary": "",
-      "published": "2026-12-04T04:10:01+00:00",
-      "source": "PR TIMES",
-      "source_id": "prtimes",
-      "kind": "japan_launch",
-      "id": "d5b461c41a76304b"
-    },
-    {
-      "title": "腕時計ブランド「Angel Heart」は、サンリオの人気キャラクター「ポムポムプリン」の30周年を記念したコラボレーションウォッチを、12月4日(金)より予約開始、1月15日(金)に発売します。",
-      "url": "https://prtimes.jp/main/html/rd/p/000002083.000025284.html",
-      "summary": "",
-      "published": "2026-12-04T03:00:02+00:00",
-      "source": "PR TIMES",
-      "source_id": "prtimes",
-      "kind": "japan_launch",
-      "id": "ba12a798d0e5673b"
-    },
-    {
-      "title": "薄くて軽い台紙で、写真整理をもっと手軽に。「ライトアルバムROOST」が新発売",
-      "url": "https://prtimes.jp/main/html/rd/p/000000263.000098606.html",
-      "summary": "",
-      "published": "2026-12-04T02:30:01+00:00",
-      "source": "PR TIMES",
-      "source_id": "prtimes",
-      "kind": "japan_launch",
-      "id": "548d62587f844a37"
-    },
-    {
-      "title": "【iBasso】６DAC搭載ポータブルDAC/AMP『DC07Ultra』と10ドライバーハイブリッドイヤホン『EXEMPLAR』を2026年12月11日（金）より発売開始。",
-      "url": "https://prtimes.jp/main/html/rd/p/000000250.000139013.html",
-      "summary": "",
-      "published": "2026-12-04T02:00:02+00:00",
-      "source": "PR TIMES",
-      "source_id": "prtimes",
-      "kind": "japan_launch",
-      "id": "b828b8d0dc8120f9"
-    },
-    {
-      "title": "【TWISTURA】10BAドライバー構成を採用した新たなイヤホン『OMEGA』と、アップグレードケーブル『LUNARA・月輪』『Eos・黎明女神』を2026年12月11日（金）より発売開始。",
-      "url": "https://prtimes.jp/main/html/rd/p/000000249.000139013.html",
-      "summary": "",
-      "published": "2026-12-04T02:00:02+00:00",
-      "source": "PR TIMES",
-      "source_id": "prtimes",
-      "kind": "japan_launch",
-      "id": "9e6aa144bfc22fce"
-    },
-    {
-      "title": "レビックグローバル、AI時代の人財育成を支援する全8種類のeラーニング講座パッケージを販売開始",
-      "url": "https://prtimes.jp/main/html/rd/p/000000242.000093972.html",
-      "summary": "",
-      "published": "2026-12-04T02:00:02+00:00",
-      "source": "PR TIMES",
-      "source_id": "prtimes",
-      "kind": "japan_launch",
-      "id": "e32bab6fbf218793"
-    },
-    {
-      "title": "多彩なインタフェースで現場のIoT化を加速！産業用多機能ルータ「ST956」販売開始",
-      "url": "https://prtimes.jp/main/html/rd/p/000000021.000087711.html",
-      "summary": "",
-      "published": "2026-12-04T02:00:02+00:00",
-      "source": "PR TIMES",
-      "source_id": "prtimes",
-      "kind": "japan_launch",
-      "id": "9f9d93b3184255a0"
-    },
-    {
-      "title": "「ASRock SPIRITS」認証を取得したOZgaming PCをソフマップで販売開始！",
-      "url": "https://prtimes.jp/main/html/rd/p/000000018.000185677.html",
-      "summary": "",
-      "published": "2026-12-04T02:00:02+00:00",
-      "source": "PR TIMES",
-      "source_id": "prtimes",
-      "kind": "japan_launch",
-      "id": "6dcf4a89736cc151"
-    },
-    {
-      "title": "Makuake応援購入総額100万円を突破。USB-C給電のバッテリー充電器を、突然の大雪や立往生に備えて冬は車に。「SPEEDER Ignic Pocket」、Makuakeは1月25日(月)まで",
-      "url": "https://prtimes.jp/main/html/rd/p/000000423.000068824.html",
-      "summary": "",
-      "published": "2026-12-04T01:46:29+00:00",
-      "source": "PR TIMES",
-      "source_id": "prtimes",
-      "kind": "japan_launch",
-      "id": "32d053e144b5c2ea"
-    },
-    {
-      "title": "【新製品】OTTOCAST国内正規代理店から、楽天市場限定モデルの車載デバイス「Play2Video X」が発売",
-      "url": "https://prtimes.jp/main/html/rd/p/000000027.000111964.html",
-      "summary": "",
-      "published": "2026-12-04T01:00:02+00:00",
-      "source": "PR TIMES",
-      "source_id": "prtimes",
-      "kind": "japan_launch",
-      "id": "bd4a5db9dc3fed6f"
-    },
-    {
-      "title": "エゾ鹿革のヘルメットバッグ、CAMPFIREで12月4日プロジェクト開始。雪に濡れても自然乾燥、15インチPCも入る本革｜1kgを切る軽さで手入れ不要、北海道の一生モノ",
-      "url": "https://prtimes.jp/main/html/rd/p/000000006.000193555.html",
-      "summary": "",
-      "published": "2026-12-04T01:00:02+00:00",
-      "source": "PR TIMES",
-      "source_id": "prtimes",
-      "kind": "japan_launch",
-      "id": "2ba7e72edba5bb5d"
-    }
-  ]
+  "japan_launch": []
 }
