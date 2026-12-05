@@ -44,6 +44,11 @@ images:
   - url: "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1302/C157_CoreP4X_main_pictures_03.jpg"
     caption: 製品パッケージ。「Core P4X Development Kit」と表示されている
 credit: M5Stack 公式ドキュメント
+clips:
+- file: m5stack-corep4x-esp32-p4x-touch-controller/touch.mp4
+  caption: "2.64インチのタッチ画面（480×480・5点まで）"
+  credit: "M5Stack 公式 YouTube"
+  source: "https://www.youtube.com/watch?v=XcAgNce2lWI"
 sources:
   - title: CoreP4X（M5Stack公式ドキュメント）
     url: https://docs.m5stack.com/ja/core/CoreP4X

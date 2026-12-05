@@ -45,6 +45,19 @@ images:
   - url: "https://typixnode.com/assets/cyberdeck-open.png"
     caption: 上から見た図。画面の下側の側面にUSB-Aなどのポートが並ぶ（設計データのレンダリング）
 credit: TypixNode 公式製品ページ
+clips:
+- file: typixdeck-pro-palm-linux-pc-kickstarter/type.mp4
+  caption: "親指で打てる61キー（3.2インチのタッチ画面）"
+  credit: "TypixNode 公式 YouTube"
+  source: "https://www.youtube.com/watch?v=wawcijWPnX0"
+- file: typixdeck-pro-palm-linux-pc-kickstarter/inside.mp4
+  caption: "中身はラズパイ（CM4／CM5を差し替え）"
+  credit: "TypixNode 公式 YouTube"
+  source: "https://www.youtube.com/watch?v=wawcijWPnX0"
+- file: typixdeck-pro-palm-linux-pc-kickstarter/battery.mp4
+  caption: "起動の前から電池残量（ESP32-S3が電源を管理）"
+  credit: "TypixNode 公式 YouTube"
+  source: "https://www.youtube.com/watch?v=wawcijWPnX0"
 sources:
   - title: "TypixDeck Pro: A Palm-Sized Linux PC with a 61-Key Keyboard（Kickstarter。金額・支援者数は2026年12月5日時点）"
     url: https://www.kickstarter.com/projects/typixnode/typixdeck-a-palm-sized-linux-computer
