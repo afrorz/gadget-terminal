@@ -48,11 +48,12 @@ buy:
   giteki: 未取得
   note: 米国向けは9月下旬、欧州向けは9月初旬に香港から発送予定。国際送料・関税・為替が別に乗り、国内保証とサポート窓口は付かない。
 alternatives:
-- name: GEEKOM IT13 Max（Amazon.co.jp）
-  why: Panther Lake世代ではなくCore Ultra 9 185H搭載だが、国内法人（ギコム株式会社）による正規販売で技適の心配がなく、大容量ストレージ拡張と複数画面出力を今日から使える。
-  image: "https://geekom.jp/cdn/shop/files/IT13_Max.jpg?v=1785753746&width=2048"
-  url: https://www.amazon.co.jp/GT13-Pro-%E3%83%9F%E3%83%8BPC%E3%80%902025%E6%9C%80%E6%96%B0%E3%80%91%E7%AC%AC13%E4%B8%96%E4%BB%A3-SSD%EF%BC%88%E6%8B%A1%E5%BC%B5%E5%8F%AF%E8%83%BD%EF%BC%89%E9%AB%98%E6%80%A7%E8%83%BDmini-USB4%EF%BC%88Oculink%E3%82%88%E3%82%8A%E5%AE%89%E5%AE%9A%EF%BC%89/dp/B0F2LYFYBV
-  merchant: amazon
+- name: GEEKOM IT13 Max
+  why: Panther Lake世代ではなくCore Ultra 9 185H搭載だが、国内法人（ギコム株式会社）による正規販売で技適の心配がなく、大容量ストレージ拡張と複数画面出力を今日から使える。GEEKOMの日本の公式ストアでは、24GB＋512GBが掲載時点で119,900円、3年保証付き。
+  image: "https://cdn.shopify.com/s/files/1/0812/8377/6796/files/IT13MAX_3_56b2df6c-ec48-4ba6-9a8b-c0dbdd598b62.jpg"
+  url: https://geekom.jp/products/geekom-ai-minipc-it13max
+  merchant: a8_geekom
+  picked: 2026-12-05
 japan:
   status: 発売済み
   checked: 2026-11-07
