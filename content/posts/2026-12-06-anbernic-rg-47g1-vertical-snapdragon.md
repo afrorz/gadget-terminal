@@ -40,6 +40,15 @@ images:
   - url: "https://anbernic.com/cdn/shop/files/RG-47G1-1040x660.jpg?v=1795763900&width=1400"
     caption: 黄・黒・紫の3色。縦長の筐体で、画面の下に十字キー、右にフェイスボタン、中央寄りに左右対称のスティックが並ぶ
 credit: ANBERNIC 公式サイト
+clips:
+- file: anbernic-rg-47g1-vertical-snapdragon/spin.mp4
+  caption: "縦長の携帯機に冷却ファン（ANBERNIC RG 47G1）"
+  credit: "ANBERNIC 公式 YouTube"
+  source: "https://www.youtube.com/watch?v=SaDxlvqTYo8"
+- file: anbernic-rg-47g1-vertical-snapdragon/hz.mp4
+  caption: "4:3の画面が最大120Hz（4.7型）"
+  credit: "ANBERNIC 公式 YouTube"
+  source: "https://www.youtube.com/watch?v=SaDxlvqTYo8"
 sources:
   - title: ANBERNIC RG 47G1 | Look Back. Press Start.（公式ブログ）
     url: https://anbernic.com/blogs/news/anbernic-rg-47g1-first-look

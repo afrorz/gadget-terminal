@@ -47,6 +47,15 @@ images:
   - url: "https://kospet.com/cdn/shop/files/M5-Black_4.webp?v=1795604830&width=800"
     caption: Tank M5（ブラック）。角形ケースで、画面にはダイブ用のウォッチフェイスが出ている
 credit: KOSPET 公式ストア
+clips:
+- file: kospet-tank-t5-m5/dust.mp4
+  caption: "腕時計で45m潜れる（KOSPET Tank T5／M5）"
+  credit: "KOSPET 公式 YouTube"
+  source: "https://www.youtube.com/watch?v=zf47NqeuOaQ"
+- file: kospet-tank-t5-m5/terrain.mp4
+  caption: "山の地形図をオフラインで（デュアルバンドGPS）"
+  credit: "KOSPET 公式 YouTube"
+  source: "https://www.youtube.com/watch?v=zf47NqeuOaQ"
 sources:
   - title: KOSPET Tank T5 Smartwatch（公式）
     url: https://kospet.com/products/kospet-tank-t5-smartwatch
