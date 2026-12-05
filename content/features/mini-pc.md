@@ -19,9 +19,18 @@ products:
     spec:
       使い方: "事務・ネット"
       CPU: "Ryzen 5 3500U"
-      メモリ（構成の例）: "16GB（差し込み式）"
-      大きさ・重さ: "重さ284g"
+      メモリ（構成の例）: "16GB（最大32GB）"
+      大きさ・重さ: "103×98×42mm・284g"
       技適: "総務省に登録あり"
+    specs:
+      CPU: "Ryzen 5 3500U（4コア8スレッド、最大3.7GHz）"
+      グラフィック: "Radeon Vega 8"
+      メモリ: "DDR4 SO-DIMM×2、16GB（最大32GB）"
+      ストレージ: "M.2 2280 PCIe 3.0 SSD 512GB（差し込み口2つ）"
+      映像出力: "HDMI 2.1・DisplayPort 1.4・USB-Cの3画面"
+      Wi-Fi: "Wi-Fi 5・Bluetooth 5.0"
+      有線LAN: "2.5ギガ×1"
+      大きさ・重さ: "103×98×42mm・284g"
     image: "https://cdn.shopify.com/s/files/1/0718/4518/3540/files/G10.png"
     credit: GMKtec 公式ストア（日本）
     images:
@@ -50,6 +59,15 @@ products:
       メモリ（構成の例）: "8GB（**増やせない**）"
       大きさ・重さ: "0.47L"
       技適: "本体は確認できず"
+    specs:
+      CPU: "Core 3 プロセッサー 304（5コア5スレッド、最大4.3GHz）"
+      グラフィック: "インテル グラフィックス"
+      メモリ: "LPDDR5x 8GB（基板に固定、**増やせない**）"
+      ストレージ: "UFS 3.1 256GB＋M.2 2280の差し込み口1つ（最大8TB）"
+      映像出力: "HDMI 2.1×2・USB4（4Kを最大3画面）"
+      Wi-Fi: "Wi-Fi 6E・Bluetooth 5.4"
+      有線LAN: "2.5ギガ×2"
+      大きさ: "112×112×37mm（0.47L）"
     image: "https://cdn.shopify.com/s/files/1/0498/1296/3494/files/M2_SLIM_HIU.jpg"
     credit: MINISFORUM 公式ストア（日本）
     images:
@@ -77,6 +95,15 @@ products:
       メモリ（構成の例）: "16GB（最大64GB）"
       大きさ・重さ: "112×112×37mm・429g"
       技適: "公式に記載"
+    specs:
+      CPU: "Ryzen 5 7530U（6コア12スレッド、最大4.5GHz）"
+      グラフィック: "Radeon Vega 7"
+      メモリ: "DDR4 SO-DIMM 16GB（最大64GB）"
+      ストレージ: "M.2 2280 NVMe SSD 1TB（最大4TB）＋M.2 2242 SATAの差し込み口（最大1TB）"
+      映像出力: "最大4画面"
+      Wi-Fi: "Wi-Fi 6・Bluetooth 5.4"
+      有線LAN: "2.5ギガ×1"
+      大きさ・重さ: "112.4×112.4×37mm・429.3g"
     image: "https://cdn.shopify.com/s/files/1/0812/8377/6796/files/A5_pro_2026.jpg"
     credit: GEEKOM 公式ストア（日本）
     images:
@@ -105,6 +132,15 @@ products:
       メモリ（構成の例）: "24GB（**増やせない**）"
       大きさ・重さ: "136×132×50mm・832g"
       技適: "公式に記載・総務省に登録"
+    specs:
+      CPU: "Core Ultra 9 185H（16コア22スレッド、最大5.1GHz）"
+      グラフィック: "インテル Arc グラフィックス"
+      メモリ: "LPDDR5 24GB（基板に固定、**増やせない**）"
+      ストレージ: "NVMe Gen 4 SSD 512GB（最大2TB）＋M.2 2242の差し込み口（最大1TB）"
+      映像出力: "USB4・HDMI 2.0（最大4画面、8Kまで）"
+      Wi-Fi: "Wi-Fi 7・Bluetooth 5.4"
+      有線LAN: "2.5ギガ×2"
+      大きさ・重さ: "136×132×50.1mm・832.1g"
     image: "https://cdn.shopify.com/s/files/1/0812/8377/6796/files/IT13MAX_3_56b2df6c-ec48-4ba6-9a8b-c0dbdd598b62.jpg"
     credit: GEEKOM 公式ストア（日本）
     images:
@@ -131,6 +167,16 @@ products:
       メモリ（構成の例）: "16GB（最大128GB）"
       大きさ・重さ: "重さ約920g"
       技適: "総務省に登録あり"
+    specs:
+      CPU: "Ryzen 7 H 255（8コア16スレッド、最大4.9GHz）"
+      グラフィック: "Radeon 780M"
+      メモリ: "DDR5 SO-DIMM 16GB（最大128GB）"
+      ストレージ: "M.2 2280の差し込み口3つ"
+      映像出力: "HDMI 2.1・DisplayPort 1.4・USB4・USB-C（最大4画面）"
+      Wi-Fi: "Wi-Fi 6E・Bluetooth 5.2"
+      有線LAN: "2.5ギガ×2"
+      そのほか: "OCuLink（外付けのグラフィックボード用）"
+      重さ: "約920g"
     image: "https://cdn.shopify.com/s/files/1/0718/4518/3540/files/1.495_1.jpg"
     credit: GMKtec 公式ストア（日本）
     images:
@@ -159,6 +205,16 @@ products:
       メモリ（構成の例）: "32GB（最大128GB）"
       大きさ・重さ: "195×195×43mm・1.5kg"
       技適: "確認できず"
+    specs:
+      CPU: "Ryzen AI 9 HX 370（12コア24スレッド）"
+      グラフィック: "Radeon 890M"
+      メモリ: "DDR5 SO-DIMM 32GB（最大128GB）"
+      ストレージ: "SSD 1TB、M.2 2280 PCIe 4.0の差し込み口3つ（各4TBまで）"
+      映像出力: "HDMI 2.1・DisplayPort 2.0・USB4×2（8Kまで）"
+      Wi-Fi: "Wi-Fi 7・Bluetooth 5.4"
+      有線LAN: "2.5ギガ×2"
+      そのほか: "OCuLink、指紋認証、スピーカー2つ、電源内蔵"
+      大きさ・重さ: "195×195×42.5mm・1.5kg"
     image: "https://cdn.shopify.com/s/files/1/0498/1296/3494/files/X1_PRO_B.png"
     credit: MINISFORUM 公式ストア（日本）
     images:
@@ -188,6 +244,15 @@ products:
       メモリ（構成の例）: "64GB（**増やせない**）"
       大きさ・重さ: "193×186×77mm"
       技適: "証明書を公開・総務省に登録"
+    specs:
+      CPU: "Ryzen AI Max+ 395（16コア32スレッド、最大5.1GHz）"
+      グラフィック: "Radeon 8060S"
+      メモリ: "LPDDR5X-8000 64GB（基板に固定、**増やせない**）"
+      ストレージ: "PCIe 4.0 M.2 2280 SSD 1TB（差し込み口2つ）"
+      映像出力: "HDMI 2.1・DisplayPort 1.4・USB4（最大4画面、8Kまで）"
+      Wi-Fi: "Wi-Fi 7・Bluetooth 5.4"
+      有線LAN: "2.5ギガ"
+      大きさ: "193×185.8×77mm"
     image: "https://cdn.shopify.com/s/files/1/0718/4518/3540/files/8_3.jpg"
     credit: GMKtec 公式ストア（日本）
     images:

@@ -2111,6 +2111,9 @@ def feature_product(s: dict, item: dict, n: int = 0) -> tuple[str, bool]:
                f'<div class="fp-buys">{buy}</div>'
                f'<p class="fp-cta-note">価格・在庫・ポイントは変わることがあります。リンク先で確かめてください。</p></div></div>')
 
+    # 主な仕様(specs: {項目: 値})。CPU・メモリ・Wi-Fi などを事実の箱に並べる(2026-12-05 本人「基本的なスペックを載せたい」)
+    specs_rows = "".join(f'    <dt>{html.escape(str(k))}</dt><dd>{bold_em(str(v))}</dd>'
+                         for k, v in (item.get("specs") or {}).items())
     return f"""
 <section class="fp fp-{tone}" id="p{n:02d}">
   <header class="fp-head">
@@ -2123,6 +2126,7 @@ def feature_product(s: dict, item: dict, n: int = 0) -> tuple[str, bool]:
   <div class="fp-box">
   {cta}
   <dl class="fp-meta">
+{specs_rows}
     <dt>買えるところ</dt><dd>{where or "&mdash;"}</dd>
 {cert_row}
   </dl>
