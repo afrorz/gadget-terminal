@@ -355,6 +355,7 @@ MERCHANT_HOSTS = {
     "a8_gmktec": ("jp.gmktec.com",),
     "a8_huawei": ("consumer.huawei.com",),
     "a8_switchbot": ("switchbot.jp",),
+    "a8_geekom": ("geekom.jp",),
     # 商品ページへのリンクが作れず、トップページ行きだけ(site.yaml のテンプレートに {url} が無い)
     "a8_earfun": ("myearfun.com",),
 }
