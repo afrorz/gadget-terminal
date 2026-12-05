@@ -1,47 +1,57 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "days": 7,
  "source": "GA4",
  "paths": [
   {
    "path": "/posts/figurobot-fr-nia.html",
    "visits": 142,
-   "views": 184
+   "views": 188
   },
   {
    "path": "/posts/insta360-ace-pro-3-lens-mod-autofocus.html",
-   "visits": 48,
-   "views": 45
+   "visits": 51,
+   "views": 47
   },
   {
-   "path": "/posts/pliavo-folding-piano-kickstarter.html",
-   "visits": 24,
+   "path": "/posts/wobkey-rainy75-v2-8k-keyboard.html",
+   "visits": 28,
    "views": 25
   },
   {
    "path": "/posts/keychron-f6-ultra-se-kaz-keypad.html",
-   "visits": 23,
-   "views": 22
+   "visits": 27,
+   "views": 26
   },
   {
-   "path": "/posts/innioasis-y2-click-wheel-player.html",
-   "visits": 20,
-   "views": 23
-  },
-  {
-   "path": "/posts/unihertz-titan-2-elite-white.html",
+   "path": "/posts/nothing-ear-note-ai-recorder.html",
    "visits": 19,
    "views": 20
   },
   {
-   "path": "/posts/nothing-ear-note-ai-recorder.html",
-   "visits": 17,
+   "path": "/posts/innioasis-y2-click-wheel-player.html",
+   "visits": 16,
    "views": 18
   },
   {
-   "path": "/posts/huawei-watch-air.html",
+   "path": "/posts/enough-phone-small-5g-removable-battery.html",
+   "visits": 16,
+   "views": 17
+  },
+  {
+   "path": "/posts/pliavo-folding-piano-kickstarter.html",
+   "visits": 15,
+   "views": 17
+  },
+  {
+   "path": "/posts/unihertz-titan-2-elite-white.html",
    "visits": 12,
-   "views": 14
+   "views": 12
+  },
+  {
+   "path": "/posts/asus-nuc-16-pro-panther-lake-us-store.html",
+   "visits": 11,
+   "views": 12
   },
   {
    "path": "/posts/fosi-audio-dap-neo-ipod-style-player.html",
@@ -59,12 +69,12 @@
    "views": 11
   },
   {
-   "path": "/posts/asus-nuc-16-pro-panther-lake-us-store.html",
+   "path": "/posts/vivifocal-s1-autofocus-glasses-kickstarter.html",
    "visits": 10,
    "views": 11
   },
   {
-   "path": "/posts/motorola-signature-27.html",
+   "path": "/posts/lofree-flow-lite-2-low-profile-keyboard.html",
    "visits": 10,
    "views": 10
   },
@@ -74,33 +84,23 @@
    "views": 9
   },
   {
+   "path": "/posts/abxylute-m5-m6-magnetic-controllers.html",
+   "visits": 9,
+   "views": 11
+  },
+  {
    "path": "/posts/nitecore-utl19-flashlight-utility-blade.html",
    "visits": 9,
    "views": 10
   },
   {
-   "path": "/posts/lofree-flow-lite-2-low-profile-keyboard.html",
-   "visits": 9,
-   "views": 9
-  },
-  {
-   "path": "/posts/abxylute-m5-m6-magnetic-controllers.html",
-   "visits": 8,
-   "views": 9
-  },
-  {
-   "path": "/posts/kodak-slidetag-eink-tracker.html",
+   "path": "/posts/awol-luxvision-optical-shift-ust.html",
    "visits": 8,
    "views": 8
   },
   {
-   "path": "/posts/kickstarter-odd-gadgets-roundup.html",
-   "visits": 7,
-   "views": 8
-  },
-  {
-   "path": "/posts/vivifocal-s1-autofocus-glasses-kickstarter.html",
-   "visits": 7,
+   "path": "/posts/motorola-signature-27.html",
+   "visits": 8,
    "views": 8
   }
  ]
