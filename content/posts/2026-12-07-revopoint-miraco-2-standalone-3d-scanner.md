@@ -34,6 +34,15 @@ images:
 - url: "https://i.kickstarter.com/assets/055/923/196/e358183d19b48426e97279869186744a_original.png?fit=scale-down&origin=ugc&q=100&v=1794911466&width=700&sig=%2Frl%2BQUCXTb97bNlC9cRqpYjtjy5X%2BdI9RZUC1NrIrCc%3D"
   caption: 本体の前面と背面。前面に2つのカメラとレーザーの窓が並び、背面に大きなタッチ画面（恐竜の骨格をスキャンしている画面）がある
 credit: Revopoint 公式Kickstarterプロジェクトページ
+clips:
+- file: revopoint-miraco-2-standalone-3d-scanner/front.mp4
+  caption: "0.02mmを手持ちで測る（Revopoint MIRACO 2）"
+  credit: "Revopoint Japan 公式 YouTube"
+  source: "https://www.youtube.com/watch?v=8A-gBVnNY24"
+- file: revopoint-miraco-2-standalone-3d-scanner/hold.mp4
+  caption: "重さ960g電池は約3時間"
+  credit: "Revopoint Japan 公式 YouTube"
+  source: "https://www.youtube.com/watch?v=8A-gBVnNY24"
 sources:
 - title: "Revopoint MIRACO 2 Standalone 3D Scanner（Kickstarter。金額・支援者数は2026年12月7日時点）"
   url: https://www.kickstarter.com/projects/revopoint3d/revopoint-miraco-2-standalone-3d-scanner
