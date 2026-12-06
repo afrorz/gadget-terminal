@@ -3619,13 +3619,38 @@ def render_media(site: dict, posts: list[dict]) -> str:
       </ul>
       <p>数字はこのページを作り直すたびに記事のデータから数えています。閲覧数などはお問い合わせいただければお答えします。</p>
 
-      <h2>取り上げやすくなる情報</h2>
+      <h2>お受けしていること</h2>
+      <ul>
+        <li><strong>製品情報をもとにした記事(無料)</strong>
+        資料・公式の画像をいただければ、編集部が構成して日本語の記事にします。載せるかどうかは下の掲載基準で判断します。</li>
+        <li><strong>実機レビュー(無料)</strong>
+        製品の提供または貸し出しをいただければ、実際に使ってレビュー記事にします。</li>
+        <li><strong>【PR】の記事・告知(有料)</strong>
+        キャンペーンの告知など、報酬を受けて出す記事です。内容と料金はご相談のときに資料でご案内します。</li>
+      </ul>
+
+      <h2>クラウドファンディングを準備中の方へ</h2>
+      <p><strong>キャンペーン開始の2週間前までにご連絡いただければ、開始日に合わせて日本語の記事を出せるよう準備します。</strong>
+      解禁日(エンバーゴ)は守ります。開始後のご連絡でも、掲載基準に合えば記事にします。</p>
+      <p>日本からの支援は、日本語で読めるページがあるかどうかで大きく変わります。開始と同時に日本語の記事があれば、
+      日本で製品名を検索した人がそのまま支援のページへ進めます。</p>
+
+      <h2>掲載したあとにお渡しする数字</h2>
+      <p>記事を出した製品のメーカー・広報の方には、ご希望があれば次の数字をお伝えします。</p>
+      <ul>
+        <li>記事が読まれた回数</li>
+        <li>記事から購入先・クラウドファンディングのページへ移った回数</li>
+        <li>日本上陸アラートに登録した読者の数</li>
+      </ul>
+
+      <h2>ご連絡のときに書いていただきたいこと</h2>
       <p>次のものがそろっていると、記事にしやすくなります。日本語の資料が無くても構いません(英語で大丈夫です)。</p>
       <ul>
         <li>価格・発売時期・仕様の一次情報(公式ページ・クラウドファンディングのページ・プレスキット)</li>
         <li>記事に使ってよい公式の画像・動画</li>
+        <li>掲載を希望する時期と、解禁日があればその日時</li>
         <li>日本での展開の予定(発売・国内クラウドファンディング・代理店)と、技適の取得予定</li>
-        <li>実機の提供・貸し出しの可否(いただければレビュー記事にします)</li>
+        <li>実機の提供・貸し出しの可否と、貸し出しの場合は返送の方法</li>
       </ul>
 
       <h2>掲載基準</h2>
@@ -3649,8 +3674,18 @@ def render_media(site: dict, posts: list[dict]) -> str:
       無表記の記事はすべて編集部の独立した判断によるものです。報酬の有無にかかわらず、
       技適・PSE の適合状況や入手性についての記載は変えません。</p>
 
+      <h2>お受けしていないこと</h2>
+      <ul>
+        <li>【PR】の表記をしない掲載</li>
+        <li>公開前の記事の確認・修正(事実の誤りのご指摘には公開後に対応します)</li>
+        <li>技適・PSE・入手性の書き方を変えるご依頼</li>
+        <li>リンクの売り買い・相互リンク</li>
+        <li>投資・暗号資産・ギャンブルに関わるもの</li>
+      </ul>
+
       <h2>ご連絡方法</h2>
-      <p>製品情報・プレスリリース・取材のご連絡は下記までお願いします。掲載の可否は上記の基準に沿って編集部が判断します。</p>
+      <p>製品情報・プレスリリース・取材のご連絡は下記までお願いします。掲載の可否は上記の基準に沿って編集部が判断します。
+      お返事はおおむね3営業日以内にお送りします。</p>
       <ul>
         <li>製品情報・取材： <a href="mailto:{press}">{press}</a></li>
         <li>その他のお問い合わせ： <a href="mailto:{contact}">{contact}</a></li>
@@ -3668,7 +3703,13 @@ def render_media(site: dict, posts: list[dict]) -> str:
         certification). English is fine.</li>
         <li>Send us a review unit and we will use it and publish a hands-on review, including any downsides we find.
         The review is not shown to you before publication, and it is labeled as a provided unit.</li>
-        <li>Editorial coverage is decided by our editors under the criteria above. Paid content, if any, is always labeled [PR].</li>
+        <li><strong>Launching on Kickstarter or Indiegogo?</strong> Contact us at least two weeks before launch and we will
+        prepare a Japanese article to go live on your launch day. We honor embargoes.</li>
+        <li>After publication, we can share how many people read the article, clicked through to your store or campaign page,
+        and signed up for our Japan launch alert.</li>
+        <li>Editorial coverage and hands-on reviews are free and decided by our editors under the criteria above.
+        Paid content is available on request and is always labeled [PR].</li>
+        <li>We usually reply within three business days.</li>
         <li>Contact: <a href="mailto:{press}">{press}</a></li>
       </ul>
       </div>
