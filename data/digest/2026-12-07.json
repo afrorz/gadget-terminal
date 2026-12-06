@@ -1,0 +1,682 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T06:31:27.294852+09:00",
+  "stats": {
+    "fetched": 754,
+    "unique": 714,
+    "new": 205,
+    "clusters": 202,
+    "selected": 30
+  },
+  "items": [
+    {
+      "id": "a5ac6d6e5b1895a6",
+      "title": "Mangmi unveils Air X Pro gaming handheld with Snapdragon 865 & 8GB RAM, arriving December 10",
+      "url": "https://www.gizmochina.com/2026/12/06/mangmi-air-x-pro-handheld-unveiled-specs-price/",
+      "canonical": "https://www.gizmochina.com/2026/12/06/mangmi-air-x-pro-handheld-unveiled-specs-price",
+      "summary": "Mangmi has officially unveiled its latest Android gaming handheld, the Air X Pro. It is set to launch globally on December 10 at a retail price of $199.99, with an early-bird offer bringing the price down to $178.99. In China, the handheld is priced at 1,199 yuan. Mangmi Air X Pro Specifications Under the hood, [&#8230;] The post Mangmi unveils Air X Pro gaming handheld with Snapdragon 865 8GB RAM",
+      "published": "2026-12-06T15:22:09+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 25,
+      "reasons": [
+        "+4 unveil",
+        "+3 launch",
+        "+3 official",
+        "+3 price",
+        "+4 handheld",
+        "+2 snapdragon",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "8ecc510df592460e",
+      "title": "A modular smartphone with a de-Googled OS, a $25 E Ink Dev Kit, and a Cyberdeck that runs on power tool batteries: Liliputing News Roundup",
+      "url": "https://liliputing.com/a-modular-smartphone-with-a-de-googled-os-a-25-e-ink-dev-kit-and-a-cyberdeck-that-runs-on-power-tool-batteries-liliputing-news-roundup/",
+      "canonical": "https://liliputing.com/a-modular-smartphone-with-a-de-googled-os-a-25-e-ink-dev-kit-and-a-cyberdeck-that-runs-on-power-tool-batteries-liliputing-news-roundup",
+      "summary": "The new AYN Odin3 Portal is a 1 pound (450 gram) Android gaming handheld with a Qualcomm Dragonwing Q8 processor, 9,000 mAh battery, active cooling, hall-effect joysticks • The Arduino VENTUNO Q launched for a $299 promo price in August, but it's getting a price hike to $399 for its retail price • This custom cyberdeck takes the guts of a mini PC and stuffs them into a 3D printed case with a custo",
+      "published": "2026-10-20T19:26:05+00:00",
+      "source_id": "liliputing",
+      "source": "Liliputing",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 16,
+      "reasons": [
+        "+3 launch",
+        "+3 price",
+        "+4 mini pc",
+        "+4 handheld",
+        "+4 e ink",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "7ef7a5dce7147857",
+      "title": "Samsung Galaxy A18 5G to launch in three familiar colors",
+      "url": "https://www.gsmarena.com/samsung_galaxy_a18_5g_to_launch_in_three_familiar_colors-news-75788.php",
+      "canonical": "https://www.gsmarena.com/samsung_galaxy_a18_5g_to_launch_in_three_familiar_colors-news-75788.php",
+      "summary": "Samsung launched the Galaxy A18 4G back in September, and just a few days ago a certification revealed the charging speed of its still-unannounced 5G sibling. Now the official color options for the Galaxy A18 5G have reportedly been outed. The phone is said to be launching globally in Blue, Black, and Silver. As usual, color availability may vary by market, so some regions might not get all three ",
+      "published": "2026-12-06T15:16:03+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 15,
+      "reasons": [
+        "+3 announced",
+        "+3 launch",
+        "+3 official",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "44e7c4df9d1ed5c9",
+      "title": "Microsoft PowerToys, Lenovo Think Centre X Ultra, and the Motorola T900 Pager Becomes A Modern Communicator: Liliputing News Roundup",
+      "url": "https://liliputing.com/microsoft-powertoys-lenovo-think-centre-x-ultra-and-the-motorola-t900-pager-becomes-a-modern-communicator-liliputing-news-roundup/",
+      "canonical": "https://liliputing.com/microsoft-powertoys-lenovo-think-centre-x-ultra-and-the-motorola-t900-pager-becomes-a-modern-communicator-liliputing-news-roundup",
+      "summary": "The Lenovo ThinkCentre X Ultra is a mini PC with support for up to Ryzen AI Max+ PRO 495 • This DIY project turns classic Motorola T900 pager with a QWERTY keyboard and monochrome LCD display into a modern communications device with an ES32-S3 for WiF, Bluetooth, and eventually LoRa and Meshtastic • MindRove taking pre-orders for a TypeAir \"wearable keyboard\" that's a Bluetooth input device for se",
+      "published": "2026-10-21T19:10:41+00:00",
+      "source_id": "liliputing",
+      "source": "Liliputing",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 13,
+      "reasons": [
+        "+4 pre-order",
+        "+4 mini pc",
+        "+4 wearable",
+        "+3 keyboard",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "c8b2bc690efa8917",
+      "title": "Oppo Find X10 gets a new Olive Green colour in the UK, arriving December 10",
+      "url": "https://www.gizmochina.com/2026/12/06/oppo-find-x10-gets-a-new-olive-green-colour-in-the-uk-arriving-december-10/",
+      "canonical": "https://www.gizmochina.com/2026/12/06/oppo-find-x10-gets-a-new-olive-green-colour-in-the-uk-arriving-december-10",
+      "summary": "According to an official post from Oppo UK on X, the Find X10 will gain an Olive Green colourway starting December 10. The post Oppo Find X10 gets a new Olive Green colour in the UK, arriving December 10 appeared first on Gizmochina .",
+      "published": "2026-12-06T08:49:31+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 13,
+      "reasons": [
+        "+3 official",
+        "+3 tier1",
+        "+3 fresh",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "Notebookcheck (Smartphone)"
+      ],
+      "related_urls": [
+        "https://www.notebookcheck.net/A-new-Oppo-Find-X10-is-launching-in-the-UK.1469409.0.html"
+      ]
+    },
+    {
+      "id": "d31f2ea992e53c21",
+      "title": "Our best look yet at Motorola’s upcoming, compact flagship",
+      "url": "https://www.notebookcheck.net/Our-best-look-yet-at-Motorola-s-upcoming-compact-flagship.1470055.0.html",
+      "canonical": "https://www.notebookcheck.net/Our-best-look-yet-at-Motorola-s-upcoming-compact-flagship.1470055.0.html",
+      "summary": "It already appeared in a few leaks, but presents itself in official press images without any annoying watermarks for the first time now. The Motorola Razr Flex 27 will take on the Samsung Galaxy Z Fold 8 and Apple’s iPhone Duo early next year, with both a smaller footprint and likely a cheaper launch price.",
+      "published": "2026-12-06T13:32:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 13,
+      "reasons": [
+        "+3 launch",
+        "+3 official",
+        "+3 price",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "867f078ee3c98531",
+      "title": "Next-gen Linux smartphone gets more powerful RISC-V processor at no extra cost",
+      "url": "https://www.notebookcheck.net/Next-gen-Linux-smartphone-gets-more-powerful-RISC-V-processor-at-no-extra-cost.1469900.0.html",
+      "canonical": "https://www.notebookcheck.net/Next-gen-Linux-smartphone-gets-more-powerful-RISC-V-processor-at-no-extra-cost.1469900.0.html",
+      "summary": "Purism has confirmed that its upcoming Librem 5 v2 Linux smartphone will feature the SpacemiT K3 RISC-V processor instead of the K1. Despite the hardware upgrade, the crowdfunding price remains unchanged at $1,599.",
+      "published": "2026-12-06T14:07:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 13,
+      "reasons": [
+        "+6 crowdfunding",
+        "+3 price",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "06eb6f8079f3afc8",
+      "title": "Intel Core 2000 \"Raptor Lake-S Next\" Desktop Specs Leak",
+      "url": "https://www.techpowerup.com/355536/intel-core-2000-raptor-lake-s-next-desktop-specs-leak",
+      "canonical": "https://www.techpowerup.com/355536/intel-core-2000-raptor-lake-s-next-desktop-specs-leak",
+      "summary": "After sharing the Core 2000HX mobile lineup , leaker Jaykihn has also posted the desktop side of Intel's Raptor Lake Next family. It reportedly consists of four chips, and the Core 9 is surprisingly missing from the stack. The Core 7 2700 sits at the top of the lineup, followed by the Core 5 2650K, Core 5 2400, and Core 5 2400F. So it looks like Intel moving to a 4-digit naming scheme didn't make ",
+      "published": "2026-12-06T21:21:39+00:00",
+      "source_id": "techpowerup",
+      "source": "TechPowerUp",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 13,
+      "reasons": [
+        "+3 specs",
+        "+3 tier1",
+        "+3 fresh",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "Wccftech"
+      ],
+      "related_urls": [
+        "https://www.techpowerup.com/355533/intel-core-2000hx-raptor-lake-hx-next-specs-leak-reportedly-arriving-in-q2-2027",
+        "https://wccftech.com/intel-raptor-lake-next-core-2000-desktop-mobile-cpu-family-leak/"
+      ]
+    },
+    {
+      "id": "e6800f33e8bf4035",
+      "title": "Compact fanless mini PC unveiled with up to 64 GB DDR5 RAM and lots of ports",
+      "url": "https://www.notebookcheck.net/Silent-fanless-mini-PC-unveiled-with-up-to-64-GB-DDR5-RAM-and-lots-of-ports.1469403.0.html",
+      "canonical": "https://www.notebookcheck.net/Silent-fanless-mini-PC-unveiled-with-up-to-64-GB-DDR5-RAM-and-lots-of-ports.1469403.0.html",
+      "summary": "ASRock has introduced new fanless mini PCs powered by Intel's latest Wildcat Lake CPUs. Named the iBox-320 and iBox-304, the new systems come equipped with up to 64 GB RAM and lots of I/O.",
+      "published": "2026-12-06T00:17:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 12,
+      "reasons": [
+        "+4 unveil",
+        "+4 mini pc",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "da46d89a09feab15",
+      "title": "Intel Moon Lake could replace Intel N100/N150, crowdfunding begins for a USB dock made of Framework Expansion cards, and Tuxedo launches a Linux mini PC with Intel Panther Lake: Liliputing News Roundup",
+      "url": "https://liliputing.com/intel-moon-lake-could-replace-intel-n100-n150-crowdfunding-begins-for-a-usb-dock-made-of-framework-expansion-cards-and-tuxedo-launches-a-linux-mini-pc-with-intel-panther-lake-liliputing-news-roundu/",
+      "canonical": "https://liliputing.com/intel-moon-lake-could-replace-intel-n100-n150-crowdfunding-begins-for-a-usb-dock-made-of-framework-expansion-cards-and-tuxedo-launches-a-linux-mini-pc-with-intel-panther-lake-liliputing-news-roundu",
+      "summary": "DockFrame is a modular USB-C dock that uses Framework Laptop Expansion cards • Intel's upcoming 6-watt \"Moon Lake\" chips with 4 LPE (Low Power Efficiency) cores could be the true successor to Alder Lake-N and Twin Lake, while Wildcat Lake Refresh will bring more performance to budget 15W chips • The new Tuxedo Nano Pro Gen 15 mini PC features an Intel Core X7 358H Panther Lake chip with Arc B390 g",
+      "published": "2026-10-29T19:04:45+00:00",
+      "source_id": "liliputing",
+      "source": "Liliputing",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 11,
+      "reasons": [
+        "+6 crowdfunding",
+        "+3 launch",
+        "+4 mini pc",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "e394858f11a256ba",
+      "title": "Xiaomi Clip unboxing and hands-on",
+      "url": "https://www.gsmarena.com/xiaomi_clip_handson-news-75762.php",
+      "canonical": "https://www.gsmarena.com/xiaomi_clip_handson-news-75762.php",
+      "summary": "This is the Xiaomi Clip, a premium entry into the clip-on buds market, which has been growing in popularity of late. They cost a not insignificant €150 and come in four colors - Graphite Black, Sand Gold, Pearl White, and Frost Purple. The box includes a tiny USB-A to USB-C cable. You can only charge the case (and buds) through the USB-C port; there's no wireless charging. The case lacks wireless ",
+      "published": "2026-12-06T03:07:02+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 11,
+      "reasons": [
+        "+5 hands-on",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "38a89be38cbf6d4d",
+      "title": "Final Fantasy XIV: Evercold PC benchmark arrives ahead of expansion launch",
+      "url": "https://www.notebookcheck.net/Final-Fantasy-XIV-Evercold-PC-benchmark-arrives-ahead-of-expansion-launch.1469408.0.html",
+      "canonical": "https://www.notebookcheck.net/Final-Fantasy-XIV-Evercold-PC-benchmark-arrives-ahead-of-expansion-launch.1469408.0.html",
+      "summary": "Square Enix is giving PC gamers an early look at Final Fantasy XIV: Evercold with a dedicated Windows benchmark launching on December 7. The software supports 4K resolution and 5.1-channel surround sound, allowing players to assess their hardware ahead of the expansion's release.",
+      "published": "2026-12-06T10:10:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 11,
+      "reasons": [
+        "+4 benchmark",
+        "+3 launch",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "aa6bca79483c7b95",
+      "title": "Samsung’s biggest problem isn’t the price: The Galaxy Tab S12+ falls short of its potential",
+      "url": "https://www.notebookcheck.net/Samsung-s-biggest-problem-isn-t-the-price-The-Galaxy-Tab-S12-falls-short-of-its-potential.1462820.0.html",
+      "canonical": "https://www.notebookcheck.net/Samsung-s-biggest-problem-isn-t-the-price-The-Galaxy-Tab-S12-falls-short-of-its-potential.1462820.0.html",
+      "summary": "On paper, Samsung’s Galaxy Tab S12+ offers almost everything buyers can expect from a premium tablet: long-term software support, a great display, and an excellent set of features. But our review found a better alternative that costs just half as much.",
+      "published": "2026-12-06T13:11:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 11,
+      "reasons": [
+        "+4 review",
+        "+3 price",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "18c5bb9ae0d2ed20",
+      "title": "Edifier Hecate G5 Max review: Battery for weeks",
+      "url": "https://www.tomshardware.com/peripherals/gaming-headsets/edifier-hecate-g5-max-review",
+      "canonical": "https://www.tomshardware.com/peripherals/gaming-headsets/edifier-hecate-g5-max-review",
+      "summary": "The Edifier Hecate G5 Max offers quality sound and a giant battery at a reasonable price.",
+      "published": "2026-12-06T16:00:00+00:00",
+      "source_id": "tomshardware",
+      "source": "Tom's Hardware",
+      "category": "pc",
+      "tier": 2,
+      "kind": "news",
+      "score": 11,
+      "reasons": [
+        "+4 review",
+        "+3 price",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "43d7171f501e17ba",
+      "title": "Unofficial Darner Build Reaches 40 FPS in Grand Theft Auto 6 PC Port Tests on RTX 5080",
+      "url": "https://www.techeblog.com/darner-grand-theft-auto-6-pc-port-rtx-5080-test/",
+      "canonical": "https://www.techeblog.com/darner-grand-theft-auto-6-pc-port-rtx-5080-test",
+      "summary": "An updated build of the Darner compatibility layer, formerly known as VIctory-NVIDIA, has been shown running the Xbox Series version of Grand Theft Auto VI on Windows hardware. Footage posted by MxBenchmarkPC yesterday basically compares a November 27 build against the December 3 revision on a system with an Intel Core i7-14700F processor, 32 GB [...]",
+      "published": "2026-12-06T06:00:45+00:00",
+      "source_id": "techeblog",
+      "source": "TechEBlog",
+      "category": "weird",
+      "tier": 3,
+      "kind": "news",
+      "score": 10,
+      "reasons": [
+        "+4 benchmark",
+        "+3 official",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "c8ba99f6ff384145",
+      "title": "Instagram finally stops recommending AI slop, Samsung faces a sales ban in the US, Week 49 in review",
+      "url": "https://www.gsmarena.com/instagram_finally_stops_recommending_unlabeled_ai_slop_samsung_faces_a_sales_ban_in_the_us_week_49_i-news-75786.php",
+      "canonical": "https://www.gsmarena.com/instagram_finally_stops_recommending_unlabeled_ai_slop_samsung_faces_a_sales_ban_in_the_us_week_49_i-news-75786.php",
+      "summary": "Once again, the leading news story this week is about Instagram. But this time around it's not just Instagram, it's also about AI, which partially explains why it became a hot topic around these parts. Instagram will finally stop recommending realistic-looking and unlabeled AI content, which is increasingly problematic across the globe. In fact, the decision also spreads to all Meta platforms, inc",
+      "published": "2026-12-06T12:09:02+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 10,
+      "reasons": [
+        "+4 review",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "7f11cbc1b2ee231d",
+      "title": "Valve's Leak Streak Continues as Left 4 Dead 2 Source Code Surfaces",
+      "url": "https://www.techpowerup.com/355524/valves-leak-streak-continues-as-left-4-dead-2-source-code-surfaces",
+      "canonical": "https://www.techpowerup.com/355524/valves-leak-streak-continues-as-left-4-dead-2-source-code-surfaces",
+      "summary": "Valve seems to be having a rough time with leaks lately. The source code for Portal 2 leaked less than a week ago, and now the source code for Left 4 Dead 2 has leaked online as well. The information was relayed by Valve dataminer Gabe Follower on X , who noted that the leak also carries files from the earliest Terror Strike prototype. The archive reportedly weighs 2.33 GB and first surfaced on th",
+      "published": "2026-12-06T01:23:36+00:00",
+      "source_id": "techpowerup",
+      "source": "TechPowerUp",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 9,
+      "reasons": [
+        "+3 prototype",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "3fd48e7aede53acf",
+      "title": "Here's the ColorOS 17 December rollout schedule for Oppo, OnePlus, and Realme",
+      "url": "https://www.gsmarena.com/heres_the_coloros_17_december_rollout_schedule_for_oppo_oneplus_and_realme-news-75777.php",
+      "canonical": "https://www.gsmarena.com/heres_the_coloros_17_december_rollout_schedule_for_oppo_oneplus_and_realme-news-75777.php",
+      "summary": "ColorOS 17, based on Android 17, has been rolling out to Oppo phones since late October, and Realme and OnePlus published their own initial schedules around the same time. Today, the official ColorOS X account has posted the December plan for all three brands, with the first devices due to receive the update on December 8. That first batch includes the Oppo Pad 3 Pro, the OnePlus Nord CE6 Lite, an",
+      "published": "2026-12-06T06:07:02+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 9,
+      "reasons": [
+        "+3 official",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "f40f0df09a503a92",
+      "title": "This Week in Gaming (Week 50)",
+      "url": "https://www.techpowerup.com/355527/this-week-in-gaming-week-50",
+      "canonical": "https://www.techpowerup.com/355527/this-week-in-gaming-week-50",
+      "summary": "Welcome to Lucia week, which will be a bit slower than last week, but still not short of new releases. We kick off the week with this week's major release which is a Western set in an alternative universe full of unexpected enemies. As for the regular releases this week, we start off with some gnomes inspired by Nordic folklore and then four games that launch on the same day. First out is a city b",
+      "published": "2026-12-06T10:06:35+00:00",
+      "source_id": "techpowerup",
+      "source": "TechPowerUp",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 9,
+      "reasons": [
+        "+3 launch",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "50bfa01d6906e6dc",
+      "title": "Vote on your favorite phone of 2026: final round",
+      "url": "https://www.gsmarena.com/fanfavorite_phones_of_2026_round_1_results_here_are_the_top_3_in_each_category-news-75751.php",
+      "canonical": "https://www.gsmarena.com/fanfavorite_phones_of_2026_round_1_results_here_are_the_top_3_in_each_category-news-75751.php",
+      "summary": "Last week, we set out to find the fan-favorite phones of 2026 in three categories: flagship, foldable and compact. Round 1 of voting is complete and we have the Top 3 models for each category – now you have to vote one more time to determine the ultimate winners. Here are the three hopefuls for each category – vote for the one that you think is the most deserving to call itself ‘Best of 2026’. If ",
+      "published": "2026-12-06T18:21:02+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 9,
+      "reasons": [
+        "+3 foldable",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "a4200aff79823a5b",
+      "title": "Ugreen’s new 67W travel charger packs a smart display, three ports, and universal plugs for $69.99",
+      "url": "https://www.gizmochina.com/2026/12/06/ugreens-new-67w-travel-charger-packs-a-smart-display-three-ports-and-universal-plugs-for-69-99/",
+      "canonical": "https://www.gizmochina.com/2026/12/06/ugreens-new-67w-travel-charger-packs-a-smart-display-three-ports-and-universal-plugs-for-69-99",
+      "summary": "Ugreen has begun selling the 67W Universal Charger (3-in-1) in the US and Germany, three months after its Chinese launch. The post Ugreen&#8217;s new 67W travel charger packs a smart display, three ports, and universal plugs for $69.99 appeared first on Gizmochina .",
+      "published": "2026-12-06T19:45:41+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 9,
+      "reasons": [
+        "+3 launch",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "2ee9ade7eba8cc70",
+      "title": "A new computer-in-a-keyboard debuts, Apple brings M6 chips to MacBook Pro and iMac, and Acer’s handheld gaming PC with Intel Arc G3 Extreme is coming next month: Liliputing News Roundup",
+      "url": "https://liliputing.com/a-new-keyboard-in-a-computer-debuts-apple-brings-m6-chips-to-macbook-pro-and-imac-and-acers-handheld-gaming-pc-with-intel-arc-g3-extreme-is-coming-next-month-liliputing-news-roundup/",
+      "canonical": "https://liliputing.com/a-new-keyboard-in-a-computer-debuts-apple-brings-m6-chips-to-macbook-pro-and-imac-and-acers-handheld-gaming-pc-with-intel-arc-g3-extreme-is-coming-next-month-liliputing-news-roundup",
+      "summary": "You can launch and control apps, check your calendar, scroll, and even type using the mouse’s 3-inch screen • Acer says the Predator Atlas 8 handheld gaming PC with an Intel Arc G3 Extreme processor, an 8 inch, 1200 Hz display, and an 80 Wh battery should be available for $1300 at Best Buy starting Nov 1 • Apple is also bringing the M6 processor to the iMac family with a new line of colorful all-i",
+      "published": "2026-10-27T17:19:47+00:00",
+      "source_id": "liliputing",
+      "source": "Liliputing",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 8,
+      "reasons": [
+        "+3 launch",
+        "+4 handheld",
+        "+3 keyboard",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "cddd0e3c9859750c",
+      "title": "GPD Win Mini Ultra (mini-laptop with Intel Panther Lake), the first Touchscreen MacBook, and a new RISC-V Handheld: Liliputing News Roundup",
+      "url": "https://liliputing.com/gpd-win-mini-ultra-mini-laptop-with-intel-panther-lake-the-first-touchscreen-macbook-and-a-new-risc-v-handheld-liliputing-news-roundup/",
+      "canonical": "https://liliputing.com/gpd-win-mini-ultra-mini-laptop-with-intel-panther-lake-the-first-touchscreen-macbook-and-a-new-risc-v-handheld-liliputing-news-roundup",
+      "summary": "The XREAL AURA wired smart glasses with Android XR connect to a \"portable compute puck\" with a battery and Snapdragon Reality Elite chip • A new GPD Win Mini Ultra mini-laptop could be on the way, with an Intel Arc G3 Extreme chip based on Intel Panther Lake architecture with Arc Pro graphics • The new MacBook pro with PROLED XDR Display is Apple's first touchscreen MacBook The post GPD Win Mini U",
+      "published": "2026-10-28T18:56:32+00:00",
+      "source_id": "liliputing",
+      "source": "Liliputing",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 8,
+      "reasons": [
+        "+4 handheld",
+        "+4 smart glasses",
+        "+2 snapdragon",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "15cf8d99a129e8c4",
+      "title": "Nvidia-powered mini PC with up to 64 GB RAM and fanless chassis goes on sale",
+      "url": "https://www.notebookcheck.net/Nvidia-powered-mini-PC-with-up-to-64-GB-RAM-and-fanless-chassis-goes-on-sale.1469404.0.html",
+      "canonical": "https://www.notebookcheck.net/Nvidia-powered-mini-PC-with-up-to-64-GB-RAM-and-fanless-chassis-goes-on-sale.1469404.0.html",
+      "summary": "Onlogic has introduced the Helix HN800 mini PC. Equipped with a powerful Nvidia Jetson SoN paired with up to 64 GB of LPDDR5 memory, the compact fanless mini PC should be able to provide up to 275 TOPS of AI performance.",
+      "published": "2026-12-06T04:17:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 8,
+      "reasons": [
+        "+4 mini pc",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "3a3729cb9ad5d846",
+      "title": "GPD MicroPC 2: Ultracompact mini PC with a 7-inch touchscreen, battery, and up to 4 TB SSD gets an upgrade",
+      "url": "https://www.notebookcheck.net/GPD-MicroPC-2-Ultracompact-mini-PC-with-a-7-inch-touchscreen-battery-and-up-to-4-TB-SSD-gets-an-upgrade.1469903.0.html",
+      "canonical": "https://www.notebookcheck.net/GPD-MicroPC-2-Ultracompact-mini-PC-with-a-7-inch-touchscreen-battery-and-up-to-4-TB-SSD-gets-an-upgrade.1469903.0.html",
+      "summary": "GPD has introduced a new version of its ultracompact MicroPC 2. While the design remains familiar, the updated model promises improved performance.",
+      "published": "2026-12-06T08:54:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 8,
+      "reasons": [
+        "+4 mini pc",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "c4a639b9529fed00",
+      "title": "Japanese artist baits hackers with 600 million fake identities",
+      "url": "https://www.notebookcheck.net/Japanese-artist-baits-hackers-with-600-million-fake-identities.1469426.0.html",
+      "canonical": "https://www.notebookcheck.net/Japanese-artist-baits-hackers-with-600-million-fake-identities.1469426.0.html",
+      "summary": "Japanese media artist Sogen Handa is taking an unconventional approach to fighting personal data theft. His latest project uses a deliberately vulnerable website containing 600 million AI-generated personal records in an attempt to undermine the market for stolen information. The experiment has already attracted millions of views on social media and the attention of Japanese television.",
+      "published": "2026-12-06T11:29:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 8,
+      "reasons": [
+        "+4 japan",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "f680c9d1e112d555",
+      "title": "The Vivo X500 Pro Max’s exceptional battery life comes with a catch",
+      "url": "https://www.notebookcheck.net/Europe-misses-out-on-one-of-the-Vivo-X500-Pro-Max-s-biggest-strengths.1469884.0.html",
+      "canonical": "https://www.notebookcheck.net/Europe-misses-out-on-one-of-the-Vivo-X500-Pro-Max-s-biggest-strengths.1469884.0.html",
+      "summary": "The Vivo X500 Pro Max impresses in our review with its new Zeiss camera, exceptionally bright AMOLED display, and strong performance from the Dimensity 9600 Pro. But European buyers miss out on one of its biggest strengths: only the Chinese version has the oversized battery that delivers exceptionally long battery life.",
+      "published": "2026-12-06T11:44:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 8,
+      "reasons": [
+        "+4 review",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "def7c400524076a4",
+      "title": "New $19 film camera takes photography back to basics with no screen or flash",
+      "url": "https://www.notebookcheck.net/New-19-film-camera-takes-photography-back-to-basics-with-no-screen-or-flash.1470068.0.html",
+      "canonical": "https://www.notebookcheck.net/New-19-film-camera-takes-photography-back-to-basics-with-no-screen-or-flash.1470068.0.html",
+      "summary": "Axcel's Daylight (AXL-1023) is an 85g analogue camera with a 28mm lens, manual film winding and a fixed shutter speed. The inexpensive 35mm camera has reached retail in Japan for ¥3,000.",
+      "published": "2026-12-06T14:21:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 8,
+      "reasons": [
+        "+4 japan",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "22960503b79e257f",
+      "title": "DLSS Unlocked mod boosts RTX 30 and RTX 20 by up to 20 percent",
+      "url": "https://www.notebookcheck.net/DLSS-Unlocked-mod-boosts-RTX-30-and-RTX-20-by-up-to-20-percent.1470090.0.html",
+      "canonical": "https://www.notebookcheck.net/DLSS-Unlocked-mod-boosts-RTX-30-and-RTX-20-by-up-to-20-percent.1470090.0.html",
+      "summary": "The open-source DLSS Unlocked modification brings INT8 acceleration to older GeForce RTX 20 and RTX 30 graphics cards across Super Resolution, Ray Reconstruction, and Frame Generation. Early benchmarks show noticeable frame rate gains, though some titles exhibit visual artifacts.",
+      "published": "2026-12-06T15:55:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 8,
+      "reasons": [
+        "+4 benchmark",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "499862995ac9bb4e",
+      "title": "Great value for your home office – Lenovo IdeaPad Slim 3 15ARP10 reviewed",
+      "url": "https://www.notebookcheck.net/Great-value-for-your-home-office-Lenovo-IdeaPad-Slim-3-15ARP10-reviewed.1467984.0.html",
+      "canonical": "https://www.notebookcheck.net/Great-value-for-your-home-office-Lenovo-IdeaPad-Slim-3-15ARP10-reviewed.1467984.0.html",
+      "summary": "We tested the Lenovo IdeaPad Slim 3, an affordable 15-inch laptop that feels fast in everyday use thanks to its AMD Ryzen 7 170 processor and speedy NVMe SSD. Our measurements also show clear limits in outdoor screen brightness and Radeon 680M graphics performance. Here’s a quick look at the strengths and trade-offs for buyers.",
+      "published": "2026-12-06T17:27:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 8,
+      "reasons": [
+        "+4 review",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    }
+  ],
+  "japan_launch": []
+}
