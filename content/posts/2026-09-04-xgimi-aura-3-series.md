@@ -82,7 +82,7 @@ sources:
 - title: 'XGIMI AURA 3 Series: The Ultimate 4K RGB Laser TV'
   url: https://www.kickstarter.com/projects/xgimititannoir/xgimi-aura-3-series-the-ultimate-laser-tv-for-every-moment
   publisher: Kickstarter(XGIMIのキャンペーンページ)
-modified: 2026-11-21
+modified: 2026-12-07
 videos_after:
   - id: uJzDGE_sB5E
     title: "XGIMI Aura 3 MAX Review! The Mini TITAN"
@@ -102,6 +102,12 @@ videos_after:
     published: 2026-11-04
     added: 2026-11-21
     note: "個人の YouTuber による AURA 3 Max の実機レビュー（英語）"
+  - id: WYH0pEifNbc
+    title: "The XGIMI Aura 3 Is Incredible But Know These 5 Things First"
+    channel: "Matt Coykendall"
+    published: 2026-11-19
+    added: 2026-12-07
+    note: "XGIMI Aura 3 の個人レビュー動画（英語）"
 ---
 
 XGIMIがIFA 2026(会期9月4〜8日、ベルリン)で、超短焦点(UST)レーザーTV「AURA 3」シリーズを発表した。上位機「AURA 3 Max」と標準機「AURA 3 Pro」の2機種構成で、XGIMIは「世界初の4K・120Hz出力対応UST機」とうたう。正式発売はKickstarterを通じて2026年10月20日から、価格はAURA 3 Proが2,199ドルから、AURA 3 Maxが2,399ドルからとされる。現在は公式サイトで50ドルの返金可能なデポジットを受け付けており、支払うと追加で200ドル引きの権利などが得られるという。
