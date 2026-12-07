@@ -271,6 +271,10 @@
   "id": "sXMBcexsTSg",
   "title": "Pulsar X2 CrazyLight 2｜40gのまま、ホイールまで赤外線で読むマウスに"
  },
+ "radxa-cm-a7-allwinner-a733-compute-module": {
+  "id": "Z7v0MX1-hSk",
+  "title": "ラズパイCM5の土台に挿せる、NPU付きの別モジュール｜Radxa CM-A7"
+ },
  "radxa-linkr-ip-kvm": {
   "id": "YEgXKWQxEcw",
   "title": "Radxa Linkr｜HDMIに挿すだけで、遠くのPCをBIOSから操作できる"
@@ -387,6 +391,10 @@
   "id": "zJoVyaTti8o",
   "title": "VIVIFoCAL S1｜見る距離に合わせて、レンズの度数が勝手に変わる眼鏡"
  },
+ "waveshare-esp32-s3-epaper-1-69-round-kit": {
+  "id": "r_axkZXwjgs",
+  "title": "腕時計の形をした、丸いカラー電子ペーパーの開発ボード｜Waveshare ESP32-S3-ePaper-1.69-ER2"
+ },
  "wobkey-rainy75-v2-8k-keyboard": {
   "id": "hfOVfA7b5vU",
   "title": "1万mAhの電池を積んで、無線でも8,000Hzのキーボード｜WOBKEY Rainy 75 V2"
@@ -394,6 +402,10 @@
  "wolfbox-flexpilot-multi-camera-mirror-dashcam": {
   "id": "CPgpYGZzQVI",
   "title": "Wolfbox FlexPilot｜ルームミラーに、4台のカメラの映像が並ぶドラレコ"
+ },
+ "xiaomi-smart-audio-glasses-uk-99-pounds": {
+  "id": "W6JdR8VPyl0",
+  "title": "Xiaomi Smart Audio Glasses｜度付きレンズを入れて、いつもの眼鏡がイヤホンになる"
  },
  "xiaomi-watch-s5-41mm-global": {
   "id": "NoXwUVwN0Xc",
