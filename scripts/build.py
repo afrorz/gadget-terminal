@@ -3633,7 +3633,7 @@ def render_media(site: dict, posts: list[dict]) -> str:
       <p>記事は、次の場所でも日本語で紹介します。追加の費用はかかりません。</p>
       <ul>
         <li><strong>X</strong>(<a href="https://x.com/GadgetTerminal2">@GadgetTerminal2</a>): 写真つきで紹介し、メーカーの公式アカウントにもお知らせします</li>
-        <li><strong>Threads・Instagram</strong>: 縦の短い動画で紹介します</li>
+        <li><strong>Threads</strong>: 写真つきで紹介します</li>
         <li><strong>YouTube</strong>: ショート動画と、製品を1〜2分で紹介する横長の動画を出します。横長の動画は記事の中にも載せます</li>
       </ul>
 
@@ -3718,7 +3718,7 @@ def render_media(site: dict, posts: list[dict]) -> str:
         <li>Editorial coverage and hands-on reviews are free and decided by our editors under the criteria above.
         Paid content is available on request and is always labeled [PR].</li>
         <li>Each article is also featured, at no extra cost, on X (with a mention of your official account),
-        Threads, Instagram and YouTube (a Short and a 1–2 minute video, embedded in the article).</li>
+        Threads and YouTube (a Short and a 1–2 minute video, embedded in the article).</li>
         <li>We usually reply within three business days.</li>
         <li>Contact: <a href="mailto:{press}">{press}</a></li>
       </ul>
