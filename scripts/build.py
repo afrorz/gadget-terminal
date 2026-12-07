@@ -3629,6 +3629,14 @@ def render_media(site: dict, posts: list[dict]) -> str:
         キャンペーンの告知など、報酬を受けて出す記事です。内容と料金はご相談のときに資料でご案内します。</li>
       </ul>
 
+      <h2>記事を出したあとの紹介</h2>
+      <p>記事は、次の場所でも日本語で紹介します。追加の費用はかかりません。</p>
+      <ul>
+        <li><strong>X</strong>(<a href="https://x.com/GadgetTerminal2">@GadgetTerminal2</a>): 写真つきで紹介し、メーカーの公式アカウントにもお知らせします</li>
+        <li><strong>Threads・Instagram</strong>: 縦の短い動画で紹介します</li>
+        <li><strong>YouTube</strong>: ショート動画と、製品を1〜2分で紹介する横長の動画を出します。横長の動画は記事の中にも載せます</li>
+      </ul>
+
       <h2>クラウドファンディングを準備中の方へ</h2>
       <p><strong>キャンペーン開始の2週間前までにご連絡いただければ、開始日に合わせて日本語の記事を出せるよう準備します。</strong>
       解禁日(エンバーゴ)は守ります。開始後のご連絡でも、掲載基準に合えば記事にします。</p>
@@ -3709,6 +3717,8 @@ def render_media(site: dict, posts: list[dict]) -> str:
         and signed up for our Japan launch alert.</li>
         <li>Editorial coverage and hands-on reviews are free and decided by our editors under the criteria above.
         Paid content is available on request and is always labeled [PR].</li>
+        <li>Each article is also featured, at no extra cost, on X (with a mention of your official account),
+        Threads, Instagram and YouTube (a Short and a 1–2 minute video, embedded in the article).</li>
         <li>We usually reply within three business days.</li>
         <li>Contact: <a href="mailto:{press}">{press}</a></li>
       </ul>
