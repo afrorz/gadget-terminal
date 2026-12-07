@@ -1076,8 +1076,8 @@ def home_ld(site: dict) -> str:
     xa = str(s.get("x_account") or "").strip().lstrip("@")
     org = {"@type": "Organization", "@id": f"{base}/#org", "name": s["title"], "url": base + "/",
            "logo": {"@type": "ImageObject", "url": f"{base}/ogp/default.png"},
-           **({"sameAs": [f"https://x.com/{xa}"]} if xa else {})}
-    web = {"@type": "WebSite", "@id": f"{base}/#website", "name": s["title"], "url": base + "/",
+           **({"sameAs": [url for _, url in social_links(site)]} if social_links(site) else {})}
+    web ={"@type": "WebSite", "@id": f"{base}/#website", "name": s["title"], "url": base + "/",
            "inLanguage": "ja", "description": s["description"], "publisher": {"@id": f"{base}/#org"}}
     d = {"@context": "https://schema.org", "@graph": [web, org]}
     return f'<script type="application/ld+json">{json.dumps(d, ensure_ascii=False, separators=(",", ":"))}</script>'
@@ -1125,10 +1125,42 @@ b.addEventListener("click",function(){{
 }})();</script>"""
 
 
+def social_links(site: dict) -> list[tuple[str, str]]:
+    """GT が今も出している SNS(名前, URL)。site.yaml に URL があるものだけ出す。"""
+    s = site["site"]
+    xa = str(s.get("x_account") or "").strip().lstrip("@")
+    out = [("X", f"https://x.com/{xa}")] if xa else []
+    for name, key in (("Threads", "threads_url"), ("Instagram", "instagram_url"), ("YouTube", "youtube_url"), ("note", "note_url")):
+        v = str(s.get(key) or "").strip()
+        if v:
+            out.append((name, v))
+    return out
+
+
+# アイコンの形は Simple Icons(CC0)から
+SOCIAL_ICON = {
+    "X": "M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z",
+    "Threads": "M18.263 11.097c-.03-3.486-1.92-5.586-5.111-5.586-2.13 0-3.922.963-4.863 2.499l2.062 1.438c.535-.843 1.272-1.543 2.628-1.543 1.528 0 2.318.85 2.544 2.431a15 15 0 0 0-2.236-.173c-4.125 0-6.068 1.867-6.068 4.336s1.943 3.990 4.804 3.990c3.139 0 5.013-2.115 5.781-4.735.798.361 1.348 1.204 1.348 2.470 0 3.387-3.907 5.232-7.220 5.232-4.885 0-8.077-3.207-8.077-8.424 0-6.392 4.223-10.487 9.900-10.487 3.808 0 5.690 1.671 6.970 3.914l2.108-1.475C21.440 2.078 18.331 0 13.663 0 6.227 0 1.168 5.277 1.168 12.934c0 7 4.953 11.066 10.856 11.066 4.878 0 9.809-2.846 9.809-7.716 0-2.545-1.460-4.231-3.569-5.187m-6.330 4.855c-1.077 0-2.026-.512-2.026-1.453 0-1.483 1.822-1.934 3.606-1.934.678 0 1.340.045 1.927.173-.422 1.927-1.671 3.215-3.508 3.214Z",
+    "YouTube": "M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.070 0 12 0 12s0 3.930.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.930 24 12 24 12s0-3.930-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z",
+    "note": "M0 .279c4.623 0 10.953-.235 15.498-.117 6.099.156 8.390 2.813 8.468 9.374.077 3.710 0 14.335 0 14.335h-6.598c0-9.296.040-10.830 0-13.759-.078-2.578-.814-3.807-2.795-4.041-2.097-.235-7.975-.040-7.975-.040v17.840H0Z",
+    "Instagram": "M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077",
+    "RSS": "M19.199 24C19.199 13.467 10.533 4.800 0 4.800V0c13.165 0 24 10.835 24 24h-4.801zM3.291 17.415c1.814 0 3.293 1.479 3.293 3.295 0 1.813-1.485 3.290-3.301 3.290C1.470 24 0 22.526 0 20.710s1.475-3.294 3.291-3.295zM15.909 24h-4.665c0-6.169-5.075-11.245-11.244-11.245V8.090c8.727 0 15.909 7.184 15.909 15.910z",
+}
+
+
+def social_icons(site: dict) -> str:
+    items = social_links(site) + [("RSS", u("feed.xml"))]
+    out = []
+    for name, url in items:
+        ext = url.startswith("http")
+        out.append(
+            f'<a class="soc" href="{html.escape(url)}" aria-label="{name}" title="{name}"'
+            + (' target="_blank" rel="noopener"' if ext else "")
+            + f'><svg viewBox="0 0 24 24" aria-hidden="true"><path d="{SOCIAL_ICON[name]}"/></svg></a>')
+    return "".join(out)
+
+
 def footer(site: dict) -> str:
-    _xa = str(site["site"].get("x_account") or "").strip().lstrip("@")
-    x_link = (f'<a href="https://x.com/{html.escape(_xa)}" target="_blank" '
-              f'rel="noopener">X</a>') if _xa else ""
     s = site["site"]
     year = datetime.now(JST).year
     span = f"{s['copyright_from']}" if year == s["copyright_from"] else f"{s['copyright_from']}–{year}"
@@ -1138,12 +1170,12 @@ def footer(site: dict) -> str:
     <div class="foot-board">
       <span class="foot-code">SYS</span>
       <span class="foot-status">ONLINE</span>
-      <span class="foot-social">{x_link}<a href="{u("feed.xml")}">RSS</a></span>
+      <span class="foot-social">{social_icons(site)}</span>
       <span class="foot-tag">{html.escape(s['tagline'])}</span>
     </div>
     <div class="foot-cols">
       <p class="foot-meta">
-        <span class="foot-social-pc">{x_link}<a href="{u("feed.xml")}">RSS</a></span><a href="{u("features.html")}">特集</a><a href="{u("topic/")}">話題から探す</a><a href="{u(GITEKI_PATH)}">技適一覧</a><a href="{u("jpn.html")}">日本上陸</a><a href="{u("about.html")}">運営・免責</a><a href="https://en.gadgetterminal.com/" hreflang="en" lang="en">English</a><a href="{u("privacy.html")}">プライバシー</a><a href="{u("media.html")}">メーカー・広報の方へ</a><a href="mailto:{s.get('contact_email','')}">お問い合わせ</a>
+        <a href="{u("features.html")}">特集</a><a href="{u("topic/")}">話題から探す</a><a href="{u(GITEKI_PATH)}">技適一覧</a><a href="{u("jpn.html")}">日本上陸</a><a href="{u("about.html")}">運営・免責</a><a href="https://en.gadgetterminal.com/" hreflang="en" lang="en">English</a><a href="{u("privacy.html")}">プライバシー</a><a href="{u("media.html")}">メーカー・広報の方へ</a><a href="mailto:{s.get('contact_email','')}">お問い合わせ</a>
       </p>
       <p class="foot-sister">姉妹サイト<a href="https://cozydesk.gadgetterminal.com/">Cozy Desk</a><a href="https://charge.gadgetterminal.com/">充電沼</a><a href="https://wearable.gadgetterminal.com/">Wearable Mania</a></p>
       <p class="foot-copy">© {span} {html.escape(s['title'])} — {html.escape(s['author'])}</p>
@@ -3634,6 +3666,7 @@ def render_media(site: dict, posts: list[dict]) -> str:
       <ul>
         <li><strong>X</strong>(<a href="https://x.com/GadgetTerminal2">@GadgetTerminal2</a>): 写真つきで紹介し、メーカーの公式アカウントにもお知らせします</li>
         <li><strong>Threads</strong>: 写真つきで紹介します</li>
+        <li><strong>Instagram</strong>: 縦の短い動画(リール)で紹介します</li>
         <li><strong>YouTube</strong>: ショート動画と、製品を1〜2分で紹介する横長の動画を出します。横長の動画は記事の中にも載せます</li>
       </ul>
 
@@ -3718,7 +3751,7 @@ def render_media(site: dict, posts: list[dict]) -> str:
         <li>Editorial coverage and hands-on reviews are free and decided by our editors under the criteria above.
         Paid content is available on request and is always labeled [PR].</li>
         <li>Each article is also featured, at no extra cost, on X (with a mention of your official account),
-        Threads and YouTube (a Short and a 1–2 minute video, embedded in the article).</li>
+        Threads, Instagram and YouTube (a Short and a 1–2 minute video, embedded in the article).</li>
         <li>We usually reply within three business days.</li>
         <li>Contact: <a href="mailto:{press}">{press}</a></li>
       </ul>
@@ -4835,8 +4868,13 @@ h1,h2,h3{text-wrap:pretty}
 .foot-meta{margin:0;display:flex;flex-wrap:wrap;gap:10px 22px;font-size:13px}
 /* 折り返さないと、狭い幅でリンクが1文字ずつ縦に割れていた(2026-11-14 本人の指摘) */
 .foot-meta a{white-space:nowrap}
-.foot-social{display:none}
-.foot-social-pc{display:contents}
+/* SNS のアイコン(2026-12-07 本人「X やインスタのアイコンが無い」)。PC は案内板の右端、スマホは ONLINE の行の右端 */
+.foot-social{display:flex;gap:6px;order:3;margin-left:18px}
+.foot-social .soc{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;
+  border:1px solid var(--rule-2);border-radius:50%;color:var(--ink-2);transition:color .15s,border-color .15s}
+.foot-social .soc:hover{color:var(--accent);border-color:var(--accent)}
+.foot-social .soc:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.foot-social svg{width:15px;height:15px;fill:currentColor}
 .foot-meta a{color:var(--ink-2);border-bottom:1px solid transparent;padding-bottom:2px}
 .foot-meta a:hover{color:var(--ink);border-bottom-color:var(--accent)}
 .foot-copy{font-family:var(--mono);font-size:10.5px;color:var(--ink-3);margin:0;letter-spacing:.06em}
@@ -4893,9 +4931,8 @@ h1,h2,h3{text-wrap:pretty}
   .foot-tag{margin-left:0;text-align:left;width:100%}
   .foot-board{flex-wrap:wrap}
   /* スマホは X と RSS を ONLINE の行の右端へ(2026-11-14 本人) */
-  .foot-social{display:flex;gap:16px;margin-left:auto;font-family:var(--sans);font-size:13px;letter-spacing:0}
-  .foot-social a{color:var(--ink-2)}
-  .foot-social-pc{display:none}
+  .foot-social{order:0;margin-left:auto}
+
 }
 
 /* ── 特集ページ ───────────────────────────────────────────── */

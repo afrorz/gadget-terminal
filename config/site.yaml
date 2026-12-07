@@ -17,6 +17,11 @@ site:
   # ここを埋めるとフッター・運営ページ・構造化データの sameAs・
   # twitter:site メタの4か所に自動で反映される。
   x_account: "GadgetTerminal2"
+  # ほかの SNS。フッターのアイコンと構造化データの sameAs に出る(2026-12-07)。止めたら消す
+  threads_url: "https://www.threads.com/@gadgetterminal"
+  instagram_url: "https://www.instagram.com/gadgetterminal/"
+  youtube_url: "https://www.youtube.com/@gadget_terminal"
+  note_url: "https://note.com/gadgetterminal"
   copyright_from: 2026
   posts_per_page: 23
   # 収益化は後回し。有効化するときは true にしてタグを入れる
