@@ -28,6 +28,15 @@ giteki:
   checked: 2026-12-09
   radio: ""
   note: 無線機能のない有線ドック
+clips:
+- file: owc-usb4-portable-dock-dual-hdmi-2-5gbe/spin.mp4
+  caption: "USBハブなのに4Kを2画面（OWC USB4 Portable Dock）"
+  credit: "OWC 公式 YouTube"
+  source: "https://www.youtube.com/watch?v=VpIhXvCGIPA"
+- file: owc-usb4-portable-dock-dual-hdmi-2-5gbe/front.mp4
+  caption: "高速USBが4口（10Gbps・CとA各2）"
+  credit: "OWC 公式 YouTube"
+  source: "https://www.youtube.com/watch?v=VpIhXvCGIPA"
 sources:
 - title: Other World Computing Launches OWC USB4 Portable Dock（TechPowerUp）
   url: https://www.techpowerup.com/355577/other-world-computing-launches-owc-usb4-portable-dock

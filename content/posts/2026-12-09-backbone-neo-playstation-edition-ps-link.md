@@ -26,6 +26,15 @@ giteki:
   checked: 2026-12-09
   radio: Bluetooth / PlayStation Link
   note: Neoの型番が公表されておらず特定できない。総務省DBに別機種「BB-N1」（BACKBONE LABS）の認証はあるが、Neoのものとは確認できていない
+clips:
+- file: backbone-neo-playstation-edition-ps-link/neo_spin.mp4
+  caption: "パッドから直接イヤホンへ音（Backbone Neo）"
+  credit: "Backbone 公式 YouTube"
+  source: "https://www.youtube.com/watch?v=J77r5SVq1Og"
+- file: backbone-neo-playstation-edition-ps-link/screen.mp4
+  caption: "PS5のゲームをスマホで遊ぶ（PSリモートプレイ）"
+  credit: "Backbone 公式 YouTube"
+  source: "https://www.youtube.com/watch?v=J77r5SVq1Og"
 sources:
 - title: Backbone Neo - PlayStation Edition（Backbone 公式）
   url: https://playbackbone.com/products/backbone-neo
