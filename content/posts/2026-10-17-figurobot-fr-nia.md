@@ -1,25 +1,25 @@
 ---
-title: Figurobot「FR-NIA」は顔7自由度・首3自由度の卓上AIロボット。1,000通り超の表情でLLMと会話、日本向けのクラファンは12月上旬から
+title: Figurobot「FR-NIA」は顔7自由度・首3自由度の卓上AIロボット。1,000通り超の表情でLLMと会話、日本向けはGREEN FUNDINGで支援受付中
 slug: figurobot-fr-nia
 seo_title: NIA(FR-NIA)卓上AIロボットの価格と日本発売時期
 x_hook: |
   AIと話す相手に、表情が1,000通り以上ある。
   Figurobotの卓上ロボット「FR-NIA」は、顔に7、首に3の計10自由度のマイクロモーターで視線やまばたきを動かし、LLMで会話する。
   ・高さ約28cm、顔は液体シリコーン、バッテリーで最大5時間
-  ・Kickstarterは目標の9倍で成立。日本向けのクラファンは12月上旬から
+  ・日本向けはGREEN FUNDINGで支援受付中。技適も取得済み
 keyword: FR-NIA
 category: weird
 date: 2026-10-17
-modified: 2026-12-02
-kicker: 中国・杭州のFigurobotの卓上型AIロボット「FR-NIA」のKickstarterが、目標額の9倍を集めて11月19日に成立した。高さ約28cmの本体に顔7・首3の計10自由度のマイクロモーターを積み、LLMとの会話に合わせて1,000通り以上の表情を作る。日本向けのクラウドファンディングは、GREEN FUNDINGで12月上旬に始まる予定だ。
+modified: 2026-12-09
+kicker: 中国・杭州のFigurobotの卓上型AIロボット「FR-NIA」のKickstarterが、目標額の9倍を集めて11月19日に成立した。高さ約28cmの本体に顔7・首3の計10自由度のマイクロモーターを積み、LLMとの会話に合わせて1,000通り以上の表情を作る。日本向けのクラウドファンディングもGREEN FUNDINGで始まり、12月9日時点で2,400万円を超える支援を集めている。日本向けの型は技適も取得済みだ。
 japan:
-  status: 発売予定
-  checked: 2026-12-02
-  summary: 日本向けのクラウドファンディングを、GREEN FUNDINGで2026年12月上旬に始める予定（GREEN FUNDINGの「これから始まる」の掲載）。価格・リターン・お届け時期は公開時に案内するとしている。日本法人の株式会社フィグロボット（東京・丸の内）は2026年11月18日設立予定と告知されている。技適は、11月22日に総務省のデータベースを「Figurobot」「フィグロボット」「FR-NIA」で引き直しても見つからず、確認できていない。
+  status: クラウドファンディング中
+  checked: 2026-12-09
+  summary: GREEN FUNDINGで日本向けのクラウドファンディングを受け付けている。12月9日時点で支援総額は2,492万4,200円（目標100万円の2,492%）、支援者は256人、残りは60日。支援額は「48時間限定割」が8万9,000円（12月9日13時30分まで）、「超早割」が9万5,000円、「GREEN割」が12万円で、一般販売予定価格は14万3,000円（掲載時点）。お届けは2027年4月から順次、6月末までに終える予定。国内代理店の株式会社NKT3が販売・運営を行う。日本向けの型は技適を取得済み（217-263709）で、PSEは申請中（2027年2月後半〜3月末ごろ完了の見込み）。
   routes:
-  - name: GREEN FUNDING の日本語の告知ページ
-    url: https://greenfunding.jp/figurobot
-    note: 日本向けのクラウドファンディングは12月上旬に始まる予定（12月2日時点でまだ始まっていない）。ページからLINEの友だち登録をすると、開始の知らせと先行割引の案内が届く。価格・リターン・技適の扱いは開始時に案内される。
+  - name: GREEN FUNDING の支援ページ
+    url: https://greenfunding.jp/figurobot/projects/9560
+    note: 日本向けのクラウドファンディング。9万5,000円の超早割から（12月9日時点、8万9,000円の48時間限定割は12月9日13時30分まで）。お届けは2027年4月から6月末までの予定。日本限定のシルバーの色も選べる。出資は購入ではなく、届くのは2027年の予定。
   - name: Figurobot 公式サイトの予約（海外）
     url: https://us.figurobot.com/products/fr-nia
     note: Proを799ドル（希望小売価格999ドル）で予約できる（12月2日時点）。お届けは2027年3月から順次の予定。海外からの発送で、届く個体に技適の表示があるかは確認できていない。
@@ -27,8 +27,8 @@ japan:
     url: https://www.kickstarter.com/projects/figurobot-nia/fr-nia-the-worlds-first-portable-expressive-robot
     note: 募集は11月19日に終わったが、終了後に支援できる「Late Pledge」の案内が出ている。出資は購入ではなく、技適の扱いは公式サイトの予約と同じく確認できていない。
   source:
-    title: これから始まる（GREEN FUNDING）
-    url: https://greenfunding.jp/portals/pages/teaser
+    title: フィジカルAIロボット「NIA」（GREEN FUNDING）
+    url: https://greenfunding.jp/figurobot/projects/9560
 pick: true
 tags:
 - Figurobot
@@ -37,20 +37,20 @@ tags:
 - コンパニオンロボット
 - クラウドファンディング
 giteki:
-  status: 確認できない
-  number: []
-  checked: 2026-11-22
+  status: 取得済み
+  number: ["217-263709"]
+  checked: 2026-12-09
   radio: Wi-Fi 2.4GHz/5GHz / Bluetooth 5.0
-  note: 総務省DBで「Figurobot」「フィグロボット」「FR-NIA」を引いて該当なし（2026-11-22）
+  note: "型式FR-NIA、2026-11-05認証、登録者はLingtong Robotics (Hangzhou) Co., Ltd.。GREEN FUNDINGのページも日本向けモデルは技適取得済みとしている。11/22は社名で引いて見つからず、型式で引くと出た"
 embeds:
   - type: youtube
     id: rDEx4LEjnv4
     caption: "Figurobot公式の開封・セットアップ動画。表情の動きや、顔の向きを追う様子が分かる（Figurobot）"
 images:
-- url: "https://greenfunding.jp/figurobot/assets/images/photos-v36/nia-hero-1280.webp"
-  caption: 顔の正面のアップ。白い髪と青い目で、表情はモーターで動かす
-- url: "https://greenfunding.jp/figurobot/assets/images/nia-three-quarter.webp"
-  caption: 斜め前から。顔は液体シリコーン製で、肩の外装の内側に歯車が見える
+- url: "https://images.greenfunding.jp/store/f31a093f83366323d7dda43cb91c05944c1315c856565cb932f15db70c68"
+  caption: 頬に手を添えられ、こちらを見るNIA。白い髪と青い目で、表情はモーターで動かす
+- url: "https://images.greenfunding.jp/store/3b794b83a05159631a986ee23de69e00d4d8bd1d2f10d005fbb0b6ccdf72"
+  caption: 左が通常版、右が日本向けだけのシルバー。台座まで含めた全体の形が分かる
 credit: FIGUROBOT 公式プロジェクトページ（GREEN FUNDING）
 clips:
 - file: figurobot-fr-nia/reveal.mp4
@@ -69,9 +69,9 @@ sources:
 - title: "FR-NIA: The World's First Portable Expressive Robot（Kickstarterプロジェクトページ）"
   url: https://www.kickstarter.com/projects/figurobot-nia/fr-nia-the-worlds-first-portable-expressive-robot
   publisher: Kickstarter（Figurobot）
-- title: NIA — こんなに、気持ちが通じ合う、AIパートナー｜FIGUROBOT
-  url: https://greenfunding.jp/figurobot
-  publisher: FIGUROBOT（公式・GREEN FUNDING告知ページ）
+- title: ついにAIと心で会話する時代に。フィジカルAIロボット「NIA」誕生。（GREEN FUNDING）
+  url: https://greenfunding.jp/figurobot/projects/9560
+  publisher: FIGUROBOT（GREEN FUNDINGの支援ページ）
 alternatives:
 - name: MIXI Romi（Lacatanモデル）
   why: MIXIの日本製の会話AIロボットで、ミクシィの楽天市場店で買える。生成AIで日本語の会話をし、画面の目で表情を変える。FR-NIAのように顔そのものが動くわけではないが、机の上で毎日話しかける相手という使い方がいちばん近い。本体のほかに月会費がかかる。
@@ -93,16 +93,16 @@ faq:
 - q: いくらで買えますか
   a: 希望小売価格はLiteが699ドル、Proが999ドル、Pro Maxが1,299ドルです。Kickstarterの募集は11月19日に終わり、期間中の最安はLiteの399ドル（先着の早割）でした。終了後は公式サイトで予約を受け付けていて、11月22日時点ではProが799ドルです。お届けは2027年3月から順次の予定です。
 - q: 日本ではいつ、どこで買えますか
-  a: 日本向けのクラウドファンディングが、GREEN FUNDINGで2026年12月上旬に始まる予定です。価格とリターンは公開時に案内するとしています。日本語の告知ページからLINEの友だち登録をすると、開始の知らせと先行割引の案内が届きます。家電量販店などでの一般販売の予定は、まだ発表されていません。
+  a: GREEN FUNDINGで日本向けのクラウドファンディングを受け付けています。支援額は9万5,000円の超早割からで、一般販売予定価格は14万3,000円です（12月9日時点）。お届けは2027年4月から6月末までの予定です。家電量販店などでの一般販売の時期は、まだ発表されていません。
 - q: 日本語で話せますか
   a: Kickstarterのページでは、対応言語は英語・中国語・日本語とされています。AIの処理はすべてクラウドで行うため、会話にはインターネット接続が必要です。
 - q: 技適は取得していますか
-  a: 掲載時点では確認できていません。Wi-Fi（2.4／5GHz）とBluetooth 5.0を搭載しますが、2026年11月22日に総務省の技適データベースを社名と製品名で引き直しても見つかりませんでした。日本向けのクラウドファンディングで届く個体の扱いは、12月の公開時に確かめます。
+  a: 取得しています。総務省のデータベースに、型式「FR-NIA」が2026年11月5日付で載っています（番号217-263709）。GREEN FUNDINGのページも、日本向けモデルは技適を取得済みとしています。PSEは申請中で、2027年2月後半〜3月末ごろの完了を見込んでいます。
 ---
 
 中国・杭州のFigurobot（Figurobot (Hangzhou) Co., Ltd.）の卓上型AIロボット「FIGUROBOT FR-NIA」のKickstarterが、11月19日に成立した。募集は10月20日に始まり、Figurobotによれば開始から1時間で目標額に届いた。最終的に、目標額78,484香港ドルに対して717,753香港ドル（約915%）、支援者は128人だった。
 
-日本向けには別の動きがある。GREEN FUNDINGは「これから始まる」のページで、日本向けのクラウドファンディングの開始を2026年12月上旬の予定としている。日本語の告知ページは、当初「11月中旬」としていた開始を「12月」に改めていた。
+日本向けのクラウドファンディングも、GREEN FUNDINGで始まった。12月9日時点で支援総額は2,492万4,200円、支援者は256人で、目標の100万円の24倍を超えている。日本向けの型は技適を取得済みだ。
 
 ## 11月22日の追記：Kickstarter終了後に分かったこと
 
@@ -120,13 +120,13 @@ faq:
 
 | 喜び | 驚き | 不機嫌 | 悲しみ |
 |---|---|---|---|
-| ![喜び](https://greenfunding.jp/figurobot/assets/images/expressions-v27/joy.webp) | ![驚き](https://greenfunding.jp/figurobot/assets/images/expressions-v27/surprise.webp) | ![不機嫌](https://greenfunding.jp/figurobot/assets/images/expressions-v27/displeased.webp) | ![悲しみ](https://greenfunding.jp/figurobot/assets/images/expressions-v27/sadness.webp) |
+| ![喜び](https://images.greenfunding.jp/store/13138a729f6c7462e6278ca60cc7a681683a511019259d1a5a8067dab97f) | ![驚き](https://images.greenfunding.jp/store/9c2ba3592dd4fd9a4269cc9f7c31629cb40652fc8258723efe23d91f75ad) | ![不機嫌](https://images.greenfunding.jp/store/d69f98b5e3bb833da588ac24784df461f06c63b68b2407c3a34194b77252) | ![悲しみ](https://images.greenfunding.jp/store/732ae5ebc5c6c2c49c2a2e41f5da766d76fe5f7335f6ec734fc4cf6e4cca) |
 
-同じ顔のまま、眉の角度、まぶたの開き、口角の上がり下がりだけで印象が変わる（写真はFigurobotの日本語の告知ページから）。
+同じ顔のまま、眉の角度、まぶたの開き、口角の上がり下がりだけで印象が変わる（写真はGREEN FUNDINGの日本語の支援ページから）。
 
 動かす仕組みは、独自開発の小型マイクロモーターである。大きさ8cmの頭に、顔7自由度・首3自由度の合計10自由度を収めている。公式の紹介動画の図では、顔は眉（左右別）・目の左右の動き・まぶた・口角・あごの開閉を、首はうなずき・左右の回転・傾きを、それぞれ別のモーターで動かす。Kickstarterのページによると、表情は言葉ごとに決まった顔を出すのではない。カメラとマイクで相手の表情・声の調子・話の流れを読み取り、感情の状態を推定して、動きの強さとタイミングに置き換えている。顔の素材は液体シリコーンだ。
 
-![差し出された指先を見つめるFR-NIA。高さは約28cmで、人の手と比べると大きさが分かる](https://greenfunding.jp/figurobot/assets/images/photos-v35/nia-touch-1600.webp)
+![差し出された指先を見つめるFR-NIA。高さは約28cmで、人の手と比べると大きさが分かる](https://images.greenfunding.jp/store/6525a0b8dacf043994b8e7c41f27ce9b94edfc9c93d0a852280fe590dba2)
 
 内蔵カメラで相手の顔を追い、目と首を向けて話す。腕や脚はない。Figurobotは「何でもできるロボットではなく、自然にやりとりできるロボットにするため、表情と視線に絞った」と説明している。
 
@@ -141,11 +141,11 @@ Kickstarterのページで、告知ページには無かった点がいくつか
 - **見た目を変えられる。** スマートフォンアプリ（Faibo App）で、眉・まつげ・アイシャドウなどの化粧を描き、表情を自作できる。服やかつらの着せ替えセットも別売りで用意されている
 - **口の動きは開発中。** 話す声に合わせて口の形を動かす機能は、まだ開発と試験の途中とされている
 
-着せ替えの例として、日本語の告知ページは次の3つの装いを見せている。
+着せ替えの例として、日本語の支援ページは次の3つの装いを見せている。
 
 | 眼鏡と黒髪 | 帽子を合わせた装い | 青い衣装 |
 |---|---|---|
-| ![眼鏡と黒髪のNIA](https://greenfunding.jp/figurobot/assets/images/style-classic.webp) | ![帽子を合わせたNIA](https://greenfunding.jp/figurobot/assets/images/style-witch.webp) | ![青い衣装のNIA](https://greenfunding.jp/figurobot/assets/images/style-blue.webp) |
+| ![眼鏡と黒髪のNIA](https://images.greenfunding.jp/store/0a2ea3dffe8ea21619b04ff4dfba7e5a611caecb6e50b094d7082f1e31ef) | ![帽子を合わせたNIA](https://images.greenfunding.jp/store/8d0b2ed63450872b75acb9760b0ade9109f29ae487daf18e8e0334ea8838) | ![青い衣装のNIA](https://images.greenfunding.jp/store/5bd59e13c8220794dff23c980cbf43ff786f62c12929ceb22958f59611a7) |
 
 モーターの発熱について、社内の試験で連続動作中も30℃未満に収まったとしている。ただし、条件はFigurobotの社内試験によるものだ。
 
@@ -188,11 +188,11 @@ ProとPro Maxには、「independent audio zones（独立した音の出し分�
 
 日本語で話せるのは確かだ。Kickstarterのページは、いま対応している言語を英語・中国語・日本語の3つとしている。日本語は「開発中」ではなく、すでに対応している側に入っている。
 
-日本の読者を見た動きもはっきりしてきた。GREEN FUNDINGは、日本向けのクラウドファンディングを12月上旬に始める予定としている。価格とリターンは、そのときに案内される。東京・丸の内には、日本法人の株式会社フィグロボットを2026年11月18日に設立する予定と告知していた。日本語の告知ページからLINEに登録すると、開始の知らせと先行割引の案内が届く。
+日本向けのクラウドファンディングは、GREEN FUNDINGで受け付けている。12月9日時点で支援総額は2,492万4,200円、支援者は256人、残りは60日だ。支援額は「超早割」が9万5,000円、「GREEN割」が12万円で、一般販売予定価格は14万3,000円とされている（掲載時点）。最初の48時間だけの8万9,000円の枠は、12月9日13時30分までだ。お届けは2027年4月から順次、6月末までに終える予定。日本向けには、通常版に加えて日本限定のシルバーも用意されている。販売と運営は、国内代理店の株式会社NKT3が行う。
 
-一方、技適は確認できていない。Wi-FiとBluetoothを使う製品だが、11月22日に総務省のデータベースを「Figurobot」「フィグロボット」「FR-NIA」で引き直しても見つからなかった。日本法人を置き、日本向けの募集を別に立てる以上、そちらで届ける個体は技適を取る可能性が高いと編集部はみている。ただ、取得したという発表はまだ無い。
+技適は取得済みだ。総務省のデータベースに、型式「FR-NIA」が2026年11月5日付で載っている（番号217-263709、登録者はLingtong Robotics (Hangzhou) Co., Ltd.）。GREEN FUNDINGのページも、日本向けモデルは技適を取得済みとしている。電気用品安全法のPSEは申請中で、2027年2月後半〜3月末ごろの完了を見込むという。
 
-選び方は2つある。いますぐ押さえるなら、公式サイトの予約（Pro 799ドル）か、KickstarterのLate Pledgeになる。ただし海外からの発送で、届く個体に技適の表示があるかは分からない。日本向けのクラウドファンディングを待つなら、12月上旬に価格と技適の扱いが出てから決められる。日本法人がサポートの窓口になり、早割も見込める点で、日本の読者には待つほうが安心だ。
+いま押さえるなら、日本向けのGREEN FUNDINGがいちばん分かりやすい。円で支援でき、技適を取った日本向けの型が届き、国内代理店が窓口になる。公式サイトの予約（Pro 799ドル）やKickstarterのLate Pledgeもあるが、海外からの発送になる。どの道でも、クラウドファンディングへの出資は購入ではなく、届くのは2027年の予定である。
 
 似た体験をすぐ試したいなら、国内で買えるAIチャームロボットが手軽な代わりになる。ただし、10自由度のシリコーンの顔が動く体験とは別物である。
 
