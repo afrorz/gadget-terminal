@@ -866,6 +866,7 @@
   966,
   "#ffffff"
  ],
+ "https://docs.waveshare.com/assets/images/ESP32-S3-ePaper-1.69-ER2-details-intro-88fc1a9861cb1c9c39c7db5a8894b109.webp": null,
  "https://duva.com/assets/duva/home/acoustic-head-desktop.webp": null,
  "https://duva.com/assets/duva/home/forest-scene-desktop.webp": [
   0,
@@ -1333,6 +1334,8 @@
  "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-clip/pc/bg-screen06-v2.png": null,
  "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-electric-shaver-s101/PC/xiaomi-electric-shaver-s101-edit1.jpg": null,
  "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-electric-shaver-s101/PC/xiaomi-electric-shaver-s101-edit7.jpg": null,
+ "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-smart-audio-glasses/6423f40a4c2a68c087e72283d80fb600.png": null,
+ "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-smart-audio-glasses/a4589b6d1bb80cebc707e2ba1f45f444.png": null,
  "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-watch-s5-41mm/pc/bg-screen01.png": null,
  "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-watch-s5-41mm/pc/bg-screen04.png": null,
  "https://image.benq.com/is/image/benqco/iscreenbar-01-0728?fmt=png-alpha": [
@@ -1874,6 +1877,9 @@
  "https://press.razer.com/wp-content/uploads/2026/11/Main-KV-scaled.png": null,
  "https://puri.sm/wp-content/uploads/2026/11/l5v2-absolute-freedom.png": null,
  "https://puri.sm/wp-content/uploads/2026/11/l5v2-cardsbattery-edit.png": null,
+ "https://radxa.com/cm/cm-a7/overview/hero.webp": null,
+ "https://radxa.com/cm/cm-a7/spec_radxa_cm_a7_01.webp": null,
+ "https://radxa.com/cm/cm-a7/spec_radxa_cm_a7_02.webp": null,
  "https://radxa.com/linkr/kvm/overview/link1.webp": null,
  "https://radxa.com/linkr/kvm/overview/link2.webp": null,
  "https://radxa.com/linkr/kvm/overview/smooth-operation.webp": [
@@ -1889,6 +1895,15 @@
  "https://raw.githubusercontent.com/google/mozc-devices/main/mozc-conveyorbelt/images/diy.webp": null,
  "https://raw.githubusercontent.com/thepolymatt/psboomerang/main/docs/images/hero_pcb.png": null,
  "https://raw.githubusercontent.com/thepolymatt/psboomerang/main/docs/images/hero_render.png": null,
+ "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-ePaper-1.69-ER2/main/docs/images/ESP32-S3-ePaper-1.69-ER2-1.webp": [
+  352,
+  58,
+  1087,
+  996,
+  1400,
+  1050,
+  "#ffffff"
+ ],
  "https://repebble.com/assets/pebble-round-2-starts-shipping-0-round_2_email_banner-social.jpg": null,
  "https://repebble.com/assets/pebble-round-2-starts-shipping-1-cleanshot_2026-09-29_at_16.20.242x.png": null,
  "https://res.cloudinary.com/elgato-pwa/image/upload/f_auto/q_auto/v1791882874/Products/10MAP9901%20(Wave%20Go)/Explorer/Clip-On_vs_Handheld_Mic.png": null,
