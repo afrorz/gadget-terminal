@@ -21,7 +21,7 @@ tags:
 giteki:
   status: 確認できない
   number: []
-  checked: 2026-11-11
+  checked: 2026-12-09
   radio: Wi-Fi 6（2.4GHz）/ Bluetooth LE 5.0
   note: 公式の製品写真の裏面ラベルに技適マークと番号の記載が見えるが、総務省DBでは本機を確認できなかった
 images:

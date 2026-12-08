@@ -22,7 +22,7 @@ tags:
 giteki:
   status: 確認できない
   number: []
-  checked: 2026-12-03
+  checked: 2026-12-09
   radio: Wi-Fi / Bluetooth / 5G（Verizon）
   note: 型番が公表されておらず、総務省DBで「Meta Platforms」の2026年6月以降の登録と「Charm」を引いても該当なし（2026-12-03）
 images:

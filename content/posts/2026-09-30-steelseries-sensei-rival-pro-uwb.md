@@ -17,7 +17,7 @@ tags:
 giteki:
   status: 確認できない
   number: []
-  checked: 2026-11-11
+  checked: 2026-12-09
   radio: UWB(6.4〜9.056GHz)
   note: UWBは国内で使える周波数に制限あり
 embeds:

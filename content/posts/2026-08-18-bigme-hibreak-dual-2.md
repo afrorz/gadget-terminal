@@ -10,7 +10,7 @@ tags: [E Ink, デュアルスクリーン, Kickstarter, Bigme, Android]
 giteki:
   status: 確認できない
   number: []
-  checked: 2026-11-23
+  checked: 2026-12-09
   radio: "5G / Wi-Fi / Bluetooth"
   note: "総務省DBで「Bigme」「HiBreak」「Dual」を引いて、Dual 2・Dual 3の登録なし。Bigme名義ではHiBreak・HiBreak Pro・HiBreak Plusなどの登録がある(2026-11-23)"
 embeds:

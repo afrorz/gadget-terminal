@@ -27,7 +27,7 @@ tags:
 giteki:
   status: 確認できない
   number: []
-  checked: 2026-11-30
+  checked: 2026-12-09
   radio: Wi-Fi 7 / Bluetooth 6.0
   note: 搭載のIntel BE211モジュールは総務省DBに登録があるが、NUC 16 Pro本体の型式（NUC16GDK など）では見つからない
 alternatives:

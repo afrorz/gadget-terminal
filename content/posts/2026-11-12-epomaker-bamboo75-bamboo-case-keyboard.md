@@ -20,7 +20,7 @@ tags:
 giteki:
   status: 確認できない
   number: []
-  checked: 2026-11-12
+  checked: 2026-12-09
   radio: Bluetooth 5.0 / 2.4GHz
   note: "総務省DBで型式欄にBamboo75を含む登録を見つけられなかった"
 images:

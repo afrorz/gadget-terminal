@@ -17,7 +17,7 @@ tags:
 giteki:
   status: 確認できない
   number: []
-  checked: 2026-11-18
+  checked: 2026-12-09
   radio: Bluetooth 5.4
   note: 総務省の技適データベースで型番を特定できず、日本向けの案内も確認できない
 images:

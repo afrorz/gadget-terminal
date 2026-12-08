@@ -25,7 +25,7 @@ credit: Xiaomi 公式製品ページ
 giteki:
   status: 確認できない
   number: []
-  checked: 2026-11-20
+  checked: 2026-12-09
   radio: Bluetooth
   note: 国内向けの型番が分からず、総務省DBで特定できない
 japan:

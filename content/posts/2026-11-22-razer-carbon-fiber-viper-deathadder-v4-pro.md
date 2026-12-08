@@ -26,7 +26,7 @@ credit: Razer 公式製品ページ（日本）
 giteki:
   status: 確認できない
   number: []
-  checked: 2026-11-22
+  checked: 2026-12-09
   radio: 2.4GHz（HyperSpeed Wireless Gen-2）、Bluetooth
   note: 型番を特定できず、総務省DBで確認していない
 sources:

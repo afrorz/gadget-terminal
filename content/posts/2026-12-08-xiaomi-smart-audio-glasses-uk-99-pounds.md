@@ -25,7 +25,7 @@ credit: Xiaomi 公式製品ページ（英国）
 giteki:
   status: 確認できない
   number: []
-  checked: 2026-12-08
+  checked: 2026-12-09
   radio: Bluetooth 5.2
   note: 欧州版の型番MJSSO20FCは総務省DBで見つからなかった
 sources:

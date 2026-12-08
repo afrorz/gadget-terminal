@@ -11,12 +11,6 @@
 #   <ブランド>: {tried: YYYY-MM-DD, note: ...}
 
 brands:
-  Fosi:
-    aliases:
-    - Fosi Audio
-    note: Amazon.co.jp の FOSI AUDIO ストアの特定商取引法の表記で販売業者が Shenzhen Foresight Technology Co., Ltd.(2026-11-23 確認)。DB に 220-J12768(DAP Neo ほか、2026-11-02)
-    registrants:
-    - Shenzhen Foresight Technology
   8BitDo:
     note: DB上は SHENZHEN 8BITDO TECH CO., LTD.
     registrants:
@@ -68,6 +62,13 @@ brands:
       など Epomaker 機種の登録を確認
     registrants:
     - Shenzhen ChangYun Technology
+  Fosi:
+    aliases:
+    - Fosi Audio
+    note: Amazon.co.jp の FOSI AUDIO ストアの特定商取引法の表記で販売業者が Shenzhen Foresight Technology Co., Ltd.(2026-11-23
+      確認)。DB に 220-J12768(DAP Neo ほか、2026-11-02)
+    registrants:
+    - Shenzhen Foresight Technology
   GPD:
     note: 登録者名がブランド名そのもの(GPD)。型式 G1618-05 等(2026-10-21確認)
     registrants:
@@ -147,6 +148,10 @@ brands:
     note: 登録者名がブランド名そのもの。UGREEN Studio Max5s 等の登録あり(2026-10-21確認)
     registrants:
     - Ugreen Group Limited
+  Unihertz:
+    note: UNIHERTZ 商標の権利者・FCC グランティー 2AK6C・メーカー公式 contact ページの本社法人。DB に同名で登録あり
+    registrants:
+    - Shanghai Unihertz E-Commerce Co., Ltd
   Valve:
     note: 登録者名がブランド名そのもの。型式欄は 1015/1016 など数字(2026-10-15確認)
     registrants:

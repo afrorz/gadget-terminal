@@ -16,7 +16,7 @@ tags:
 giteki:
   status: 確認できない
   number: []
-  checked: 2026-11-11
+  checked: 2026-12-09
   radio: Wi-Fi / Bluetooth
   note: NVIDIAの別型式の登録のみ、現行機は未特定
 faq:

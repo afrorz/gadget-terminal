@@ -31,11 +31,12 @@ sources:
     url: https://www.unihertz.com/ja-jp/products/titan-2-elite
     publisher: Unihertz（公式サイト）
 giteki:
-  status: 確認できない
-  number: []
-  checked: 2026-11-28
+  status: 取得済み
+  number: ["219-267123"]
+  checked: 2026-12-09
   radio: 5G / Wi-Fi 6 / Bluetooth 6.0 / NFC
-  note: 総務省の技適データベースでTitan 2 Eliteの型番が見つからない。国内の家電量販店系ショップが扱っている
+  note: "型番Titan 2 Eliteで登録(2026-12-09 再確認)"
+  found: 2026-12-09
 alternatives:
   - name: Unihertz Jelly Star（8GB/256GB）
     why: 同じUnihertzの3.0型の超小型スマホで、国内の量販店が扱う。キーボードは無いが、小さい端末を持ち歩きたい用途は近い。4G機。
