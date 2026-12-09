@@ -16,7 +16,7 @@ tags:
   - クラウドファンディング
   - まとめ
 images:
-  - url: "https://greenfunding.jp/figurobot/assets/images/photos-v36/nia-hero-1280.webp"
+  - url: "https://images.greenfunding.jp/store/f31a093f83366323d7dda43cb91c05944c1315c856565cb932f15db70c68"
     caption: Figurobot「FR-NIA」の顔。表情はモーターで動かす
     credit: FIGUROBOT 公式プロジェクトページ（GREEN FUNDING）
   - url: "https://i.kickstarter.com/assets/054/934/564/adc9617c8738a8a8bdd28234cd54efa9_original.jpeg?fit=scale-down&origin=ugc&q=92&v=1788086123&width=1205&sig=iwLy9OiPJEAD6l60HifzAlgu4cBsVN7XThu2FmuBXic%3D"
@@ -33,14 +33,14 @@ x_hook: |
   家で動く小型ロボットが、この秋クラファンに4機種そろった。
   表情1,000通りで話すFR-NIA、手のひらのロボット犬Quaddle、配線ゼロの四足Q8botOne、走って追いかけて撮るBeni。
   ・価格は99ドルから799ドル
-  ・4機種とも技適は未確認
+  ・技適を確かめられたのはFR-NIAだけ
 faq:
   - q: 4機種のうち、いちばん安いのはどれですか
     a: Petoi Quaddleの入門モデル「Builder」で、Kickstarterの掲載時点の価格は99ドル(MSRP149ドル)です。組み立てが必要です。
   - q: 4機種のうち、日本で今買えるものはありますか
-    a: 4機種とも、掲載時点で国内の正規販売は確認できていません。FR-NIAは11月中旬にクラウドファンディングを始める予定で、東京に日本法人を設立する予定が告知されています。
+    a: 国内で支援できるのはFR-NIAだけです。GREEN FUNDINGで日本向けのクラウドファンディングを受け付けていて、9万5,000円の超早割からです（2026年12月9日時点）。ほかの3機種は、国内の正規販売を確認できていません。
   - q: 技適は取得していますか
-    a: 4機種とも、掲載時点で技適の取得は確認できていません。Petoi Quaddleは有線(UART)接続だけで動かせば技適の対象外で使えます。
+    a: FR-NIAは取得しています(番号217-263709、2026年11月5日認証)。ほかの3機種は確認できていません。Petoi Quaddleは有線(UART)接続だけで動かせば技適の対象外で使えます。
   - q: 4機種の違いは何ですか
     a: FR-NIAは顔が動く話し相手、Petoi Quaddleはプログラミングもできる手のひらのロボット犬、Q8botOneは配線を無くした作りを楽しむ四足ロボット、Beniは持ち主を追いかけて4Kで撮るカメラロボットです。
 alternatives:
@@ -63,7 +63,7 @@ sources:
   - title: "Meet Beni, Your First All-Terrain Camera Robot"
     url: https://www.kickstarter.com/projects/mondorobotics/beni-all-terrain-camera-robot
     publisher: Kickstarter
-modified: 2026-11-14
+modified: 2026-12-09
 videos_after:
   - id: NydmJ0dx-PU
     title: "Petoi Quaddle: Універсальний робо-пес із відкритим кодом та ШІ"
@@ -132,9 +132,9 @@ Kickstarterでは目標5万ドルの約93倍にあたる467万1752ドルを集�
 
 ## 日本で買える？使える？
 
-**4機種とも、国内の正規販売は確認できていない。** Quaddle・Q8botOne・Beniは海外のクラウドファンディングでの支援になる。Quaddleは日本への発送が案内されていた(送料は掲載時点で15ドル)。Q8botOneとBeniは、日本向けの送料や条件を確認できていない。FR-NIAは日本法人の設立予定と日本語の告知ページがあり、4機種の中では国内で手に入る見込みがいちばん具体的だ。ただし日本向けの出荷条件は掲載時点で未確認だった。
+**4機種とも、国内の正規販売は確認できていない。** Quaddle・Q8botOne・Beniは海外のクラウドファンディングでの支援になる。Quaddleは日本への発送が案内されていた(送料は掲載時点で15ドル)。Q8botOneとBeniは、日本向けの送料や条件を確認できていない。FR-NIAは、12月にGREEN FUNDINGで日本向けのクラウドファンディングが始まった。9万5,000円の超早割から支援でき、お届けは2027年4月から6月末までの予定だ（12月9日時点）。
 
-**技適も4機種とも未確認。** FR-NIAはWi-Fi(2.4/5GHz)とBluetooth 5.0を使うが、型番が公開されておらず総務省のデータベースで特定できなかった。Q8botOneはESP32-C3を無線に使う構成で、モジュール単体の登録はあるものの製品としての認証は確認できていない。Beniは無線の規格そのものが公式の資料に書かれていなかった。技適の表示がない無線機器を国内で電波を出して使うと、電波法上の問題になりうる。
+**技適を確かめられたのはFR-NIAだけ。** FR-NIAは型式「FR-NIA」で2026年11月5日に認証を受けている(番号217-263709)。Q8botOneはESP32-C3を無線に使う構成で、モジュール単体の登録はあるものの製品としての認証は確認できていない。Beniは無線の規格そのものが公式の資料に書かれていなかった。技適の表示がない無線機器を国内で電波を出して使うと、電波法上の問題になりうる。
 
 **例外はPetoi Quaddleの有線接続だ。** QuaddleはRaspberry Pi ZeroやPCとのUART(有線)接続でも制御できる。無線を使わずに動かせば技適の対象外で使える。AIチャットやスマートホーム連携など、無線の機能を使いたい場合は技適の取得を確かめてからにしたい。
 
