@@ -63,7 +63,7 @@ sources:
 - title: HOVERAir VERSA Clears FCC For US Sale While DJI Stays Blocked
   url: https://dronexl.co/2026/08/18/hoverair-versa-fcc-clearance-indiegogo-launch/
   publisher: DroneXL
-modified: 2026-11-23
+modified: 2026-12-09
 videos_after:
   - id: VVRhx2Tr4mM
     title: "HoverAir VERSA: A Pocket Camera That Can FLY?!"
@@ -83,6 +83,12 @@ videos_after:
     published: 2026-11-10
     added: 2026-11-23
     note: "個人の YouTuber による HOVERAir Versa の紹介・実機レビュー（英語）"
+  - id: Fy2z0A86a40
+    title: "This Pocket Gimbal Camera Turns Into A Drone! HOVERAir Versa"
+    channel: "Rimzler"
+    published: 2026-11-10
+    added: 2026-12-09
+    note: "題名に HOVERAir Versa を掲げた動画。ポケットサイズのジンバルカメラ兼ドローンの紹介（英語）"
 ---
 
 香港拠点のHOVERAir（Zero Zero Robotics系列）が、手持ちのジンバルカメラとしても、翼を付ければ自律飛行ドローンとしても使える「VERSA」をIndiegogoで発表した。8月18日の開始から24時間足らずで23万ドルを超える支援を集めたと複数の海外メディアが報じている。早期支援価格はカメラ単体449ドルから、飛行キット付きのFly More Comboが629ドル、アクセサリー込みのCreator Comboが799ドル（2026年8月19日時点）。
