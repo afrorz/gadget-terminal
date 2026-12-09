@@ -36,6 +36,15 @@ faq:
   a: Elecrowの直販サイトで53.01ドルです（CNX Softwareの報道による、2026年12月10日時点）。AliExpressの一部の販売者は60ドル台からです。
 - q: バッテリーはどのくらい持ちますか
   a: 900mAhのバッテリーを積んでいますが、Elecrowは詳しい持続時間を示していません。
+clips:
+- file: elecrow-thinknode-m8-meshtastic-watch/spin.mp4
+  caption: "圏外の腕時計に文字が届く（ThinkNode M8）"
+  credit: "Elecrow 公式 YouTube"
+  source: "https://www.youtube.com/watch?v=Rz5i1q_si2w"
+- file: elecrow-thinknode-m8-meshtastic-watch/wrist.mp4
+  caption: "ダイヤルで定型文を送る（1.54インチE-Ink）"
+  credit: "Elecrow 公式 YouTube"
+  source: "https://www.youtube.com/watch?v=Rz5i1q_si2w"
 sources:
 - title: "Elecrow ThinkNode M8 – An nRF52840 LoRa/Meshtastic smartwatch with a 1.54-inch E-Ink display and GPS"
   url: https://www.cnx-software.com/2026/12/10/elecrow-thinknode-m8-an-nrf52840-lora-meshtastic-smartwatch-with-a-1-54-inch-e-ink-display-and-gps/

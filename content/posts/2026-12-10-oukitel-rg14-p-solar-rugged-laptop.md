@@ -36,6 +36,11 @@ faq:
   a: OUKITELの公式ページでは、VIP予約者の先行価格が2,399ドル、通常想定価格が3,399ドルとされています（2026年12月10日時点）。
 - q: いつ届きますか
   a: 配送時期は公表されていません。Kickstarterの開始時期も未定で、New Atlasは「もうすぐ」としています。
+clips:
+- file: oukitel-rg14-p-solar-rugged-laptop/lid.mp4
+  caption: "ノートPCの蓋が太陽電池（Oukitel RG14-P）"
+  credit: "OUKITEL 公式 YouTube"
+  source: "https://www.youtube.com/watch?v=3h5tX8W4Alc"
 sources:
 - title: "Sun-soaking rugged laptop pops a magnetic camera up top"
   url: https://newatlas.com/laptops/oukitel-rg14p-solar-rugged-laptop/
