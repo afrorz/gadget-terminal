@@ -1,0 +1,718 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T06:31:31.307298+09:00",
+  "stats": {
+    "fetched": 749,
+    "unique": 707,
+    "new": 385,
+    "clusters": 366,
+    "selected": 30
+  },
+  "items": [
+    {
+      "title": "Makuake｜秘書 を持ち歩く。通話・議事録要約・13言語オフライン翻訳  AIスマートグラス｜Makuake（マクアケ）",
+      "url": "https://www.makuake.com/project/paradox-21/",
+      "summary": "",
+      "image": "https://static.makuake.com/upload/project/54862/main_54862.png?version=1796636000&amp;width=690&amp;height=388",
+      "published": "2026-12-15T00:00:00+00:00",
+      "source_id": "makuake",
+      "source": "Makuake",
+      "category": "weird",
+      "tier": 1,
+      "kind": "crowdfunding",
+      "id": "a3305f7f9775c7eb",
+      "canonical": "https://www.makuake.com/project/paradox-21",
+      "score": 24,
+      "reasons": [
+        "+6 makuake",
+        "+4 スマートグラス",
+        "+8 クラファン発",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "title": "Makuake｜名刺入れサイズに収まる。折りたたみ式でカラビナ付きの5通りスマホスタンド｜Makuake（マクアケ）",
+      "url": "https://www.makuake.com/project/orionermgrip/",
+      "summary": "ORIONER M-Grip ― 毎日持ち歩ける、新しいカタチのスマホスタンド。スマホはいつも手元にあるのに、スタンドはそばにない。そんな不便を解消するのがM-Gripです。手のひら半分ほどのサイズのアルミ製で、バッグやキーケースに付けても邪魔になりません。磁力でスマホも壁もピタッと固定、360°回転で好きな角度に。いつでも、どこでも、スマホを快適に使える環境をあなたのそばに。スマホをちょ",
+      "image": "https://static.makuake.com/upload/project/54810/main_54810.jpg?version=1796279636&amp;width=690&amp;height=388",
+      "published": "2026-12-14T00:00:00+00:00",
+      "source_id": "makuake",
+      "source": "Makuake",
+      "category": "weird",
+      "tier": 1,
+      "kind": "crowdfunding",
+      "id": "4549c8016657f731",
+      "canonical": "https://www.makuake.com/project/orionermgrip",
+      "score": 23,
+      "reasons": [
+        "+6 makuake",
+        "+3 折りたたみ",
+        "+8 クラファン発",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "title": "Makuake｜火も水も使わない。灯りと香りのキャンドル型アロマディフューザー AromaHug｜Makuake（マクアケ）",
+      "url": "https://www.makuake.com/project/aromahug/",
+      "summary": "リターン品の配送が完了するまで、合同会社Mosca AlegreはStepmac Pty Ltd（AromaHug）の日本における独占販売権を有する正規代理店です。詳細に関しては、ページ下部のリスク＆チャレンジをご確認ください。火も、ロウも、水も使わない。灯りがゆらぎ、香りがひろがるキャンドル。※試作品の映像です。炎に見えるのは LED の灯りです。オーストラリア発のブランド「AromaHug」。",
+      "image": "https://static.makuake.com/upload/project/54831/main_54831.jpg?version=1796383116&amp;width=690&amp;height=388",
+      "published": "2026-12-14T00:00:00+00:00",
+      "source_id": "makuake",
+      "source": "Makuake",
+      "category": "weird",
+      "tier": 1,
+      "kind": "crowdfunding",
+      "id": "31bf2df0eb3c4c65",
+      "canonical": "https://www.makuake.com/project/aromahug",
+      "score": 20,
+      "reasons": [
+        "+6 makuake",
+        "+8 クラファン発",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "c518aa0a71e29de0",
+      "title": "Samsung Galaxy S26 Defence Edition announced for armed forces",
+      "url": "https://www.gsmarena.com/samsung_galaxy_s26_defence_edition_features_price_sale_date-news-75830.php",
+      "canonical": "https://www.gsmarena.com/samsung_galaxy_s26_defence_edition_features_price_sale_date-news-75830.php",
+      "summary": "Samsung has announced the Galaxy S26 Defence Edition designed in consultation with European defense ministries for Europe's armed forces. The Samsung Galaxy S26 Defence Edition, based on the Galaxy S26 Enterprise Edition, has a rugged design for durability. It also includes additional features and European tactical software for Europe's armed forces. First is Dark Mode, which automatically control",
+      "published": "2026-12-09T14:23:02+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 17,
+      "reasons": [
+        "+3 announced",
+        "+3 tier1",
+        "+3 fresh",
+        "+8 3媒体が報道"
+      ],
+      "also_covered_by": [
+        "Gizmochina",
+        "PhoneArena"
+      ],
+      "related_urls": [
+        "https://www.gizmochina.com/2026/12/09/galaxy-s26-defence-edition-samsung-military-smartphone/",
+        "https://www.phonearena.com/news/samsungs-flagship-galaxy-s26-defence-edition-can-survive-combat-exposure_id185439"
+      ]
+    },
+    {
+      "id": "5232a3062b20623c",
+      "title": "Rogbid launches Model V smartwatch with pop-up camera, AMOLED display, 4G LTE & GPS",
+      "url": "https://www.gizmochina.com/2026/12/09/rogbid-model-v-smartwatch-launched-specs-price/",
+      "canonical": "https://www.gizmochina.com/2026/12/09/rogbid-model-v-smartwatch-launched-specs-price",
+      "summary": "Rogbid has released the Model V, a new smartwatch that runs a full version of Android 15 rather than a standard wearable operating system. Because it uses a standard mobile OS, the device operates essentially as a standalone phone on your wrist, allowing you to install and run regular Android applications directly from the device. [&#8230;] The post Rogbid launches Model V smartwatch with pop-up c",
+      "published": "2026-12-09T14:35:04+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 17,
+      "reasons": [
+        "+3 launch",
+        "+4 smartwatch",
+        "+4 wearable",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "70d7c0c1d2184909",
+      "title": "Nothing's Ear (note) earbuds turn conversations into notes and tasks",
+      "url": "https://www.gsmarena.com/nothing_launches_ear_note_recording_earbuds_with_the_essential_ai_app-news-75820.php",
+      "canonical": "https://www.gsmarena.com/nothing_launches_ear_note_recording_earbuds_with_the_essential_ai_app-news-75820.php",
+      "summary": "Nothing has been teasing its first AI-native device for a few weeks, and it turned out to be a pair of earbuds called the Ear (note). The company has officially launched the Ear (note) alongside Essential, an AI-powered app for iOS, Android, Mac, and web that turns recordings into searchable transcripts, summaries, and tasks. Think of these as amped up, AI-ified versions of the Ear (3) which launc",
+      "published": "2026-12-09T06:45:02+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 15,
+      "reasons": [
+        "+3 launch",
+        "+3 official",
+        "+3 earbuds",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "e1780d816bab798d",
+      "title": "Edifier launches Lolli Spark earbuds with 50dB ANC, NearLink connectivity & AI translation",
+      "url": "https://www.gizmochina.com/2026/12/09/edifier-lolli-spark-earbuds-nearlink-launched-specs-price/",
+      "canonical": "https://www.gizmochina.com/2026/12/09/edifier-lolli-spark-earbuds-nearlink-launched-specs-price",
+      "summary": "Edifier has launched its latest wireless earbuds, the Lolli Spark, in China. It is the first pair of in-ear earbuds from a third-party brand to feature NearLink connectivity alongside conventional Bluetooth. The earbuds are priced at 379 yuan ($56) and are available for purchase through JD.com. Edifier Lolli Spark Specifications Under the hood, the Lolli [&#8230;] The post Edifier launches Lolli S",
+      "published": "2026-12-09T21:26:40+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 15,
+      "reasons": [
+        "+3 launch",
+        "+3 price",
+        "+3 earbuds",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "0b21aa62ad4478ba",
+      "title": "Super-slim portable SSD launches with MagSafe support and magnetic connector",
+      "url": "https://www.notebookcheck.net/Super-slim-portable-SSD-launches-with-MagSafe-support-and-magnetic-connector.1472971.0.html",
+      "canonical": "https://www.notebookcheck.net/Super-slim-portable-SSD-launches-with-MagSafe-support-and-magnetic-connector.1472971.0.html",
+      "summary": "The Lexar Muse was introduced in September 2026, and at the time, the company didn't share any details about the price or launch timeline. This super-slim portable SSD is now available to pre-order and is expected to ship in mid-December 2026.",
+      "published": "2026-12-09T14:41:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 14,
+      "reasons": [
+        "+3 launch",
+        "+3 price",
+        "+4 pre-order",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "69b317e555cec15a",
+      "title": "苹果印度海得拉巴首家 Apple Store 明日开业，iPhone、iPad、Mac 专属壁纸已上线",
+      "url": "https://www.ithome.com/1/039/542.htm",
+      "canonical": "https://www.ithome.com/1/039/542.htm",
+      "summary": "IT之家 12 月 9 日消息，苹果公司今日宣布，位于印度海得拉巴 Lake Shore 购物中心的新零售店 Apple Kukatpally 将于当地时间 12 月 10 日下午 5 时正式开业。 这是苹果在海得拉巴开设的首家 Apple Store，也是其在印度开设的第七家零售店。 为庆祝新店开业，苹果推出了 Mac、iPad 和 iPhone 专属壁纸，同时提供一组可用于信息等应用的主题贴纸。苹果还在 Apple Music 上推出了 Apple Kukatpally 专属歌单。 苹果表示，Apple Kukatpally 将设有 Genius Bar 天才吧，为用户提供技术支持，同时配备专门的 Apple Pickup 取货区域，方便消费者领取通过苹果在线商店下单的商品。 门店还将提供免费的 Today at Apple 创意课程，内容涵盖 iPhone 入门、Apple Watc",
+      "published": "2026-12-09T15:04:39+00:00",
+      "source_id": "ithome_cn",
+      "source": "IT之家（中国）",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 14,
+      "reasons": [
+        "+3 tier1",
+        "+3 fresh",
+        "+8 3媒体が報道"
+      ],
+      "also_covered_by": [
+        "9to5Mac",
+        "Notebookcheck (Smartphone)"
+      ],
+      "related_urls": [
+        "https://www.notebookcheck.net/Apple-iPhone-Duo-is-now-available-for-delivery-before-Christmas.1473141.0.html",
+        "https://9to5mac.com/2026/12/09/iphone-duo-now-available-for-pickup-at-nearly-every-us-apple-store/"
+      ]
+    },
+    {
+      "id": "49fb88a97f64b2b4",
+      "title": "Samsung mocks iPhone Duo’s durability in new Galaxy Z Fold 8 ads",
+      "url": "https://www.gizmochina.com/2026/12/09/samsung-mocks-iphone-duos-durability-in-new-galaxy-z-fold-8-ads/",
+      "canonical": "https://www.gizmochina.com/2026/12/09/samsung-mocks-iphone-duos-durability-in-new-galaxy-z-fold-8-ads",
+      "summary": "The clips, shared on social platforms, place the Galaxy Z Fold 8 and a device clearly meant to represent the iPhone Duo in exaggerated everyday scenarios designed to test toughness. The post Samsung mocks iPhone Duo&#8217;s durability in new Galaxy Z Fold 8 ads appeared first on Gizmochina .",
+      "published": "2026-12-09T16:44:58+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 14,
+      "reasons": [
+        "+3 tier1",
+        "+3 fresh",
+        "+8 3媒体が報道"
+      ],
+      "also_covered_by": [
+        "IT之家（中国）",
+        "Notebookcheck (Smartphone)"
+      ],
+      "related_urls": [
+        "https://www.notebookcheck.net/Samsung-disses-iPhone-Duo-durability-in-new-Z-Fold-8-ads.1473038.0.html",
+        "https://www.ithome.com/1/039/530.htm"
+      ]
+    },
+    {
+      "id": "5d99cad14bff9161",
+      "title": "Windows 11 December Update Brings The New Search and Run Dialog to More PCs",
+      "url": "https://www.techpowerup.com/355610/windows-11-december-update-brings-the-new-search-and-run-dialog-to-more-pcs",
+      "canonical": "https://www.techpowerup.com/355610/windows-11-december-update-brings-the-new-search-and-run-dialog-to-more-pcs",
+      "summary": "The December Patch Tuesday update is here, and it makes last month's optional Windows 11 features mandatory. The KB5135566 update brings 25H2 and 26H2 to builds 26200.10248 and 26300.10248. The key feature change is that they now carry over the rebuilt Windows Search from November's preview, along with the new Run dialog. The latter is opt-in and can be found under Settings System Advanced. There'",
+      "published": "2026-12-09T20:13:02+00:00",
+      "source_id": "techpowerup",
+      "source": "TechPowerUp",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 14,
+      "reasons": [
+        "+4 review",
+        "+3 tier1",
+        "+3 fresh",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "Wccftech"
+      ],
+      "related_urls": [
+        "https://wccftech.com/windows-11s-final-major-update-of-2026-brings-faster-search-a-modernized-run-dialog-over-1300-security-vulnerabilities-addressed-across-microsoft-products/"
+      ]
+    },
+    {
+      "id": "44e7c4df9d1ed5c9",
+      "title": "Microsoft PowerToys, Lenovo Think Centre X Ultra, and the Motorola T900 Pager Becomes A Modern Communicator: Liliputing News Roundup",
+      "url": "https://liliputing.com/microsoft-powertoys-lenovo-think-centre-x-ultra-and-the-motorola-t900-pager-becomes-a-modern-communicator-liliputing-news-roundup/",
+      "canonical": "https://liliputing.com/microsoft-powertoys-lenovo-think-centre-x-ultra-and-the-motorola-t900-pager-becomes-a-modern-communicator-liliputing-news-roundup",
+      "summary": "The Lenovo ThinkCentre X Ultra is a mini PC with support for up to Ryzen AI Max+ PRO 495 • This DIY project turns classic Motorola T900 pager with a QWERTY keyboard and monochrome LCD display into a modern communications device with an ES32-S3 for WiF, Bluetooth, and eventually LoRa and Meshtastic • MindRove taking pre-orders for a TypeAir \"wearable keyboard\" that's a Bluetooth input device for se",
+      "published": "2026-10-21T19:10:41+00:00",
+      "source_id": "liliputing",
+      "source": "Liliputing",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 13,
+      "reasons": [
+        "+4 pre-order",
+        "+4 mini pc",
+        "+4 wearable",
+        "+3 keyboard",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "a247e6443514d6bd",
+      "title": "More details about Apple's upcoming robotic HomeView have emerged",
+      "url": "https://www.gsmarena.com/more_details_about_apples_upcoming_robotic_homeview_have_emerged_today-news-75826.php",
+      "canonical": "https://www.gsmarena.com/more_details_about_apples_upcoming_robotic_homeview_have_emerged_today-news-75826.php",
+      "summary": "Apple launched the HomeView in October after a reported two-year delay due to issues with the company's AI software, and now the usually reliable Mark Gurman reiterates that the company is working on a new version with a robotic arm. This was talked about before, mind you. Gurman now says it will launch before the end of next year, and may even be previewed at WWDC in June. That said, some Apple e",
+      "published": "2026-12-09T13:21:02+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 13,
+      "reasons": [
+        "+4 review",
+        "+3 launch",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "5426c81fbb4cc00d",
+      "title": "(PR) Global Semiconductor Equipment Sales Projected to Reach a Record of $279 Billion in 2028",
+      "url": "https://www.techpowerup.com/355623/global-semiconductor-equipment-sales-projected-to-reach-a-record-of-usd-279-billion-in-2028",
+      "canonical": "https://www.techpowerup.com/355623/global-semiconductor-equipment-sales-projected-to-reach-a-record-of-usd-279-billion-in-2028",
+      "summary": "Global sales of total semiconductor manufacturing equipment by original equipment manufacturers (OEMs) are forecast to reach a record high of $182 billion in 2026, growing 35.1% year-on-year from the prior record of $134.7 billion, SEMI announced today in its Year-End Total Semiconductor Equipment Forecast - OEM Perspective at SEMICON Japan 2026. Growth in semiconductor manufacturing equipment sal",
+      "published": "2026-12-09T15:49:51+00:00",
+      "source_id": "techpowerup",
+      "source": "TechPowerUp",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 13,
+      "reasons": [
+        "+3 announced",
+        "+4 japan",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "0c900eb62abacaa2",
+      "title": "Caviar unveils its most expensive Samsung smartphone yet, priced at a staggering $81,000",
+      "url": "https://www.gizmochina.com/2026/12/09/caviar-most-expensive-samsung-galaxy-smartphones-unveiled-specs-price/",
+      "canonical": "https://www.gizmochina.com/2026/12/09/caviar-most-expensive-samsung-galaxy-smartphones-unveiled-specs-price",
+      "summary": "We are just a few weeks away from Samsung’s expected Galaxy Unpacked event, but luxury smartphone customization company Caviar has unveiled two new custom Samsung smartphones. Both devices were commissioned by private clients and feature extensively modified exterior designs incorporating precious metals and high-end materials. The two models are priced at $81,000 and $16,700, respectively, [&#823",
+      "published": "2026-12-09T15:52:47+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 13,
+      "reasons": [
+        "+4 unveil",
+        "+3 price",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "e17e3ee45ba277a3",
+      "title": "Here's your first look at the upcoming Infinix Note 70 Pro",
+      "url": "https://www.gsmarena.com/heres_your_first_look_at_the_upcoming_infinix_note_70_pro-news-75837.php",
+      "canonical": "https://www.gsmarena.com/heres_your_first_look_at_the_upcoming_infinix_note_70_pro-news-75837.php",
+      "summary": "Details about the successor to the Infinix Note 60 Pro first surfaced online in October, when the alleged Note 70 Pro appeared on the EEC database and Geekbench. Now, a new leak has given us our first look at the upcoming phone through a set of purported renders. The leaked renders show the front and rear of the alleged Infinix Note 70 Pro. According to the source, the phone is expected to launch ",
+      "published": "2026-12-09T16:31:02+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 13,
+      "reasons": [
+        "+4 first look",
+        "+3 launch",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "5f87dc0b861ec66c",
+      "title": "GTA VI is now playable on Samsung smart TVs without a console",
+      "url": "https://www.gizmochina.com/2026/12/09/gta-vi-playable-samsung-smart-tvs-without-console/",
+      "canonical": "https://www.gizmochina.com/2026/12/09/gta-vi-playable-samsung-smart-tvs-without-console",
+      "summary": "Just under three weeks after the launch of Grand Theft Auto VI on PS5 and Xbox Series X/S, the blockbuster is reaching a new kind of screen. Samsung has announced that players can now stream the game on its Smart TVs through the XBOX app inside its Gaming Hub, so no console or game download [&#8230;] The post GTA VI is now playable on Samsung smart TVs without a console appeared first on Gizmochin",
+      "published": "2026-12-09T03:27:34+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 12,
+      "reasons": [
+        "+3 announced",
+        "+3 launch",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "695dd2e3fbf40121",
+      "title": "Motorola Signature 27 launched in India",
+      "url": "https://www.gsmarena.com/motorola_signature_27_india_price_sale_date-news-75824.php",
+      "canonical": "https://www.gsmarena.com/motorola_signature_27_india_price_sale_date-news-75824.php",
+      "summary": "The Motorola Signature 27, unveiled last month, debuted in India today. It comes in Pantone Coal Smoke and Pantone Capulet Olive colors with two memory options - 12GB/256GB and 16GB/512GB, priced at INR134,999 and INR149,999, respectively. The Signature 27 goes on sale in India starting December 12 through Motorola's Indian website, Flipkart, Reliance Digital, and leading retail stores across the ",
+      "published": "2026-12-09T07:47:02+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 12,
+      "reasons": [
+        "+4 unveil",
+        "+3 launch",
+        "+3 price",
+        "-8 in india",
+        "+3 tier1",
+        "+3 fresh",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "Gizmochina"
+      ],
+      "related_urls": [
+        "https://www.gizmochina.com/2026/12/09/motorola-signature-27-launches-india/"
+      ]
+    },
+    {
+      "id": "b309c48e8227f579",
+      "title": "Not a smartphone, OnePlus latest global launch is a mid-range tablet",
+      "url": "https://www.gizmochina.com/2026/12/09/not-a-smartphone-oneplus-latest-global-launch-is-a-mid-range-tablet/",
+      "canonical": "https://www.gizmochina.com/2026/12/09/not-a-smartphone-oneplus-latest-global-launch-is-a-mid-range-tablet",
+      "summary": "While there&#8217;s still no word on a launch for the OnePlus 16 outside China, the company has brought a new tablet to India instead. The OnePlus Pad Go 2r is now official, with a larger display and battery than its predecessor, although some of its other specifications take a step back. OnePlus Pad Go 2r [&#8230;] The post Not a smartphone, OnePlus latest global launch is a mid-range tablet appe",
+      "published": "2026-12-09T15:52:53+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 12,
+      "reasons": [
+        "+3 launch",
+        "+3 official",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "6f330bc605095e85",
+      "title": "Hands-on: iPhone Duo features every owner should know about [Video]",
+      "url": "https://9to5mac.com/2026/12/09/hands-on-iphone-duo-features-every-owner-should-know-about-video/",
+      "canonical": "https://9to5mac.com/2026/12/09/hands-on-iphone-duo-features-every-owner-should-know-about-video",
+      "summary": "I have been daily driving the iPhone Duo since launch and it has been the most fun I have had on an iPhone since the early days of jailbreaking. It has been nearly two months, and I am still discovering new ways to take advantage of the new folding form factor. Between Apple’s constant updates and the little nuances I have picked up through everyday use, the way I use my iPhone Duo today is pretty",
+      "published": "2026-12-09T16:06:45+00:00",
+      "source_id": "9to5mac",
+      "source": "9to5Mac",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 12,
+      "reasons": [
+        "+5 hands-on",
+        "+3 launch",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "6429c498e4214117",
+      "title": "Elecrow ThinkNode M8 – An nRF52840 LoRa/Meshtastic smartwatch with a 1.54-inch E-Ink display and GPS",
+      "url": "https://www.cnx-software.com/2026/12/10/elecrow-thinknode-m8-an-nrf52840-lora-meshtastic-smartwatch-with-a-1-54-inch-e-ink-display-and-gps/",
+      "canonical": "https://www.cnx-software.com/2026/12/10/elecrow-thinknode-m8-an-nrf52840-lora-meshtastic-smartwatch-with-a-1-54-inch-e-ink-display-and-gps",
+      "summary": "Elecrow has introduced the ThinkNode M8, an nRF52840-based Meshtastic smartwatch with a 1.54-inch E-Ink display, a Semtech SX1262 LoRa transceiver, built-in GPS, and a 900mAh rechargeable battery. The wearable device is designed for off-grid messaging, location sharing, and outdoor communication without relying on cellular networks or internet connectivity. The smartwatch also includes a 3-axis ac",
+      "published": "2026-12-09T17:01:53+00:00",
+      "source_id": "cnx_software",
+      "source": "CNX Software",
+      "category": "weird",
+      "tier": 2,
+      "kind": "news",
+      "score": 12,
+      "reasons": [
+        "+4 smartwatch",
+        "+4 wearable",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "43a7a837c39c704f",
+      "title": "New 128 GB PlayStation Portal may play locally stored games without PS5 console",
+      "url": "https://www.notebookcheck.net/New-128-GB-PlayStation-Portal-may-play-locally-stored-games-without-PS5-console.1473101.0.html",
+      "canonical": "https://www.notebookcheck.net/New-128-GB-PlayStation-Portal-may-play-locally-stored-games-without-PS5-console.1473101.0.html",
+      "summary": "A midnight black PlayStation Portal Player debuted in Japan with 128 GB of storage. Fans are already envisioning ways Sony could use the newfound drive. Running stored games without a PS5 console is possible, but the handheld’s processor would limit performance.",
+      "published": "2026-12-09T19:17:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 12,
+      "reasons": [
+        "+4 handheld",
+        "+4 japan",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "aa22ffd8e09e8cbf",
+      "title": "(PR) HP Launches New ElitePad and HP EliteBook X",
+      "url": "https://www.techpowerup.com/355651/hp-launches-new-elitepad-and-hp-elitebook-x",
+      "canonical": "https://www.techpowerup.com/355651/hp-launches-new-elitepad-and-hp-elitebook-x",
+      "summary": "Today at HP Amplify Conference, HP Inc. announced new commercial innovations designed to create connected workplace experiences that help people work more effectively and organizations scale AI with confidence. As work increasingly spans locations, devices, and workflows, HP is bringing together AI experiences, devices, security, and management so technology naturally adapts to employees and the c",
+      "published": "2026-12-09T21:12:20+00:00",
+      "source_id": "techpowerup",
+      "source": "TechPowerUp",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 12,
+      "reasons": [
+        "+3 announced",
+        "+3 launch",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "da46d89a09feab15",
+      "title": "Intel Moon Lake could replace Intel N100/N150, crowdfunding begins for a USB dock made of Framework Expansion cards, and Tuxedo launches a Linux mini PC with Intel Panther Lake: Liliputing News Roundup",
+      "url": "https://liliputing.com/intel-moon-lake-could-replace-intel-n100-n150-crowdfunding-begins-for-a-usb-dock-made-of-framework-expansion-cards-and-tuxedo-launches-a-linux-mini-pc-with-intel-panther-lake-liliputing-news-roundu/",
+      "canonical": "https://liliputing.com/intel-moon-lake-could-replace-intel-n100-n150-crowdfunding-begins-for-a-usb-dock-made-of-framework-expansion-cards-and-tuxedo-launches-a-linux-mini-pc-with-intel-panther-lake-liliputing-news-roundu",
+      "summary": "DockFrame is a modular USB-C dock that uses Framework Laptop Expansion cards • Intel's upcoming 6-watt \"Moon Lake\" chips with 4 LPE (Low Power Efficiency) cores could be the true successor to Alder Lake-N and Twin Lake, while Wildcat Lake Refresh will bring more performance to budget 15W chips • The new Tuxedo Nano Pro Gen 15 mini PC features an Intel Core X7 358H Panther Lake chip with Arc B390 g",
+      "published": "2026-10-29T19:04:45+00:00",
+      "source_id": "liliputing",
+      "source": "Liliputing",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 11,
+      "reasons": [
+        "+6 crowdfunding",
+        "+3 launch",
+        "+4 mini pc",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "e952bcbbd8700786",
+      "title": "Apple Watch Ultra 3 is winning me over again at this price",
+      "url": "https://www.phonearena.com/news/apple-watch-ultra-3-wins-me-at-this-price_id185451",
+      "canonical": "https://www.phonearena.com/news/apple-watch-ultra-3-wins-me-at-this-price_id185451",
+      "summary": "This premium smartwatch is a solid alternative to the Apple Watch Ultra 4.",
+      "published": "2026-12-09T12:48:09+00:00",
+      "source_id": "phonearena",
+      "source": "PhoneArena",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 11,
+      "reasons": [
+        "+3 price",
+        "+4 smartwatch",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "99ab5bdebd28ad1a",
+      "title": "Palm-sized entry-level mini PC launches globally with three M.2 slots and Gigabit Ethernet",
+      "url": "https://www.notebookcheck.net/Palm-sized-entry-level-mini-PC-launches-globally-with-three-M-2-slots-and-Gigabit-Ethernet.1472702.0.html",
+      "canonical": "https://www.notebookcheck.net/Palm-sized-entry-level-mini-PC-launches-globally-with-three-M-2-slots-and-Gigabit-Ethernet.1472702.0.html",
+      "summary": "The Peladn Wi-7 initially launched in China in July 2026, and the palm-sized mini PC has been spotted on the global market. It has an entry-level Intel CPU, one Gigabit Ethernet port, three M.2 slots for storage expansion, and triple-display output support. The base configuration is pretty affordable as well.",
+      "published": "2026-12-09T13:22:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 11,
+      "reasons": [
+        "+3 launch",
+        "+4 mini pc",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "e500c008cf10705c",
+      "title": "CachyOS vs. Fedora 45 vs. Ubuntu 26.10 On The GMKtec EVO-X2 Ryzen AI Max Mini PC",
+      "url": "https://www.phoronix.com/review/gmktec-linux-distros",
+      "canonical": "https://www.phoronix.com/review/gmktec-linux-distros",
+      "summary": "While the GMKtec EVO-X2 Strix Halo mini PC was in the lab for review, in addition to looking at the Windows 11 vs. Ubuntu 26.10 performance on it, I also checked out how a few popular Linux distributions were competing on this Ryzen AI Max+ mini PC. To little surprise, running the Arch Linux based CachyOS helped squeeze additional performance out of this neat little PC.",
+      "published": "2026-12-09T15:12:04+00:00",
+      "source_id": "phoronix",
+      "source": "Phoronix",
+      "category": "pc",
+      "tier": 3,
+      "kind": "news",
+      "score": 11,
+      "reasons": [
+        "+4 review",
+        "+4 mini pc",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "ace3b3279a78751b",
+      "title": "Strong Surface Pro competitor with a matte OLED screen: HP ElitePad G2i 13 preview",
+      "url": "https://www.notebookcheck.net/Strong-Surface-Pro-competitor-with-a-matte-OLED-screen-HP-ElitePad-G2i-13-preview.1473022.0.html",
+      "canonical": "https://www.notebookcheck.net/Strong-Surface-Pro-competitor-with-a-matte-OLED-screen-HP-ElitePad-G2i-13-preview.1473022.0.html",
+      "summary": "HP is taking the Microsoft Surface Pro with the new HP ElitePad G2i 13. We were able to get a prototype unit in early, enabling us to provide first impressions of this premium 13-inch business tablet/laptop hybrid.",
+      "published": "2026-12-09T18:45:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 11,
+      "reasons": [
+        "+4 review",
+        "+3 prototype",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "a6d37470f63bd84d",
+      "title": "Sony To Close Physical PlayStation Game Submissions in December 2027",
+      "url": "https://www.techpowerup.com/355596/sony-to-close-physical-playstation-game-submissions-in-december-2027",
+      "canonical": "https://www.techpowerup.com/355596/sony-to-close-physical-playstation-game-submissions-in-december-2027",
+      "summary": "We've known for a while that Sony is planning to end physical disc production for PlayStation games in January 2028 , but a recent leak by Does it Play? on X claims that an internal Sony memo has set December 1, 2027, as the final cut-off date for submissions of physical game media production. The post reads: We now know Sony's planned cut-off date for submissions for physical games: Dec 1 2027 is",
+      "published": "2026-12-09T03:32:23+00:00",
+      "source_id": "techpowerup",
+      "source": "TechPowerUp",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 10,
+      "reasons": [
+        "+3 tier1",
+        "+3 fresh",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "Wccftech"
+      ],
+      "related_urls": [
+        "https://wccftech.com/playstation-discs-ending-january-2028-reorders-caveat/"
+      ]
+    },
+    {
+      "id": "8881d89841a37f5a",
+      "title": "Spotify Audiobooks Plus gets over 10,000 titles that skip the 15-hour monthly listening cap",
+      "url": "https://www.androidauthority.com/spotify-audiobooks-unlimited-listening-catalog-3744413/",
+      "canonical": "https://www.androidauthority.com/spotify-audiobooks-unlimited-listening-catalog-3744413",
+      "summary": "You can finally listen to The Lord of the Rings without constantly buying extra listening hours.",
+      "published": "2026-12-09T09:15:57+00:00",
+      "source_id": "androidauthority",
+      "source": "Android Authority",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 10,
+      "reasons": [
+        "+3 tier1",
+        "+3 fresh",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "9to5Mac"
+      ],
+      "related_urls": [
+        "https://9to5mac.com/2026/12/09/spotify-audiobooks-now-gives-unlimited-listening-time-for-10000-titles/"
+      ]
+    }
+  ],
+  "japan_launch": []
+}
