@@ -39,6 +39,7 @@ THROTTLE = 1.5          # DB への問い合わせの間隔(秒)
 LOOKBACK_DAYS = 365     # 記事の日付の何日前までの登録を候補にするか(公開前に登録済みのこともある)
 UNRESOLVED_SKIP_DAYS = 60   # 調べて特定できなかったブランドは、この日数のあいだ再調査しない
 MAX_OTHER_HITS = 12     # 型番が合わない登録は、1製品あたりこの件数までしか出さない
+MAX_MODEL_QUERIES = 150  # 型式での引き直しの上限(1回の実行あたり、新しい記事から)
 
 MAKERS_HEADER = """# ブランド → 総務省DB上の登録者名(giteki.py --name で引ける名前)の対応表。
 # scripts/giteki_recheck.py が読む。DB に載っている表記のまま、部分一致で引ける短さで書く
@@ -197,6 +198,28 @@ def model_tokens(name: str, brand: str) -> list[str]:
     return strong or toks
 
 
+def model_terms(fm: dict) -> list[str]:
+    """型式欄を直接引く語。登録者がブランドと別名の会社でも見つけるため(2026-12-09 追加)。
+
+    FR-NIA は登録者が Figurobot ではなく Lingtong Robotics (Hangzhou) で、登録者名では
+    見つからず、型式「FR-NIA」で引くと出た。ありふれた語で引くと関係ない登録ばかり出るので、
+    1) keyword が空白なしの英数字1語で4文字以上(FR-NIA・Aetherion)ならそのまま
+    2) 英字と数字の両方を含む4文字以上の語(MW75・WH1000XM6)
+    だけを使う。
+    """
+    kw = str(fm.get("keyword") or "").strip()
+    terms: list[str] = []
+    if re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9\-+.]{3,}", kw):
+        terms.append(kw)
+    for t in re.split(r"[\s/、,・()（）]+", kw):
+        t = t.strip("-+.")
+        if (len(t) >= 4 and re.search(r"[A-Za-z]", t) and re.search(r"\d", t)
+                and re.fullmatch(r"[A-Za-z0-9\-+.]+", t)
+                and t.lower() not in {x.lower() for x in terms}):
+            terms.append(t)
+    return terms
+
+
 def hit_match(hit: dict, tokens: list[str]) -> list[str]:
     """DB の型式欄に現れた手がかりの語。全部そろえば有力、一部なら参考。"""
     have = {t.lower() for t in re.split(r"[^A-Za-z0-9]+", hit["model"])}
@@ -212,16 +235,16 @@ class Querier:
         self.last = 0.0
         self.calls = 0
 
-    def search(self, name: str, since: str) -> list[dict] | None:
-        key = (name.lower(), since)
+    def search(self, name: str, since: str, model: str = "") -> list[dict] | None:
+        key = (name.lower(), since, model.lower())
         if key not in self.cache:
             wait = THROTTLE - (time.time() - self.last)
             if wait > 0:
                 time.sleep(wait)
             try:
-                self.cache[key] = giteki.search(name=name, since=since)
+                self.cache[key] = giteki.search(name=name or None, model=model or None, since=since)
             except Exception as e:   # 一時的な失敗は、その製品を「引いた」ことにしない
-                print(f"! DB の問い合わせに失敗: {name}: {e}", file=sys.stderr)
+                print(f"! DB の問い合わせに失敗: {name or model}: {e}", file=sys.stderr)
                 self.cache[key] = None
             self.last = time.time()
             self.calls += 1
@@ -305,8 +328,33 @@ def cmd_candidates(a) -> int:
         else:
             unmapped_out.append(entry)
 
+    # 型式での引き直し。登録者名の対応表に頼らず、型番そのものを DB の型式欄で探す。
+    # 対応表の候補(hits)がすでにある製品は除く。
+    have_hits = {p["slug"] for p in products if p["hits"]}
+    model_search, n_model = [], 0
+    for p in targets:
+        if p["slug"] in have_hits:
+            continue
+        since = (datetime.strptime(p["date"], "%Y-%m-%d") - timedelta(days=LOOKBACK_DAYS)).strftime("%Y-%m-%d")
+        found, seen = [], set()
+        for t in model_terms(p["fm"]):
+            if n_model >= MAX_MODEL_QUERIES:
+                break
+            n_model += 1
+            for r in q.search("", since, model=t) or []:
+                if r["number"] in seen or not _word_re(t).search(r["model"]):
+                    continue
+                seen.add(r["number"])
+                found.append({"number": r["number"], "registrant": r["holder"], "model": r["model"],
+                              "date": r["date"], "kind": r["kind"], "term": t})
+        if found:
+            model_search.append({"file": f"content/posts/{p['path'].name}", "slug": p["slug"],
+                                 "date": p["date"], "product": product_name(p["fm"]),
+                                 "radio": p["fm"]["giteki"].get("radio"), "hits": found[:MAX_OTHER_HITS]})
+
     result = {"today": today(), "targets": len(targets), "db_calls": q.calls,
-              "products": products, "unmapped": unmapped_out, "unmapped_recently_failed": skipped}
+              "products": products, "model_search": model_search,
+              "unmapped": unmapped_out, "unmapped_recently_failed": skipped}
     RUN_STATE.write_text(json.dumps({"date": today(), "queried": queried}, ensure_ascii=False), encoding="utf-8")
     if a.json_out:
         write_text(Path(a.json_out), json.dumps(result, ensure_ascii=False, indent=1))
@@ -341,6 +389,12 @@ def print_summary(r: dict, out) -> None:
                 print(f"      {h['number']}  {h['model'][:70]}  [{h['registrant']}] {h['date']}", file=out)
         else:
             print(f"  - {p['product']} ({p['date']}): 登録なし(同じ登録者の他の登録 {p['other_hits_total']} 件)", file=out)
+    ms = r.get("model_search") or []
+    print(f"\n[型式で引いて見つかった登録] {len(ms)} 本(登録者がブランドと別名の会社のこともある)", file=out)
+    for m in ms:
+        print(f"  * {m['product']} ({m['date']}) {m['file']}", file=out)
+        for h in m["hits"][:5]:
+            print(f"      {h['number']}  {h['model'][:70]}  [{h['registrant']}] {h['date']}  (語: {h['term']})", file=out)
     print(f"\n[対応表なし] {len(r['unmapped'])} ブランド (新しい記事の順)", file=out)
     for u_ in r["unmapped"]:
         names = ", ".join(x["product"] for x in u_["products"][:3])

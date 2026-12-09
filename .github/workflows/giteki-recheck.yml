@@ -64,6 +64,9 @@ jobs:
                出力を読む。「対応表あり」は登録者名が分かっているブランドで、DB から引いた
                候補(hits=型番の手がかりが全部合う登録 / partial_hits=一部だけ合う登録)が付く。
                「対応表なし」は登録者名が未確認のブランド。
+               「型式で引いて見つかった登録」(JSON の model_search)は、記事の型番で DB の型式欄を
+               直接引いて出た登録。登録者がブランドと別名の会社のことがある(例: Figurobot の FR-NIA は
+               「Lingtong Robotics (Hangzhou)」)。手順3で hits と同じように判断する。
             2. 対応表なしのブランドを、**新しい記事のものから最大10ブランドまで**調べる。
                総務省DBは製品のブランド名ではなく**登録者名**で引く(例: Sennheiser の MTW5 は
                「Sonova Consumer Hearing GmbH」、Bigme は「Bigme Cloud Literacy Technology」)。
@@ -78,7 +81,10 @@ jobs:
                  `python3 scripts/giteki_recheck.py add-unresolved "<ブランド>" --note "<試したこと>"`
                  で記録する(60日は再調査されなくなる)。
                - 足した後に `candidates` をもう一度実行し、新しく対応したブランドの候補を見る。
-            3. hits / partial_hits のある製品ごとに、**その製品の登録か**を判断する。
+            3. hits / partial_hits / model_search のある製品ごとに、**その製品の登録か**を判断する。
+               model_search で登録者がブランドと違う名前のときは、その会社がブランドの製造元・
+               運営元だという根拠(公式サイトの会社概要・FCC の登録者など)を探し、根拠があれば
+               add-maker で対応表にも足す。根拠が無ければ保留にする。
                記事の本文・keyword・出典と、メーカー公式の仕様ページで、型番(型式)・無線の種類・
                販売地域を突き合わせる。DB の型式欄に記事の製品名か型番がそのまま載っていて、
                登録者もそのブランドの法人なら明確な一致。**明確な一致だけ**反映する:

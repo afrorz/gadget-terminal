@@ -62,6 +62,10 @@ brands:
       など Epomaker 機種の登録を確認
     registrants:
     - Shenzhen ChangYun Technology
+  Figurobot:
+    note: 2026-12-09 型式FR-NIA(217-263709)の登録者。GREEN FUNDINGの支援ページが日本向けモデルは技適取得済みとしている
+    registrants:
+    - Lingtong Robotics (Hangzhou)
   Fosi:
     aliases:
     - Fosi Audio
