@@ -206,7 +206,7 @@ def git_publish() -> None:
     if em.strip() != EMAIL:
         log(f"中止: リポジトリのgit user.email が想定と違う({em.strip()!r})。commit/push しない")
         return
-    paths = ["data/kscache"] + [f"data/{n}" for n in ("popular.json", "youtube.json", "img_crop.json") if (ROOT / "data" / n).exists()]
+    paths = ["data/kscache"] + [f"data/{n}" for n in ("popular.json", "youtube.json", "img_crop.json", "cf_prefetch.json") if (ROOT / "data" / n).exists()]
     git("add", "-A", *paths)
     rc, _ = git("diff", "--cached", "--quiet", "--", *paths)
     if rc == 0:
@@ -320,6 +320,25 @@ def main() -> int:
         log(f"結果: 全文OK={stats['full_ok']} NG={stats['full_ng']} 取得済みskip={stats['skipped_fresh']} "
             f"数値のみ更新={stats['numbers']} 削除={stats['deleted']} / キャッシュ合計 "
             f"{len(list(K.CACHE_DIR.glob('*.json')))}件 {size // 1024}KB")
+
+        # 収集の候補(Kickstarter・Indiegogo)。ランナーからは 403 で読めないので、ここで取って
+        # data/cf_prefetch.json を push する(2026-12-10〜)。Windows 標準の curl.exe は弾かれるので Git の curl を使う
+        try:
+            if not os.environ.get("CF_CURL") and GIT:
+                # git.exe は Git\cmd か Git\mingw64\bin にある。どちらからでも Git の根を探す
+                roots = [p for p in Path(GIT).parents if (p / "mingw64" / "bin" / "curl.exe").exists()]
+                for cand in [r / "mingw64" / "bin" / "curl.exe" for r in roots[:1]]:
+                    if cand.exists():
+                        os.environ["CF_CURL"] = str(cand)
+                        break
+            import collect
+            import crowdfunding
+            seen_path = ROOT / "data" / "seen.json"
+            seen_ids = set(json.loads(seen_path.read_text(encoding="utf-8")).keys()) if seen_path.exists() else set()
+            pf = crowdfunding.prefetch_home(seen_ids, collect.item_id)
+            log("cf_prefetch.json を更新: " + ", ".join(f"{k} {len(v)}件" for k, v in pf["items"].items()))
+        except Exception as e:  # noqa: BLE001
+            log(f"cf_prefetch.json の更新に失敗: {e}")
 
         # TOP の「よく読まれている記事」の元データ(2026-11-05〜)。失敗しても先読みは続ける
         try:

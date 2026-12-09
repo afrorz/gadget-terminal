@@ -342,6 +342,55 @@ def collect_indiegogo_explore(src: dict, cfg: dict, seen: set[str], id_of=None) 
     return items
 
 
+# ────────────────────────── 自宅PCの先読み ──────────────────────────
+# GitHub Actions のランナーからは Kickstarter も Indiegogo も 403 で読めない(2026-12-10 確認。
+# 10/05 に今の方式にしてから、ランナーの収集では両方とも0件だった)。自宅PCの
+# ks_prefetch.py が毎晩ここで候補を取って data/cf_prefetch.json に置き、ランナーは
+# その場で取れなかったときにこれを読む。
+PREFETCH = ROOT / "data" / "cf_prefetch.json"
+PREFETCH_TYPES = {"kickstarter_json", "indiegogo_explore"}
+PREFETCH_MAX_AGE_H = 36
+
+
+def prefetch_home(seen: set[str] | None = None, id_of=None) -> dict:
+    """自宅PCで、ランナーから読めないソースの候補を取って PREFETCH に書く。"""
+    import json as _json
+    cf = (yaml.safe_load(CONFIG.read_text(encoding="utf-8")) or {}).get("crowdfunding") or {}
+    out = {"fetched_at": datetime.now(timezone.utc).isoformat(), "items": {}}
+    for src in cf.get("sources", []):
+        if not src.get("enabled", True) or src.get("type") not in PREFETCH_TYPES:
+            continue
+        try:
+            if src["type"] == "kickstarter_json":
+                got = collect_kickstarter_json(src, cf)
+            else:
+                got = collect_indiegogo_explore(src, cf, seen or set(), id_of)
+        except Exception as e:  # noqa: BLE001
+            print(f"  ! {src['id']}: {type(e).__name__}: {e}", file=sys.stderr)
+            got = []
+        out["items"][src["id"]] = got
+    PREFETCH.write_text(_json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8", newline="\n")
+    return out
+
+
+def _from_prefetch(src: dict, seen: set[str], id_of) -> list[dict]:
+    import json as _json
+    if not PREFETCH.exists():
+        return []
+    try:
+        d = _json.loads(PREFETCH.read_text(encoding="utf-8"))
+        age_h = (datetime.now(timezone.utc) - datetime.fromisoformat(d["fetched_at"])).total_seconds() / 3600
+    except (ValueError, KeyError):
+        return []
+    if age_h > PREFETCH_MAX_AGE_H:
+        print(f"  ! {src['id']}: 先読みが {age_h:.0f} 時間前で古いので使わない", file=sys.stderr)
+        return []
+    items = [i for i in d.get("items", {}).get(src["id"], [])
+             if not (id_of and id_of(i["url"]) in seen)]
+    print(f"  + {src['id']}: 自宅PCの先読み({age_h:.0f}時間前)から {len(items)}件")
+    return items
+
+
 # ────────────────────────── 入口 ──────────────────────────
 def collect_all(seen: set[str] | None = None, id_of=None) -> list[dict]:
     cfg_all = yaml.safe_load(CONFIG.read_text(encoding="utf-8"))
@@ -359,10 +408,12 @@ def collect_all(seen: set[str] | None = None, id_of=None) -> list[dict]:
                 out.extend(collect_sitemap(src, cf, seen, id_of))
             elif src.get("type") == "atom":
                 out.extend(collect_atom(src, cf))
-            elif src.get("type") == "kickstarter_json":
-                out.extend(collect_kickstarter_json(src, cf))
-            elif src.get("type") == "indiegogo_explore":
-                out.extend(collect_indiegogo_explore(src, cf, seen, id_of))
+            elif src.get("type") in PREFETCH_TYPES:
+                if src["type"] == "kickstarter_json":
+                    got = collect_kickstarter_json(src, cf)
+                else:
+                    got = collect_indiegogo_explore(src, cf, seen, id_of)
+                out.extend(got or _from_prefetch(src, seen, id_of))
         except Exception as e:  # 1ソースの失敗で全体を止めない
             print(f"  ! {src.get('id')}: {type(e).__name__}: {e}", file=sys.stderr)
     return out
