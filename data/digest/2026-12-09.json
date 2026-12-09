@@ -1,31 +1,30 @@
 {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T06:31:18.883801+09:00",
+  "generated_at": "2026-12-09T11:53:08.628641+09:00",
   "stats": {
-    "fetched": 750,
-    "unique": 708,
-    "new": 389,
-    "clusters": 373,
+    "fetched": 747,
+    "unique": 705,
+    "new": 134,
+    "clusters": 131,
     "selected": 30
   },
   "items": [
     {
-      "title": "Makuake｜【一生モノの青】超軽量×極薄スタッキング！ 魅せる純チタン製スマートカトラリー｜Makuake（マクアケ）",
-      "url": "https://www.makuake.com/project/titanium_bluecutlery/",
-      "summary": "洗練されたブラックに続き、独自の表面処理によって生み出された新色「ブルー」が登場。純チタンならではの機能美や、カチャカチャ鳴らない精密なスタッキング構造はそのままに、また一味違う上質な表情をお楽しみ下さい。純チタンの表面処理が引き出す、深みのある美しい青。使えば使うほど表情が増し、愛着の湧く上質なカラーに仕上がりました。スタッキング時の厚みはわずか約0.8㎝、重さは卵1個分（約60g）と同等の約5",
-      "image": "https://static.makuake.com/upload/project/54880/main_54880.png?version=1796715647&amp;width=690&amp;height=388",
-      "published": "2026-12-11T00:00:00+00:00",
+      "title": "Makuake｜【太畝が語る、大人の品格】重厚感と快適さを両立。こだわり抜いた高機能ハンチング帽｜Makuake（マクアケ）",
+      "url": "https://www.makuake.com/project/zero_international_209/",
+      "summary": "【重厚感と快適さを両立】コーデュロイハンチング帽極上のコーデュロイ素材を使い、優れた「吸水速乾性」「超軽量」「遮光一級＆ＵＶカット」「イージーケア性」といった高機能素材を採用した【新感覚のハンチング帽】アウトドアからスポーツ、タウンユースまで「日常を快適にする」機能性を詰め込んだ極上の帽子を創ります。デザインについて1、ハンチング帽キャップに比べてクラウン（頭部）が低めで前方にとがったシルエットラ",
+      "image": "https://static.makuake.com/upload/project/54888/main_54888.png?version=1796720042&amp;width=690&amp;height=388",
+      "published": "2026-12-13T00:00:00+00:00",
       "source_id": "makuake",
       "source": "Makuake",
       "category": "weird",
       "tier": 1,
       "kind": "crowdfunding",
-      "id": "c3d3ca6f92995b69",
-      "canonical": "https://www.makuake.com/project/titanium_bluecutlery",
-      "score": 24,
+      "id": "239e2ad56570e3cd",
+      "canonical": "https://www.makuake.com/project/zero_international_209",
+      "score": 22,
       "reasons": [
         "+6 makuake",
-        "+2 登場",
         "+2 軽量",
         "+8 クラファン発",
         "+3 tier1",
@@ -33,159 +32,6 @@
       ],
       "also_covered_by": [],
       "related_urls": []
-    },
-    {
-      "id": "9729cd84e209b0f8",
-      "title": "Casio launches limited-edition Exile G-Shock with translucent white design and gold accents",
-      "url": "https://www.gizmochina.com/2026/12/08/casio-limited-edition-exile-g-shock-launched-specs-price/",
-      "canonical": "https://www.gizmochina.com/2026/12/08/casio-limited-edition-exile-g-shock-launched-specs-price",
-      "summary": "Casio has announced a new limited-edition G-Shock, this time partnering with the Japanese dance and vocal group Exile to mark the band&#8217;s 25th anniversary. The release is built on the familiar DW-5600 platform, swapping the standard matte black resin for a translucent white finish paired with gold hardware accents. Design Details Also Read G-Shock Buying [&#8230;] The post Casio launches limi",
-      "published": "2026-12-08T19:40:36+00:00",
-      "source_id": "gizmochina",
-      "source": "Gizmochina",
-      "category": "weird",
-      "tier": 1,
-      "kind": "news",
-      "score": 20,
-      "reasons": [
-        "+3 announced",
-        "+3 launch",
-        "+4 japan",
-        "+3 tier1",
-        "+3 fresh",
-        "+4 2媒体が報道"
-      ],
-      "also_covered_by": [
-        "Notebookcheck (Smartphone)"
-      ],
-      "related_urls": [
-        "https://www.notebookcheck.net/Casio-launches-new-limited-edition-G-Shock-with-clear-casing-for-anniversary.1471714.0.html"
-      ]
-    },
-    {
-      "title": "Makuake｜滑るも、撮るも。これ1本。スマホ・カメラを装着できる撮影ロッド内蔵スキーポール｜Makuake（マクアケ）",
-      "url": "https://www.makuake.com/project/shotpoles/",
-      "summary": "「リターン品の配送が完了するまで、異国商会（IKOKU-SHOKAI）はShotPolesの日本における独占販売権を有する正規代理店です。詳細に関しては、ページ下部のリスク＆チャレンジをご確認ください。」滑るためのスキーポールが、撮るための自撮り棒にもなる。スキーと撮影を1本で楽しめる新しいアウトドアギアです。スキーポールに、もっと多くの役割を果たしてほしいと思ったことはありませんか？ShotPo",
-      "image": "https://static.makuake.com/upload/project/54774/main_54774.jpg?version=1796126058&amp;width=690&amp;height=388",
-      "published": "2026-12-12T00:00:00+00:00",
-      "source_id": "makuake",
-      "source": "Makuake",
-      "category": "weird",
-      "tier": 1,
-      "kind": "crowdfunding",
-      "id": "db0d526c5295bc8d",
-      "canonical": "https://www.makuake.com/project/shotpoles",
-      "score": 20,
-      "reasons": [
-        "+6 makuake",
-        "+8 クラファン発",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "title": "Makuake｜4キーで演奏！ 子どもも大人も楽しめる！キーチェーン楽器 Keyano（キアノ）｜Makuake（マクアケ）",
-      "url": "https://www.makuake.com/project/keyano/",
-      "summary": "Keyano（キアノ）は、4キーだけで弾ける、キーチェーン楽器です。電池とスピーカーを内蔵しています。アプリの色の楽譜に合わせてキーを押すだけで、演奏できます。私はピアノを弾けません。楽譜も読めません。でも、ずっとピアノを弾いてみたいと思っていました。Keyanoなら、そんな私も数十曲をすぐに弾けるようになりました！Keyano演奏レポート9才の女の子がKeyanoに挑戦しました。アプリがあなたの",
-      "image": "https://static.makuake.com/upload/project/54802/main_54802.png?version=1796610171&amp;width=690&amp;height=388",
-      "published": "2026-12-12T00:00:00+00:00",
-      "source_id": "makuake",
-      "source": "Makuake",
-      "category": "weird",
-      "tier": 1,
-      "kind": "crowdfunding",
-      "id": "48f080ed500863e4",
-      "canonical": "https://www.makuake.com/project/keyano",
-      "score": 20,
-      "reasons": [
-        "+6 makuake",
-        "+8 クラファン発",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "title": "Makuake｜【全機種対応】凹凸面にもピタッ！最短1秒で設置スマホホルダー｜PitaRoam｜Makuake（マクアケ）",
-      "url": "https://www.makuake.com/project/amc_pitaroam/",
-      "summary": "設置場所も、MagSafe対応の有無も。もう悩まない。そんな想いから生まれたのが、新発想の車載スマホホルダー「PitaRoam（ピタローム）」です。PitaRoamは、真空吸盤×ナノジェルで凹凸面にも設置できる車載スマホホルダーです。N52マグネット×真空吸着でスマホをしっかり固定し、MagSafe非対応機種にも対応。「ダッシュボードにうまく付かない」、「使っているうちに外",
-      "image": "https://static.makuake.com/upload/project/54787/main_54787.png?version=1796182444&amp;width=690&amp;height=388",
-      "published": "2026-12-12T00:00:00+00:00",
-      "source_id": "makuake",
-      "source": "Makuake",
-      "category": "weird",
-      "tier": 1,
-      "kind": "crowdfunding",
-      "id": "2b63fc0081524ae8",
-      "canonical": "https://www.makuake.com/project/amc_pitaroam",
-      "score": 20,
-      "reasons": [
-        "+6 makuake",
-        "+8 クラファン発",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "44fcb9352289a30f",
-      "title": "Nothing Ear (note) launches with a recording case and the Essential AI app",
-      "url": "https://www.gizmochina.com/2026/12/08/nothing-ear-note-launches-essential-ai-app/",
-      "canonical": "https://www.gizmochina.com/2026/12/08/nothing-ear-note-launches-essential-ai-app",
-      "summary": "Nothing has spent the past few weeks teasing the Ear (note), the AI-focused gadget it promised for December 8. The wait is over, as the company has officially launched the earbuds together with Essential, its AI-powered app for turning recorded conversations into notes and tasks. Here is a closer look at what the Ear (note) [&#8230;] The post Nothing Ear (note) launches with a recording case and t",
-      "published": "2026-12-08T17:14:21+00:00",
-      "source_id": "gizmochina",
-      "source": "Gizmochina",
-      "category": "weird",
-      "tier": 1,
-      "kind": "news",
-      "score": 19,
-      "reasons": [
-        "+3 launch",
-        "+3 official",
-        "+3 earbuds",
-        "+3 tier1",
-        "+3 fresh",
-        "+4 2媒体が報道"
-      ],
-      "also_covered_by": [
-        "Notebookcheck (Smartphone)"
-      ],
-      "related_urls": [
-        "https://www.notebookcheck.net/Nothing-launches-Ear-note-with-a-16-feet-AI-recorder-built-into-the-case.1471989.0.html"
-      ]
-    },
-    {
-      "id": "fc4c5311a5bfd71d",
-      "title": "Nothing announces its Ear note AI note-taking earbuds for $199",
-      "url": "https://www.androidauthority.com/nothing-ear-note-launch-3744085/",
-      "canonical": "https://www.androidauthority.com/nothing-ear-note-launch-3744085",
-      "summary": "Ear note sales start December 15 with a free year of unlimited transcriptions.",
-      "published": "2026-12-08T17:33:25+00:00",
-      "source_id": "androidauthority",
-      "source": "Android Authority",
-      "category": "smartphone",
-      "tier": 1,
-      "kind": "news",
-      "score": 17,
-      "reasons": [
-        "+3 earbuds",
-        "+3 tier1",
-        "+3 fresh",
-        "+8 3媒体が報道"
-      ],
-      "also_covered_by": [
-        "9to5Google",
-        "Gadget Flow"
-      ],
-      "related_urls": [
-        "https://9to5google.com/2026/12/08/nothing-ear-note-and-essential-pair-high-quality-earbuds-with-an-ai-pin-like-device-starts-at-199/",
-        "https://thegadgetflow.com/product/nothing-ear-note-ai-earbuds/"
-      ]
     },
     {
       "id": "8ecc510df592460e",
@@ -213,177 +59,58 @@
       "related_urls": []
     },
     {
-      "id": "55dd0e6782660279",
-      "title": "Google officially ends software support for the Pixel 6 and Pixel 6 Pro",
-      "url": "https://www.androidauthority.com/google-pixel-6-pro-end-of-software-support-3743885/",
-      "canonical": "https://www.androidauthority.com/google-pixel-6-pro-end-of-software-support-3743885",
-      "summary": "The first Tensor-powered flagships are bowing out after five years of software updates.",
-      "published": "2026-12-08T07:32:09+00:00",
-      "source_id": "androidauthority",
-      "source": "Android Authority",
+      "id": "fd9aa9c208ba11ed",
+      "title": "Japanese brand launches compact 0.74-liter mini PCs with fanless cooling and Wi-Fi 7 support",
+      "url": "https://www.notebookcheck.net/Japanese-brand-launches-compact-0-74-liter-mini-PCs-with-fanless-cooling-and-Wi-Fi-7-support.1471658.0.html",
+      "canonical": "https://www.notebookcheck.net/Japanese-brand-launches-compact-0-74-liter-mini-PCs-with-fanless-cooling-and-Wi-Fi-7-support.1471658.0.html",
+      "summary": "Epson has released the Endeavor ST56E and JS56 mini PCs with an Intel N150 processor and up to 16 GB of DDR5 RAM. The ST56E features a compact 0.74-liter chassis, up to 1 TB of SSD storage and an optional fanless design.",
+      "published": "2026-12-08T22:58:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
       "category": "smartphone",
-      "tier": 1,
+      "tier": 2,
       "kind": "news",
-      "score": 16,
-      "reasons": [
-        "+3 official",
-        "+3 ships",
-        "+3 tier1",
-        "+3 fresh",
-        "+4 2媒体が報道"
-      ],
-      "also_covered_by": [
-        "9to5Google"
-      ],
-      "related_urls": [
-        "https://9to5google.com/2026/12/08/pixel-watch-2-heart-rate-detection-bug/"
-      ]
-    },
-    {
-      "id": "91d1d41bd47d2b66",
-      "title": "(PR) TEAMGROUP T-FORCE Unveils Two New DDR5 Memory Kits with AMD EXPO ULL Support",
-      "url": "https://www.techpowerup.com/355582/teamgroup-t-force-unveils-two-new-ddr5-memory-kits-with-amd-expo-ull-support",
-      "canonical": "https://www.techpowerup.com/355582/teamgroup-t-force-unveils-two-new-ddr5-memory-kits-with-amd-expo-ull-support",
-      "summary": "Team Group Inc., a global leader in memory solutions, today announced the launch of two new DDR5 memory modules under its gaming brand T-FORCE: the T-FORCE DELTAα RGB ULL DDR5 and T-FORCE VULCANα ULL DDR5. With memory timings and parameters meticulously tuned by the T-FORCE LAB R D team, both products support AMD EXPO ULL (Ultra Low Latency) technology, which reduces latency and improves system re",
-      "published": "2026-12-08T15:27:25+00:00",
-      "source_id": "techpowerup",
-      "source": "TechPowerUp",
-      "category": "pc",
-      "tier": 1,
-      "kind": "news",
-      "score": 16,
-      "reasons": [
-        "+4 unveil",
-        "+3 announced",
-        "+3 launch",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "2360beb15f69bec2",
-      "title": "System76 Launches Meerkat Linux Mini PC with Intel Core Ultra 7, 96 GB of RAM, and Dual 2.5 GbE",
-      "url": "https://www.techpowerup.com/355588/system76-launches-meerkat-linux-mini-pc-with-intel-core-ultra-7-96-gb-of-ram-and-dual-2-5-gbe",
-      "canonical": "https://www.techpowerup.com/355588/system76-launches-meerkat-linux-mini-pc-with-intel-core-ultra-7-96-gb-of-ram-and-dual-2-5-gbe",
-      "summary": "System76 has officially launched its new Meerket mini PC line-up, with both the Meerkat Ultra and Meerkat Core variants coming in the same compact 144 × 117 × 42 mm chassis. The only differences between the Meerkat Ultra and the Core are that the Core is only available with an Intel Core 3 304 and up to 48 GB of DDR5-5600 memory, whereas the Ultra is available with up to an Intel Core Ultra 7 356H",
-      "published": "2026-12-08T18:00:08+00:00",
-      "source_id": "techpowerup",
-      "source": "TechPowerUp",
-      "category": "pc",
-      "tier": 1,
-      "kind": "news",
-      "score": 16,
+      "score": 15,
       "reasons": [
         "+3 launch",
-        "+3 official",
         "+4 mini pc",
-        "+3 tier1",
+        "+4 japan",
+        "+1 tier2",
         "+3 fresh"
       ],
       "also_covered_by": [],
       "related_urls": []
     },
     {
-      "id": "f975d0613cee7a6e",
-      "title": "(PR) NACON Unveils Revolution Pro X Doomsday Edition Inspired by Marvel Studios' \"Avengers: Doomsday\"",
-      "url": "https://www.techpowerup.com/355593/nacon-unveils-revolution-pro-x-doomsday-edition-inspired-by-marvel-studios-avengers-doomsday",
-      "canonical": "https://www.techpowerup.com/355593/nacon-unveils-revolution-pro-x-doomsday-edition-inspired-by-marvel-studios-avengers-doomsday",
-      "summary": "NACON today announced the REVOLUTION PRO X - DOOMSDAY, a customizable wireless controller featuring an imposing design inspired by Doctor Doom from Marvel Studios' Avengers: Doomsday, in theaters December 18. This special edition brings one of Marvel's most iconic characters to players' gaming setups, with precision controls and advanced customization. Officially licensed for XBOX and compatible w",
-      "published": "2026-12-08T18:20:37+00:00",
-      "source_id": "techpowerup",
-      "source": "TechPowerUp",
+      "id": "43618776d2e32106",
+      "title": "Space Grade Linux Foundation Launched By The Linux Foundation",
+      "url": "https://www.phoronix.com/news/Space-Grade-Linux-Foundation",
+      "canonical": "https://www.phoronix.com/news/Space-Grade-Linux-Foundation",
+      "summary": "The Linux Foundation used their Open Source Summit Japan in Tokyo to announced the creation of the Space Grade Linux Foundation. The focus with this new foundation is on governing and maintaining this Yocto-based Linux flavor intended for space systems...",
+      "published": "2026-12-09T01:20:32+00:00",
+      "source_id": "phoronix",
+      "source": "Phoronix",
       "category": "pc",
-      "tier": 1,
-      "kind": "news",
-      "score": 16,
-      "reasons": [
-        "+4 unveil",
-        "+3 announced",
-        "+3 official",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "e512b04816cbb34c",
-      "title": "Realme 17 Ultra officially teased as brand announces new slogan",
-      "url": "https://www.gsmarena.com/realme_17_ultra_new_brand_slogan-news-75809.php",
-      "canonical": "https://www.gsmarena.com/realme_17_ultra_new_brand_slogan-news-75809.php",
-      "summary": "Over the years, Realme has used different brand slogans for its product launches. It started with \"Proud To Be Young,\" then switched to \"Dare To Leap,\" followed by \"Make It Real.\" Today, the company announced its new brand slogan: Own Your Game. Realme hasn't detailed the idea behind the new slogan, but it sounds like a shift toward performance-focused, gamer-oriented smartphones. A new chapter be",
-      "published": "2026-12-08T09:12:02+00:00",
-      "source_id": "gsmarena",
-      "source": "GSMArena",
-      "category": "smartphone",
-      "tier": 1,
+      "tier": 3,
       "kind": "news",
       "score": 15,
       "reasons": [
         "+3 announced",
         "+3 launch",
-        "+3 official",
-        "+3 tier1",
+        "+2 open source",
+        "+4 japan",
         "+3 fresh"
       ],
       "also_covered_by": [],
       "related_urls": []
     },
     {
-      "id": "63cff1886cb2336a",
-      "title": "(PR) IQUNIX Officially Launches the EV63 Christmas Edition",
-      "url": "https://www.techpowerup.com/355584/iqunix-officially-launches-the-ev63-christmas-edition",
-      "canonical": "https://www.techpowerup.com/355584/iqunix-officially-launches-the-ev63-christmas-edition",
-      "summary": "IQUNIX officially announces the launch of the EV63 Christmas Edition, bringing a festive holiday makeover to its popular EV63 Hall Effect gaming keyboard. Designed to celebrate the Christmas season, the new edition features a special Christmas-inspired appearance, adding a touch of holiday spirit to the EV63's distinctive design. While its exterior has been refreshed for the occasion, everything e",
-      "published": "2026-12-08T15:43:27+00:00",
-      "source_id": "techpowerup",
-      "source": "TechPowerUp",
-      "category": "pc",
-      "tier": 1,
-      "kind": "news",
-      "score": 15,
-      "reasons": [
-        "+3 launch",
-        "+3 official",
-        "+3 keyboard",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "740ac02a7ce6fff9",
-      "title": "(PR) TerraMaster Launches the F4-213 4-Bay NAS",
-      "url": "https://www.techpowerup.com/355587/terramaster-launches-the-f4-213-4-bay-nas",
-      "canonical": "https://www.techpowerup.com/355587/terramaster-launches-the-f4-213-4-bay-nas",
-      "summary": "As photos and videos from smartphones, cameras, and drones continue to accumulate, individuals and families increasingly need more storage capacity and convenient ways to back up their data. TerraMaster today officially announces the F4-213, an entry-level 4-bay NAS designed for everyday users looking to reduce long-term cloud storage subscription costs. Combining convenient phone backups, up to 1",
-      "published": "2026-12-08T16:50:25+00:00",
-      "source_id": "techpowerup",
-      "source": "TechPowerUp",
-      "category": "pc",
-      "tier": 1,
-      "kind": "news",
-      "score": 15,
-      "reasons": [
-        "+3 launch",
-        "+3 official",
-        "+3 drone",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "5e65d259131a8b8f",
-      "title": "iQOO 16s launches with Snapdragon 8s Gen 4 and a 7,650mAh battery, iQOO 16 tags along",
-      "url": "https://www.gizmochina.com/2026/12/08/iqoo-16s-launches-iqoo-16-malaysia-snapdragon-8s-gen-4/",
-      "canonical": "https://www.gizmochina.com/2026/12/08/iqoo-16s-launches-iqoo-16-malaysia-snapdragon-8s-gen-4",
-      "summary": "Malaysia has become the first market outside China to receive the iQOO 16. The flagship, which debuted in China on September 29 as one of the first phones powered by the Snapdragon 8 Elite Extreme Gen 6, has begun its global journey. Alongside it, the iQOO 16s has made its first official appearance as a [&#8230;] The post iQOO 16s launches with Snapdragon 8s Gen 4 and a 7,650mAh battery, iQOO 16 t",
-      "published": "2026-12-08T11:03:53+00:00",
+      "id": "62bdcf8e14f63f7d",
+      "title": "Xiaomi 18 hands-on photos show the Crushed Ice Purple model ahead of launch",
+      "url": "https://www.gizmochina.com/2026/12/09/xiaomi-18-hands-on-photos-show-the-crushed-ice-purple-model-ahead-of-launch/",
+      "canonical": "https://www.gizmochina.com/2026/12/09/xiaomi-18-hands-on-photos-show-the-crushed-ice-purple-model-ahead-of-launch",
+      "summary": "The Xiaomi 18 is getting its first real-world appearance ahead of its China launch, and the Crushed Ice Purple version looks quite different from the white model Xiaomi showed earlier. New hands-on photos from insider Digital Chat Station reveal the phone from both sides.&#160; The device will launch tomorrow—December 10—at 7 PM China time. As [&#8230;] The post Xiaomi 18 hands-on photos show the ",
+      "published": "2026-12-09T02:43:55+00:00",
       "source_id": "gizmochina",
       "source": "Gizmochina",
       "category": "weird",
@@ -391,60 +118,9 @@
       "kind": "news",
       "score": 14,
       "reasons": [
+        "+5 hands-on",
         "+3 launch",
-        "+3 official",
-        "+2 snapdragon",
         "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "cadbac07517a1c05",
-      "title": "28-Core Intel \"Nova Lake-S\" Core Ultra 9 4950K Appears in Geekbench AI Testing",
-      "url": "https://www.techpowerup.com/355580/28-core-intel-nova-lake-s-core-ultra-9-4950k-appears-in-geekbench-ai-testing",
-      "canonical": "https://www.techpowerup.com/355580/28-core-intel-nova-lake-s-core-ultra-9-4950k-appears-in-geekbench-ai-testing",
-      "summary": "Intel's upcoming Nova Lake-S CPU with 28 cores has appeared in the Geekbench testing database. Specifically, the top-end model, called the Core Ultra 9 4950K, has been put through Geekbench AI 1.8.0 for Windows and tested across various machine learning workloads. This 28-core CPU, with a base frequency of 3.40 GHz, was paired with 16 GB of RAM and evaluated on tasks such as image classification, ",
-      "published": "2026-12-08T15:18:39+00:00",
-      "source_id": "techpowerup",
-      "source": "TechPowerUp",
-      "category": "pc",
-      "tier": 1,
-      "kind": "news",
-      "score": 14,
-      "reasons": [
-        "+3 tier1",
-        "+3 fresh",
-        "+8 3媒体が報道"
-      ],
-      "also_covered_by": [
-        "IT之家（中国）",
-        "Tom's Hardware"
-      ],
-      "related_urls": [
-        "https://www.tomshardware.com/pc-components/cpus/intel-core-ultra-9-4950k-shows-off-its-large-npu-in-geekbench-ai-leak-28-core-nova-lake-cpu-surfaces-in-benchmark-rankings-ahead-of-release",
-        "https://www.ithome.com/1/038/927.htm"
-      ]
-    },
-    {
-      "id": "32de6e49bc4a7c7e",
-      "title": "Anker launches new slim Nano Power Bank (MagGo, Air)",
-      "url": "https://www.notebookcheck.net/Anker-launches-new-slim-Nano-Power-Bank-MagGo-Air.1471848.0.html",
-      "canonical": "https://www.notebookcheck.net/Anker-launches-new-slim-Nano-Power-Bank-MagGo-Air.1471848.0.html",
-      "summary": "The Anker Nano Power Bank (MagGo, Air) has launched in Japan. While this accessory has the same model number as another Anker product, it is marketed as featuring the brand’s new battery technology.",
-      "published": "2026-12-08T16:48:00+00:00",
-      "source_id": "notebookcheck_smart",
-      "source": "Notebookcheck (Smartphone)",
-      "category": "smartphone",
-      "tier": 2,
-      "kind": "news",
-      "score": 14,
-      "reasons": [
-        "+3 launch",
-        "+3 power bank",
-        "+4 japan",
-        "+1 tier2",
         "+3 fresh"
       ],
       "also_covered_by": [],
@@ -475,188 +151,22 @@
       "related_urls": []
     },
     {
-      "id": "70b1126cfb2be4e2",
-      "title": "Samsung expects the wide Galaxy Z Fold 9 to be its most popular foldable in 2027",
-      "url": "https://www.androidauthority.com/samsung-galaxy-z-fold-9-trifold-2-production-plans-3743967/",
-      "canonical": "https://www.androidauthority.com/samsung-galaxy-z-fold-9-trifold-2-production-plans-3743967",
-      "summary": "The passport-style foldable is shaping up to be Samsung's favorite.",
-      "published": "2026-12-08T11:34:22+00:00",
-      "source_id": "androidauthority",
-      "source": "Android Authority",
-      "category": "smartphone",
-      "tier": 1,
-      "kind": "news",
-      "score": 13,
-      "reasons": [
-        "+3 foldable",
-        "+3 tier1",
-        "+3 fresh",
-        "+4 2媒体が報道"
-      ],
-      "also_covered_by": [
-        "9to5Google"
-      ],
-      "related_urls": [
-        "https://9to5google.com/2026/12/08/samsung-galaxy-2027-plans-report/"
-      ]
-    },
-    {
-      "id": "eba75b8c91e36c24",
-      "title": "Fairphone Gen 6, Gen 6 Plus get a price hike, but not in the US",
-      "url": "https://www.androidauthority.com/fairphone-gen-6-series-price-increase-3743986/",
-      "canonical": "https://www.androidauthority.com/fairphone-gen-6-series-price-increase-3743986",
-      "summary": "There's no such price increase for the Fairphone Gen 6 Plus in the US.",
-      "published": "2026-12-08T12:47:26+00:00",
-      "source_id": "androidauthority",
-      "source": "Android Authority",
-      "category": "smartphone",
-      "tier": 1,
-      "kind": "news",
-      "score": 13,
-      "reasons": [
-        "+3 price",
-        "+3 tier1",
-        "+3 fresh",
-        "+4 2媒体が報道"
-      ],
-      "also_covered_by": [
-        "Notebookcheck (Smartphone)"
-      ],
-      "related_urls": [
-        "https://www.notebookcheck.net/Fairphone-6-and-Fairphone-6-Plus-get-more-expensive-in-Europe-but-not-in-the-US.1471623.0.html"
-      ]
-    },
-    {
-      "id": "72ff68190a3f949c",
-      "title": "Samsung Galaxy S27 series clears FCC certification",
-      "url": "https://www.gsmarena.com/samsung_galaxy_s27_series_clears_fcc_certification-news-75811.php",
-      "canonical": "https://www.gsmarena.com/samsung_galaxy_s27_series_clears_fcc_certification-news-75811.php",
-      "summary": "The Galaxy S27 series has cleared FCC certification requirements as we inch closer to the official release. The S27 (SM-S952B/U), S27+ (SM-S956U) and S27 Pro (SM-S957U) join the previously certified S27 Ultra (SM-S958B/U). The listings confirm all phones get Wi-Fi 7, Bluetooth 6.0, 5G, NFC, and satellite connectivity but only the S27 Pro and S27 Ultra feature Ultra-Wideband (UWB). That’s a downgra",
-      "published": "2026-12-08T13:33:02+00:00",
-      "source_id": "gsmarena",
-      "source": "GSMArena",
-      "category": "smartphone",
-      "tier": 1,
-      "kind": "news",
-      "score": 13,
-      "reasons": [
-        "+3 official",
-        "+3 tier1",
-        "+3 fresh",
-        "+4 2媒体が報道"
-      ],
-      "also_covered_by": [
-        "PhoneArena"
-      ],
-      "related_urls": [
-        "https://www.phonearena.com/news/samsung-galaxy-s27-series-z-fold-9-aggressive-sales-goals_id185426"
-      ]
-    },
-    {
-      "id": "d66047f832c53dee",
-      "title": "Hands-on: iPhone Duo cases are finally getting good [Video]",
-      "url": "https://9to5mac.com/2026/12/08/hands-on-iphone-duo-cases-are-finally-getting-good-video/",
-      "canonical": "https://9to5mac.com/2026/12/08/hands-on-iphone-duo-cases-are-finally-getting-good-video",
-      "summary": "I have been lucky enough to daily drive the iPhone Duo since launch day, and it has been my favorite iPhone since the original. The new form factor is a breath of fresh air for iPhones and iOS. But with that new folding form factor comes the case situation. I have tested dozens of iPhone Duo cases, and manufacturers are quickly learning what works and what doesn’t. So whether you prioritize thinne",
-      "published": "2026-12-08T13:33:35+00:00",
-      "source_id": "9to5mac",
-      "source": "9to5Mac",
-      "category": "smartphone",
-      "tier": 2,
-      "kind": "news",
-      "score": 12,
-      "reasons": [
-        "+5 hands-on",
-        "+3 launch",
-        "+1 tier2",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "339c7272682ab062",
-      "title": "(PR) Other World Computing Launches OWC USB4 Portable Dock",
-      "url": "https://www.techpowerup.com/355577/other-world-computing-launches-owc-usb4-portable-dock",
-      "canonical": "https://www.techpowerup.com/355577/other-world-computing-launches-owc-usb4-portable-dock",
-      "summary": "Other World Computing (OWC), a trusted leader in high-performance storage, memory, connectivity, software, and accessories that empower creative and business professionals to maximize performance, enhance reliability, and streamline workflows, today announced the launch of its OWC USB4 Portable Dock for mobile professionals who want to turn their laptop into a fully connected workstation anywhere,",
-      "published": "2026-12-08T14:23:31+00:00",
-      "source_id": "techpowerup",
-      "source": "TechPowerUp",
-      "category": "pc",
-      "tier": 1,
-      "kind": "news",
-      "score": 12,
-      "reasons": [
-        "+3 announced",
-        "+3 launch",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "d712bde38548c3b4",
-      "title": "New affordable USB-C DAC dongle with 24-bit audio, Switch 2 support and in-line mic unveiled",
-      "url": "https://www.notebookcheck.net/New-affordable-USB-C-DAC-dongle-with-24-bit-audio-Switch-2-support-and-in-line-mic-unveiled.1471326.0.html",
-      "canonical": "https://www.notebookcheck.net/New-affordable-USB-C-DAC-dongle-with-24-bit-audio-Switch-2-support-and-in-line-mic-unveiled.1471326.0.html",
-      "summary": "Japanese audio brand Hi-Unit will sell the HSE-AD02 USB-C to 3.5 mm dongle from December 12 for ¥2,200 (about $14). It packs a 24-bit/96 kHz DAC, a braided 13.5 cm cable and mic support, and Hi-Unit says it also works with the Nintendo Switch 2.",
-      "published": "2026-12-08T15:50:00+00:00",
+      "id": "248cc5e68a6ccbce",
+      "title": "New laptop to arrive with detachable camera and hot-swappable batteries",
+      "url": "https://www.notebookcheck.net/New-laptop-to-arrive-with-detachable-camera-and-hot-swappable-batteries.1472029.0.html",
+      "canonical": "https://www.notebookcheck.net/New-laptop-to-arrive-with-detachable-camera-and-hot-swappable-batteries.1472029.0.html",
+      "summary": "Oukitel has announced that its solar-rechargeable rugged laptop — Oukitel RG14-P — will be coming to Kickstarter this December. Though it hasn't shared the exact date yet, it has shared the laptop's specifications.",
+      "published": "2026-12-09T00:21:00+00:00",
       "source_id": "notebookcheck_smart",
       "source": "Notebookcheck (Smartphone)",
       "category": "smartphone",
       "tier": 2,
       "kind": "news",
-      "score": 12,
+      "score": 13,
       "reasons": [
-        "+4 unveil",
-        "+4 japan",
+        "+6 kickstarter",
+        "+3 announced",
         "+1 tier2",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "34e0807866f43942",
-      "title": "Arkheron Shuts Down A Month After Launch Alongside Bonfire Studio",
-      "url": "https://www.techpowerup.com/355594/arkheron-shuts-down-a-month-after-launch-alongside-bonfire-studio",
-      "canonical": "https://www.techpowerup.com/355594/arkheron-shuts-down-a-month-after-launch-alongside-bonfire-studio",
-      "summary": "As we reported in a recent This Week in Gaming issue , Bonfire Studios released its debut game, Arkheron, on November 27. The fast-paced PvP, team-based, isometric MOBA incorporated skills-based, dynamic hack-and-slash combat with flashy weapons and abilities. However, less than a month after launch, Bonfire Studios has announced that Arkheron will shut down on December 31, just over a month after",
-      "published": "2026-12-08T19:38:01+00:00",
-      "source_id": "techpowerup",
-      "source": "TechPowerUp",
-      "category": "pc",
-      "tier": 1,
-      "kind": "news",
-      "score": 12,
-      "reasons": [
-        "+3 announced",
-        "+3 launch",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "fc76b667ae65d073",
-      "title": "(PR) Samsung Announces P7 Wanderer Portable SSD with Built-In Magnetic Ring for On-the-Go Video Recording",
-      "url": "https://www.techpowerup.com/355598/samsung-announces-p7-wanderer-portable-ssd-with-built-in-magnetic-ring-for-on-the-go-video-recording",
-      "canonical": "https://www.techpowerup.com/355598/samsung-announces-p7-wanderer-portable-ssd-with-built-in-magnetic-ring-for-on-the-go-video-recording",
-      "summary": "Samsung Electronics Co., Ltd. today announced the launch of the P7 Wanderer Portable SSD, designed for mobile recording and everyday workflows. Combining USB4 performance with an integrated magnetic ring, the P7 Wanderer brings high-speed storage to a slim, portable design. The built-in magnetic ring allows users to snap the P7 Wanderer onto compatible mobile devices, while the drive's ultra-slim,",
-      "published": "2026-12-08T21:10:29+00:00",
-      "source_id": "techpowerup",
-      "source": "TechPowerUp",
-      "category": "pc",
-      "tier": 1,
-      "kind": "news",
-      "score": 12,
-      "reasons": [
-        "+3 announced",
-        "+3 launch",
-        "+3 tier1",
         "+3 fresh"
       ],
       "also_covered_by": [],
@@ -686,20 +196,309 @@
       "related_urls": []
     },
     {
-      "id": "be664e8879c6dbe0",
-      "title": "GIGABYTE Wildcat Lake mini PC supports up to 96GB DDR5 SO-DIMM memory, M.2 UFS module, features Realtek RTL9151 2.5GbE controller",
-      "url": "https://www.cnx-software.com/2026/12/08/gigabyte-wildcat-lake-mini-pc-supports-up-to-96gb-ddr5-so-dimm-memory-m-2-ufs-module-features-realtek-rtl9151-2-5gbe-controller/",
-      "canonical": "https://www.cnx-software.com/2026/12/08/gigabyte-wildcat-lake-mini-pc-supports-up-to-96gb-ddr5-so-dimm-memory-m-2-ufs-module-features-realtek-rtl9151-2-5gbe-controller",
-      "summary": "GIGABYTE&#8217;s latest family of BRIX mini PCs is based on Intel Core Series 3 &#8220;Wildcat Lake&#8221; processors and includes the GB-BRC7-350 (Core 7 350), GB-BRC5-320 (Core 5 320), and GB-BRC3-304 (Core 3 304). I would have said that it was yet another Wildcat Lake mini PC were it not for three oddities in the specs. First, the company claims it can support up to 96 GB of DDR5 SO-DIMM memory",
-      "published": "2026-12-08T11:01:58+00:00",
-      "source_id": "cnx_software",
-      "source": "CNX Software",
-      "category": "weird",
+      "id": "5a444e8995cccb2d",
+      "title": "Apple HomeView Max with robotic arm said to launch as early as 2027",
+      "url": "https://www.notebookcheck.net/Apple-HomeView-Max-with-robotic-arm-said-to-launch-as-early-as-2027.1472027.0.html",
+      "canonical": "https://www.notebookcheck.net/Apple-HomeView-Max-with-robotic-arm-said-to-launch-as-early-as-2027.1472027.0.html",
+      "summary": "Apple is reportedly set to launch a smart home hub as early as next year that mounts a touchscreen on a robotic arm. Apple is said to be making significant progress, and a reliable source has now revealed new details about the smart home robot’s release timeline, price, and features.",
+      "published": "2026-12-08T21:36:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
       "tier": 2,
       "kind": "news",
-      "score": 11,
+      "score": 10,
       "reasons": [
-        "+3 specs",
+        "+3 launch",
+        "+3 price",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "2ed1c67b3817811a",
+      "title": "GIGABYTE AORUS Z990 Elite Duo X Leaks With Two DIMMs and Seven M.2 SSD Slots",
+      "url": "https://www.techpowerup.com/355604/gigabyte-aorus-z990-elite-duo-x-leaks-with-two-dimms-and-seven-m-2-ssd-slots",
+      "canonical": "https://www.techpowerup.com/355604/gigabyte-aorus-z990-elite-duo-x-leaks-with-two-dimms-and-seven-m-2-ssd-slots",
+      "summary": "GIGABYTE is extending its Duo X idea of two DIMM slots to more motherboards, as the Z990 Elite Duo X has just leaked with two memory slots as well. This board sits a step below the AORUS Z990 Master Duo X that GIGABYTE teased last week. The leak comes from Bilibili creator MISAKA , who posted a preview of the Z990 Elite Duo X WIFI7 motherboard. We can get a pretty comprehensive look at the board, ",
+      "published": "2026-12-08T22:56:54+00:00",
+      "source_id": "techpowerup",
+      "source": "TechPowerUp",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 10,
+      "reasons": [
+        "+4 review",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "bdd0fc76abfca794",
+      "title": "Samsung is reportedly testing a bigger battery for the Galaxy S28 series",
+      "url": "https://www.gsmarena.com/samsung_is_reportedly_testing_a_bigger_battery_for_the_galaxy_s28-news-75819.php",
+      "canonical": "https://www.gsmarena.com/samsung_is_reportedly_testing_a_bigger_battery_for_the_galaxy_s28-news-75819.php",
+      "summary": "Samsung has kept the batteries in its Galaxy S and Galaxy A phones at 5,000 mAh or less for years, with only a few Galaxy M models going past that. That changes next year, when the Galaxy S27 Ultra and the Galaxy S27 Pro are expected to arrive with bigger batteries. Today, a new report claims Samsung is already testing even larger batteries for the Galaxy S28 family. The S27 Ultra is said to get a",
+      "published": "2026-12-08T23:31:02+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 10,
+      "reasons": [
+        "+3 tier1",
+        "+3 fresh",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "Android Police"
+      ],
+      "related_urls": [
+        "https://www.androidpolice.com/samsung-reportedly-tests-a-near-6000mah-battery-for-the-galaxy-s28/"
+      ]
+    },
+    {
+      "id": "0c07eae7df8002ff",
+      "title": "Sony releases accessory for WF-1000XM6 earbuds in more countries",
+      "url": "https://www.notebookcheck.net/Sony-releases-accessory-for-WF-1000XM6-earbuds-in-more-countries.1472007.0.html",
+      "canonical": "https://www.notebookcheck.net/Sony-releases-accessory-for-WF-1000XM6-earbuds-in-more-countries.1472007.0.html",
+      "summary": "Sony has finally given its official accessory for the WF-1000XM6 earbuds a wider release. Now available in more countries, the Case Cover for WF-1000XM6 earbuds comes in two pieces and with two colours to choose from.",
+      "published": "2026-12-08T23:35:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 10,
+      "reasons": [
+        "+3 official",
+        "+3 earbuds",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "22eebb9afbb8b171",
+      "title": "Persona 6 Steam leak points to The Game Awards release date news or trailer",
+      "url": "https://www.notebookcheck.net/Persona-6-Steam-leak-points-to-The-Game-Awards-release-date-news-or-trailer.1472122.0.html",
+      "canonical": "https://www.notebookcheck.net/Persona-6-Steam-leak-points-to-The-Game-Awards-release-date-news-or-trailer.1472122.0.html",
+      "summary": "The famous Atlus JRPG series could have a major presence at The Game Awards 2026. Steam backend revisions have supplied a fresh Persona 6 leak, possibly including a logo and other artwork. Reports suggest a late 2027 release date after Persona 4 Revival ships in February.",
+      "published": "2026-12-09T01:33:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 10,
+      "reasons": [
+        "+3 ships",
+        "+3 release date",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "e2e40f4c51a61973",
+      "title": "Intel Core Ultra 9 4950K Shows Mixed Performance in Early Geekbench Runs",
+      "url": "https://www.techpowerup.com/355611/intel-core-ultra-9-4950k-shows-mixed-performance-in-early-geekbench-runs",
+      "canonical": "https://www.techpowerup.com/355611/intel-core-ultra-9-4950k-shows-mixed-performance-in-early-geekbench-runs",
+      "summary": "Intel's upcoming 28-core Ultra 9 4950K has started showing up in some Geekbench entries. We now have some CPU scores to go with its Geekbench AI run from yesterday, and the picture is a bit mixed. Leaker HXL shared a Geekbench 4 run of the 28-core Nova Lake-S chip, which scored 11,557 points in single-core and 98,889 in multi-core. There's also a Geekbench 5 result uploaded from the same Intel ref",
+      "published": "2026-12-09T01:49:53+00:00",
+      "source_id": "techpowerup",
+      "source": "TechPowerUp",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 10,
+      "reasons": [
+        "+3 tier1",
+        "+3 fresh",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "Notebookcheck (Smartphone)"
+      ],
+      "related_urls": [
+        "https://www.notebookcheck.net/Intel-Core-Ultra-9-4950K-Nova-Lake-proceshows-up-on-Geekbench-with-promising-CPU-performance.1472057.0.html"
+      ]
+    },
+    {
+      "id": "e0f5edf17c44efd3",
+      "title": "Xiaomi lists new 2027 Redmi Smart TVs with up to 100-inch 4K displays & 300Hz refresh rates",
+      "url": "https://www.gizmochina.com/2026/12/08/xiaomi-redmi-smart-tv-2027-lineup-listed-in-china/",
+      "canonical": "https://www.gizmochina.com/2026/12/08/xiaomi-redmi-smart-tv-2027-lineup-listed-in-china",
+      "summary": "Xiaomi has listed its new Redmi Smart TV 2027 lineup on JD.com in China. The series consists of four TVs ranging from 55 to 100 inches. The A Pro lineup includes the 55-inch A Pro 55 and 75-inch A Pro 75, priced at 2,499 yuan ($374) and 4,999 yuan ($749), respectively. Meanwhile, the larger Max [&#8230;] The post Xiaomi lists new 2027 Redmi Smart TVs with up to 100-inch 4K displays 300Hz refresh r",
+      "published": "2026-12-08T21:49:25+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 9,
+      "reasons": [
+        "+3 price",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "fedb6525228691fa",
+      "title": "WhatsApp introduces a new feature to warn users about scams",
+      "url": "https://www.gsmarena.com/whatsapp_introduces_a_new_feature_to_warn_users_about_scams-news-75817.php",
+      "canonical": "https://www.gsmarena.com/whatsapp_introduces_a_new_feature_to_warn_users_about_scams-news-75817.php",
+      "summary": "WhatsApp has announced a new feature designed to warn users about potential scams involving messages from unknown contacts. The feature, called Scam Alert, is currently rolling out on iOS and Android in regions where English is widely spoken. To enable it, users need to open WhatsApp Settings and navigate to Account > Scam Alert. Once enabled, the feature can pause chats from unknown numbers that ",
+      "published": "2026-12-08T22:01:02+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 9,
+      "reasons": [
+        "+3 announced",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "2148b5c10fe64b8b",
+      "title": "Casio launches limited-edition Girls Don’t Cry G-Shock and Baby-G watch set in the US",
+      "url": "https://www.gizmochina.com/2026/12/08/casio-lov26a-1-couple-watch-launched-in-the-us-specs-price/",
+      "canonical": "https://www.gizmochina.com/2026/12/08/casio-lov26a-1-couple-watch-launched-in-the-us-specs-price",
+      "summary": "Casio has brought its latest limited-edition watch set, the LOV26A-1, to the US market. Originally released in Japan in October, the $350 set is a collaboration with graphic artist Verdy and his streetwear brand, Girls Don’t Cry. The release is tied to the 30th anniversary of Casio’s Seasonal Pair Collection, a lineup that traditionally bundles [&#8230;] The post Casio launches limited-edition Gir",
+      "published": "2026-12-08T22:19:31+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 9,
+      "reasons": [
+        "+3 launch",
+        "+4 japan",
+        "-4 bundle",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "f9d33ed7aefdc2ba",
+      "title": "(PR) Painted in Blood Retro Horror Shooter to Launch Chapter 2 on Valentine's Day, 2027",
+      "url": "https://www.techpowerup.com/355605/painted-in-blood-retro-horror-shooter-to-launch-chapter-2-on-valentines-day-2027",
+      "canonical": "https://www.techpowerup.com/355605/painted-in-blood-retro-horror-shooter-to-launch-chapter-2-on-valentines-day-2027",
+      "summary": "The upcoming entry to the boomer shooter genre, Painted in Blood, will launch the second chapter on February 14th, 2027. Developed by MadCraft and published by Perp Games, the continuation of the story set in the haunting realm of an artist's twisted palette of nightmares brings with it five new levels, mechanics, weapons, environments, and grotesque enemies. In Chapter 2, you'll engage in unrelen",
+      "published": "2026-12-08T23:16:38+00:00",
+      "source_id": "techpowerup",
+      "source": "TechPowerUp",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 9,
+      "reasons": [
+        "+3 launch",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "6934ef42634addf2",
+      "title": "BlizzCon Returns in November 2028, No Show Planned for 2027",
+      "url": "https://www.techpowerup.com/355606/blizzcon-returns-in-november-2028-no-show-planned-for-2027",
+      "canonical": "https://www.techpowerup.com/355606/blizzcon-returns-in-november-2028-no-show-planned-for-2027",
+      "summary": "It looks like BlizzCon is taking a year off. In its year-end post , Blizzard announced that the next BlizzCon will take place on November 18-19, 2028, back at the Anaheim Convention Center. This means that there won't be a BlizzCon in 2027. Instead of that, the Blizzard Showcase returns in the first half of 2027 as a series of developer-led spotlights. They'll probably be similar to the one that k",
+      "published": "2026-12-08T23:21:34+00:00",
+      "source_id": "techpowerup",
+      "source": "TechPowerUp",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 9,
+      "reasons": [
+        "+3 announced",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "2ee9ade7eba8cc70",
+      "title": "A new computer-in-a-keyboard debuts, Apple brings M6 chips to MacBook Pro and iMac, and Acer’s handheld gaming PC with Intel Arc G3 Extreme is coming next month: Liliputing News Roundup",
+      "url": "https://liliputing.com/a-new-keyboard-in-a-computer-debuts-apple-brings-m6-chips-to-macbook-pro-and-imac-and-acers-handheld-gaming-pc-with-intel-arc-g3-extreme-is-coming-next-month-liliputing-news-roundup/",
+      "canonical": "https://liliputing.com/a-new-keyboard-in-a-computer-debuts-apple-brings-m6-chips-to-macbook-pro-and-imac-and-acers-handheld-gaming-pc-with-intel-arc-g3-extreme-is-coming-next-month-liliputing-news-roundup",
+      "summary": "You can launch and control apps, check your calendar, scroll, and even type using the mouse’s 3-inch screen • Acer says the Predator Atlas 8 handheld gaming PC with an Intel Arc G3 Extreme processor, an 8 inch, 1200 Hz display, and an 80 Wh battery should be available for $1300 at Best Buy starting Nov 1 • Apple is also bringing the M6 processor to the iMac family with a new line of colorful all-i",
+      "published": "2026-10-27T17:19:47+00:00",
+      "source_id": "liliputing",
+      "source": "Liliputing",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 8,
+      "reasons": [
+        "+3 launch",
+        "+4 handheld",
+        "+3 keyboard",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "cddd0e3c9859750c",
+      "title": "GPD Win Mini Ultra (mini-laptop with Intel Panther Lake), the first Touchscreen MacBook, and a new RISC-V Handheld: Liliputing News Roundup",
+      "url": "https://liliputing.com/gpd-win-mini-ultra-mini-laptop-with-intel-panther-lake-the-first-touchscreen-macbook-and-a-new-risc-v-handheld-liliputing-news-roundup/",
+      "canonical": "https://liliputing.com/gpd-win-mini-ultra-mini-laptop-with-intel-panther-lake-the-first-touchscreen-macbook-and-a-new-risc-v-handheld-liliputing-news-roundup",
+      "summary": "The XREAL AURA wired smart glasses with Android XR connect to a \"portable compute puck\" with a battery and Snapdragon Reality Elite chip • A new GPD Win Mini Ultra mini-laptop could be on the way, with an Intel Arc G3 Extreme chip based on Intel Panther Lake architecture with Arc Pro graphics • The new MacBook pro with PROLED XDR Display is Apple's first touchscreen MacBook The post GPD Win Mini U",
+      "published": "2026-10-28T18:56:32+00:00",
+      "source_id": "liliputing",
+      "source": "Liliputing",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 8,
+      "reasons": [
+        "+4 handheld",
+        "+4 smart glasses",
+        "+2 snapdragon",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "f0be3a208849b74d",
+      "title": "Mini PC with up to 64 GB RAM and Intel Wildcat Lake CPU arrives in a fanless enclosure",
+      "url": "https://www.notebookcheck.net/Mini-PC-with-up-to-64-GB-RAM-and-Intel-Wildcat-Lake-CPU-arrives-in-a-fanless-enclosure.1471342.0.html",
+      "canonical": "https://www.notebookcheck.net/Mini-PC-with-up-to-64-GB-RAM-and-Intel-Wildcat-Lake-CPU-arrives-in-a-fanless-enclosure.1471342.0.html",
+      "summary": "Biostar has yet another mini PC on offer - EdgeComp MS-U304. The completely fanless mini PC is equipped with a 5-core Intel Wildcat Lake CPU, paired with up to 64 GB of RAM and a healthy array of ports.",
+      "published": "2026-12-08T22:49:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 8,
+      "reasons": [
         "+4 mini pc",
         "+1 tier2",
         "+3 fresh"
@@ -708,20 +507,170 @@
       "related_urls": []
     },
     {
-      "id": "e8b0c2f313014a60",
-      "title": "Report: Apple makes progress on robotic HomeView, eyes 2027 launch",
-      "url": "https://9to5mac.com/2026/12/08/report-apple-makes-progress-on-robotic-homeview-eyes-2027-launch/",
-      "canonical": "https://9to5mac.com/2026/12/08/report-apple-makes-progress-on-robotic-homeview-eyes-2027-launch",
-      "summary": "Bloomberg reports that Apple is aiming to launch the robotic version of the HomeView smart display by the end of next year, with a potential preview at WWDC in June. Here are the details. more…",
-      "published": "2026-12-08T21:01:48+00:00",
+      "id": "4dc547313eb38432",
+      "title": "One Key Module Developer Program Recap",
+      "url": "https://frame.work/blog/one-key-module-developer-program-recap",
+      "canonical": "https://frame.work/blog/one-key-module-developer-program-recap",
+      "summary": "Last year, we announced the One Key Module to enable development of custom ultra-low-profile keyboards and Input Modules for Framework Laptop 16. After around three years of design and prototyping along with an extensive Developer Program that we launched earlier this year, we’ve come to the conclusion that unfortunately we won’t be able to turn this into a sellable product. As a general rule, we ",
+      "published": "2026-09-10T20:41:46+00:00",
+      "source_id": "framework_blog",
+      "source": "Framework（公式ブログ）",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 7,
+      "reasons": [
+        "+3 announced",
+        "+3 launch",
+        "+3 keyboard",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "cea5a1bda6b40fda",
+      "title": "Firefox expands its free built-in VPN to iOS, no account required",
+      "url": "https://9to5mac.com/2026/12/08/firefox-expands-its-free-built-in-vpn-to-ios-no-account-required/",
+      "canonical": "https://9to5mac.com/2026/12/08/firefox-expands-its-free-built-in-vpn-to-ios-no-account-required",
+      "summary": "Mozilla today announced that it has started rolling out its free built-in VPN to Firefox users on iOS, offering 5GB of free VPN browsing per month without requiring an account. Here are the details. more…",
+      "published": "2026-12-08T21:45:48+00:00",
       "source_id": "9to5mac",
       "source": "9to5Mac",
       "category": "smartphone",
       "tier": 2,
       "kind": "news",
-      "score": 11,
+      "score": 7,
       "reasons": [
-        "+4 review",
+        "+3 announced",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "2b7542691e9edeef",
+      "title": "OpenAI rolls out Dotmail email addresses for ChatGPT Dots, here’s how to set it up",
+      "url": "https://9to5mac.com/2026/12/08/openai-rolls-out-dotmail-email-addresses-for-chatgpt-dots-heres-how-to-set-it-up/",
+      "canonical": "https://9to5mac.com/2026/12/08/openai-rolls-out-dotmail-email-addresses-for-chatgpt-dots-heres-how-to-set-it-up",
+      "summary": "OpenAI has announced Dotmail, giving ChatGPT Dots their own email addresses. The feature lets you send your assistant a task, forward a thread or attachment, or CC it on a conversation without connecting your inbox to ChatGPT. more…",
+      "published": "2026-12-08T22:15:06+00:00",
+      "source_id": "9to5mac",
+      "source": "9to5Mac",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 7,
+      "reasons": [
+        "+3 announced",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "58a34d97111262db",
+      "title": "Samsung cuts 2027 smartphone target to 230 million units as Galaxy A takes the hit",
+      "url": "https://www.notebookcheck.net/Samsung-cuts-2027-smartphone-target-to-230-million-units-as-Galaxy-A-takes-the-hit.1472030.0.html",
+      "canonical": "https://www.notebookcheck.net/Samsung-cuts-2027-smartphone-target-to-230-million-units-as-Galaxy-A-takes-the-hit.1472030.0.html",
+      "summary": "Samsung is reportedly scaling back its 2027 smartphone plans by 26 million units, with the entire cut coming from the Galaxy A lineup. Weak sales of lower-priced phones and high memory costs are weighing on profitability, while flagship production plans remain unchanged.",
+      "published": "2026-12-08T22:28:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 7,
+      "reasons": [
+        "+3 price",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "98dbf77429821c2a",
+      "title": "Honor Magic9 Pro Max poses in a new color launching soon",
+      "url": "https://www.notebookcheck.net/Honor-Magic9-Pro-Max-poses-in-a-new-color-launching-soon.1471792.0.html",
+      "canonical": "https://www.notebookcheck.net/Honor-Magic9-Pro-Max-poses-in-a-new-color-launching-soon.1471792.0.html",
+      "summary": "Just a few months after its launch, Honor's Magic 9 Pro Max flagship is set to get a new color. Reported to be released before the end of the year, the colorway seems to be exclusive to China for now.",
+      "published": "2026-12-08T23:21:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 7,
+      "reasons": [
+        "+3 launch",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "49a071b7cf073ed3",
+      "title": "Asus releases new 16-inch laptop with 30 hours battery life",
+      "url": "https://www.notebookcheck.net/Asus-releases-new-16-inch-laptop-with-30-hours-battery-life.1472006.0.html",
+      "canonical": "https://www.notebookcheck.net/Asus-releases-new-16-inch-laptop-with-30-hours-battery-life.1472006.0.html",
+      "summary": "Asus has released a new 16-inch laptop across North America and Europe. Boasting up to 30 hours of battery life in official tests, the Vivobook S16 S5608 also contains an OLED display, a built-in number pad, and upgradeable storage.",
+      "published": "2026-12-08T23:29:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 7,
+      "reasons": [
+        "+3 official",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": [
+        "https://www.notebookcheck.net/Entry-level-compact-8-68-inch-5G-Android-tablet-with-up-to-14-hours-of-battery-life-available-in-the-US.1469998.0.html"
+      ]
+    },
+    {
+      "id": "5655326dec12ba0c",
+      "title": "Apple TV lands 32 Emmy nominations for its kids and family programming",
+      "url": "https://9to5mac.com/2026/12/08/apple-tv-lands-32-emmy-nominations-for-its-kids-and-family-programming/",
+      "canonical": "https://9to5mac.com/2026/12/08/apple-tv-lands-32-emmy-nominations-for-its-kids-and-family-programming",
+      "summary": "Apple TV today celebrated a record-breaking 32 nominations for the 5th Annual Children’s Family Emmy Awards, set to take place in 2027 on a yet-to-be-announced date. Here are the details. more…",
+      "published": "2026-12-09T00:28:49+00:00",
+      "source_id": "9to5mac",
+      "source": "9to5Mac",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 7,
+      "reasons": [
+        "+3 announced",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "52b6d9bba8eab4fc",
+      "title": "Samsung’s budget Galaxy A18 5G might use a surprising processor",
+      "url": "https://www.phonearena.com/news/samsungs-budget-galaxy-a18-5g-might-use-a-surprising-processor_id185437",
+      "canonical": "https://www.phonearena.com/news/samsungs-budget-galaxy-a18-5g-might-use-a-surprising-processor_id185437",
+      "summary": "The budget Galaxy A18 5G is expected to launch in a matter of weeks.",
+      "published": "2026-12-09T01:29:08+00:00",
+      "source_id": "phonearena",
+      "source": "PhoneArena",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 7,
+      "reasons": [
         "+3 launch",
         "+1 tier2",
         "+3 fresh"
@@ -732,34 +681,44 @@
   ],
   "japan_launch": [
     {
-      "title": "新型ミニバンEV「STARIA」を国内初披露　「Hyundai STARIA Japan Premiere」を開催",
-      "url": "https://prtimes.jp/main/html/rd/p/000000347.000095868.html",
-      "summary": "",
-      "published": "2026-12-08T09:30:05+00:00",
+      "title": "マスプロ電工とAOSU、屋外を照らして見守る投光器付きAI防犯カメラ「AOSU フラッドライトカメラ Pro L5P」を国内販売開始",
+      "url": "https://prtimes.jp/main/html/rd/p/000000005.000190797.html",
+      "summary": "[AOSU LIFE株式会社] AOSU LIFE株式会社（本社：東京都新宿区、代表取締役：佐藤清治、以下「AOSU LIFE」）とマスプロ電工株式会社（本社：愛知県日進市、代表取締役社長：端山佳誠、以下「マスプロ電工」）は、AOSUの屋外向け有線投...",
+      "published": "2026-12-09T02:41:07+00:00",
       "source": "PR TIMES",
       "source_id": "prtimes",
       "kind": "japan_launch",
-      "id": "37dcb5a395a280c2"
+      "id": "2d4f4553463bcdc8"
     },
     {
-      "title": "ワンバンク、日本初*のAIエージェント専用プリペイドカード「AIカード」を提供開始",
-      "url": "https://prtimes.jp/main/html/rd/p/000000137.000080496.html",
-      "summary": "",
-      "published": "2026-12-08T07:00:02+00:00",
+      "title": "【新発売】懐かしくて、新しい。日常を自分らしく切り取る「レトロミニデジタルカメラ」を「ヨドバシ.com」・「BONZ楽天市場店」にて販売開始",
+      "url": "https://prtimes.jp/main/html/rd/p/000002387.000032456.html",
+      "summary": "[株式会社Gloture] [画像1: https://prcdn.freetls.fastly.net/release_image/32456/2387/32456-2387-8570ab71280ed669c1c55fbe219f21e8-1024x1019.jpg?width=536&amp;quality=85%2C75&amp;format=jpeg&amp;auto=webp&amp;fit=bound...",
+      "published": "2026-12-09T02:15:41+00:00",
       "source": "PR TIMES",
       "source_id": "prtimes",
       "kind": "japan_launch",
-      "id": "66c833340f1f3894"
+      "id": "3d42ad14f1fa51fb"
     },
     {
-      "title": "EIZOが石川県白山市のふるさと納税返礼品に新発売の有機ELのカラーマネージメントモニターと34.1型のウルトラワイド曲面モニターが追加",
-      "url": "https://prtimes.jp/main/html/rd/p/000000081.000021537.html",
+      "title": "スマートフォンとパソコン両対応！USB Type-C/USB-Aコネクター搭載、コンパクトなUSBメモリを新発売",
+      "url": "https://prtimes.jp/main/html/rd/p/000001643.000026881.html",
       "summary": "",
-      "published": "2026-12-08T06:30:01+00:00",
+      "published": "2026-12-09T02:00:03+00:00",
       "source": "PR TIMES",
       "source_id": "prtimes",
       "kind": "japan_launch",
-      "id": "51919782a2118a35"
+      "id": "f654b6ff01e0fdc3"
+    },
+    {
+      "title": "Fender Audio のワイヤレスヘッドホン『MIX(TM)』12月9日（水）より国内販売開始",
+      "url": "https://prtimes.jp/main/html/rd/p/000000772.000021878.html",
+      "summary": "",
+      "published": "2026-12-09T02:00:03+00:00",
+      "source": "PR TIMES",
+      "source_id": "prtimes",
+      "kind": "japan_launch",
+      "id": "436f0ee40fa4cb3b"
     }
   ]
 }
