@@ -306,11 +306,13 @@ def collect_indiegogo_explore(src: dict, cfg: dict, seen: set[str], id_of=None) 
     if not page:
         print(f"  ! {src['id']}: 取得できず（この回はスキップ）", file=sys.stderr)
         return []
+    # 2026-12 時点のリンクは /en/projects/<作り手>/<案件>。古い /projects/<案件> の形だと
+    # 作り手の名前だけを拾って 404 になり、9/22 以降1件も取れていなかった。
     slugs = []
-    for s in re.findall(r"/projects/([a-z0-9][a-z0-9-]*)", page):
-        if s not in ("search",) and s not in slugs:
+    for s in re.findall(r"/en/projects/([a-z0-9][a-z0-9-]*/[a-z0-9][a-z0-9-]*)", page):
+        if s not in slugs:
             slugs.append(s)
-    urls = [f"https://www.indiegogo.com/projects/{s}" for s in slugs]
+    urls = [f"https://www.indiegogo.com/en/projects/{s}" for s in slugs]
     known = (lambda u: id_of(u) in seen) if id_of else (lambda u: u in seen)
     todo = [u for u in urls if not known(u)][: int(src.get("max_pages", 15))]
     print(f"  + {src['id']}: 一覧 {len(urls)}件 → 新規 {len(todo)}件を確認")
