@@ -375,6 +375,8 @@
   1600,
   "#ffffff"
  ],
+ "https://cdn.shopify.com/s/files/1/0392/7428/3139/files/rg14p-detail-20261202-pc-01.jpg?v=1796173958&width=1600": null,
+ "https://cdn.shopify.com/s/files/1/0392/7428/3139/files/rg14p-detail-20261202-pc-03.jpg?v=1796173995&width=1600": null,
  "https://cdn.shopify.com/s/files/1/0402/5542/2628/files/crystal-pro-desktop.webp?v=1790821859": null,
  "https://cdn.shopify.com/s/files/1/0455/0914/8840/files/X2-crazylight-2-black_medium_top.png?v=1794874659": [
   466,
@@ -886,6 +888,16 @@
   1709,
   1251
  ],
+ "https://elecrow.com/wiki/assets/images/ThinkNode_M8_Meshtastic_Wearable_Watch_with_1.54inch_E-Ink_Display/ThinkNode-M8-controls.webp": null,
+ "https://elecrow.com/wiki/assets/images/ThinkNode_M8_Meshtastic_Wearable_Watch_with_1.54inch_E-Ink_Display/ThinkNode-M8.webp": [
+  72,
+  6,
+  592,
+  570,
+  600,
+  600,
+  "#ffffff"
+ ],
  "https://elgato-assets.imgix.net/image/upload/c_fill,h_968,w_1738/f_auto/q_auto/v1/Products/10MAP9901%20(Wave%20Go)/In%20The%20Box/Wave_Go-In_The_Box-Web-Standard?_a=DATAiZfiZAA0": null,
  "https://enoughphone.com/cdn/shop/files/ep-hero-hand-v2.png?v=1793160192&width=2400": [
   213,
@@ -1283,6 +1295,17 @@
  "https://i.kickstarter.com/assets/055/787/694/183e1b1d42f4dcba669b434413a4ebeb_original.webp?fit=scale-down&origin=ugc&q=92&v=1793876670&width=700&sig=3%2FHMVafncd1fmLvB9ooVujXiDwERWwN3KqEQW67p1Us%3D": null,
  "https://i.kickstarter.com/assets/055/787/716/27f22ec22834f77fd15f3b83618228d3_original.webp?fit=scale-down&origin=ugc&q=92&v=1793876703&width=700&sig=UOJrmXmFmE9gBeGo7LVpANOH1pbdaIw9TJA%2FgxIlut4%3D": null,
  "https://i.kickstarter.com/assets/055/799/538/00d6bbbe57a20ac895b092733f10cbc6_original.jpg?fit=scale-down&origin=ugc&q=92&v=1793953651&width=700&sig=BhCjASiFv3Xbq%2Fj7Ie%2FC%2FaOhc4dbdGoMO8He%2FHdmKng%3D": null,
+ "https://i.kickstarter.com/assets/055/801/396/3ceed243f9380ddeb3fb27942a402936_original.jpg?fit=scale-down&origin=ugc&q=92&v=1793967275&width=700&sig=azOPs8N5RDrcGlWWI1mvzakdSx0f59DqXi%2BAWcXpcDc%3D": null,
+ "https://i.kickstarter.com/assets/055/801/430/ed894fbf49d98b95a9099b515be0b822_original.jpg?fit=scale-down&origin=ugc&q=92&v=1793967440&width=700&sig=2bhxKGXX%2FcSEk1RGsvfHTEaai0qrMwF1Tg68JMSQpjs%3D": [
+  47,
+  35,
+  666,
+  575,
+  700,
+  598,
+  "#0b2a49"
+ ],
+ "https://i.kickstarter.com/assets/055/803/047/1ab7e1164efb2b7e77d6eca3834f538a_original.png?fit=scale-down&origin=ugc&q=100&v=1793977865&width=700&sig=nBSM8a67wY0aCFFX9jr%2BDeKKsH22WUazQGIXzb0p%2BU4%3D": null,
  "https://i.kickstarter.com/assets/055/823/954/a3d7c2a47c3927a471067bfd3831a852_original.gif?fit=scale-down&origin=ugc&q=92&v=1794189024&width=700&sig=cdbd9abul7Lq0F6RwOMjVq1d0Iz7ETC%2FDulQIJ4GTbI%3D": null,
  "https://i.kickstarter.com/assets/055/826/138/1e97ae30aee97fbaaaddab0e3d01cd4a_original.jpg?fit=scale-down&origin=ugc&q=92&v=1794206203&width=700&sig=b%2FAtOfu4L6kIC8ZYdoxC52vqbYzTmjKbnbvM1P0ZHIs%3D": null,
  "https://i.kickstarter.com/assets/055/841/667/32db87ae8ee1ecab24a5f353ee0a345d_original.jpg?fit=scale-down&origin=ugc&q=92&v=1794304259&width=700&sig=mfyt6eRZDoXrcVU%2FLyybDE9wksp9FRARQ4cny1z8YwU%3D": [
@@ -2355,6 +2378,33 @@
  ],
  "https://store.photonmatrixlab.com/cdn/shop/files/Photon_Matrix_Blue_Laser_mosquito_air_defense_for_camping_and_tent_protection.jpg?v=1784274841&width=1946": null,
  "https://store.photonmatrixlab.com/cdn/shop/files/Photon_Matrix_Blue_Laser_mosquito_air_defense_product_kit_with_accessories_34c00506-b370-4617-9b7b-814b09e6eb70.jpg?v=1784274842&width=1946": null,
+ "https://store.rogbid.com/cdn/shop/files/Model_V_1_1200x.jpg?v=1796616252": [
+  109,
+  72,
+  1019,
+  1145,
+  1200,
+  1200,
+  "#ffffff"
+ ],
+ "https://store.rogbid.com/cdn/shop/files/Model_V_2_1200x.jpg?v=1796616252": [
+  131,
+  88,
+  1043,
+  1156,
+  1200,
+  1200,
+  "#ffffff"
+ ],
+ "https://store.rogbid.com/cdn/shop/files/Model_V_3_1200x.jpg?v=1796616252": [
+  186,
+  55,
+  1015,
+  1146,
+  1200,
+  1200,
+  "#ffffff"
+ ],
  "https://store.ulefone.com/cdn/shop/files/UlefoneAtom4-Black-1500px-10.jpg?v=1792484937&width=1200": [
   122,
   143,
