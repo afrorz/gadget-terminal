@@ -351,9 +351,17 @@
   "id": "ZNW7p-5hJf4",
   "title": "Snap Specs｜スマホにつながず、メガネだけでARが動く"
  },
+ "snowx-snowpod-desktop-metal-3d-printer": {
+  "id": "QvlxxHgCheM",
+  "title": "ステンレスの部品を机の上で刷る、金属3Dプリンター｜SnowX SnowPod"
+ },
  "sony-mdr-3r-usb-c-walkman-headphones": {
   "id": "adz5BnGOYXI",
   "title": "ソニー MDR-3R｜1979年のウォークマンのヘッドホンが、USB-Cでスマホに挿さる"
+ },
+ "studio-3e8-mesa-1-metal-3d-printer": {
+  "id": "vgBLwuPKg6o",
+  "title": "レーザーもガスも使わず、炉で焼いて金属部品を作る3Dプリンター｜Studio 3e8 Mesa 1"
  },
  "system76-meerkat-linux-mini-pc-core-ultra-7": {
   "id": "XXM7vi73eCE",
@@ -426,6 +434,10 @@
  "wolfbox-flexpilot-multi-camera-mirror-dashcam": {
   "id": "CPgpYGZzQVI",
   "title": "Wolfbox FlexPilot｜ルームミラーに、4台のカメラの映像が並ぶドラレコ"
+ },
+ "xaistack-modular-ai-workstation-nas": {
+  "id": "U7klJMAlFBE",
+  "title": "あとからGPUとHDDの箱を横に足していけるNAS｜XAIStack"
  },
  "xiaomi-smart-audio-glasses-uk-99-pounds": {
   "id": "W6JdR8VPyl0",
