@@ -40,6 +40,11 @@ faq:
   a: Kickstarterの早割は3,500ドル、通常の出資は4,000ドル、発売後の想定小売価格は5,000ドルです（2026年12月10日時点）。送料・関税・税は別に、出荷の約2か月前に開くPledge Managerで精算されます。
 - q: いつ届きますか
   a: 米国とカナダは2027年第4四半期、EUと英国は2028年初めの出荷開始が予定されています。
+clips:
+- file: studio-3e8-mesa-1-metal-3d-printer/lay.mp4
+  caption: "レーザー無しで金属を刷る（Mesa 1）"
+  credit: "Studio 3e8 公式 YouTube"
+  source: "https://www.youtube.com/watch?v=SRKj_QPDHXw"
 sources:
 - title: "Mesa 1: Metal 3D Printing on Your Desktop"
   url: https://www.kickstarter.com/projects/studio-3e8/mesa-1-metal-3d-printing-on-your-desktop
