@@ -63,6 +63,14 @@ faq:
   a: USB有線接続のみで無線機能は説明に無く、技適の対象外と判断しています。
 - q: 対応OSは何ですか
   a: WindowsとmacOSに対応します。専用アプリのFlow Desktopで割り当てを設定します。
+modified: 2026-12-11
+videos_after:
+  - id: e_kv1W3D0Kk
+    title: "Is This Touchscreen \"Super Mouse\" Worth $249"
+    channel: "Foreseer"
+    published: 2026-10-30
+    added: 2026-12-11
+    note: "題名で Super Mouse の価格に見合うかを問う動画（英語）"
 ---
 
 米ニューヨークのArctic Foxが、手のひらの位置に3.1インチのタッチ画面を載せた有線マウス「Super Mouse」（型番AFSM2601）をKickstarterで募集している。2026年10月28日6時29分（日本時間）時点で、支援額は15,403ドル、支援者は75人。目標額5,000ドルの約3.1倍で、募集開始は10月27日、締切は12月9日（日本時間）だ。
