@@ -337,7 +337,10 @@ crowdfunding:
       type: kickstarter_json
       # 人気順。Technology(16)配下のハードウェア系カテゴリだけ残す(crowdfunding.py の KS_HARDWARE)
       url: https://www.kickstarter.com/discover/advanced.json?category_id=16&sort=popularity
-      pages: 2
+      # 2→5(2026-12-11): 2ページでは毎晩ほぼ同じ人気案件で、24件中21件が既出だったため。
+      # ランナーからは1ページ目で 403 になり打ち切るので、増やしても先読み(自宅PC)だけに効く
+      pages: 5
+      max_in_digest: 8   # 候補30枠のうち Kickstarter は8件まで。あふれた物は翌日以降へ
       min_percent_funded: 30
       min_backers: 50
       category: weird

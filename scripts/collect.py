@@ -288,7 +288,24 @@ def main() -> int:
     ranked = [r for r in ranked if r["score"] >= args.min_score]
     ranked.sort(key=lambda x: (-x["score"], x["published"]), reverse=False)
     ranked.sort(key=lambda x: x["score"], reverse=True)
-    top = ranked[: args.top]
+
+    # ソースごとの上限(feeds.yaml の max_in_digest)。Kickstarter は一覧を5ページ読むと
+    # 新規が一晩で30件を超え、候補30枠の半分を占めたため(2026-12-11)。
+    # 上限であふれた物は既出にせず、翌日以降の候補に回す。
+    caps = {s["id"]: int(s["max_in_digest"])
+            for s in list(cfg.get("sources", [])) + list((cfg.get("crowdfunding") or {}).get("sources", []))
+            if s.get("max_in_digest")}
+    top, deferred, used = [], set(), {}
+    for r in ranked:
+        cap = caps.get(r["source_id"])
+        if cap is not None and used.get(r["source_id"], 0) >= cap:
+            deferred.add(r["id"])
+            continue
+        if len(top) < args.top:
+            top.append(r)
+            used[r["source_id"]] = used.get(r["source_id"], 0) + 1
+    if deferred:
+        print(f"■ ソースの上限で翌日以降に回した候補 {len(deferred)}件")
 
     # 4. 出力
     today = datetime.now(JST).strftime("%Y-%m-%d")
@@ -312,7 +329,8 @@ def main() -> int:
 
     if not args.dry_run:
         for it in fresh + jp_launch:
-            seen[it["id"]] = it["published"]
+            if it["id"] not in deferred:
+                seen[it["id"]] = it["published"]
         # 30日より古い記録は捨てる
         cutoff = (now - timedelta(days=30)).isoformat()
         seen = {k: v for k, v in seen.items() if v >= cutoff}
