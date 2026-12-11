@@ -1,32 +1,32 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "days": 7,
  "source": "GA4",
  "paths": [
   {
    "path": "/posts/figurobot-fr-nia.html",
-   "visits": 121,
-   "views": 165
+   "visits": 106,
+   "views": 137
   },
   {
    "path": "/posts/wobkey-rainy75-v2-8k-keyboard.html",
-   "visits": 67,
-   "views": 62
+   "visits": 60,
+   "views": 56
   },
   {
    "path": "/posts/enough-phone-small-5g-removable-battery.html",
-   "visits": 27,
-   "views": 30
+   "visits": 26,
+   "views": 29
   },
   {
    "path": "/posts/m5stack-corep4x-esp32-p4x-touch-controller.html",
-   "visits": 24,
-   "views": 24
+   "visits": 25,
+   "views": 25
   },
   {
    "path": "/posts/tacit-founder-edition-silent-speech-headphones.html",
-   "visits": 19,
-   "views": 20
+   "visits": 20,
+   "views": 21
   },
   {
    "path": "/posts/pebble-round-2-starts-shipping.html",
@@ -34,34 +34,29 @@
    "views": 14
   },
   {
-   "path": "/posts/keychron-f6-ultra-se-kaz-keypad.html",
-   "visits": 13,
-   "views": 12
-  },
-  {
    "path": "/posts/typixdeck-pro-palm-linux-pc-kickstarter.html",
    "visits": 12,
    "views": 12
   },
   {
-   "path": "/posts/nothing-ear-note-ai-recorder.html",
+   "path": "/posts/system76-meerkat-linux-mini-pc-core-ultra-7.html",
+   "visits": 11,
+   "views": 12
+  },
+  {
+   "path": "/posts/innioasis-y2-click-wheel-player.html",
    "visits": 11,
    "views": 11
+  },
+  {
+   "path": "/posts/nothing-ear-note-ai-recorder.html",
+   "visits": 11,
+   "views": 10
   },
   {
    "path": "/posts/color-eink-devices-roundup.html",
    "visits": 10,
    "views": 13
-  },
-  {
-   "path": "/posts/innioasis-y2-click-wheel-player.html",
-   "visits": 10,
-   "views": 10
-  },
-  {
-   "path": "/posts/insta360-ace-pro-3-lens-mod-autofocus.html",
-   "visits": 10,
-   "views": 10
   },
   {
    "path": "/posts/lit-keyring-camera-kickstarter.html",
@@ -74,7 +69,17 @@
    "views": 10
   },
   {
-   "path": "/posts/lucy-ai-studio-agent-workstation.html",
+   "path": "/posts/huawei-watch-air.html",
+   "visits": 9,
+   "views": 10
+  },
+  {
+   "path": "/posts/insta360-ace-pro-3-lens-mod-autofocus.html",
+   "visits": 9,
+   "views": 10
+  },
+  {
+   "path": "/posts/fosi-audio-dap-neo-ipod-style-player.html",
    "visits": 9,
    "views": 9
   },
@@ -84,22 +89,17 @@
    "views": 8
   },
   {
-   "path": "/posts/home-small-robots-roundup.html",
-   "visits": 7,
+   "path": "/posts/keychron-f6-ultra-se-kaz-keypad.html",
+   "visits": 8,
    "views": 8
   },
   {
-   "path": "/posts/system76-meerkat-linux-mini-pc-core-ultra-7.html",
-   "visits": 7,
+   "path": "/posts/lucy-ai-studio-agent-workstation.html",
+   "visits": 8,
    "views": 8
   },
   {
    "path": "/posts/aawireless-nexus-nano-wireless-android-auto.html",
-   "visits": 7,
-   "views": 7
-  },
-  {
-   "path": "/posts/fosi-audio-dap-neo-ipod-style-player.html",
    "visits": 7,
    "views": 7
   }
