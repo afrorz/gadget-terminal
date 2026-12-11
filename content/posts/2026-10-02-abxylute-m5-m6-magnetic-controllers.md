@@ -6,7 +6,7 @@ category: smartphone
 date: 2026-10-02
 kicker: abxyluteがスマホ背面に磁石で付くスライド式コントローラー「M5」「M6」を10月6日にKickstarterで公開する。早期価格はM5が59ドル、M6が65ドル。
 seo_title: abxylute M6は65ドル、M5との違いは？
-x_hook: ポケットに入れるときは薄い板、遊ぶときはスライドして開く。abxylute「M5」「M6」は磁石でスマホに付けるコントローラーで、M6にはホール効果トリガーと6軸ジャイロを載せた。10月6日にKickstarterで始まり、早期価格は59ドルと65ドル
+x_hook: "スマホ背面に磁石で付くスライド式コントローラー「abxylute M6」が、GREEN FUNDINGとKibidangoで国内の先行販売を受け付けている。税込1万2,480円から、2027年1月29日まで。"
 tags:
 - abxylute
 - ゲームコントローラー
@@ -19,6 +19,20 @@ giteki:
   checked: 2026-10-02
   radio: Bluetooth 5.3(M6のみ)
   note: M5は有線で対象外、M6は取得未確認
+japan:
+  status: クラウドファンディング中
+  checked: 2026-12-11
+  summary: 国内販売元のNA株式会社が、M6を2026年12月2日17:00からGREEN FUNDINGとKibidangoで先行販売している（2027年1月29日23:59まで）。支援価格は公開後72時間限定で12,980円、LINEフォロワー限定で12,480円（いずれも税込）。M5は日本向けの募集に含まれていない。M6のBluetoothの技適は、総務省のデータベースで確認できていない。出資は購入ではなく、届くのは募集の成立後になる。
+  routes:
+  - name: GREEN FUNDING の M6 支援ページ
+    url: https://greenfunding.jp/mospace/projects/9596
+    note: M6のみ。2027年1月29日まで。12月2日時点の支援価格は12,980円から（税込）。技適は確認できていない。
+  - name: Kibidango の M6 支援ページ
+    url: https://kibidango.com/projects/2982
+    note: GREEN FUNDINGと同時公開。M6のみ。
+  source:
+    title: スライドひとつで、スマホが携帯ゲーム機スタイルに！磁気スライド＆着脱式2WAYグリップ搭載「abxylute M6」が登場（PR TIMES、NA株式会社）
+    url: https://www.gamespark.jp/release/prtimes/20261202/332867.html
 origin: PVG 上海
 status: GATE CLOSED
 status_note: Kickstarter終了、遅延プレッジと公式の予約は受付中
@@ -28,7 +42,7 @@ faq:
 - q: M5とM6の違いは何ですか
   a: 公式の比較表では、M5は有線接続でバッテリー無し、M6はBluetooth 5.3で500mAhのバッテリーを持ちます。M6にはホール効果トリガー、静電容量式ジョイスティック、6軸ジャイロ、イルミネーションも付きます。
 - q: 日本で買えますか
-  a: 国内販売は確認できていません(2026年11月26日時点)。Kickstarterは終了しましたが遅延プレッジを受け付けており、abxylute公式ストアでも予約できます。Kickstarterのリワードの発送先は「世界各地」とされています。同じメーカーの別製品「M4」は、Amazon.co.jpで日本語説明書付きの正規品が売られています。
+  a: M6は日本向けのクラウドファンディングが始まっています。NA株式会社がGREEN FUNDINGとKibidangoで2027年1月29日まで募集中で、支援価格は税込12,480円から（2026年12月11日時点）。M5は日本向けの募集がありません。Kickstarterは終了しましたが遅延プレッジを受け付けており、abxylute公式ストアでも予約できます。Kickstarterのリワードの発送先は「世界各地」とされています。同じメーカーの別製品「M4」は、Amazon.co.jpで日本語説明書付きの正規品が売られています。
 - q: 技適は必要ですか
   a: M5は有線接続で電波を出さない仕様です。M6はBluetooth 5.3を使うため技適が関わりますが、取得の有無は確認できていません。
 images:
