@@ -1,27 +1,22 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "days": 7,
  "source": "GA4",
  "paths": [
   {
    "path": "/posts/figurobot-fr-nia.html",
-   "visits": 106,
-   "views": 137
+   "visits": 95,
+   "views": 118
   },
   {
    "path": "/posts/wobkey-rainy75-v2-8k-keyboard.html",
-   "visits": 60,
-   "views": 56
-  },
-  {
-   "path": "/posts/enough-phone-small-5g-removable-battery.html",
-   "visits": 26,
-   "views": 29
+   "visits": 36,
+   "views": 34
   },
   {
    "path": "/posts/m5stack-corep4x-esp32-p4x-touch-controller.html",
-   "visits": 25,
-   "views": 25
+   "visits": 22,
+   "views": 22
   },
   {
    "path": "/posts/tacit-founder-edition-silent-speech-headphones.html",
@@ -29,9 +24,19 @@
    "views": 21
   },
   {
+   "path": "/posts/enough-phone-small-5g-removable-battery.html",
+   "visits": 15,
+   "views": 17
+  },
+  {
    "path": "/posts/pebble-round-2-starts-shipping.html",
    "visits": 13,
    "views": 14
+  },
+  {
+   "path": "/posts/innioasis-y2-click-wheel-player.html",
+   "visits": 13,
+   "views": 13
   },
   {
    "path": "/posts/typixdeck-pro-palm-linux-pc-kickstarter.html",
@@ -44,12 +49,7 @@
    "views": 12
   },
   {
-   "path": "/posts/innioasis-y2-click-wheel-player.html",
-   "visits": 11,
-   "views": 11
-  },
-  {
-   "path": "/posts/nothing-ear-note-ai-recorder.html",
+   "path": "/posts/vivifocal-s1-autofocus-glasses-kickstarter.html",
    "visits": 11,
    "views": 10
   },
@@ -59,29 +59,14 @@
    "views": 13
   },
   {
+   "path": "/posts/fosi-audio-dap-neo-ipod-style-player.html",
+   "visits": 10,
+   "views": 10
+  },
+  {
    "path": "/posts/lit-keyring-camera-kickstarter.html",
    "visits": 10,
    "views": 10
-  },
-  {
-   "path": "/posts/vivifocal-s1-autofocus-glasses-kickstarter.html",
-   "visits": 10,
-   "views": 10
-  },
-  {
-   "path": "/posts/huawei-watch-air.html",
-   "visits": 9,
-   "views": 10
-  },
-  {
-   "path": "/posts/insta360-ace-pro-3-lens-mod-autofocus.html",
-   "visits": 9,
-   "views": 10
-  },
-  {
-   "path": "/posts/fosi-audio-dap-neo-ipod-style-player.html",
-   "visits": 9,
-   "views": 9
   },
   {
    "path": "/posts/xiaomi-smart-audio-glasses-uk-99-pounds.html",
@@ -89,19 +74,34 @@
    "views": 8
   },
   {
-   "path": "/posts/keychron-f6-ultra-se-kaz-keypad.html",
-   "visits": 8,
-   "views": 8
-  },
-  {
-   "path": "/posts/lucy-ai-studio-agent-workstation.html",
-   "visits": 8,
-   "views": 8
-  },
-  {
    "path": "/posts/aawireless-nexus-nano-wireless-android-auto.html",
-   "visits": 7,
+   "visits": 8,
+   "views": 8
+  },
+  {
+   "path": "/posts/backbone-neo-playstation-edition-ps-link.html",
+   "visits": 8,
+   "views": 8
+  },
+  {
+   "path": "/posts/nothing-ear-note-ai-recorder.html",
+   "visits": 8,
    "views": 7
+  },
+  {
+   "path": "/posts/waveshare-esp32-s3-epaper-1-69-round-kit.html",
+   "visits": 8,
+   "views": 6
+  },
+  {
+   "path": "/posts/huawei-watch-air.html",
+   "visits": 7,
+   "views": 8
+  },
+  {
+   "path": "/posts/insta360-ace-pro-3-lens-mod-autofocus.html",
+   "visits": 6,
+   "views": 8
   }
  ]
 }
