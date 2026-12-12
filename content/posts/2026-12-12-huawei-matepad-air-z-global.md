@@ -36,6 +36,11 @@ faq:
   a: 欧州価格は、8GB/128GB（キーボードケース付き）が599ユーロ、8GB/256GBのPaperMatte版が699ユーロ、12GBの最上位が799ユーロです。
 - q: 日本語に対応していますか
   a: 対応言語は確認できていません。
+clips:
+- file: huawei-matepad-air-z-global/colors.mp4
+  caption: "紙のようなつや消し画面（MatePad Air Z）"
+  credit: "HUAWEI公式 YouTube"
+  source: "https://www.youtube.com/watch?v=BJ9-GQFo-bQ"
 sources:
 - title: Huawei MatePad Air Z goes global
   url: https://www.gsmarena.com/huawei_matepad_air_z_goes_global-news-75871.php

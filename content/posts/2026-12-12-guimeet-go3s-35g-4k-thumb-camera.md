@@ -36,6 +36,15 @@ faq:
   a: Kickstarterの早割（Early Bird）が620香港ドル、通常の先行価格が700香港ドル、無線マイクと64GBのTFカード付きが940香港ドルです（2026年12月12日時点）。送料・関税は別です。
 - q: いつ届きますか
   a: 配送は2027年1月の予定です。クラウドファンディングの納期は遅れることがあります。
+clips:
+- file: guimeet-go3s-35g-4k-thumb-camera/hand.mp4
+  caption: "ケースなしで水深10mまで（素のまま防水）"
+  credit: "Guimeet公式 YouTube"
+  source: "https://www.youtube.com/watch?v=vMI5xOSnG1w"
+- file: guimeet-go3s-35g-4k-thumb-camera/phone.mp4
+  caption: "スマホ1台で64台を操作（同時に録画を開始）"
+  credit: "Guimeet公式 YouTube"
+  source: "https://www.youtube.com/watch?v=vMI5xOSnG1w"
 sources:
 - title: "Guimeet GO3S: Redefining Action Cameras. Ultra-Compact."
   url: https://www.kickstarter.com/projects/guimeet/guimeet-go3s-35g-4k-thumb-camera-light-not-low-spec

@@ -38,6 +38,15 @@ faq:
   a: Kickstarterの早割（Early Bird）がソーラーパネルPro付きで89ドル、希望小売価格は129ドルです。募集開始から72時間限定のVIP枠は74ドルでした（2026年12月12日時点）。送料・税は別です。
 - q: 月額料金はかかりますか
   a: 作り手は月額料金は必須ではないとしています。TFカードにイベント録画を保存でき、クラウド保存は任意のオプションです。
+clips:
+- file: glascam-window-solar-camera/frame.mp4
+  caption: "穴あけ不要窓に貼るだけ（貼り替えできる）"
+  credit: "Glascam公式 YouTube"
+  source: "https://www.youtube.com/watch?v=qnYHbUeGLdQ"
+- file: glascam-window-solar-camera/window.mp4
+  caption: "人も車もAIで見分ける（ガラス越しでも検知）"
+  credit: "Glascam公式 YouTube"
+  source: "https://www.youtube.com/watch?v=qnYHbUeGLdQ"
 sources:
 - title: "Glascam Window Solar Camera: Stay inside. See outside."
   url: https://www.kickstarter.com/projects/glascamai/glascam-window-solar-camera-stay-inside-see-outside
