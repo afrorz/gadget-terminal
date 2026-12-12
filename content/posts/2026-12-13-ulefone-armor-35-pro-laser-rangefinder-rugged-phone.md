@@ -30,6 +30,15 @@ images:
 - url: "https://cdn.shopify.com/s/files/1/0830/0573/5193/files/armor-35-pro-spec-3.webp"
   caption: 各部の配置図。上端の面にレーザー測距計とIRブラスターがあり、背面に20MPナイトビジョンカメラと2つのIR LEDが並ぶ
 credit: Ulefone 公式サイト
+clips:
+- file: ulefone-armor-35-pro-laser-rangefinder-rugged-phone/measure.mp4
+  caption: "スマホで1.2km先を測る（Ulefone Armor 35 Pro）"
+  credit: "Ulefone公式 YouTube"
+  source: "https://www.youtube.com/watch?v=CvpbM-oAjdY"
+- file: ulefone-armor-35-pro-laser-rangefinder-rugged-phone/light.mp4
+  caption: "背中が光る800ルーメン（キャンプライトになる）"
+  credit: "Ulefone公式 YouTube"
+  source: "https://www.youtube.com/watch?v=GDzLE3zNkFU"
 sources:
 - title: Armor 35 Pro（メーカー公式ページ）
   url: https://www.ulefone.com/products/armor-35-pro
