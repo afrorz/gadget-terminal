@@ -70,7 +70,7 @@ sources:
 - title: "abxylute M6/M5: Rethinking Mobile Gaming Controllers"
   url: https://www.kickstarter.com/projects/abxylute/abxylute-m6-m5-rethinking-mobile-gaming-controllers
   publisher: Kickstarter
-modified: 2026-11-27
+modified: 2026-12-12
 videos_after:
   - id: cB4nkr1BRsQ
     title: "Abxylute made a cheaper MCON with more features (Abxylute M6 Review)"
@@ -84,6 +84,18 @@ videos_after:
     published: 2026-10-10
     added: 2026-11-27
     note: "abxylute M6 のレビュー動画（英語）"
+  - id: 444LvP3zqEo
+    title: "The Best Mobile Controller Under $100? (abxylute M6 Review)"
+    channel: "donutsatwork"
+    published: 2026-11-05
+    added: 2026-12-12
+    note: "個人の YouTuber による abxylute M6 の実機レビュー（英語）"
+  - id: xBXFaRbpL4I
+    title: "Abxylute M6 Hands-On: The Sliding MagSafe Controller"
+    channel: "Chigz Tech Reviews"
+    published: 2026-10-15
+    added: 2026-12-12
+    note: "abxylute M6 を手に取ったハンズオン（英語）"
 ---
 
 abxylute（アブサイルート）が、スマホの背面に磁石で付けるスライド式コントローラー「M5」「M6」を10月6日にKickstarterで公開する。公式の告知画像によると、早期価格はM5が59ドル、M6が65ドル。通常価格はM5が84.99ドル、M6が89.99ドルと表示されている。
