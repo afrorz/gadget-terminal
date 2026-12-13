@@ -1,0 +1,57 @@
+今週は「身につける端末」と「手のひらのゲーム機」に、ひとひねりを加えた製品が並びました。
+
+・横からカメラが出てくる、Androidそのままの腕時計（Rogbid Model V）
+・押して話すだけで、AIに頼み事ができる指輪（Natura Interface Ring）
+・左右のレンズ両方にカラー画面を入れたメガネ（Rokid Color）
+・耳をふさがず、フレームを付け替えられるメガネ型スピーカー（Xiaomi）
+・ヘッドセットの音声まで受け持つスマホ用コントローラー（Backbone Neo）
+・水深45mまで潜れる、タフネスのスマートウォッチ（KOSPET Tank）
+・縦型の筐体に冷却ファンを入れた携帯ゲーム機（Anbernic RG 47G1）
+・靴を入れて押すだけで、洗って乾かす機械（Brolan ClearX）
+・35gで10m防水の、親指サイズの4Kカメラ（Guimeet GO3S）
+・電池10,100mAhの12インチ大画面タブレット（Huawei MatePad Air Z）
+
+今週は10本です。気になるものから読んでください。
+
+1. Rogbid Model V（159.99ドルから）
+専用OSではなく、ふつうのAndroid 15が動く丸型の腕時計です。nano-SIMを入れれば、スマホ無しで通話もできます。ビデオ通話やQRコードの読み取りのときだけ、側面から500万画素のカメラが出てきます。
+https://gadgetterminal.com/posts/rogbid-model-v-android-pop-up-camera-watch.html
+
+2. Natura Interface Ring（99ドルから）
+人さし指のリングのボタンを押しながら話すと、声がメモやAIへの依頼に変わります。録音するのは押している間だけです。Kickstarterの案件で、締め切りは12月21日。出資は購入ではありません。
+https://gadgetterminal.com/posts/interface-ring-ai-smart-ring-kickstarter.html
+
+3. Rokid Color（中国で4,999元から）
+重さ55gのメガネの両方のレンズに、フルカラーの小さな画面が浮かびます。道案内や翻訳の字幕を景色に重ねて見られます。Kickstarterでの募集は近く始まる予定で、米国の価格はまだ出ていません。
+https://gadgetterminal.com/posts/rokid-color-full-color-ai-glasses-kickstarter.html
+
+4. Xiaomi Smart Audio Glasses（99.99ポンド）
+つるのスピーカーから音を出すので、耳をふさぎません。重さ40gで、フレームは付け替えられ、度付きレンズも入れられます。英国で売り出され、欧州の各国にも順次広がっています。
+https://gadgetterminal.com/posts/xiaomi-smart-audio-glasses-uk-99-pounds.html
+
+5. Backbone Neo PlayStation Edition（99.99ドル）
+スマホ用コントローラーで初めて、Sonyの無線音声規格PlayStation Linkを本体に内蔵しました。対応のヘッドセットで、PSリモートプレイの音をそのまま聞けます。スティックは左右対称配置です。
+https://gadgetterminal.com/posts/backbone-neo-playstation-edition-ps-link.html
+
+6. KOSPET Tank T5 / M5（209.99ドル）
+円形のT5と角形のM5で、中身はほぼ共通です。ダイブ認証で水深45mまで、デュアルバンドGPSとオフライン地図に対応し、電池は標準で10〜15日（メーカー公称）です。
+https://gadgetterminal.com/posts/kospet-tank-t5-m5.html
+
+7. Anbernic RG 47G1（価格は未発表）
+縦型の筐体に、Snapdragon G1 Gen 2と冷却ファンを入れた予告です。4.7型の4:3画面は最大120Hzで、公式の映像ではPS2やゲームキューブのゲームが動いています。
+https://gadgetterminal.com/posts/anbernic-rg-47g1-vertical-snapdragon.html
+
+8. Brolan ClearX（Kickstarterの主なリターンは約550ドル）
+スニーカーを入れてボタンを押すと、泡の水流とアームで洗い、温風で乾かし、オゾンで除菌します。標準の行程は約90分です。調達額は53万ドルを超えました。出資は購入ではありません。
+https://gadgetterminal.com/posts/brolan-clearx-shoe-cleaner-kickstarter.html
+
+9. Guimeet GO3S（早割620香港ドルから）
+Sony IMX577でネイティブ4Kを撮れる、重さ35gのカメラです。ケース無しで10m防水、充電はマグネット式です。実機のレビューはまだ無く、作り手の説明の段階です。
+https://gadgetterminal.com/posts/guimeet-go3s-35g-4k-thumb-camera.html
+
+10. Huawei MatePad Air Z（599ユーロから）
+2800×1840・144Hzの12インチ画面に、6スピーカーと10,100mAhの電池を載せたタブレットです。映り込みを抑えたPaperMatte版もあります。中国発売から約3か月で、グローバル市場に出ました。
+https://gadgetterminal.com/posts/huawei-matepad-air-z-global.html
+
+ほかの記事も毎朝更新しています。 https://gadgetterminal.com/
+#ガジェット #海外ガジェット
