@@ -1,0 +1,688 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T06:31:25.777714+09:00",
+  "stats": {
+    "fetched": 755,
+    "unique": 715,
+    "new": 190,
+    "clusters": 184,
+    "selected": 30
+  },
+  "items": [
+    {
+      "id": "711eec6531891978",
+      "title": "Huawei Pura X Max camera samples: A walk through Istanbul",
+      "url": "https://www.gsmarena.com/huawei_pura_x_max_camera_samples_a_walk_through_istanbul-news-75889.php",
+      "canonical": "https://www.gsmarena.com/huawei_pura_x_max_camera_samples_a_walk_through_istanbul-news-75889.php",
+      "summary": "We were in Istanbul earlier this week for the global launch of Huawei's Pura X Max. It's been a while since the phone launched in China, but it's only now making its way overseas. We've had the opportunity to spend several weeks with the device, and our full review is already up. Still, taking a phone out on a trip is a rather different experience from putting it through our usual review routine. ",
+      "published": "2026-12-13T13:37:02+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 17,
+      "reasons": [
+        "+4 review",
+        "+3 launch",
+        "+3 tier1",
+        "+3 fresh",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "Gadget Flow"
+      ],
+      "related_urls": [
+        "https://thegadgetflow.com/product/huawei-pura-x-max-foldable-phone-2/"
+      ]
+    },
+    {
+      "id": "38329295da0da555",
+      "title": "Xiaomi 18, iQOO 16s are official, a look at Samsung's Dynamic Island, Week 50 in review",
+      "url": "https://www.gsmarena.com/xiaomi_18_iqoo_16s_are_official_a_look_at_samsungs_dynamic_island_week_50_in_review-news-75886.php",
+      "canonical": "https://www.gsmarena.com/xiaomi_18_iqoo_16s_are_official_a_look_at_samsungs_dynamic_island_week_50_in_review-news-75886.php",
+      "summary": "Alright, we're approaching the wrap of 2026, so let's recap week number fifty! Starting with our first look at Samsung's own Dynamic Island: the animated, actionable bubble around your front camera. Shown in a video by Ice Universe, it shows OneUI 9.5's Live Notifications, and the animations (which are still unfinished). It's unclear whether Samsung will give users the option to keep the old look.",
+      "published": "2026-12-13T21:01:02+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 17,
+      "reasons": [
+        "+4 review",
+        "+4 first look",
+        "+3 official",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "5fe3e97229ada3a6",
+      "title": "古尔曼：苹果计划 2027 年全面重新设计 Apple Watch 三大产品线，watchOS 迎来重新审视",
+      "url": "https://www.ithome.com/1/041/259.htm",
+      "canonical": "https://www.ithome.com/1/041/259.htm",
+      "summary": "IT之家 12 月 13 日消息，彭博社记者马克 · 古尔曼今天在最新一期《Power On》通讯中透露，苹果计划在 2027 年推出一系列重磅产品，庆祝 iPhone 问世 20 周年，并考虑为 Apple Watch 系列手表带来一些重大变化。 古尔曼透露，苹果准备对 Apple Watch 进行大刀阔斧的改革，Series、Ultra 和 SE 三大产品线均有可能在 2027 年迎来全面重新设计。此次改版的范围将超出硬件层面， 苹果考虑对 watchOS 操作系统进行某种重新审视 。 据悉，苹果此次改革 Apple Watch 将以健康追踪为核心，其背后原因非常现实：用于在手表上下载新应用的意愿，以及在不同应用之间切换的频率，远低于公司 2015 年的预期。 此外，苹果似乎在酝酿一些颇具雄心的改动， 更好适应用户的实际使用习惯 。相比于完整操作应用，用户更多时候只是通过 Apple ",
+      "published": "2026-12-13T15:32:56+00:00",
+      "source_id": "ithome_cn",
+      "source": "IT之家（中国）",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 14,
+      "reasons": [
+        "+3 tier1",
+        "+3 fresh",
+        "+8 3媒体が報道"
+      ],
+      "also_covered_by": [
+        "9to5Mac",
+        "PhoneArena"
+      ],
+      "related_urls": [
+        "https://www.phonearena.com/news/apple-watch-series-13-ultra-5-and-se-4-could-all-get-full-redesigns-in-2027_id185541",
+        "https://9to5mac.com/2026/12/13/apple-watch-redesign-and-watchos-overhaul-rethink-next-year/"
+      ]
+    },
+    {
+      "id": "44e7c4df9d1ed5c9",
+      "title": "Microsoft PowerToys, Lenovo Think Centre X Ultra, and the Motorola T900 Pager Becomes A Modern Communicator: Liliputing News Roundup",
+      "url": "https://liliputing.com/microsoft-powertoys-lenovo-think-centre-x-ultra-and-the-motorola-t900-pager-becomes-a-modern-communicator-liliputing-news-roundup/",
+      "canonical": "https://liliputing.com/microsoft-powertoys-lenovo-think-centre-x-ultra-and-the-motorola-t900-pager-becomes-a-modern-communicator-liliputing-news-roundup",
+      "summary": "The Lenovo ThinkCentre X Ultra is a mini PC with support for up to Ryzen AI Max+ PRO 495 • This DIY project turns classic Motorola T900 pager with a QWERTY keyboard and monochrome LCD display into a modern communications device with an ES32-S3 for WiF, Bluetooth, and eventually LoRa and Meshtastic • MindRove taking pre-orders for a TypeAir \"wearable keyboard\" that's a Bluetooth input device for se",
+      "published": "2026-10-21T19:10:41+00:00",
+      "source_id": "liliputing",
+      "source": "Liliputing",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 13,
+      "reasons": [
+        "+4 pre-order",
+        "+4 mini pc",
+        "+4 wearable",
+        "+3 keyboard",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "e42ded579be08470",
+      "title": "Weekly poll: What do you think about the Xiaomi 18? Would you rather have it or the Xiaomi 18 Pro?",
+      "url": "https://www.gsmarena.com/weekly_poll_what_do_you_think_about_the_xiaomi_18_would_you_rather_have_it_or_the_xiaomi_18_pro-news-75856.php",
+      "canonical": "https://www.gsmarena.com/weekly_poll_what_do_you_think_about_the_xiaomi_18_would_you_rather_have_it_or_the_xiaomi_18_pro-news-75856.php",
+      "summary": "We ran two polls for the Xiaomi 18 Pro and the 18 Pro Max. The first one was after the Pro pair was announced in China and was won by the larger phone. The second poll was after the steep global pricing was unveiled and the smaller, cheaper 18 Pro took the win. But did it win because it was smaller or because it was cheaper? Hold on to that thought as the Xiaomi 18 was just unveiled in China. The ",
+      "published": "2026-12-13T11:02:02+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 13,
+      "reasons": [
+        "+4 unveil",
+        "+3 announced",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "cef515b80696b175",
+      "title": "Galaxy Z Fold 9 could get slimmer and still pack a bigger battery",
+      "url": "https://www.gizmochina.com/2026/12/13/galaxy-z-fold-9-thinner-bigger-battery-international-model-numbers/",
+      "canonical": "https://www.gizmochina.com/2026/12/13/galaxy-z-fold-9-thinner-bigger-battery-international-model-numbers",
+      "summary": "Samsung&#8216;s next book-style foldables have been appearing in early leaks for weeks, including last month&#8217;s IMEI database sighting of both Galaxy Z Fold 9 models. A fresh tip now suggests that Samsung wants a slimmer Fold 9 that still holds a larger battery, although none of this has been confirmed officially. Galaxy Z Fold 9 [&#8230;] The post Galaxy Z Fold 9 could get slimmer and still ",
+      "published": "2026-12-13T14:44:21+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 12,
+      "reasons": [
+        "+3 official",
+        "+3 foldable",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "e80170d4dee947b0",
+      "title": "Baseus launches 200W 6-in-1 desktop charging station with built-in cooling fan and smart display",
+      "url": "https://www.gizmochina.com/2026/12/13/baseus-energeek-pro-gd31-200w-charging-station-launched-specs-price/",
+      "canonical": "https://www.gizmochina.com/2026/12/13/baseus-energeek-pro-gd31-200w-charging-station-launched-specs-price",
+      "summary": "Baseus has launched a new desktop charging station in China, the EnerGeek Pro GD31 (also referred to as the Hurricane No. 8), priced at 699 yuan ($105). The device is designed to reduce desk clutter by integrating four retractable USB-C cables directly into the main unit, alongside two traditional ports, delivering a maximum total output [&#8230;] The post Baseus launches 200W 6-in-1 desktop charg",
+      "published": "2026-12-13T19:44:48+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 12,
+      "reasons": [
+        "+3 launch",
+        "+3 price",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "719975c37c16fc45",
+      "title": "Lenovo launches 23.8-inch 165Hz monitor with AMD FreeSync for under $100",
+      "url": "https://www.gizmochina.com/2026/12/13/lenovo-l24-4r-monitor-launched-specs-price/",
+      "canonical": "https://www.gizmochina.com/2026/12/13/lenovo-l24-4r-monitor-launched-specs-price",
+      "summary": "Lenovo has introduced a new affordable monitor in China, the L24-4r. It is priced at 649 yuan ($97) and features a 23.8-inch 1080p panel. Although aimed at office users, the monitor boasts a 165Hz refresh rate, making it suitable for casual gaming as well. Lenovo L24-4r Specifications The monitor uses an IPS panel with a [&#8230;] The post Lenovo launches 23.8-inch 165Hz monitor with AMD FreeSync ",
+      "published": "2026-12-13T20:44:12+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 12,
+      "reasons": [
+        "+3 launch",
+        "+3 price",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "da46d89a09feab15",
+      "title": "Intel Moon Lake could replace Intel N100/N150, crowdfunding begins for a USB dock made of Framework Expansion cards, and Tuxedo launches a Linux mini PC with Intel Panther Lake: Liliputing News Roundup",
+      "url": "https://liliputing.com/intel-moon-lake-could-replace-intel-n100-n150-crowdfunding-begins-for-a-usb-dock-made-of-framework-expansion-cards-and-tuxedo-launches-a-linux-mini-pc-with-intel-panther-lake-liliputing-news-roundu/",
+      "canonical": "https://liliputing.com/intel-moon-lake-could-replace-intel-n100-n150-crowdfunding-begins-for-a-usb-dock-made-of-framework-expansion-cards-and-tuxedo-launches-a-linux-mini-pc-with-intel-panther-lake-liliputing-news-roundu",
+      "summary": "DockFrame is a modular USB-C dock that uses Framework Laptop Expansion cards • Intel's upcoming 6-watt \"Moon Lake\" chips with 4 LPE (Low Power Efficiency) cores could be the true successor to Alder Lake-N and Twin Lake, while Wildcat Lake Refresh will bring more performance to budget 15W chips • The new Tuxedo Nano Pro Gen 15 mini PC features an Intel Core X7 358H Panther Lake chip with Arc B390 g",
+      "published": "2026-10-29T19:04:45+00:00",
+      "source_id": "liliputing",
+      "source": "Liliputing",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 11,
+      "reasons": [
+        "+6 crowdfunding",
+        "+3 launch",
+        "+4 mini pc",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "title": "MONOLITH: Modular stacking drawers you print at home",
+      "url": "https://www.kickstarter.com/projects/formada/monolith-modular-stacking-drawers-you-print-at-home",
+      "summary": "Digital files + online builder. Print your own lockable drawers in S, M and L. Nothing is shipped. — 3D Printing / AU / 目標 2,500 AUD に対して 44%・支援者 13人 / 締切 2027-01-25（取得時点）",
+      "image": "https://i.kickstarter.com/assets/056/171/247/f5ab116ee69f1e7f4087ab81d0d64eec_original.jpg?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1797036683&width=560&sig=eWfA61czBlmnnAYlwaHtm73i0FDLtF8Psctv9Hkhfd4%3D",
+      "published": "2026-12-11T22:44:01+00:00",
+      "source_id": "kickstarter_json",
+      "source": "Kickstarter",
+      "category": "weird",
+      "tier": 1,
+      "kind": "crowdfunding",
+      "id": "9517e6f30b87f975",
+      "canonical": "https://www.kickstarter.com/projects/formada/monolith-modular-stacking-drawers-you-print-at-home",
+      "score": 11,
+      "reasons": [
+        "+8 クラファン発",
+        "+3 tier1"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "ca42b8cb0e2a6dc8",
+      "title": "JoJo’s Bizarre Adventure gets Apple Watch straps and a clock with a cliffhanger",
+      "url": "https://www.notebookcheck.net/JoJo-s-Bizarre-Adventure-gets-Apple-Watch-straps-and-a-clock-with-a-cliffhanger.1475250.0.html",
+      "canonical": "https://www.notebookcheck.net/JoJo-s-Bizarre-Adventure-gets-Apple-Watch-straps-and-a-clock-with-a-cliffhanger.1475250.0.html",
+      "summary": "JoJo's Bizarre Adventure is getting six Cassis Apple Watch straps and a special Diamond Is Unbreakable flip clock (QT30_BLK_JOJO4) from Twemco. Priced from ¥5,500, the collection arrives in Japan in January 2027, with the clock displaying the anime's familiar \"To be Continued\" every hour.",
+      "published": "2026-12-13T09:13:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 11,
+      "reasons": [
+        "+3 price",
+        "+4 japan",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "d343c8ed072b564e",
+      "title": "TSMC's employee-only shop lists five chip fab and HQ Lego sets until Christmas Eve",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/tsmcs-employee-only-shop-lists-five-chip-fab-and-hq-lego-sets-until-christmas-eve-resellers-already-ask-a-steep-premium-despite-no-profiteering-warnings-desirable-brick-building-kits-join-recent-additions-like-rice-cookers-sneakers-handbags-and-more",
+      "canonical": "https://www.tomshardware.com/tech-industry/semiconductors/tsmcs-employee-only-shop-lists-five-chip-fab-and-hq-lego-sets-until-christmas-eve-resellers-already-ask-a-steep-premium-despite-no-profiteering-warnings-desirable-brick-building-kits-join-recent-additions-like-rice-cookers-sneakers-handbags-and-more",
+      "summary": "Five TSMC Lego sets are up for pre-order on the official employee store.",
+      "published": "2026-12-13T12:35:00+00:00",
+      "source_id": "tomshardware",
+      "source": "Tom's Hardware",
+      "category": "pc",
+      "tier": 2,
+      "kind": "news",
+      "score": 11,
+      "reasons": [
+        "+3 official",
+        "+4 pre-order",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "b4675101a4fa895b",
+      "title": "Google Pixel 11 Pro: Who should skip this smartphone?",
+      "url": "https://www.notebookcheck.net/Google-Pixel-11-Pro-Who-should-skip-this-smartphone.1473876.0.html",
+      "canonical": "https://www.notebookcheck.net/Google-Pixel-11-Pro-Who-should-skip-this-smartphone.1473876.0.html",
+      "summary": "With a starting price of $1,099, Google positions the Pixel 11 Pro in the high-end segment. However, our review reveals several weaknesses that could make the smartphone a poor choice for more than just avid gamers.",
+      "published": "2026-12-13T16:00:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 11,
+      "reasons": [
+        "+4 review",
+        "+3 price",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "1ad83201752baccc",
+      "title": "Steam launch: Free-to-play city builder launches to 97% positive reviews with \"no gacha\" promise",
+      "url": "https://www.notebookcheck.net/Steam-launch-Free-to-play-city-builder-launches-to-97-positive-reviews-with-no-gacha-promise.1477227.0.html",
+      "canonical": "https://www.notebookcheck.net/Steam-launch-Free-to-play-city-builder-launches-to-97-positive-reviews-with-no-gacha-promise.1477227.0.html",
+      "summary": "NN Studio's free cozy town builder, The Lords Next Door, arrived 11 December at 97% positive across early reviews. You hire heroes from 18 races, farm and fish, and visit nine real players' valleys. No gacha mechanics, though in-app purchases are listed. Windows and macOS.",
+      "published": "2026-12-13T16:24:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 11,
+      "reasons": [
+        "+4 review",
+        "+3 launch",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "ce8671021aad61bc",
+      "title": "Uniformation S10 resin 3D printer review: Less mess with automated washing and drying",
+      "url": "https://www.tomshardware.com/3d-printing/uniformation-s10-resin-3d-printer-review-less-mess-with-automated-washing-and-drying",
+      "canonical": "https://www.tomshardware.com/3d-printing/uniformation-s10-resin-3d-printer-review-less-mess-with-automated-washing-and-drying",
+      "summary": "Uniformation’s S10 is a resin 3D printer with a built-in wash station and heated drying. However, you still remove the supports and cure the print yourself. The S10 also has a heated vat, air filtration, and a camera.",
+      "published": "2026-12-13T16:30:00+00:00",
+      "source_id": "tomshardware",
+      "source": "Tom's Hardware",
+      "category": "pc",
+      "tier": 2,
+      "kind": "news",
+      "score": 11,
+      "reasons": [
+        "+4 review",
+        "+3 3d printer",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "title": "Interface Ring: Your Agents, Memory, Health and Sleep.",
+      "url": "https://www.kickstarter.com/projects/rollingsquare/interface-ai-smart-ring-for-voice-notes-agents-and-health",
+      "summary": "Your AI agents on your finger. 24/7 Health & Sleep Tracking | Voice AI Agents | Record Ideas & Meetings | 7-Day Battery | IP68 — Wearables / US / 目標 20,000 USD に対して 5504%・支援者 5964人 / 締切 2026-12-20（取得時点）",
+      "image": "https://i.kickstarter.com/assets/055/869/797/bfcad38118e9c711060c5806e2f9c558_original.jpg?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1794479140&width=560&sig=EGmQ8z04dnNcaz%2FzgUwqixb9jqr78Q4cx6ROGHDMbco%3D",
+      "published": "2026-11-10T17:05:38+00:00",
+      "source_id": "kickstarter_json",
+      "source": "Kickstarter",
+      "category": "weird",
+      "tier": 1,
+      "kind": "crowdfunding",
+      "id": "adcbdf4f8aa9e3d1",
+      "canonical": "https://www.kickstarter.com/projects/rollingsquare/interface-ai-smart-ring-for-voice-notes-agents-and-health",
+      "score": 10,
+      "reasons": [
+        "+4 wearable",
+        "+8 クラファン発",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "c29380482e7db0c3",
+      "title": "An Amazon Pricing Glitch Drops ASUS’ RTX 5070-Powered ROG NUC Mini PCs With 32GB RAM To Just $155 From $2,000+; Buyer Grabs Three Units Totaling $470 Only",
+      "url": "https://wccftech.com/amazon-ships-three-asus-rog-nuc-2025-rtx-5070-gaming-mini-pcs-155-dollars/",
+      "canonical": "https://wccftech.com/amazon-ships-three-asus-rog-nuc-2025-rtx-5070-gaming-mini-pcs-155-dollars",
+      "summary": "A majority of online orders with pricing glitches from Amazon get canceled before a shipping label is ever printed, making a recent fulfillment an extraordinary exception for one insanely lucky customer. Instead of voiding the order, the retail giant shipped not one, but three ASUS ROG NUC gaming mini PCs after an apparent listing error dropped the price to a throwaway $155.29 per unit. Bear in mi",
+      "published": "2026-12-13T10:29:37+00:00",
+      "source_id": "wccftech",
+      "source": "Wccftech",
+      "category": "pc",
+      "tier": 3,
+      "kind": "news",
+      "score": 10,
+      "reasons": [
+        "+3 price",
+        "+4 mini pc",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "a1c12aeeb4dbddae",
+      "title": "DJI’s new 1.7x teleconverter gives the Osmo Pocket 4P up to 30x zoom",
+      "url": "https://www.gizmochina.com/2026/12/13/dji-osmo-pocket-4p-1-7x-teleconverter/",
+      "canonical": "https://www.gizmochina.com/2026/12/13/dji-osmo-pocket-4p-1-7x-teleconverter",
+      "summary": "It attaches to the camera’s built-in telephoto lens and, when paired with it, delivers 5x optical zoom. The post DJI&#8217;s new 1.7x teleconverter gives the Osmo Pocket 4P up to 30x zoom appeared first on Gizmochina .",
+      "published": "2026-12-13T10:36:52+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 10,
+      "reasons": [
+        "+3 tier1",
+        "+3 fresh",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "Notebookcheck (Smartphone)"
+      ],
+      "related_urls": [
+        "https://www.notebookcheck.net/DJI-challenges-Insta360-Luna-Ultra-with-new-1-7x-teleconverter-for-Osmo-Pocket-4P.1476869.0.html"
+      ]
+    },
+    {
+      "id": "a49670534bb996cb",
+      "title": "Samsung is preparing Golf Editions of Galaxy Watch 9 and Galaxy Watch Ultra 2",
+      "url": "https://www.gizmochina.com/2026/12/13/samsung-is-preparing-golf-editions-of-galaxy-watch-9-and-galaxy-watch-ultra-2/",
+      "canonical": "https://www.gizmochina.com/2026/12/13/samsung-is-preparing-golf-editions-of-galaxy-watch-9-and-galaxy-watch-ultra-2",
+      "summary": "Samsung could be preparing special Golf Editions of its latest Galaxy smartwatches. A report from outlet SamMobile suggests that the company is working on the Galaxy Watch 9 Golf Edition and the Galaxy Watch Ultra 2 Golf Edition—the latter has its image attached as well. The two watches follow the standard Galaxy Watch 9 and [&#8230;] The post Samsung is preparing Golf Editions of Galaxy Watch 9 a",
+      "published": "2026-12-13T11:15:42+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 10,
+      "reasons": [
+        "+4 smartwatch",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "422e658642801f34",
+      "title": "Xiaomi 19: Three major Leica camera upgrades expected for the Xiaomi 18 successors",
+      "url": "https://www.notebookcheck.net/Xiaomi-19-Three-major-Leica-camera-upgrades-expected-for-the-Xiaomi-18-successors.1477304.0.html",
+      "canonical": "https://www.notebookcheck.net/Xiaomi-19-Three-major-Leica-camera-upgrades-expected-for-the-Xiaomi-18-successors.1477304.0.html",
+      "summary": "Now that the Xiaomi 18 is out, exciting new specs are already emerging around the next generation of Leica camera flagships, which are reportedly in development already. While one leak pointed to a major ultrawide camera upgrade a few weeks ago, Xiaomi apparently has at least two more camera upgrades planned.",
+      "published": "2026-12-13T13:57:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 10,
+      "reasons": [
+        "+3 ships",
+        "+3 specs",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "84f9541ae9e7b8dc",
+      "title": "HUAWEI WATCH Air Smartwatch",
+      "url": "https://thegadgetflow.com/product/huawei-watch-air-ultra-slim-smartwatch/",
+      "canonical": "https://thegadgetflow.com/product/huawei-watch-air-ultra-slim-smartwatch",
+      "summary": "The HUAWEI WATCH Air is Huawei&#8217;s thinnest smartwatch yet, at 6.9 mm and 27 grams. It tracks sleep, recovery, and workouts and stays comfortable day and night. Slim Titanium Build: A foldable motherboard and custom-shaped battery keep the case 6.9.. The post HUAWEI WATCH Air Smartwatch appeared first on Gadget Flow .",
+      "published": "2026-12-13T14:00:17+00:00",
+      "source_id": "gadgetflow",
+      "source": "Gadget Flow",
+      "category": "weird",
+      "tier": 3,
+      "kind": "news",
+      "score": 10,
+      "reasons": [
+        "+3 foldable",
+        "+4 smartwatch",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "27a7a8dd0caa116d",
+      "title": "New leaks reveal details about LEGO Pokémon sets for 2027",
+      "url": "https://www.notebookcheck.net/New-leaks-reveal-details-about-LEGO-Pokemon-sets-for-2027.1476977.0.html",
+      "canonical": "https://www.notebookcheck.net/New-leaks-reveal-details-about-LEGO-Pokemon-sets-for-2027.1476977.0.html",
+      "summary": "LEGO plans to release new Pokémon sets in 2027. Recently, new details about their prices and piece counts have been revealed. But as is often the case with leaks, the official LEGO announcement will be needed to confirm them.",
+      "published": "2026-12-13T14:25:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 10,
+      "reasons": [
+        "+3 official",
+        "+3 price",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "659d1d25c994c5fd",
+      "title": "Galaxy S27 Ultra leak claims Privacy Display 2.0 is 40% brighter with privacy mode on",
+      "url": "https://www.gizmochina.com/2026/12/13/galaxy-s27-ultra-privacy-display-2-0-40-percent-brighter/",
+      "canonical": "https://www.gizmochina.com/2026/12/13/galaxy-s27-ultra-privacy-display-2-0-40-percent-brighter",
+      "summary": "Samsung&#8216;s Galaxy S27 Ultra has been tipped to get a new generation of Privacy Display that stays exclusive to the top model. Now, a fresh leak claims the feature, called Privacy Display 2.0, will be noticeably brighter than before. Galaxy S27 Ultra Privacy Display 2.0 leak Well-known tipster Ice Universe shared the claim on X [&#8230;] The post Galaxy S27 Ultra leak claims Privacy Display 2.",
+      "published": "2026-12-13T15:50:37+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 10,
+      "reasons": [
+        "+3 tier1",
+        "+3 fresh",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "Notebookcheck (Smartphone)"
+      ],
+      "related_urls": [
+        "https://www.notebookcheck.net/Samsung-Galaxy-S27-Ultra-Privacy-Display-may-get-a-substantial-upgrade-after-all.1476824.0.html"
+      ]
+    },
+    {
+      "id": "956fbeea492a16a1",
+      "title": "Despite DDR5 Spot Prices Dropping By 10%, Retail RAM Prices Continue To Soar With 64 GB Kit Jumping By $124 In Japan",
+      "url": "https://wccftech.com/despite-ddr5-spot-prices-dropping-by-10-retail-ram-prices-continue-to-soar/",
+      "canonical": "https://wccftech.com/despite-ddr5-spot-prices-dropping-by-10-retail-ram-prices-continue-to-soar",
+      "summary": "DDR5 memory kits are becoming more expensive even though the chips have become cheaper. DRAMeXchange Data Reveals a 10% Drop in 16 Gb DDR5 Chip, but Retail Memory Kit Prices Continue to Grow It has been over a year since the chaos in the DRAM market began. After a long time, it appears that DDR5 memory chip prices are finally showing signs of cooling. According to a new report by Gazlog, DDR5 chip",
+      "published": "2026-12-13T18:17:32+00:00",
+      "source_id": "wccftech",
+      "source": "Wccftech",
+      "category": "pc",
+      "tier": 3,
+      "kind": "news",
+      "score": 10,
+      "reasons": [
+        "+3 price",
+        "+4 japan",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "6c204e56d0aff86e",
+      "title": "Kindle Colorsoft 16GB Delivers Color E Ink Pages for Comics Novels and More, Gets $120 Price Cut",
+      "url": "https://www.techeblog.com/kindle-colorsoft-16gb-e-ink-reader-2024-specs-price-review/",
+      "canonical": "https://www.techeblog.com/kindle-colorsoft-16gb-e-ink-reader-2024-specs-price-review",
+      "summary": "Kindle Colorsoft 16GB, priced at $169.99 (was $290), stands as Amazon’s dedicated color e-reader for people who still prefer a device built mainly for books rather than apps or videos. It uses a 7-inch screen that shows text in sharp black and white while adding color for covers, illustrations, and comics. Readers who have never [...]",
+      "published": "2026-12-13T20:41:31+00:00",
+      "source_id": "techeblog",
+      "source": "TechEBlog",
+      "category": "weird",
+      "tier": 3,
+      "kind": "news",
+      "score": 10,
+      "reasons": [
+        "+3 price",
+        "+4 e ink",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "8fc5871fba19d3b7",
+      "title": "GPD Win Mini Ultra, E-ink Spectra 6, and ReactOS: Liliputing News Roundup",
+      "url": "https://liliputing.com/gpd-win-mini-ultra-e-ink-spectra-6-and-reactos-liliputing-news-roundup/",
+      "canonical": "https://liliputing.com/gpd-win-mini-ultra-e-ink-spectra-6-and-reactos-liliputing-news-roundup",
+      "summary": "The GPD Win Mini Ultra is a mini-laptop &#038; handheld gaming PC with an 8 inch screen, QWERTY keyboard, and Intel Arc G3 Extreme chip with Arc B390 graphics. It's not available yet, but review units are shipping [4 more news items in this roundup] The post GPD Win Mini Ultra, E-ink Spectra 6, and ReactOS: Liliputing News Roundup appeared first on Liliputing .",
+      "published": "2026-11-12T21:53:22+00:00",
+      "source_id": "liliputing",
+      "source": "Liliputing",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 9,
+      "reasons": [
+        "+4 review",
+        "+4 handheld",
+        "+3 keyboard",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": [
+        "https://liliputing.com/gpd-win-mini-ultra-mini-laptop-with-intel-panther-lake-the-first-touchscreen-macbook-and-a-new-risc-v-handheld-liliputing-news-roundup/"
+      ]
+    },
+    {
+      "id": "7f5b4bef417b029d",
+      "title": "Pocket-sized wireless mouse launches with USB-C charging and three-device Bluetooth pairing",
+      "url": "https://www.gizmochina.com/2026/12/13/pocket-sized-wireless-mouse-launches-with-usb-c-charging-and-three-device-bluetooth-pairing/",
+      "canonical": "https://www.gizmochina.com/2026/12/13/pocket-sized-wireless-mouse-launches-with-usb-c-charging-and-three-device-bluetooth-pairing",
+      "summary": "Measuring 55 x 56 x 23 mm and weighing about 30 g, it targets use on airplane tray tables, small cafe surfaces, and other confined areas where full-size mice struggle. The post Pocket-sized wireless mouse launches with USB-C charging and three-device Bluetooth pairing appeared first on Gizmochina .",
+      "published": "2026-12-13T09:25:17+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 9,
+      "reasons": [
+        "+3 launch",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "e8faf026df7e3bc7",
+      "title": "Persona 4 Revival – Everything We Know About Atlus’ Remake: Release Date, Editions, New Combat Mechanics, Social Link Changes, and the Switch 2 Version",
+      "url": "https://wccftech.com/roundup/persona-4-revival-roundup-everything-we-know/",
+      "canonical": "https://wccftech.com/roundup/persona-4-revival-roundup-everything-we-know",
+      "summary": "Atlus and P-Studio are judiciously sticking to their remake plan to keep fans engaged with the Persona JRPG series until the next mainline installment. Persona 6 got a new trailer at The Game Awards 2026, but it still doesn't have a release window, so fans are entirely focused on Persona 4 Revival, which is due in just over two months. Release Date, Platforms, and Pricing Persona 4 Revival launche",
+      "published": "2026-12-13T13:00:00+00:00",
+      "source_id": "wccftech",
+      "source": "Wccftech",
+      "category": "pc",
+      "tier": 3,
+      "kind": "news",
+      "score": 9,
+      "reasons": [
+        "+3 launch",
+        "+3 release date",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "acd1f018078a89f4",
+      "title": "Samsung is reportedly preparing sleep detection for the Galaxy Buds4 and Buds4 Pro",
+      "url": "https://www.gsmarena.com/samsung_is_reportedly_preparing_sleep_detection_for_the_galaxy_buds4_and_buds4_pro-news-75891.php",
+      "canonical": "https://www.gsmarena.com/samsung_is_reportedly_preparing_sleep_detection_for_the_galaxy_buds4_and_buds4_pro-news-75891.php",
+      "summary": "Samsung's Galaxy Buds On, its first clip-on earbuds, came with a feature that automatically pauses media once you fall asleep. Today, signs that it's also on its way to the Galaxy Buds4 and Galaxy Buds4 Pro have been spotted. A code string reading \"pause_media_when_you_are_asleep\" has turned up in a new version of the Buds Manager app for the Buds4 series. This way, music, podcasts, or audiobooks ",
+      "published": "2026-12-13T16:01:02+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 9,
+      "reasons": [
+        "+3 earbuds",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "3d2a0b1e644eb286",
+      "title": "Huawei launches EMUI 16 beta program testing",
+      "url": "https://www.gsmarena.com/huawei_launches_emui_16_beta_program_testing-news-75885.php",
+      "canonical": "https://www.gsmarena.com/huawei_launches_emui_16_beta_program_testing-news-75885.php",
+      "summary": "Huawei's Chinese smartphones migrated to HarmonyOS some time ago, but the global units are still running EMUI, which in turn is based on older open-source Android versions. It took nearly two years for the company to introduce a major OS upgrade and is now launching the EMUI 16 beta program for eligible devices. The Huawei Pura X Max launched with EMUI 16 and older devices can expect the update in",
+      "published": "2026-12-13T18:31:02+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 9,
+      "reasons": [
+        "+3 launch",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    }
+  ],
+  "japan_launch": []
+}
