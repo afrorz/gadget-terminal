@@ -36,6 +36,11 @@ faq:
   a: 欧州価格は12GB/256GBが1,849ユーロから（Beebomの報道）。12GB/512GB版もあります。16GB/1TBは中国専用です。
 - q: Googleのサービスは使えますか
   a: グローバル版はEMUI 16で動き、GoogleモバイルサービスはHuaweiの他の機種と同様に入っていません（Beebomの指摘）。
+clips:
+- file: huawei-pura-x-max-global/unfold.mp4
+  caption: "開いても閉じても横長（HUAWEI Pura X Max）"
+  credit: "Huawei Mobile 公式 YouTube"
+  source: "https://www.youtube.com/watch?v=eLz-SqTKU4E"
 sources:
 - title: Huawei Pura X Max Goes Global with 7.7-Inch Display and Kirin 9030 Pro
   url: https://gadgets.beebom.com/news/huawei-pura-x-max-global-launch-specs-features-price
