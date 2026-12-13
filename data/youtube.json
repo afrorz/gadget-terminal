@@ -11,6 +11,10 @@
   "id": "n7tGGWI3fKg",
   "title": "Xiaomi Clip｜耳の穴に入れず、挟んで着けるシャオミ初のイヤホン"
  },
+ "8bitdo-sn30-pro-2-4g-wireless": {
+  "id": "p1ndAvB0lOM",
+  "title": "8BitDo SN30 Pro 2.4G｜スーファミ型なのに、磁気スティックと1,000Hzの無線"
+ },
  "8bitdo-ultimate-3c-plus-wired-xbox": {
   "id": "BRuDM9uUXAs",
   "title": "8BitDo Ultimate 3C+ Wired｜スティックの重さを、自分で変えられるXboxコントローラー"
@@ -139,6 +143,10 @@
   "id": "kSOE5eqVJ4s",
   "title": "SecondBrain VoicePad｜押して話すと、カーソルの位置に文章が入る5キーのパッド"
  },
+ "gmktec-evo-t2-panther-lake-mini-pc": {
+  "id": "LPBKS2STCVs",
+  "title": "GMKtec EVO-T2｜グラボ無しで1440pのゲームが動く、Panther LakeのミニPC"
+ },
  "hackergadgets-rtl-sdr-lora-gps-rtc-pi-hat": {
   "id": "mbfHAI1P8vU",
   "title": "HackerGadgets RTL-SDR/LoRa/GPS/RTC HAT｜ラズパイが、電波を聞いて送って位置まで知る無線機になる"
@@ -162,6 +170,10 @@
  "huawei-matepad-air-z-global": {
   "id": "B4uRaV4f2tE",
   "title": "HUAWEI MatePad Air Z｜映り込みを抑えた、紙みたいな画面の12インチタブレット"
+ },
+ "huawei-pura-x-max-global": {
+  "id": "PWbgrShA3zk",
+  "title": "HUAWEI Pura X Max｜開いても閉じても横長、パスポート型の折りたたみスマホ"
  },
  "huawei-watch-air": {
   "id": "cqDpVCvaSSI",
