@@ -1,9 +1,16 @@
 ---
 title: Mobvoi「TicNote Watch」は録音ボタン付きのAIメモ腕時計、通常249ドルで発売中
 slug: mobvoi-ticnote-watch
-seo_title: TicNote Watchは249ドル、日本で使える？
-x_hook: 腕のボタンを長押しするだけで、会話の録音と文字起こしが始まる。Mobvoiの腕時計「TicNote Watch」は、スマホ無しでもオフライン録音ができ、連続24時間以上。1.43インチAMOLED、GPSと心拍も載せて、価格は通常249ドル、発売記念で199ドル
+seo_title: TicNote Watch 日本版は3.16万円、技適は？
+x_hook: 腕のボタンを長押しするだけで会話を録音し文字起こしする腕時計「TicNote Watch」を、Mobvoi JapanがAmazon.co.jpで販売している。通常31,599円。
 keyword: TicNote Watch
+japan:
+  status: 発売済み
+  checked: 2026-12-13
+  summary: 日本のAmazon.co.jpで、Mobvoi Japanが販売していると国内媒体のスマートウォッチライフが報じている(通常31,599円、ブラックフライデーのセールは26,859円で終了)。公開時点の10月3日にはこの販売を確認できておらず、見落としていた可能性がある。Amazonの商品ページは編集部では開けず、国内販売元の一次情報では裏付けていないため、購入先のリンクは載せない。技適は総務省のデータベースでMobvoiの登録に該当機種が無く、確認できていない(掲載時点)。
+  source:
+    title: TicNote Watchがブラックフライデーで15%OFFの26,859円(スマートウォッチライフ)
+    url: https://www.smartwatchlife.jp/104155/
 category: smartphone
 date: 2026-10-03
 kicker: 腕のボタンを長押しして会話を録音し、17言語でリアルタイムに文字起こしするMobvoiの腕時計「TicNote Watch」。1.43インチAMOLEDとGPS、心拍計を備え、価格は通常249ドル。
@@ -27,7 +34,7 @@ alternatives:
   image: "https://thumbnail.image.rakuten.co.jp/@0_mall/plaud/cabinet/12090111/13193056/13193080/1.jpg"
 faq:
 - q: TicNote Watchはいくらですか
-  a: 掲載時点で通常価格は249ドル、期間限定の発売記念価格は199ドルです。TicNote.aiとAmazon（米国向け）で販売されています。
+  a: 日本のAmazon.co.jpでMobvoi Japanが販売していると国内媒体が報じており、通常31,599円です(2026年12月13日確認、一次情報は未確認)。海外では掲載時点で通常価格は249ドル、期間限定の発売記念価格は199ドルです。TicNote.aiとAmazon（米国向け）で販売されています。
 - q: 日本で使えますか
   a: 公式サイトの言語選択に日本語はあります。ただし日本向けの販売や発送は確認できていません。技適は、総務省のデータベースを事業者名「Mobvoi」で引いても本機に当たる登録は見つかりませんでした。
 - q: スマホが無くても録音できますか
