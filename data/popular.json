@@ -1,17 +1,12 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "days": 7,
  "source": "GA4",
  "paths": [
   {
    "path": "/posts/figurobot-fr-nia.html",
-   "visits": 83,
-   "views": 102
-  },
-  {
-   "path": "/posts/wobkey-rainy75-v2-8k-keyboard.html",
-   "visits": 21,
-   "views": 20
+   "visits": 63,
+   "views": 74
   },
   {
    "path": "/posts/tacit-founder-edition-silent-speech-headphones.html",
@@ -19,14 +14,9 @@
    "views": 21
   },
   {
-   "path": "/posts/m5stack-corep4x-esp32-p4x-touch-controller.html",
-   "visits": 19,
-   "views": 19
-  },
-  {
    "path": "/posts/innioasis-y2-click-wheel-player.html",
-   "visits": 18,
-   "views": 17
+   "visits": 20,
+   "views": 19
   },
   {
    "path": "/posts/pebble-round-2-starts-shipping.html",
@@ -34,9 +24,19 @@
    "views": 16
   },
   {
+   "path": "/posts/m5stack-corep4x-esp32-p4x-touch-controller.html",
+   "visits": 15,
+   "views": 15
+  },
+  {
    "path": "/posts/typixdeck-pro-palm-linux-pc-kickstarter.html",
-   "visits": 13,
-   "views": 13
+   "visits": 15,
+   "views": 15
+  },
+  {
+   "path": "/posts/vivifocal-s1-autofocus-glasses-kickstarter.html",
+   "visits": 12,
+   "views": 11
   },
   {
    "path": "/posts/system76-meerkat-linux-mini-pc-core-ultra-7.html",
@@ -44,23 +44,13 @@
    "views": 12
   },
   {
-   "path": "/posts/vivifocal-s1-autofocus-glasses-kickstarter.html",
-   "visits": 11,
-   "views": 10
-  },
-  {
    "path": "/posts/color-eink-devices-roundup.html",
-   "visits": 10,
-   "views": 10
+   "visits": 11,
+   "views": 11
   },
   {
-   "path": "/posts/lit-keyring-camera-kickstarter.html",
+   "path": "/posts/rogbid-model-v-android-pop-up-camera-watch.html",
    "visits": 10,
-   "views": 10
-  },
-  {
-   "path": "/posts/aawireless-nexus-nano-wireless-android-auto.html",
-   "visits": 9,
    "views": 9
   },
   {
@@ -70,6 +60,11 @@
   },
   {
    "path": "/posts/fosi-audio-dap-neo-ipod-style-player.html",
+   "visits": 9,
+   "views": 9
+  },
+  {
+   "path": "/posts/xaistack-modular-ai-workstation-nas.html",
    "visits": 9,
    "views": 9
   },
@@ -84,7 +79,17 @@
    "views": 6
   },
   {
-   "path": "/posts/insta360-toast-color-epaper-photo-frame.html",
+   "path": "/posts/rokid-color-full-color-ai-glasses-kickstarter.html",
+   "visits": 7,
+   "views": 9
+  },
+  {
+   "path": "/posts/aawireless-nexus-nano-wireless-android-auto.html",
+   "visits": 7,
+   "views": 7
+  },
+  {
+   "path": "/posts/pliavo-folding-piano-kickstarter.html",
    "visits": 7,
    "views": 7
   },
@@ -94,12 +99,7 @@
    "views": 6
   },
   {
-   "path": "/posts/rogbid-model-v-android-pop-up-camera-watch.html",
-   "visits": 7,
-   "views": 6
-  },
-  {
-   "path": "/posts/enough-phone-small-5g-removable-battery.html",
+   "path": "/posts/nitecore-utl19-flashlight-utility-blade.html",
    "visits": 6,
    "views": 7
   }
