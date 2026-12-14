@@ -25,12 +25,18 @@ giteki:
   radio: ""
   note: 無線機能の記載なし
 images:
-- url: "https://i.kickstarter.com/assets/056/051/194/21f318d0d7d039d22ae6fe7b07e7a105_original.png?fit=scale-down&origin=ugc&q=100&v=1796021530&width=700&sig=IzZLj9WlcJ6rb7r9vfb3ChmKp3Rc5XHxUIRBkGuUOaM%3D"
-  caption: 本体前面。LiFePO4の刻印、残量表示のLED、小さなディスプレイと操作ボタン
-- url: "https://i.kickstarter.com/assets/055/991/678/59e9ffc07731a5e29e6b01e7e8e27904_original.png?fit=scale-down&origin=ugc&q=100&v=1795486161&width=700&sig=tSOY0kaMCkVfyeeJ5PsNB2dvTKtDi6F3BsfvgJJIG%2BM%3D"
-  caption: 作り手の釘刺し試験。釘が刺さった状態で、クランプをつないだまま表示が点いている
+- url: "https://i.kickstarter.com/assets/056/026/299/cb8c6b2d1de97aeaa4224692d4b3f606_original.png?fit=scale-down&origin=ugc&q=100&v=1795743026&width=700&sig=dBQfhse%2BCAufhEB681fQDYcbwIoPbJ7%2BxVuY1KC4JEE%3D"
+  caption: 本体前面。LiFePO4の刻印、残量表示のランプ、小さなディスプレイと操作ボタンが並ぶ
+- url: "https://i.kickstarter.com/assets/056/029/686/49913d80f7b4133d4f05926484a7650f_original.png?fit=scale-down&origin=ugc&q=100&v=1795773386&width=700&sig=1WyKggvPLTZrJTymwq9t48e%2Bw4A3DVabVHsSweNqORw%3D"
+  caption: タイヤに空気を入れる場面。本体の上にホースをつなぐ（作り手の案内では最大150PSI・25L/min）
+- url: "https://i.kickstarter.com/assets/056/051/941/31d181075375ae707dc9460dfcbb71da_original.png?fit=scale-down&origin=ugc&q=100&v=1796028658&width=700&sig=dtvp49JJsoGGbK6S2y63Ypg2VlA5EJXYoA4V8nyd%2BjU%3D"
+  caption: 作り手の釘刺し試験の後の本体。釘が刺さったまま、クランプをつないで表示が点いている
 - url: "https://i.kickstarter.com/assets/056/026/375/ed700fbef70849e78b66b81f332b105a_original.gif?fit=scale-down&origin=ugc&q=92&v=1795744123&width=700&sig=oF805JSfjyyIDQqCOzRedH6ytZtveAjob%2B7tTiLFvGc%3D"
-  caption: 10,000mAh（32Wh）のバックアップ電源として、スマホへUSB給電する構成
+  caption: 釘刺し試験の様子。左がPulse X1、右が比較用の別方式の電池（作り手の動画）
+- url: "https://i.kickstarter.com/assets/056/026/378/767054c0cc2b510bdcc421eec3002c5c_original.gif?fit=scale-down&origin=ugc&q=92&v=1795744149&width=700&sig=nvDfJpS%2FpOLXn9gA1cm%2FpGduPjFJqiGfukYYRg4r1Ro%3D"
+  caption: 釘を刺した後の本体（上面に穴）にスマホをつなぎ、ボタンを押す場面
+- url: "https://i.kickstarter.com/assets/056/029/321/6f781b71c6ed0aae8a1547da98e2e153_original.png?fit=scale-down&origin=ugc&q=100&v=1795770339&width=700&sig=udSTa1%2F0CEJfS7CNIKdxEzZ6LPN7fZ7rSKFsHYIV0iA%3D"
+  caption: 同梱品。本体、ジャンプ用クランプ、収納ケース、空気入れのホース、ノズル4種、USB充電ケーブル
 credit: AirGo Kickstarter プロジェクトページ
 sources:
 - title: "AirGo Pulse X1: 1st Semi-Solid-State Jump Starter & Inflator（Kickstarter）"
