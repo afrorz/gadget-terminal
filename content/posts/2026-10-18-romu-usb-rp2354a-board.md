@@ -55,6 +55,20 @@ faq:
   a: Romuには無線機能が無く、USB 2.0だけで動くため、技適の対象外です。
 - q: いくらですか
   a: 掲載時点でRomu本体は40ドルです。リターン全体は40〜115ドルで、別売りの書き込み用ジグが選べます。
+modified: 2026-12-14
+videos_after:
+  - id: G-g8oNwzbio
+    title: "ROMU: Raspberry Pi’s RP2354A in a Tiny USB Board"
+    channel: "Electromaker"
+    published: 2026-10-21
+    added: 2026-12-14
+    note: "Romu を紹介する動画（英語）"
+  - id: np_G-jFKhho
+    title: "Romu - A Raspberry Pi board that fits inside your USB port"
+    channel: "Crowd Supply"
+    published: 2026-10-13
+    added: 2026-12-14
+    note: "Romu を紹介する動画（英語）"
 ---
 
 Bitmerseが、Raspberry PiのマイコンRP2354Aを積んだ超小型のUSB開発ボード「Romu」を、クラウドファンディングのCrowd Supplyで募集している。基板は15.5×12mmで、USB Type-Aポートに直接挿して使う。ケーブルもブレッドボードも書き込み機も要らず、MicroPythonが最初から入っている。

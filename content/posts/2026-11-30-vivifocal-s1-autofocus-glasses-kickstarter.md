@@ -65,6 +65,20 @@ sources:
   - title: VIVIFoCAL S1 Glasses Refocus in Under 0.1 Seconds as You Look From Phone to TV
     url: https://www.androidheadlines.com/2026/11/vivifocal-s1-glasses-refocus-in-under-0-1-seconds-as-you-look-from-phone-to-tv.html
     publisher: Android Headlines
+modified: 2026-12-14
+videos_after:
+  - id: QDC62QXlIoY
+    title: "VIVIFoCAL S1 Review: The End of Bifocals?"
+    channel: "vrgamerdude"
+    published: 2026-10-16
+    added: 2026-12-14
+    note: "VIVIFoCAL S1 のレビュー動画（英語）"
+  - id: Ed0QdXlLoPw
+    title: "Review of Vivifocal S1 Adaptive Eyewear"
+    channel: "Interstellar Modeler"
+    published: 2026-10-27
+    added: 2026-12-14
+    note: "ベータ版を使った実機のレビュー（英語）"
 ---
 
 香港のVIVIFoCALが、見ている距離に合わせてレンズの度数を自動で変える眼鏡「VIVIFoCAL S1」をKickstarterで募集している。2026年11月18日に始まり、締め切りは2027年1月2日。これは**まだ製品ではなく、出資の募集**で、納期の遅れや仕様の変更がありうる。
