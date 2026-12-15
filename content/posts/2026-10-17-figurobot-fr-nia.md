@@ -10,7 +10,6 @@ x_hook: |
 keyword: FR-NIA
 category: weird
 date: 2026-10-17
-modified: 2026-12-09
 kicker: 中国・杭州のFigurobotの卓上型AIロボット「FR-NIA」のKickstarterが、目標額の9倍を集めて11月19日に成立した。高さ約28cmの本体に顔7・首3の計10自由度のマイクロモーターを積み、LLMとの会話に合わせて1,000通り以上の表情を作る。日本向けのクラウドファンディングもGREEN FUNDINGで始まり、12月9日時点で2,400万円を超える支援を集めている。日本向けの型は技適も取得済みだ。
 japan:
   status: クラウドファンディング中
@@ -98,6 +97,14 @@ faq:
   a: Kickstarterのページでは、対応言語は英語・中国語・日本語とされています。AIの処理はすべてクラウドで行うため、会話にはインターネット接続が必要です。
 - q: 技適は取得していますか
   a: 取得しています。総務省のデータベースに、型式「FR-NIA」が2026年11月5日付で載っています（番号217-263709）。GREEN FUNDINGのページも、日本向けモデルは技適を取得済みとしています。PSEは申請中で、2027年2月後半〜3月末ごろの完了を見込んでいます。
+modified: 2026-12-15
+videos_after:
+  - id: OoyDFmU2nBk
+    title: "ついに我が家にAIロボット。表情で会話する卓上ヒューマノイドが驚きの価格で登場【最新レビュー・クラウドファンディング】『FR-NIA』#nia #FIGUROBOT"
+    channel: "GREEN New Gadget"
+    published: 2026-12-07
+    added: 2026-12-15
+    note: "FR-NIAの最新レビューをうたう日本語の動画"
 ---
 
 中国・杭州のFigurobot（Figurobot (Hangzhou) Co., Ltd.）の卓上型AIロボット「FIGUROBOT FR-NIA」のKickstarterが、11月19日に成立した。募集は10月20日に始まり、Figurobotによれば開始から1時間で目標額に届いた。最終的に、目標額78,484香港ドルに対して717,753香港ドル（約915%）、支援者は128人だった。

@@ -59,6 +59,14 @@ sources:
   - title: Rheofit unveils automatic fascia roller - just lie down, get a massage, relax
     url: https://www.notebookcheck.net/Rheofit-unveils-automatic-fascia-roller-just-lie-down-get-a-massage-relax.1391560.0.html
     publisher: Notebookcheck
+modified: 2026-12-15
+videos_after:
+  - id: VhSpQ5Gug6U
+    title: "RheoFit A1 Lite Review – Is This Smart Fitness Gadget Worth It?"
+    channel: "TechMagnet"
+    published: 2026-10-29
+    added: 2026-12-15
+    note: "題名に「RheoFit A1 Lite Review」とある実機レビュー動画（英語）"
 ---
 
 香港のRheoFitが、体の下を自動で往復するフォームローラー「RheoFit A1 Lite」をKickstarterで募集している。2026年10月28日に始まり、締め切りは12月12日。これは**まだ製品ではなく、出資の募集**で、納期の遅れや仕様の変更がありうる。
