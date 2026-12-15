@@ -27,6 +27,15 @@ images:
 - url: "https://press.asus.com/assets/w_1266,h_723/701548eb-d224-4e6e-b3f9-94060dd47a16/%E5%9C%96%E7%89%871.png"
   caption: 本体前面。ヘッドホン端子、USB 2.0、USB 10G、USB4（40G）×2、電源ボタンが並ぶ
 credit: ASUS 公式プレスルーム
+clips:
+- file: asus-ascent-qn10-snapdragon-x2-elite-mini-pc-review/spin.mp4
+  caption: "0.7Lの箱に18コアのCPU（ASUS Ascent QN10）"
+  credit: "ASUS公式 YouTube"
+  source: "https://www.youtube.com/watch?v=mYmXNb9U3T0"
+- file: asus-ascent-qn10-snapdragon-x2-elite-mini-pc-review/inside.mp4
+  caption: "SSDは2枚まで積める（M.2 2280スロット×2）"
+  credit: "ASUS公式 YouTube"
+  source: "https://www.youtube.com/watch?v=mYmXNb9U3T0"
 sources:
 - title: ASUS Announces Ascent QN10 Mini PC
   url: https://press.asus.com/news/press-releases/asus-ascent-qn10-mini-pc-snapdragon-x2-elite/
