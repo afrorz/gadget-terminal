@@ -1,316 +1,31 @@
 {
   "date": "2026-12-17",
-  "generated_at": "2026-12-17T06:31:32.252541+09:00",
+  "generated_at": "2026-12-17T08:31:22.251376+09:00",
   "stats": {
-    "fetched": 751,
-    "unique": 711,
-    "new": 377,
-    "clusters": 368,
+    "fetched": 747,
+    "unique": 707,
+    "new": 70,
+    "clusters": 68,
     "selected": 30
   },
   "items": [
     {
-      "title": "ReconHive app by Deckcard23 - Indiegogo",
-      "url": "https://www.indiegogo.com/en/projects/deckcard23/reconhive-app",
-      "summary": "All-in-one cybersecurity app for pros and beginners. Access OSINT & pentesting plugins, command cheat sheets, industry news, curated tools, and step-by-step tutorials organized by skill level to learn at your own pace.",
-      "image": "https://cdn.images.indiegogo.com/og-image-fb/projects/452363/31980f1c-fca0-4839-9d70-0a05de8d8dff.png",
-      "published": "2026-12-16T17:04:15.491729+00:00",
-      "source_id": "indiegogo_tech",
-      "source": "Indiegogo",
-      "category": "weird",
-      "tier": 1,
-      "kind": "crowdfunding",
-      "id": "10a258eb096b6f79",
-      "canonical": "https://www.indiegogo.com/en/projects/deckcard23/reconhive-app",
-      "score": 20,
-      "reasons": [
-        "+6 indiegogo",
-        "+8 クラファン発",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "title": "TetherPunch by J&R Innovations LLC - Indiegogo",
-      "url": "https://www.indiegogo.com/en/projects/tetherpunch/tetherpunch",
-      "summary": "Tether Punch is a safe, 2-player boxing game with a soft foam ball on an elastic cord. Bringing sparring anywhere indoors or outdoors! Practice dodging, footwork, and hand-eye coordination. It's a great workout while having fun!",
-      "image": "https://cdn.images.indiegogo.com/og-image-fb/projects/440228/4515edff-bebf-4307-b121-615af38e6356.png",
-      "published": "2026-12-16T17:04:18.286835+00:00",
-      "source_id": "indiegogo_tech",
-      "source": "Indiegogo",
-      "category": "weird",
-      "tier": 1,
-      "kind": "crowdfunding",
-      "id": "9090bdc879ee033e",
-      "canonical": "https://www.indiegogo.com/en/projects/tetherpunch/tetherpunch",
-      "score": 20,
-      "reasons": [
-        "+6 indiegogo",
-        "+8 クラファン発",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "36b0374d20504ebf",
-      "title": "8BitDo Launches Retro 68HE: 8BitDo's First Hall Effect Gaming Keyboard",
-      "url": "https://www.techpowerup.com/355878/8bitdo-launches-retro-68he-8bitdos-first-hall-effect-gaming-keyboard",
-      "canonical": "https://www.techpowerup.com/355878/8bitdo-launches-retro-68he-8bitdos-first-hall-effect-gaming-keyboard",
-      "summary": "8BitDo just announced its Retro 68HE, a new gaming keyboard that features two firsts for the company: A CNC aluminium case and Hall effect switches. The Retro 68HE is designed for FPS gamers, featuring a compact 68-key layout that allows for more mouse space, and it features 8 kHz polling, with a claimed latency of just 0.08 ms. It is not currently shipping, but it is available for pre-order on th",
-      "published": "2026-12-16T17:43:25+00:00",
-      "source_id": "techpowerup",
-      "source": "TechPowerUp",
-      "category": "pc",
-      "tier": 1,
-      "kind": "news",
-      "score": 19,
-      "reasons": [
-        "+3 announced",
-        "+3 launch",
-        "+4 pre-order",
-        "+3 keyboard",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "11850fb2297710b6",
-      "title": "Honor Magic9 Pro Max Lucky Red launches in China with a photography kit",
-      "url": "https://www.gsmarena.com/honor_magic9_pro_max_lucky_red_launches_in_china_with_a_photography_kit-news-75937.php",
-      "canonical": "https://www.gsmarena.com/honor_magic9_pro_max_lucky_red_launches_in_china_with_a_photography_kit-news-75937.php",
-      "summary": "Earlier this month, we reported that the Honor Magic9 Pro Max was getting a new color called Lucky Red. Today, Honor officially launched this New Year limited edition at its Global Creator Festival in Shenzhen, and it also revealed the price and sale date. The Lucky Red version has a red body with what Honor describes as a velvet-like texture, and the color covers the back panel, the frame, and th",
-      "published": "2026-12-16T17:51:03+00:00",
-      "source_id": "gsmarena",
-      "source": "GSMArena",
-      "category": "smartphone",
-      "tier": 1,
-      "kind": "news",
-      "score": 19,
-      "reasons": [
-        "+3 launch",
-        "+3 official",
-        "+3 price",
-        "+3 tier1",
-        "+3 fresh",
-        "+4 2媒体が報道"
-      ],
-      "also_covered_by": [
-        "Notebookcheck (Smartphone)"
-      ],
-      "related_urls": [
-        "https://www.notebookcheck.net/Honor-Magic-9-Pro-Max-arrives-in-Lucky-Red.1480840.0.html"
-      ]
-    },
-    {
-      "id": "e8d02fbf8e2a5643",
-      "title": "New batch of Motorola Razr Flex 27 renders and specs leaves few question marks",
-      "url": "https://www.gsmarena.com/new_batch_of_motorola_razr_flex_27_renders_and_specs_leaves_few_question_marks-news-75936.php",
-      "canonical": "https://www.gsmarena.com/new_batch_of_motorola_razr_flex_27_renders_and_specs_leaves_few_question_marks-news-75936.php",
-      "summary": "Motorola already confirmed its plans to launch the wide foldable Razr Flex 27 on January 6 and despite the abundant collection of leaks and renders we have a new batch of detailed images and specs. WinFuture scooped out a Spanish carrier listing containing loads of official-looking Razr Flex renders alongside its full spec sheet. We get to see the Razr Flex 27 in Coriander (Beige) and Dark Botanic",
-      "published": "2026-12-16T19:19:02+00:00",
-      "source_id": "gsmarena",
-      "source": "GSMArena",
-      "category": "smartphone",
-      "tier": 1,
-      "kind": "news",
-      "score": 18,
-      "reasons": [
-        "+3 launch",
-        "+3 official",
-        "+3 specs",
-        "+3 foldable",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "5106d63ffd78d508",
-      "title": "Citizen launches ultra-thin Eco-Drive One watch with a green dial and 4.5mm case",
-      "url": "https://www.gizmochina.com/2026/12/16/citizen-launches-ultra-thin-eco-drive-one-watch-with-a-green-dial-and-4-5mm-case/",
-      "canonical": "https://www.gizmochina.com/2026/12/16/citizen-launches-ultra-thin-eco-drive-one-watch-with-a-green-dial-and-4-5mm-case",
-      "summary": "Citizen has officially launched the Eco-Drive One (AQ5025-04N) in the US. Following its initial debut in Japan in September, the watch is now available through Citizen’s US website for $2,395. The timepiece stands out for its remarkably thin construction, showcasing the company’s expertise in precision engineering and miniaturization. Design Details The Eco-Drive One is built [&#8230;] The post Ci",
-      "published": "2026-12-16T12:19:33+00:00",
-      "source_id": "gizmochina",
-      "source": "Gizmochina",
-      "category": "weird",
-      "tier": 1,
-      "kind": "news",
-      "score": 16,
-      "reasons": [
-        "+3 launch",
-        "+3 official",
-        "+4 japan",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "321b286d48aeb986",
-      "title": "(PR) Squadron 42 Sets Course for June 30, 2027 Release",
-      "url": "https://www.techpowerup.com/355877/squadron-42-sets-course-for-june-30-2027-release",
-      "canonical": "https://www.techpowerup.com/355877/squadron-42-sets-course-for-june-30-2027-release",
-      "summary": "Cloud Imperium Games has announced that Squadron 42, the highly anticipated, cinematic single-player sci-fi adventure set in the expansive Star Citizen universe, will launch worldwide on June 30, 2027. Fans can wishlist the game on Steam here. Featuring an original story set against the backdrop of a galactic war, Squadron 42 puts players in the role of a rookie in the UEE Navy, embarking on a dan",
-      "published": "2026-12-16T16:31:35+00:00",
-      "source_id": "techpowerup",
-      "source": "TechPowerUp",
-      "category": "pc",
-      "tier": 1,
-      "kind": "news",
-      "score": 16,
-      "reasons": [
-        "+3 announced",
-        "+3 launch",
-        "+3 tier1",
-        "+3 fresh",
-        "+4 2媒体が報道"
-      ],
-      "also_covered_by": [
-        "Wccftech"
-      ],
-      "related_urls": [
-        "https://wccftech.com/squadron-42-release-date-june-30-2027-day-one-vr-support/"
-      ]
-    },
-    {
-      "id": "117770c919e3cf7e",
-      "title": "RayNeo’s 33g display smart glasses work like a smartwatch, and that’s exactly what I love about them",
-      "url": "https://9to5google.com/2026/12/16/rayneo-io-glasses-review/",
-      "canonical": "https://9to5google.com/2026/12/16/rayneo-io-glasses-review",
-      "summary": "RayNeo iO AI glasses sport a monochrome display in each lens, a smartwatch-like rotating dial, gesture control, support for all major AI agents, and even have 2-3-day battery life. more…",
-      "published": "2026-12-16T18:57:37+00:00",
-      "source_id": "9to5google",
-      "source": "9to5Google",
-      "category": "smartphone",
-      "tier": 2,
-      "kind": "news",
-      "score": 16,
-      "reasons": [
-        "+4 smartwatch",
-        "+4 smart glasses",
-        "+4 ai glasses",
-        "+1 tier2",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "10d674fbccc20392",
-      "title": "New 49 g magnesium skeleton gaming mouse launches with 8K polling, preorders open",
-      "url": "https://www.notebookcheck.net/New-49-g-magnesium-skeleton-gaming-mouse-launches-with-8K-polling-preorders-open.1480470.0.html",
-      "canonical": "https://www.notebookcheck.net/New-49-g-magnesium-skeleton-gaming-mouse-launches-with-8K-polling-preorders-open.1480470.0.html",
-      "summary": "A new 49 g magnesium wireless gaming mouse is up for preorder in the US and Japan. It swaps in a PAW3955DM sensor with up to 60,000 DPI, a Nordic 54LM20A controller, 8,000 Hz polling, Bluetooth 6.0 and a battery rated for up to 248 hours at 1,000 Hz.",
-      "published": "2026-12-16T14:26:00+00:00",
+      "id": "0b957c3580e1520a",
+      "title": "Official titanium Dune: Part Three smart ring requires no subscription",
+      "url": "https://www.notebookcheck.net/Official-titanium-Dune-Part-Three-smart-ring-requires-no-subscription.1480973.0.html",
+      "canonical": "https://www.notebookcheck.net/Official-titanium-Dune-Part-Three-smart-ring-requires-no-subscription.1480973.0.html",
+      "summary": "Just in time for the theatrical release of Dune: Part Three, the Ultrahuman Ring Pro is launching in a Special Edition with a stylish matte gold finish designed to suit the desert planet Arrakis. The ring requires no subscription and comes with a titanium body and a handy charging case.",
+      "published": "2026-12-16T21:40:00+00:00",
       "source_id": "notebookcheck_smart",
       "source": "Notebookcheck (Smartphone)",
       "category": "smartphone",
       "tier": 2,
       "kind": "news",
-      "score": 15,
-      "reasons": [
-        "+3 launch",
-        "+4 preorder",
-        "+4 japan",
-        "+1 tier2",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "73577fbaab22d843",
-      "title": "Nubia Watch Live 4 launches for the equivalent of $45 with Bluetooth calling",
-      "url": "https://www.notebookcheck.net/Nubia-Watch-Live-4-launches-for-the-equivalent-of-45-with-Bluetooth-calling.1480970.0.html",
-      "canonical": "https://www.notebookcheck.net/Nubia-Watch-Live-4-launches-for-the-equivalent-of-45-with-Bluetooth-calling.1480970.0.html",
-      "summary": "Smartphone manufacturer Nubia has unveiled the Watch Live 4, an affordable smartwatch that promises Bluetooth calling, continuous heart rate monitoring and sleep tracking for the equivalent of $45.",
-      "published": "2026-12-16T21:09:00+00:00",
-      "source_id": "notebookcheck_smart",
-      "source": "Notebookcheck (Smartphone)",
-      "category": "smartphone",
-      "tier": 2,
-      "kind": "news",
-      "score": 15,
-      "reasons": [
-        "+4 unveil",
-        "+3 launch",
-        "+4 smartwatch",
-        "+1 tier2",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "title": "JOULE: World's First EDC Hand-Crank Light — Endless Light",
-      "url": "https://www.kickstarter.com/projects/redantintelligent/joule-worlds-1st-edc-crank-light-endless-light-in-dark",
-      "summary": "Hand-crank power | emergency light | CNC aluminum body | 10F+120F supercapacitor | 500K cycles | FM radio | 5V output | 50-year lifespa — Gadgets / HK / 目標 20,000 HKD に対して 215%・支援者 42人 / 締切 2027-02-14（取得時点）",
-      "image": "https://i.kickstarter.com/assets/055/981/137/bc4afb4fc4688a46e597ed072e3927f9_original.jpg?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1795406091&width=560&sig=L1imqrqw6q5ph2WgrmG0sLtaocqi%2FhZAdB%2BFPRZYSn8%3D",
-      "published": "2026-12-16T10:00:43+00:00",
-      "source_id": "kickstarter_json",
-      "source": "Kickstarter",
-      "category": "weird",
-      "tier": 1,
-      "kind": "crowdfunding",
-      "id": "a50d2adf63c1f96f",
-      "canonical": "https://www.kickstarter.com/projects/redantintelligent/joule-worlds-1st-edc-crank-light-endless-light-in-dark",
       "score": 14,
       "reasons": [
-        "+8 クラファン発",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "title": "Meetion: The World’s First AI Vertical Trackball Mouse",
-      "url": "https://www.kickstarter.com/projects/317736226/meetion-the-worlds-first-ai-vertical-trackball-mouse",
-      "summary": "90° ergonomic design eliminates wrist strain. Built-in voice input & real-time translation. Award-winning. Starting at just $79. — Hardware / HK / 目標 30,000 HKD に対して 183%・支援者 58人 / 締切 2027-01-15（取得時点）",
-      "image": "https://i.kickstarter.com/assets/056/210/450/77c083718ed59dfc6c6a8932a137b159_original.jpg?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1797399557&width=560&sig=9bXv1zhFhd2zlc%2BrUeEw7w%2BeBCMiwzuV2dvxa7C7bRk%3D",
-      "published": "2026-12-16T13:02:47+00:00",
-      "source_id": "kickstarter_json",
-      "source": "Kickstarter",
-      "category": "weird",
-      "tier": 1,
-      "kind": "crowdfunding",
-      "id": "681b9cd621017656",
-      "canonical": "https://www.kickstarter.com/projects/317736226/meetion-the-worlds-first-ai-vertical-trackball-mouse",
-      "score": 14,
-      "reasons": [
-        "+8 クラファン発",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "6f2feea2691199c7",
-      "title": "Refreshed foldable Qi2 magnetic wireless charging station launches with 30W fast charging support",
-      "url": "https://www.notebookcheck.net/Refreshed-foldable-Qi2-magnetic-wireless-charging-station-launches-with-30W-fast-charging-support.1480617.0.html",
-      "canonical": "https://www.notebookcheck.net/Refreshed-foldable-Qi2-magnetic-wireless-charging-station-launches-with-30W-fast-charging-support.1480617.0.html",
-      "summary": "The Ugreen W752 has been refreshed, and the new Black colorway makes the foldable magnetic wireless charging station look sleeker. It supports 25W Qi2 magnetic wireless charging for phones, while the lower portion has a charging pad for earbuds, which can offer up to 5W of power output. There's a USB-C port on the side as well.",
-      "published": "2026-12-16T13:17:00+00:00",
-      "source_id": "notebookcheck_smart",
-      "source": "Notebookcheck (Smartphone)",
-      "category": "smartphone",
-      "tier": 2,
-      "kind": "news",
-      "score": 13,
-      "reasons": [
         "+3 launch",
-        "+3 foldable",
-        "+3 earbuds",
+        "+3 official",
+        "+4 smart ring",
         "+1 tier2",
         "+3 fresh"
       ],
@@ -318,203 +33,21 @@
       "related_urls": []
     },
     {
-      "id": "75a51110790a39b2",
-      "title": "(PR) Micron and Apple Expand Partnership with American-made Memory",
-      "url": "https://www.techpowerup.com/355873/micron-and-apple-expand-partnership-with-american-made-memory",
-      "canonical": "https://www.techpowerup.com/355873/micron-and-apple-expand-partnership-with-american-made-memory",
-      "summary": "Micron Technology, Inc. (Nasdaq: MU) and Apple (Nasdaq: AAPL) today announced a set of strategic agreements that expand their long-standing partnership. At the center of the collaboration is the development of a memory solution to be integrated into Apple's in-house 5G cellular modems. This partnership encompasses approximately $8.5 billion in direct financial commitments, which provide for memory",
-      "published": "2026-12-16T15:23:09+00:00",
+      "id": "1021c86cb11e59d4",
+      "title": "AMD Reportedly Plans Another Radeon GPU Price Increase for Early 2027",
+      "url": "https://www.techpowerup.com/355883/amd-reportedly-plans-another-radeon-gpu-price-increase-for-early-2027",
+      "canonical": "https://www.techpowerup.com/355883/amd-reportedly-plans-another-radeon-gpu-price-increase-for-early-2027",
+      "summary": "It looks like AMD is not done with Radeon GPU price increases. A new Board Channels report says that AMD is planning another round of price hikes, likely starting in January, and its board partners have been notified already. As expected, a big reason behind the increases is memory costs. The official quote for GDDR6 is reportedly expected to go from around $50 to $60, which is about a 20% increas",
+      "published": "2026-12-16T21:54:37+00:00",
       "source_id": "techpowerup",
       "source": "TechPowerUp",
       "category": "pc",
       "tier": 1,
       "kind": "news",
-      "score": 13,
-      "reasons": [
-        "+3 announced",
-        "+3 tier1",
-        "+3 fresh",
-        "+4 2媒体が報道"
-      ],
-      "also_covered_by": [
-        "Tom's Hardware"
-      ],
-      "related_urls": [
-        "https://www.tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal"
-      ]
-    },
-    {
-      "id": "bfc9f9d4660eb005",
-      "title": "Meta Fury AI glasses with Transitions lenses fall to their lowest price",
-      "url": "https://www.androidauthority.com/meta-fury-ai-glasses-transitions-deal-3747272/",
-      "canonical": "https://www.androidauthority.com/meta-fury-ai-glasses-transitions-deal-3747272",
-      "summary": "Save $57 on Meta's Fury AI glasses with Transitions lenses that darken outdoors and clear up inside.",
-      "published": "2026-12-16T15:23:34+00:00",
-      "source_id": "androidauthority",
-      "source": "Android Authority",
-      "category": "smartphone",
-      "tier": 1,
-      "kind": "news",
-      "score": 13,
-      "reasons": [
-        "+3 price",
-        "+4 ai glasses",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "c2a8357531882e1f",
-      "title": "Xiaomi launches new affordable flashlight with 2,300 lumens brightness",
-      "url": "https://www.notebookcheck.net/Xiaomi-launches-new-affordable-flashlight-with-2-300-lumens-brightness.1480628.0.html",
-      "canonical": "https://www.notebookcheck.net/Xiaomi-launches-new-affordable-flashlight-with-2-300-lumens-brightness.1480628.0.html",
-      "summary": "Xiaomi has launched the Mijia High-Power Flashlight. Currently crowdfunding in China, this model is advertised as delivering up to 2,300 lumens brightness with a 410 m beam range.",
-      "published": "2026-12-16T18:23:00+00:00",
-      "source_id": "notebookcheck_smart",
-      "source": "Notebookcheck (Smartphone)",
-      "category": "smartphone",
-      "tier": 2,
-      "kind": "news",
-      "score": 13,
-      "reasons": [
-        "+6 crowdfunding",
-        "+3 launch",
-        "+1 tier2",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "6edac3b1e86d0877",
-      "title": "Motorola Razr Flex 2027 leak reveals full specs and a flood of new marketing images",
-      "url": "https://www.androidauthority.com/motorola-razr-flex-2027-full-specs-leak-3747151/",
-      "canonical": "https://www.androidauthority.com/motorola-razr-flex-2027-full-specs-leak-3747151",
-      "summary": "A retailer has spilled nearly all the wide foldable's secrets.",
-      "published": "2026-12-16T11:53:29+00:00",
-      "source_id": "androidauthority",
-      "source": "Android Authority",
-      "category": "smartphone",
-      "tier": 1,
-      "kind": "news",
       "score": 12,
       "reasons": [
-        "+3 specs",
-        "+3 foldable",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "722c39b00dd9d425",
-      "title": "Motorola shares the first official look at its upcoming wide foldable",
-      "url": "https://www.gsmarena.com/motorola_shares_the_first_official_look_at_its_upcoming_wide_foldable-news-75927.php",
-      "canonical": "https://www.gsmarena.com/motorola_shares_the_first_official_look_at_its_upcoming_wide_foldable-news-75927.php",
-      "summary": "Motorola recently confirmed that it will unveil a new wide foldable, expected to be called the Razr Flex 27, on January 6 during CES 2027. The company has now shared the first official look at the upcoming foldable. In a teaser video shared on social media, Motorola showed off the shape of its upcoming foldable, which appears to match the leaked renders. The foldable is shown in a green finish, ru",
-      "published": "2026-12-16T12:13:02+00:00",
-      "source_id": "gsmarena",
-      "source": "GSMArena",
-      "category": "smartphone",
-      "tier": 1,
-      "kind": "news",
-      "score": 12,
-      "reasons": [
-        "+4 unveil",
         "+3 official",
-        "+3 foldable",
-        "-4 shares",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "6d5d44537752d41e",
-      "title": "LIT 复古迷你相机现身众筹：支持 6 种附加镜、800 万像素",
-      "url": "https://www.ithome.com/1/043/136.htm",
-      "canonical": "https://www.ithome.com/1/043/136.htm",
-      "summary": "IT之家 12 月 16 日消息，一款名为 LIT Tiny Retro Camera 的复古迷你相机近日现身 Kickstarter 众筹平台，该产品仅重 80g， 提供 800 万像素镜头 、翻转屏幕， 支持外接 6 种附加镜 。 据介绍，这款相机采用 800 万像素 CMOS 传感器，外观小巧，可以安装钥匙扣。其具备 1080P 视频拍摄能力，并带有内置闪光灯、microSD 卡槽。 同时，该相机配备支持向上翻转 180° 的显示屏，方便用户自拍。内置 500mAh 电池，还可加装一块 1000mAh 的卡扣式外接电池。用户可通过配套应用将照片传输至手机，也支持远程遥控。该机还支持 6 种附加镜，分别为鱼眼镜头、超广角镜头、偏振镜、可将曝光时间延长至原来 32 倍的 ND 减光镜、微距镜及星光镜。 此外，该相机目前已在 Kickstarter 平台开启众筹，标准版售价 69 美元 （",
-      "published": "2026-12-16T12:33:57+00:00",
-      "source_id": "ithome_cn",
-      "source": "IT之家（中国）",
-      "category": "weird",
-      "tier": 1,
-      "kind": "news",
-      "score": 12,
-      "reasons": [
-        "+6 kickstarter",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "b2b11a667d40b112",
-      "title": "Garmin rolls out new update for budget LTE smartwatch",
-      "url": "https://www.notebookcheck.net/Garmin-rolls-out-new-update-for-budget-LTE-smartwatch.1480654.0.html",
-      "canonical": "https://www.notebookcheck.net/Garmin-rolls-out-new-update-for-budget-LTE-smartwatch.1480654.0.html",
-      "summary": "Garmin recently released another stable update for one of its cheaper smartwatches. Software version 19.22 is a stable release, which should bring improvements to users of the Garmin Bounce 2 wearable.",
-      "published": "2026-12-16T13:24:00+00:00",
-      "source_id": "notebookcheck_smart",
-      "source": "Notebookcheck (Smartphone)",
-      "category": "smartphone",
-      "tier": 2,
-      "kind": "news",
-      "score": 12,
-      "reasons": [
-        "+4 smartwatch",
-        "+4 wearable",
-        "+1 tier2",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "b7f1cd76fabc0431",
-      "title": "Nubia Z90 to launch soon with 200 MP camera, 7,100 mAh battery and Snapdragon 8 Elite Gen 5",
-      "url": "https://www.notebookcheck.net/Nubia-Z90-to-launch-soon-with-200-MP-camera-7-100-mAh-battery-and-Snapdragon-8-Elite-Gen-5.1480797.0.html",
-      "canonical": "https://www.notebookcheck.net/Nubia-Z90-to-launch-soon-with-200-MP-camera-7-100-mAh-battery-and-Snapdragon-8-Elite-Gen-5.1480797.0.html",
-      "summary": "The Nubia Z90 is a premium mid-range smartphone launching soon, with an intriguing set of specs: a Snapdragon 8 Elite Gen 5, a 200-megapixel main camera, and a 7,100 mAh battery, all in a slim, intricately designed body.",
-      "published": "2026-12-16T14:05:00+00:00",
-      "source_id": "notebookcheck_smart",
-      "source": "Notebookcheck (Smartphone)",
-      "category": "smartphone",
-      "tier": 2,
-      "kind": "news",
-      "score": 12,
-      "reasons": [
-        "+3 launch",
-        "+3 specs",
-        "+2 snapdragon",
-        "+1 tier2",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "a57840b05e28cfbf",
-      "title": "Ugreen launches 25,000mAh 165W power bank with dual built-in USB-C cables and smart TFT display",
-      "url": "https://www.gizmochina.com/2026/12/16/ugreen-25000mah-165w-pb730-power-bank-launched-specs-price/",
-      "canonical": "https://www.gizmochina.com/2026/12/16/ugreen-25000mah-165w-pb730-power-bank-launched-specs-price",
-      "summary": "Ugreen has released a new portable charger in the US, the 25,000mAh 165W Laptop Power Bank (model PB730). The company hasn&#8217;t made any formal announcement yet, but the device is currently available to buy on Amazon. Ugreen PB730 Power Bank Specifications The power bank has a capacity of 25,000mAh. According to Ugreen, that is enough [&#8230;] The post Ugreen launches 25,000mAh 165W power bank",
-      "published": "2026-12-16T19:19:53+00:00",
-      "source_id": "gizmochina",
-      "source": "Gizmochina",
-      "category": "weird",
-      "tier": 1,
-      "kind": "news",
-      "score": 12,
-      "reasons": [
-        "+3 launch",
-        "+3 power bank",
+        "+3 price",
         "+3 tier1",
         "+3 fresh"
       ],
@@ -545,103 +78,11 @@
       "related_urls": []
     },
     {
-      "id": "18b4b2ca57fdb6b5",
-      "title": "Seiko turns Japan's luxury express train into a limited-edition chronograph",
-      "url": "https://www.notebookcheck.net/Seiko-turns-Japan-s-luxury-express-train-into-a-limited-edition-chronograph.1479474.0.html",
-      "canonical": "https://www.notebookcheck.net/Seiko-turns-Japan-s-luxury-express-train-into-a-limited-edition-chronograph.1479474.0.html",
-      "summary": "Seiko's latest railway-inspired chronograph celebrates the third anniversary of Japan's luxury Spacia X express train. Limited to 2,026 numbered pieces, the Japanese-made watch features a textured white dial, LumiBrite illumination and 10-bar water resistance. It is priced at JPY 65,780.",
-      "published": "2026-12-16T13:35:00+00:00",
-      "source_id": "notebookcheck_smart",
-      "source": "Notebookcheck (Smartphone)",
-      "category": "smartphone",
-      "tier": 2,
-      "kind": "news",
-      "score": 11,
-      "reasons": [
-        "+3 price",
-        "+4 japan",
-        "+1 tier2",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "73946740fca309e3",
-      "title": "Review: Galaxy Buds On sound way better than open-ear earbuds should",
-      "url": "https://9to5google.com/2026/12/16/samsung-galaxy-buds-on-review/",
-      "canonical": "https://9to5google.com/2026/12/16/samsung-galaxy-buds-on-review",
-      "summary": "Open-ear earbuds are appealing for a ton of reasons, but they usually come with one big drawback, and that’s the sound quality. Yet, Samsung’s Galaxy Buds On sound better than this form factor should be able to, and I’ve been thrilled using them as of late. more…",
-      "published": "2026-12-16T15:30:00+00:00",
-      "source_id": "9to5google",
-      "source": "9to5Google",
-      "category": "smartphone",
-      "tier": 2,
-      "kind": "news",
-      "score": 11,
-      "reasons": [
-        "+4 review",
-        "+3 earbuds",
-        "+1 tier2",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "e0b095d9946e3652",
-      "title": "ViewSonic VX2726 27-inch 240 Hz gaming monitor review: Tremendous bang for your buck",
-      "url": "https://www.tomshardware.com/monitors/gaming-monitors/viewsonic-vx2726-27-inch-240-hz-gaming-monitor-review",
-      "canonical": "https://www.tomshardware.com/monitors/gaming-monitors/viewsonic-vx2726-27-inch-240-hz-gaming-monitor-review",
-      "summary": "ViewSonic delivers impressive performance for the price of a gaming mouse with its VX2726. It’s a 27-inch IPS panel with FHD resolution, 240 Hz, Adaptive-Sync and HDR10.",
-      "published": "2026-12-16T16:00:00+00:00",
-      "source_id": "tomshardware",
-      "source": "Tom's Hardware",
-      "category": "pc",
-      "tier": 2,
-      "kind": "news",
-      "score": 11,
-      "reasons": [
-        "+4 review",
-        "+3 price",
-        "+1 tier2",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "d4277fc725cd51b5",
-      "title": "Gemini Titanium is Google’s new frontier cybersecurity model",
-      "url": "https://9to5google.com/2026/12/16/gemini-titanium/",
-      "canonical": "https://9to5google.com/2026/12/16/gemini-titanium",
-      "summary": "Following Gemini 4 Live , Nano Banana 3 , and Lyria 4 this month, Google today announced Gemini Titanium as its new frontier cybersecurity model. more…",
-      "published": "2026-12-16T16:00:01+00:00",
-      "source_id": "9to5google",
-      "source": "9to5Google",
-      "category": "smartphone",
-      "tier": 2,
-      "kind": "news",
-      "score": 11,
-      "reasons": [
-        "+3 announced",
-        "+1 tier2",
-        "+3 fresh",
-        "+4 2媒体が報道"
-      ],
-      "also_covered_by": [
-        "Wccftech"
-      ],
-      "related_urls": [
-        "https://wccftech.com/google-unveils-gemini-titanium-its-most-powerful-cybersecurity-ai-yet-beating-claude-mythos-and-gpt-astra-in-key-security-benchmarks/"
-      ]
-    },
-    {
-      "id": "9046d0682b1d716d",
-      "title": "Aorus Master: MSI launching new thin and light gaming laptop with Intel Nova Lake",
-      "url": "https://www.notebookcheck.net/Aorus-Master-MSI-launching-new-thin-and-light-gaming-laptop-with-Intel-Nova-Lake.1480927.0.html",
-      "canonical": "https://www.notebookcheck.net/Aorus-Master-MSI-launching-new-thin-and-light-gaming-laptop-with-Intel-Nova-Lake.1480927.0.html",
-      "summary": "MSI has confirmed that it will be launching a new Aorus Master gaming laptop. Featuring Intel Nova Lake processors, the laptop also seems much thinner and lighter than the Aorus Master 16 Gen 2 that we reviewed earlier this year.",
+      "id": "9b8d8a8e52b1309b",
+      "title": "Aorus Master: Gigabyte launching new thin and light gaming laptop with Intel Nova Lake",
+      "url": "https://www.notebookcheck.net/Aorus-Master-Gigabyte-launching-new-thin-and-light-gaming-laptop-with-Intel-Nova-Lake.1480927.0.html",
+      "canonical": "https://www.notebookcheck.net/Aorus-Master-Gigabyte-launching-new-thin-and-light-gaming-laptop-with-Intel-Nova-Lake.1480927.0.html",
+      "summary": "Gigabyte has confirmed that it will be launching a new Aorus Master gaming laptop. Featuring Intel Nova Lake processors, the laptop also seems much thinner and lighter than the Aorus Master 16 Gen 2 that we reviewed earlier this year.",
       "published": "2026-12-16T17:36:00+00:00",
       "source_id": "notebookcheck_smart",
       "source": "Notebookcheck (Smartphone)",
@@ -652,6 +93,50 @@
       "reasons": [
         "+4 review",
         "+3 launch",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "086663000853a0dd",
+      "title": "Payback 3: GTA-style open-world game launches after more than 10 years of wait",
+      "url": "https://www.notebookcheck.net/Payback-3-GTA-style-open-world-game-launches-after-more-than-10-years-of-wait.1480190.0.html",
+      "canonical": "https://www.notebookcheck.net/Payback-3-GTA-style-open-world-game-launches-after-more-than-10-years-of-wait.1480190.0.html",
+      "summary": "12 years and 100 million+ downloads later, Payback 2 has finally received a sequel - Payback 3. Released on December 15, 2026, it has already received over 40,000 reviews on the Play Store, with a 4-star rating.",
+      "published": "2026-12-16T21:35:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 11,
+      "reasons": [
+        "+4 review",
+        "+3 launch",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "3f3395d972bf679e",
+      "title": "Slim mini PC finally launching with Ryzen AI Max+ 495 and 128GB RAM",
+      "url": "https://www.notebookcheck.net/Slim-mini-PC-finally-launching-with-Ryzen-AI-Max-495-and-128GB-RAM.1480866.0.html",
+      "canonical": "https://www.notebookcheck.net/Slim-mini-PC-finally-launching-with-Ryzen-AI-Max-495-and-128GB-RAM.1480866.0.html",
+      "summary": "GMKtec is finally bringing the Ryzen AI Max+ 495 to its slim EVO-X3 Plus mini PC. Set to launch on December 25, the new configuration comes with 128GB of RAM and a 2TB SSD for $6,999.99.",
+      "published": "2026-12-16T22:54:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 11,
+      "reasons": [
+        "+3 launch",
+        "+4 mini pc",
         "+1 tier2",
         "+3 fresh"
       ],
@@ -682,26 +167,501 @@
       "related_urls": []
     },
     {
-      "id": "de499568440113fe",
-      "title": "Stranger Than Heaven Recommends An RTX 4070 For Native 1080p@60 FPS, As Official System Requirements Indicate Significant Leap Forward For RGG Studio",
-      "url": "https://wccftech.com/stranger-than-heaven-pc-system-requirements/",
-      "canonical": "https://wccftech.com/stranger-than-heaven-pc-system-requirements",
-      "summary": "The official PC system requirements for Stranger Than Heaven, the next game from the Like a Dragon / Yakuza series developer Ryu Ga Gotoku Studio, have finally been revealed, indicating a significant leap forward for the Japanese development studio under SEGA, as they are more demanding than expected. Shared on the game's Steam store page, the minimum and recommended system specifications target l",
-      "published": "2026-12-16T11:38:47+00:00",
+      "id": "5bce85ab76d935a9",
+      "title": "三星 Galaxy S27 Ultra 手机尺寸曝光：机身厚 7.97mm，相机总凸起 4.56mm",
+      "url": "https://www.ithome.com/1/043/193.htm",
+      "canonical": "https://www.ithome.com/1/043/193.htm",
+      "summary": "IT之家 12 月 17 日消息，消息源 @i冰宇宙 昨日（12 月 16 日）在 X 平台发布推文， 继 Galaxy S27 Pro 机型之后 ， 分享了三星 Galaxy S27 Ultra 旗舰手机的机身尺寸信息。 IT之家附上相关截图如下： 根据消息源分享的示意图，三星 Galaxy S27 Ultra 的机身厚度为 7.97 毫米，相机模组总厚度 4.56 毫米（矩形相机岛高出背板 2.36 毫米，镜头环再增加 2.20 毫米），整机最厚处达到 12.53 毫米。现款 Galaxy S26 Ultra 的相机总凸起约为 4.5 毫米，新机只是略厚一点。 这一数字低于同一爆料人 10 月给出的 4.69 毫米，但与早前基于 CAD 渲染图的数据一致，可信度更高。相比之下，Galaxy S27 Pro 的凸起为 4.26 毫米，整机最厚处为 12.23 毫米，Ultra 仅比 Pr",
+      "published": "2026-12-16T23:18:49+00:00",
+      "source_id": "ithome_cn",
+      "source": "IT之家（中国）",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 10,
+      "reasons": [
+        "+3 tier1",
+        "+3 fresh",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "GSMArena"
+      ],
+      "related_urls": [
+        "https://www.gsmarena.com/galaxy_s27_ultras_camera_bump_now_has_its_exact_measurements_outed-news-75935.php"
+      ]
+    },
+    {
+      "id": "8fc5871fba19d3b7",
+      "title": "GPD Win Mini Ultra, E-ink Spectra 6, and ReactOS: Liliputing News Roundup",
+      "url": "https://liliputing.com/gpd-win-mini-ultra-e-ink-spectra-6-and-reactos-liliputing-news-roundup/",
+      "canonical": "https://liliputing.com/gpd-win-mini-ultra-e-ink-spectra-6-and-reactos-liliputing-news-roundup",
+      "summary": "The GPD Win Mini Ultra is a mini-laptop &#038; handheld gaming PC with an 8 inch screen, QWERTY keyboard, and Intel Arc G3 Extreme chip with Arc B390 graphics. It's not available yet, but review units are shipping [4 more news items in this roundup] The post GPD Win Mini Ultra, E-ink Spectra 6, and ReactOS: Liliputing News Roundup appeared first on Liliputing .",
+      "published": "2026-11-12T21:53:22+00:00",
+      "source_id": "liliputing",
+      "source": "Liliputing",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 9,
+      "reasons": [
+        "+4 review",
+        "+4 handheld",
+        "+3 keyboard",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": [
+        "https://liliputing.com/gpd-win-mini-ultra-mini-laptop-with-intel-panther-lake-the-first-touchscreen-macbook-and-a-new-risc-v-handheld-liliputing-news-roundup/"
+      ]
+    },
+    {
+      "id": "ea61a95498058d5b",
+      "title": "Palworld Side By Side Update Adds Extreme Difficulty, Boss Companions, and Slew of New Content",
+      "url": "https://www.techpowerup.com/355881/palworld-side-by-side-update-adds-extreme-difficulty-boss-companions-and-slew-of-new-content",
+      "canonical": "https://www.techpowerup.com/355881/palworld-side-by-side-update-adds-extreme-difficulty-boss-companions-and-slew-of-new-content",
+      "summary": "Palworld Side By Side has launched as the first major update since the game exited Early Access, and with it, Pocketpair has made a number of changes to the game and added a few handy new gameplay features. The headline addition to the V1.1 update is the new ability for players to recruit tower bosses as companions once they have been defeated, but there are a number of other changes that Pocketpa",
+      "published": "2026-12-16T21:39:16+00:00",
+      "source_id": "techpowerup",
+      "source": "TechPowerUp",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 9,
+      "reasons": [
+        "+3 launch",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "96ce2d9ebcc59f7f",
+      "title": "Casio launches affordable MTPS130 solar watches with rugged designs & 100m water resistance",
+      "url": "https://www.gizmochina.com/2026/12/16/casio-mtps130-watches-launched-in-the-us-specs-price/",
+      "canonical": "https://www.gizmochina.com/2026/12/16/casio-mtps130-watches-launched-in-the-us-specs-price",
+      "summary": "Casio has listed a new line of analog watches on its US website, the MTPS130 series, which are scheduled to go on sale later this month. The release includes four new models that stick strictly to the basics: traditional analog timekeeping, solar charging, and a diver-inspired design, entirely bypassing smart connectivity and digital displays. Pricing [&#8230;] The post Casio launches affordable M",
+      "published": "2026-12-16T22:00:28+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 9,
+      "reasons": [
+        "+3 launch",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "a9a725539501004c",
+      "title": "Marathon Gets Free-To-Play \"Starter Edition\" in Bungie's Latest Attempt To Save Extraction Shooter",
+      "url": "https://www.techpowerup.com/355885/marathon-gets-free-to-play-starter-edition-in-bungies-latest-attempt-to-save-extraction-shooter",
+      "canonical": "https://www.techpowerup.com/355885/marathon-gets-free-to-play-starter-edition-in-bungies-latest-attempt-to-save-extraction-shooter",
+      "summary": "It's no secret that Marathon hasn't had the best start to life, with even Bungie itself admitting that the game's launch was softer than it had anticipated, leading the studio to restart the development and support of Destiny and try a variety of tactics to improve Marathon's player retention, including the recent free week and a massive update that introduced a new PvE co-op game mode , as oppose",
+      "published": "2026-12-16T22:14:10+00:00",
+      "source_id": "techpowerup",
+      "source": "TechPowerUp",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 9,
+      "reasons": [
+        "+3 launch",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "2ee9ade7eba8cc70",
+      "title": "A new computer-in-a-keyboard debuts, Apple brings M6 chips to MacBook Pro and iMac, and Acer’s handheld gaming PC with Intel Arc G3 Extreme is coming next month: Liliputing News Roundup",
+      "url": "https://liliputing.com/a-new-keyboard-in-a-computer-debuts-apple-brings-m6-chips-to-macbook-pro-and-imac-and-acers-handheld-gaming-pc-with-intel-arc-g3-extreme-is-coming-next-month-liliputing-news-roundup/",
+      "canonical": "https://liliputing.com/a-new-keyboard-in-a-computer-debuts-apple-brings-m6-chips-to-macbook-pro-and-imac-and-acers-handheld-gaming-pc-with-intel-arc-g3-extreme-is-coming-next-month-liliputing-news-roundup",
+      "summary": "You can launch and control apps, check your calendar, scroll, and even type using the mouse’s 3-inch screen • Acer says the Predator Atlas 8 handheld gaming PC with an Intel Arc G3 Extreme processor, an 8 inch, 1200 Hz display, and an 80 Wh battery should be available for $1300 at Best Buy starting Nov 1 • Apple is also bringing the M6 processor to the iMac family with a new line of colorful all-i",
+      "published": "2026-10-27T17:19:47+00:00",
+      "source_id": "liliputing",
+      "source": "Liliputing",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 8,
+      "reasons": [
+        "+3 launch",
+        "+4 handheld",
+        "+3 keyboard",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "4dc547313eb38432",
+      "title": "One Key Module Developer Program Recap",
+      "url": "https://frame.work/blog/one-key-module-developer-program-recap",
+      "canonical": "https://frame.work/blog/one-key-module-developer-program-recap",
+      "summary": "Last year, we announced the One Key Module to enable development of custom ultra-low-profile keyboards and Input Modules for Framework Laptop 16. After around three years of design and prototyping along with an extensive Developer Program that we launched earlier this year, we’ve come to the conclusion that unfortunately we won’t be able to turn this into a sellable product. As a general rule, we ",
+      "published": "2026-09-10T20:41:46+00:00",
+      "source_id": "framework_blog",
+      "source": "Framework（公式ブログ）",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 7,
+      "reasons": [
+        "+3 announced",
+        "+3 launch",
+        "+3 keyboard",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "ed024cc06f12f8ac",
+      "title": "Purism Is Crowdfunding A RISC-V Smartphone, and FiiO launches a USB DAC that’s also a Gamepad: Liliputing News Roundup",
+      "url": "https://liliputing.com/a-usb-dac-thats-also-a-gamepad-and-purism-is-crowdfunding-a-risc-v-smartphone-liliputing-news-roundup/",
+      "canonical": "https://liliputing.com/a-usb-dac-thats-also-a-gamepad-and-purism-is-crowdfunding-a-risc-v-smartphone-liliputing-news-roundup",
+      "summary": "Purism has begun crowfunding for the Librem 5 v2, a Linux smartphone with a SpacemiT K1 RISC-V processor, a 5.7 inch display, 8GB of RAM, 128GB of storage, WiFi and camera kill switches, and modular design [+3 more news items in this roundup] The post Purism Is Crowdfunding A RISC-V Smartphone, and FiiO launches a USB DAC that&#8217;s also a Gamepad: Liliputing News Roundup appeared first on Lilip",
+      "published": "2026-11-14T22:42:54+00:00",
+      "source_id": "liliputing",
+      "source": "Liliputing",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 7,
+      "reasons": [
+        "+6 crowdfunding",
+        "+3 launch",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "68e040c97a0744e6",
+      "title": "This clip-on AI display adds live translation to prescription glasses",
+      "url": "https://www.notebookcheck.net/This-clip-on-AI-display-adds-live-translation-to-prescription-glasses.1480948.0.html",
+      "canonical": "https://www.notebookcheck.net/This-clip-on-AI-display-adds-live-translation-to-prescription-glasses.1480948.0.html",
+      "summary": "Scouter Lab's 23.5g clip-on AI display puts live translation, captions and directions on prescription glasses, with CES 2027 demos in January. The camera-free prototype pairs a transparent screen with whisper-level voice control.",
+      "published": "2026-12-16T18:42:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 7,
+      "reasons": [
+        "+3 prototype",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "f058f9bb1a4effa7",
+      "title": "Intel Nova Lake Die Shot Reveals Next-Gen 28-Core Chip With BFC Cache, Mixing Up Intel & TSMC Nodes For Peak Desktop Performance",
+      "url": "https://wccftech.com/intel-nova-lake-desktop-cpu-die-shot-next-gen-28-core-chip-with-bfc-cache/",
+      "canonical": "https://wccftech.com/intel-nova-lake-desktop-cpu-die-shot-next-gen-28-core-chip-with-bfc-cache",
+      "summary": "The first die shot of Intel's next-gen Nova Lake \"Core Ultra Series 4\" Desktop CPU has been unveiled, exposing its floorplan in detail. Intel Is Using A Mix of Its Own &#38; TSMC Nodes To Manufacture Next-Gen Nova Lake Desktop CPUs Recently, there has been a lot of buzz surrounding Intel's Nova Lake CPUs and the process tech it will leverage. Intel's VP, John W. Pitzer, recently stated that they w",
+      "published": "2026-12-16T22:10:28+00:00",
       "source_id": "wccftech",
       "source": "Wccftech",
       "category": "pc",
       "tier": 3,
       "kind": "news",
-      "score": 10,
+      "score": 7,
+      "reasons": [
+        "+4 unveil",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "dd4c86995fa3ece1",
+      "title": "iPad mini goes OLED, iPhone Duo gets torn apart, Logitech’s new mouse converts from horizontal to vertical, and an open source modular keyboard platform debuts: Liliputing News Roundup",
+      "url": "https://liliputing.com/ipad-mini-goes-oled-iphone-duo-gets-torn-apart-logitechs-new-mouse-converts-from-horizontal-to-vertical-and-an-open-source-modular-keyboard-platform-debuts-liliputing-news-roundup/",
+      "canonical": "https://liliputing.com/ipad-mini-goes-oled-iphone-duo-gets-torn-apart-logitechs-new-mouse-converts-from-horizontal-to-vertical-and-an-open-source-modular-keyboard-platform-debuts-liliputing-news-roundup",
+      "summary": "The Adafruit Metro ESP-32-P4 Hydra board with an ESP32-P4 microprocessor, ESP-32-C6 wireless chip, and a lot of wired and wireless I/O and expansion options • According to iFixit, the iPhone duo is the most repairable smartphone with a foldable display yet • This open source modular mechanical keyboard platform lets you build a custom keyboard one key at a time, since each has a tiny RISC-v microc",
+      "published": "2026-10-26T20:22:27+00:00",
+      "source_id": "liliputing",
+      "source": "Liliputing",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 6,
+      "reasons": [
+        "+3 foldable",
+        "+3 keyboard",
+        "+2 open source",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "bf975362b97898d9",
+      "title": "AMD 发布 26.12.1 肾上腺素驱动：新增微软 DXCGC 支持，修复使命召唤等游戏崩溃问题",
+      "url": "https://www.ithome.com/1/043/182.htm",
+      "canonical": "https://www.ithome.com/1/043/182.htm",
+      "summary": "IT之家 12 月 17 日消息，AMD 现已发布 Adrenalin Edition 26.12.1 WHQL 正式版显卡驱动，面向 Windows 10 / 11 64 位系统（21H2 及以上版本），覆盖 Radeon RX 9000 / 7000 / 6000 / 5000 系列桌面与移动显卡、Radeon PRO 专业卡，以及带核显的锐龙系列 APU。 IT之家附官方下载地址（ whql-amd-software-adrenalin-edition-26.12.1-win11-c.exe ）。 新特性与游戏支持 新增对微软 DirectX Compute Graph Compiler（DXCGC） 的支持，覆盖 Radeon RX 9070 / 9060 系列、Radeon AI PRO R9700 / R9700S / R9600D 以及锐龙 AI MAX / MAX+ 处理器",
+      "published": "2026-12-16T16:01:12+00:00",
+      "source_id": "ithome_cn",
+      "source": "IT之家（中国）",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 6,
+      "reasons": [
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "ce80e994ac59eeb9",
+      "title": "Verizon boosts the value of your loyalty rewards by up to 10x through December 31",
+      "url": "https://www.androidauthority.com/verizon-double-verizon-dollars-holidays-3747403/",
+      "canonical": "https://www.androidauthority.com/verizon-double-verizon-dollars-holidays-3747403",
+      "summary": "Your $5 rewards balance could be worth $50 in Hotel Dollars.",
+      "published": "2026-12-16T21:37:51+00:00",
+      "source_id": "androidauthority",
+      "source": "Android Authority",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 6,
+      "reasons": [
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "762cd9ebb793d624",
+      "title": "(PR) No Rest for the Wicked Open Beta Begins December 17, Featuring Overhauled Class System and Gameplay Updates",
+      "url": "https://www.techpowerup.com/355884/no-rest-for-the-wicked-open-beta-begins-december-17-featuring-overhauled-class-system-and-gameplay-updates",
+      "canonical": "https://www.techpowerup.com/355884/no-rest-for-the-wicked-open-beta-begins-december-17-featuring-overhauled-class-system-and-gameplay-updates",
+      "summary": "Independent developer Moon Studios, creators of the highly anticipated Soulslike Action-RPG No Rest for the Wicked, begins its long-awaited Open Beta on PC via Steam on Dec. 17 at 9:00am PST/12:00pm EST/5:00pm UTC, running through Jan. 11. Players who already own the game have a huge opportunity to not only explore the game's dark fantasy world, but also experiment with the game's massively overha",
+      "published": "2026-12-16T21:42:35+00:00",
+      "source_id": "techpowerup",
+      "source": "TechPowerUp",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 6,
+      "reasons": [
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "f5ae13c107e7f662",
+      "title": "Google releases Android 17 QPR3 Beta 6 with fixes for replying in notifications and more",
+      "url": "https://www.androidauthority.com/android-17-qpr3-beta-6-3747422/",
+      "canonical": "https://www.androidauthority.com/android-17-qpr3-beta-6-3747422",
+      "summary": "Plus issues with Health Connect errors and Bluetooth LE Audio.",
+      "published": "2026-12-16T22:03:02+00:00",
+      "source_id": "androidauthority",
+      "source": "Android Authority",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 6,
+      "reasons": [
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "4e8046ff6ca03883",
+      "title": "Google backs down and lets schools turn AI off after $1 billion settlement",
+      "url": "https://www.androidauthority.com/google-billion-dollar-search-ai-settlement-3747395/",
+      "canonical": "https://www.androidauthority.com/google-billion-dollar-search-ai-settlement-3747395",
+      "summary": "Google is backing down and letting schools and parents turn AI off.",
+      "published": "2026-12-16T22:06:57+00:00",
+      "source_id": "androidauthority",
+      "source": "Android Authority",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 6,
+      "reasons": [
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "c0b6602dcd4d36d4",
+      "title": "An unofficial, open-source Swift SDK and macOS CLI for Fujifilm X-series cameras",
+      "url": "https://blog.adafruit.com/2026/12/16/an-unofficial-open-source-swift-sdk-and-macos-cli-for-fujifilm-x-series-cameras/",
+      "canonical": "https://blog.adafruit.com/2026/12/16/an-unofficial-open-source-swift-sdk-and-macos-cli-for-fujifilm-x-series-cameras",
+      "summary": "maam00 has released FujiKit, an unofficial Swift SDK and macOS command line tool for Fujifilm X-series cameras, on GitHub. It backs up, compares and writes the custom film simulation slots over USB. It also pulls full-size photos over the camera&#8217;s WiFi and drives the camera&#8217;s X-Processor for in-camera RAW conversion. The camera connects over USB [&#8230;]",
+      "published": "2026-12-16T22:17:49+00:00",
+      "source_id": "adafruit",
+      "source": "Adafruit Blog",
+      "category": "weird",
+      "tier": 3,
+      "kind": "news",
+      "score": 6,
       "reasons": [
         "+3 official",
-        "+4 japan",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "d2da89903f06d1d5",
+      "title": "AMD's CES 2027 Teaser Focuses on Gaming and Laptops",
+      "url": "https://www.techpowerup.com/355886/amds-ces-2027-teaser-focuses-on-gaming-and-laptops",
+      "canonical": "https://www.techpowerup.com/355886/amds-ces-2027-teaser-focuses-on-gaming-and-laptops",
+      "summary": "CES 2027 is just around the corner, and companies are putting out their teasers left, right, and center. We recently saw an interesting one from ASUS about mysterious next-generation graphics cards, and many were quick to speculate about new AMD Radeon GPUs. Although we don't know if RDNA 5 is coming at CES, AMD's new CES 2027 teaser shows that the plans apparently include something for gamers. Ja",
+      "published": "2026-12-16T22:19:12+00:00",
+      "source_id": "techpowerup",
+      "source": "TechPowerUp",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 6,
+      "reasons": [
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "67230a2e3d85c749",
+      "title": "WindFleet: the global wind-assisted propulsion fleet",
+      "url": "https://blog.adafruit.com/2026/12/16/windfleet-the-global-wind-assisted-propulsion-fleet/",
+      "canonical": "https://blog.adafruit.com/2026/12/16/windfleet-the-global-wind-assisted-propulsion-fleet",
+      "summary": "WindFleet is a web page that tracks the ships now sailing with wind-assisted propulsion. These are sails and rotors that add thrust alongside a ship&#8217;s engines to cut fuel use. The fleet is sorted by the kind of wind device fitted, and picking a type also groups the ships by size class. Suction sails lead [&#8230;]",
+      "published": "2026-12-16T22:24:03+00:00",
+      "source_id": "adafruit",
+      "source": "Adafruit Blog",
+      "category": "weird",
+      "tier": 3,
+      "kind": "news",
+      "score": 6,
+      "reasons": [
+        "+3 ships",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "b8407bb20cdd8515",
+      "title": "微软发布 Win11 Experimental 频道 Build 26340.10280 预览版：Windows 搜索新增内联计算、单位换算等能力",
+      "url": "https://www.ithome.com/1/043/186.htm",
+      "canonical": "https://www.ithome.com/1/043/186.htm",
+      "summary": "IT之家 12 月 17 日消息，微软昨天（12 月 16 日）发布博文，邀请 Experimental 频道的 Windows Insider 项目成员，测试适用于 Windows 11 的预览版更新，包含 Build 26340.10280 更新。 本次推送是继周一向 Beta、Beta（26H1）以及 Experimental（Future Platforms）通道发布更新之后的又一次预览版推送。 本次推送的版本为： Experimental 频道（26H2）：Build 26340.10280 IT之家附 Windows 11 改进进展如下： 1、全新 Windows 搜索持续扩展能力： 微软持续为新版 Windows 搜索体验推送更多功能，进一步简化用户直接通过搜索完成任务的流程。本次新增能力包括： 支持 内联执行计算与单位换算 ，用户无需打开计算器即可直接在搜索结果中获取结果；",
+      "published": "2026-12-16T22:34:18+00:00",
+      "source_id": "ithome_cn",
+      "source": "IT之家（中国）",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 6,
+      "reasons": [
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "e6408c080eedb7d6",
+      "title": "Leak: Epic Is Working on a Fortnite Browser Demo",
+      "url": "https://www.techpowerup.com/355889/leak-epic-is-working-on-a-fortnite-browser-demo",
+      "canonical": "https://www.techpowerup.com/355889/leak-epic-is-working-on-a-fortnite-browser-demo",
+      "summary": "Browser ports have become quite popular recently, and Epic Games is looking to jump on the trend. Apparently, Fortnite may soon be playable right in your browser, at least as a demo. Epic Games is working on a (small?) version that won't need a download or even a sign-in, according to well-known Fortnite leaker HYPEX . In a follow-up , HYPEX said that Epic has already started adding it to its webs",
+      "published": "2026-12-16T22:41:17+00:00",
+      "source_id": "techpowerup",
+      "source": "TechPowerUp",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 6,
+      "reasons": [
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "235bf9081f70e843",
+      "title": "Steam 客户端 12-16 更新发布：告别启动卡死，断网离线体验史诗级进化",
+      "url": "https://www.ithome.com/1/043/185.htm",
+      "canonical": "https://www.ithome.com/1/043/185.htm",
+      "summary": "IT之家 12 月 17 日消息， Valve 现已推送 12 月 16 日新版 Steam 客户端正式版更新，更新包将自动下载安装。 本次更新覆盖离线体验、通用性能、成就系统、Remote Play 远程游玩、Steam Input 手柄支持等多个模块，核心亮点是为客户端持久连接引入了后量子密码学 ML-KEM 密钥交换机制。 据IT之家此前报道，该批改动最初于 11 月至 12 月间在 Beta 通道陆续验证，此次正式面向全体用户推送。IT之家附 Steam 官方公告链接（ https://store.steampowered.com/news/group/4145017 ）。 断网与离线模式 成就图标现已缓存至本地磁盘，离线状态下可在客户端与游戏内 UI 正常显示；下载失败时无需重启客户端即可自动重试。 好友、家庭成员及群组成员头像同样加入本地缓存，离线时正常展示。 桌面与 Big ",
+      "published": "2026-12-16T22:46:41+00:00",
+      "source_id": "ithome_cn",
+      "source": "IT之家（中国）",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 6,
+      "reasons": [
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "f8e0e6556ff2f1c1",
+      "title": "谷歌发布 Gemini Live Duplex 1，其首款能同时看、听、说的全双工模型",
+      "url": "https://www.ithome.com/1/043/187.htm",
+      "canonical": "https://www.ithome.com/1/043/187.htm",
+      "summary": "IT之家 12 月 17 日消息，在当地时间 12 月 2 日发布 Gemini 4 Live 之后，谷歌正用一款名为 Gemini Live 1 的新音频模型将其取代。此外，谷歌今天还推出了 Gemini Live Duplex 1，这是其“首款能够同时看、听、说的全双工模型”。 据IT之家了解，Gemini Live 1 和 Gemini Live Duplex 1“共享了基于 [谷歌] Gemini 4 Live 模型的升级底座”。不过，此次采用了全新的命名方案，旨在标志着“随着 [该公司] 在该领域研究的不断加速，音频模型迎来了一个新时代”。 Gemini Live Duplex 1 Gemini Live Duplex 1 旨在成为一款“能够主动倾听、适时插话并对你的展示内容做出实时反应的实时协作者”。 该模型让你可以“边想边说、在句子说到一半时停顿，或者快速给出回应，而不会打断",
+      "published": "2026-12-16T22:51:49+00:00",
+      "source_id": "ithome_cn",
+      "source": "IT之家（中国）",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 6,
+      "reasons": [
+        "+3 tier1",
         "+3 fresh"
       ],
       "also_covered_by": [],
       "related_urls": []
     }
   ],
-  "japan_launch": []
+  "japan_launch": [
+    {
+      "title": "【aimme東京原宿店】2027年1月23日(土)～2月7日(日)開催「振袖・卒業袴展示会」の予約受付がスタート!!",
+      "url": "https://prtimes.jp/main/html/rd/p/000001717.000041720.html",
+      "summary": "",
+      "published": "2026-12-16T23:00:02+00:00",
+      "source": "PR TIMES",
+      "source_id": "prtimes",
+      "kind": "japan_launch",
+      "id": "c3097c3498a5a6f1"
+    }
+  ]
 }
