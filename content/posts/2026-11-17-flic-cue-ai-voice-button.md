@@ -59,6 +59,14 @@ faq:
   a: 掲載時点で国内の販売元や国内発売の告知は確認できていません。Kickstarterのリターンは世界中へ発送とされています。
 - q: 技適は取得していますか
   a: 確認できていません。Flic Cueの型番が公表されておらず、総務省のデータベースでは特定できませんでした。作り手は認証試験を終えたとしていますが、日本向けかどうかは不明です。
+modified: 2026-12-16
+videos_after:
+  - id: BsSTbleas8E
+    title: "Flic Cue on desktop: push-to-talk dictation, gestures, app switching & more"
+    channel: "Flic - Shortcut Labs"
+    published: 2026-11-04
+    added: 2026-12-16
+    note: "メーカー公開。デスクトップでの押して話す音声入力の動作の実演（英語）"
 ---
 
 Flic Cueは、押している間だけ声を拾うボタン型のAI音声入力機だ。作り手は、スマートボタン「Flic」シリーズを出してきたスウェーデンのShortcut Labs。Kickstarterの調達額は2026年11月17日時点で204,367ドル、支援者は1,629人で、目標の10,000ドルの約20倍。募集は12月5日（日本時間22時59分）まで。
