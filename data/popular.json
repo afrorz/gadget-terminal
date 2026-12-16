@@ -1,70 +1,65 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "days": 7,
  "source": "GA4",
  "paths": [
   {
    "path": "/posts/figurobot-fr-nia.html",
-   "visits": 44,
-   "views": 46
+   "visits": 40,
+   "views": 43
   },
   {
    "path": "/posts/innioasis-y2-click-wheel-player.html",
-   "visits": 21,
-   "views": 21
+   "visits": 22,
+   "views": 22
   },
   {
    "path": "/posts/glinet-mango-2.html",
-   "visits": 16,
-   "views": 16
-  },
-  {
-   "path": "/posts/tacit-founder-edition-silent-speech-headphones.html",
-   "visits": 15,
-   "views": 17
-  },
-  {
-   "path": "/posts/typixdeck-pro-palm-linux-pc-kickstarter.html",
-   "visits": 15,
-   "views": 15
+   "visits": 20,
+   "views": 19
   },
   {
    "path": "/posts/rogbid-model-v-android-pop-up-camera-watch.html",
-   "visits": 14,
-   "views": 15
+   "visits": 18,
+   "views": 18
   },
   {
-   "path": "/posts/m5stack-corep4x-esp32-p4x-touch-controller.html",
-   "visits": 13,
-   "views": 13
-  },
-  {
-   "path": "/posts/system76-meerkat-linux-mini-pc-core-ultra-7.html",
-   "visits": 11,
+   "path": "/posts/typixdeck-pro-palm-linux-pc-kickstarter.html",
+   "visits": 12,
    "views": 12
   },
   {
-   "path": "/posts/color-eink-devices-roundup.html",
+   "path": "/posts/m5stack-corep4x-esp32-p4x-touch-controller.html",
    "visits": 11,
    "views": 11
   },
   {
-   "path": "/posts/vivifocal-s1-autofocus-glasses-kickstarter.html",
+   "path": "/posts/rokid-color-full-color-ai-glasses-kickstarter.html",
    "visits": 10,
-   "views": 9
+   "views": 12
   },
   {
    "path": "/posts/backbone-neo-playstation-edition-ps-link.html",
-   "visits": 9,
-   "views": 9
+   "visits": 10,
+   "views": 10
   },
   {
    "path": "/posts/xaistack-modular-ai-workstation-nas.html",
-   "visits": 9,
-   "views": 9
+   "visits": 10,
+   "views": 10
   },
   {
-   "path": "/posts/fosi-audio-dap-neo-ipod-style-player.html",
+   "path": "/posts/vivifocal-s1-autofocus-glasses-kickstarter.html",
+   "visits": 9,
+   "views": 8
+  },
+  {
+   "path": "/posts/color-eink-devices-roundup.html",
+   "visits": 8,
+   "views": 8
+  },
+  {
+   "path": "/posts/system76-meerkat-linux-mini-pc-core-ultra-7.html",
    "visits": 8,
    "views": 8
   },
@@ -74,34 +69,39 @@
    "views": 8
   },
   {
-   "path": "/posts/rokid-color-full-color-ai-glasses-kickstarter.html",
-   "visits": 7,
-   "views": 9
-  },
-  {
    "path": "/posts/aawireless-nexus-nano-wireless-android-auto.html",
    "visits": 7,
    "views": 7
   },
   {
-   "path": "/posts/huawei-mate-x8.html",
+   "path": "/posts/fosi-audio-dap-neo-ipod-style-player.html",
+   "visits": 7,
+   "views": 7
+  },
+  {
+   "path": "/posts/da1-camera-thermal-print-no-screen.html",
    "visits": 7,
    "views": 6
   },
   {
-   "path": "/posts/waveshare-esp32-s3-epaper-1-69-round-kit.html",
-   "visits": 7,
-   "views": 5
-  },
-  {
    "path": "/posts/insta360-ace-pro-3-lens-mod-autofocus.html",
    "visits": 6,
-   "views": 8
+   "views": 7
   },
   {
    "path": "/posts/nitecore-utl19-flashlight-utility-blade.html",
    "visits": 6,
    "views": 7
+  },
+  {
+   "path": "/posts/tacit-founder-edition-silent-speech-headphones.html",
+   "visits": 6,
+   "views": 7
+  },
+  {
+   "path": "/posts/2026-11-12-epomaker-alice40-column-stagger-ergo.html",
+   "visits": 6,
+   "views": 6
   }
  ]
 }
