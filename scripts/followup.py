@@ -102,11 +102,16 @@ def sieve_hits() -> dict:
 
 def pick(n: int, sieve_max: int = 8, files: list[str] | None = None) -> list[tuple[Path, dict]]:
     if files:
+        # 指名のときも、ふるいの根拠があれば一覧に出す(日付は問わない)
+        allhits = {h["file"]: h for h in load_json(SIEVE, {}).get("hits") or []}
         out = []
         for f in files:
             p = POSTS / Path(f).name
             if p.exists():
-                out.append((p, front_matter(p)))
+                fm = front_matter(p)
+                if p.name in allhits:
+                    fm["_sieve"] = allhits[p.name]
+                out.append((p, fm))
             else:
                 print(f"! 記事がありません: {f}", file=sys.stderr)
         return out

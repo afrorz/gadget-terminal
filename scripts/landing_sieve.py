@@ -48,6 +48,9 @@ NG_ITEM = ("並行輸入", "輸入品", "輸入", "海外版", "中国版", "グ
 NG_SHOP = ("海外",)
 RAKUTEN_HITS = 20
 RAKUTEN_SLEEP = 1.2
+# 型式の照合で使わないありふれた語
+GENERIC = {"pro", "max", "mini", "plus", "ultra", "controller", "wireless", "keyboard", "mouse",
+           "earbuds", "headphones", "speaker", "camera", "watch", "phone", "edition", "gen"}
 
 
 def norm(s) -> str:
@@ -110,8 +113,9 @@ def check_rakuten(x: dict, app: str, key: str) -> list[dict]:
 
 
 def check_prtimes(x: dict, launches: list[dict]) -> list[dict]:
-    toks = tokens(x["keyword"])
-    if not toks:
+    # 数字や短い語だけの一致は無関係の題名を拾うので、ブランド名も含めて3文字以上の語が要る
+    toks = set(tokens(x["keyword"])) | set(tokens(x["brand"]))
+    if not any(len(t) >= 3 and not t.isdigit() for t in toks):
         return []
     return [{"kind": "PR TIMES", "name": j.get("title", "")[:80], "url": j.get("url", "")}
             for j in launches
@@ -129,7 +133,9 @@ def check_giteki(x: dict, cache: dict, since: str) -> list[dict]:
             print(f"! 技適を引けませんでした {b}: {type(e).__name__}", file=sys.stderr)
             cache[b] = []
         time.sleep(1)
-    words = [t for t in set(tokens(x["keyword"])) - set(tokens(b)) if not t.isdigit()]
+    # 「HE」「Pro」のような短い語では別の型式に当たるので、3文字以上の語だけで見る
+    words = [t for t in set(tokens(x["keyword"])) - set(tokens(b)) - GENERIC
+             if not t.isdigit() and len(t) >= 3]
     return [{"kind": "技適", "model": r["model"], "holder": r["holder"], "date": r["date"],
              "number": r.get("number", "")}
             for r in cache[b] if r["date"] >= x["date"] and any(t in norm(r["model"]) for t in words)][:3]
