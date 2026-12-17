@@ -43,9 +43,9 @@ sources:
   url: https://www.techspot.com/community/topics/turtle-beach-put-a-touchscreen-on-a-gaming-mouse-and-it-costs-160.297295/
   publisher: TechSpot
 japan:
-  status: 発売予定
-  checked: 2026-10-29
-  summary: 国内の販売元はSB C&Sで、2026年10月30日からTurtle Beach公式ストア、Amazon、家電量販店（一部を除く）で順次発売する。MC7の希望小売価格は税込2万3,800円。技適の番号はデータベースで特定できていない。
+  status: 発売済み
+  checked: 2026-12-18
+  summary: 国内の販売元はSB C&Sで、2026年10月30日からTurtle Beach公式ストア、Amazon、家電量販店（一部を除く）で順次発売している。MC7の希望小売価格は税込2万3,800円。技適の番号はデータベースで特定できていない。
   buy:
   - name: Command Series MC7（Amazon.co.jp）
     url: https://www.amazon.co.jp/dp/B0GXZWYYQ7
