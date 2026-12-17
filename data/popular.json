@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "days": 7,
  "source": "GA4",
  "paths": [
   {
    "path": "/posts/figurobot-fr-nia.html",
-   "visits": 40,
-   "views": 43
+   "visits": 38,
+   "views": 40
   },
   {
    "path": "/posts/innioasis-y2-click-wheel-player.html",
-   "visits": 22,
-   "views": 22
+   "visits": 24,
+   "views": 24
   },
   {
    "path": "/posts/glinet-mango-2.html",
@@ -20,16 +20,16 @@
   },
   {
    "path": "/posts/rogbid-model-v-android-pop-up-camera-watch.html",
-   "visits": 18,
-   "views": 18
+   "visits": 16,
+   "views": 17
   },
   {
-   "path": "/posts/typixdeck-pro-palm-linux-pc-kickstarter.html",
-   "visits": 12,
-   "views": 12
+   "path": "/posts/asus-ascent-qn10-snapdragon-x2-elite-mini-pc-review.html",
+   "visits": 16,
+   "views": 15
   },
   {
-   "path": "/posts/m5stack-corep4x-esp32-p4x-touch-controller.html",
+   "path": "/posts/xaistack-modular-ai-workstation-nas.html",
    "visits": 11,
    "views": 11
   },
@@ -39,27 +39,32 @@
    "views": 12
   },
   {
-   "path": "/posts/backbone-neo-playstation-edition-ps-link.html",
-   "visits": 10,
-   "views": 10
-  },
-  {
-   "path": "/posts/xaistack-modular-ai-workstation-nas.html",
-   "visits": 10,
-   "views": 10
-  },
-  {
    "path": "/posts/vivifocal-s1-autofocus-glasses-kickstarter.html",
+   "visits": 10,
+   "views": 9
+  },
+  {
+   "path": "/posts/m5stack-corep4x-esp32-p4x-touch-controller.html",
+   "visits": 9,
+   "views": 9
+  },
+  {
+   "path": "/posts/da1-camera-thermal-print-no-screen.html",
    "visits": 9,
    "views": 8
   },
   {
-   "path": "/posts/color-eink-devices-roundup.html",
+   "path": "/posts/nitecore-utl19-flashlight-utility-blade.html",
    "visits": 8,
-   "views": 8
+   "views": 9
   },
   {
-   "path": "/posts/system76-meerkat-linux-mini-pc-core-ultra-7.html",
+   "path": "/posts/typixdeck-pro-palm-linux-pc-kickstarter.html",
+   "visits": 8,
+   "views": 9
+  },
+  {
+   "path": "/posts/color-eink-devices-roundup.html",
    "visits": 8,
    "views": 8
   },
@@ -69,37 +74,32 @@
    "views": 8
   },
   {
+   "path": "/posts/insta360-ace-pro-3-lens-mod-autofocus.html",
+   "visits": 7,
+   "views": 8
+  },
+  {
    "path": "/posts/aawireless-nexus-nano-wireless-android-auto.html",
    "visits": 7,
    "views": 7
   },
   {
-   "path": "/posts/fosi-audio-dap-neo-ipod-style-player.html",
+   "path": "/posts/backbone-neo-playstation-edition-ps-link.html",
    "visits": 7,
    "views": 7
   },
   {
-   "path": "/posts/da1-camera-thermal-print-no-screen.html",
+   "path": "/posts/mini-pupper-4-kickstarter-quadruped-robot.html",
    "visits": 7,
-   "views": 6
-  },
-  {
-   "path": "/posts/insta360-ace-pro-3-lens-mod-autofocus.html",
-   "visits": 6,
    "views": 7
   },
   {
-   "path": "/posts/nitecore-utl19-flashlight-utility-blade.html",
-   "visits": 6,
+   "path": "/posts/pico-space-pro-china-launch.html",
+   "visits": 7,
    "views": 7
   },
   {
-   "path": "/posts/tacit-founder-edition-silent-speech-headphones.html",
-   "visits": 6,
-   "views": 7
-  },
-  {
-   "path": "/posts/2026-11-12-epomaker-alice40-column-stagger-ergo.html",
+   "path": "/posts/8bitdo-sn30-pro-2-4g-wireless.html",
    "visits": 6,
    "views": 6
   }
