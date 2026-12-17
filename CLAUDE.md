@@ -76,7 +76,7 @@ python scripts/build.py --serve         # http://localhost:8000 で確認
 
 | JST(指定) | 何が動くか | Claude の利用枠 |
 |---|---|---|
-| 01:40 | `followup.yml` 過去記事の日本上陸を見回る(1日8本、7日おき。日本上陸アラートに登録者がいる記事は枠の外で毎日見る) | **消費する** |
+| 01:40 | `followup.yml` 過去記事の日本上陸を見回る。先に機械のふるい(`scripts/landing_sieve.py`。楽天・PR TIMES・技適、Claude 不使用)を全記事にかけ、当たり最大8本＋順番の見回り3本(7日おき)を Claude が確かめる(2026-12-18〜 1週間の試し)。日本上陸アラートに登録者がいる記事は枠の外で毎日見る | **消費する** |
 | 02:00 | 自宅PCのタスクスケジューラ「GadgetTerminal Kickstarter先読み」 `ks_prefetch.py` が Kickstarter の案件を読んで `data/kscache` に貯めて push（ランナーは Kickstarter が 403 のため）。ついでに `scripts/popular.py` で GA4 の過去7日の閲覧から TOP の「よく読まれている記事」の元 `data/popular.json` を書いて一緒に push（2026-11-05〜、11/21 から GA4・7日。GA4 が読めない夜は Cloudflare） | 使わない |
 | 02:30 | `collect.yml` 収集 | 使わない |
 | 収集の直後 | `daily-article.yml` 記事3本 → ビルド → 公開（cron を持たず、収集の完了で走る。3本に届かなければ同じ実行の中で最大2回やり直す） | **消費する** |

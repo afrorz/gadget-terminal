@@ -10,9 +10,13 @@ on:
   workflow_dispatch:
     inputs:
       n:
-        description: "見回る記事の本数"
+        description: "順番の見回りの本数(ふるいの当たりは別枠で最大8本)"
         required: false
-        default: "8"
+        default: "3"
+      files:
+        description: "記事を指名して見る(content/posts のファイル名を空白区切り。指名したときはふるいと順番の見回りをしない)"
+        required: false
+        default: ""
 
 # 記事生成と同時に走って push が衝突しないよう、同じグループで直列にする
 concurrency:
@@ -22,7 +26,7 @@ concurrency:
 jobs:
   followup:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     permissions:
       contents: write
       id-token: write
@@ -33,13 +37,29 @@ jobs:
         id: base
         run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
 
+      - name: 機械のふるい(楽天・PR TIMES・技適。Claude を使わない)
+        # 2026-12-18〜 1週間の試し。失敗しても順番の見回りは続ける
+        if: ${{ !github.event.inputs.files }}
+        continue-on-error: true
+        timeout-minutes: 20
+        env:
+          RAKUTEN_ACCESS_KEY: ${{ secrets.RAKUTEN_ACCESS_KEY }}
+        run: |
+          pip install -r requirements.txt --break-system-packages -q
+          python scripts/landing_sieve.py
+
       - name: 今日見る記事を選ぶ
         id: pick
         env:
-          N: ${{ github.event.inputs.n || '8' }}
+          N: ${{ github.event.inputs.n || '3' }}
+          FILES: ${{ github.event.inputs.files }}
         run: |
           pip install -r requirements.txt --break-system-packages -q
-          python scripts/followup.py pick --n "$N" | tee /tmp/pick.txt
+          if [ -n "$FILES" ]; then
+            python scripts/followup.py pick --files $FILES | tee /tmp/pick.txt
+          else
+            python scripts/followup.py pick --n "$N" | tee /tmp/pick.txt
+          fi
           {
             echo "list<<EOF"
             cat /tmp/pick.txt
@@ -78,6 +98,8 @@ jobs:
 
             ## 今日見る記事
             環境変数 PICKED に一覧があります(`echo "$PICKED"` で読む)。
+            「★ふるいの当たり」の記事は、一覧の根拠のページを最初に開く。
+            楽天の転売・並行輸入だけなら上陸とみなさない。
 
             ## 手順(1本ずつ)
             1. 記事の front matter を読む(製品名・現在の japan)
@@ -125,7 +147,8 @@ jobs:
             a. `pip install -r requirements.txt --break-system-packages -q && python3 scripts/build.py`
                が通ること(front matter の YAML が壊れていないこと)
             b. `python3 scripts/checklinks.py content/posts/*.md` が通ること
-            c. 通ったら content/posts/ と data/followup.json をまとめてコミットし、main に push。
+            c. 通ったら content/posts/ と data/followup.json・data/sieve.json・data/sieve_log.json・
+               data/sieve_seen.json(あるものだけ)をまとめてコミットし、main に push。
                コミットメッセージは「日本上陸の見回り <今日の日付>(続報N本)」。
                続報が0本でも data/followup.json の記録はコミットする。
                public/ はコミットしない。
@@ -134,6 +157,17 @@ jobs:
             - 事実の捏造は絶対にしない。確認できないことは「確認できていない」と書く。
             - 1本で行き詰まっても止まらず、次の記事へ進む。
             - 最後に、続報を書いた記事と、その根拠にした国内の一次情報のURLを一覧で出力する。
+
+      - name: ふるいの記録が残っていればコミットする(1週間の検証用)
+        continue-on-error: true
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/sieve.json data/sieve_log.json data/sieve_seen.json 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -q -m "上陸ふるいの記録 $(TZ=Asia/Tokyo date +%Y-%m-%d)"
+            git pull -q --rebase && git push -q
+          fi
 
       - name: TamakoStock の GT タブへ続報を届ける
         # 失敗しても記事の更新は済んでいるので、ジョブ全体を失敗扱いにしない
