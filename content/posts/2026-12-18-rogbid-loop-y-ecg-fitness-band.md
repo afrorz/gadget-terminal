@@ -33,6 +33,11 @@ images:
   - url: "https://cdn.shopify.com/s/files/1/0596/1999/9929/files/Loop-Y_3.jpg?v=1797299979"
     caption: ブラックの本体。アルミ合金のフレームと側面ボタン、時刻と電池表示が出る小さな画面
 credit: Rogbid 公式ストア
+clips:
+- file: rogbid-loop-y-ecg-fitness-band/wrist.mp4
+  caption: "画面は指先ほど心電図まで測る（Rogbid Loop Y）"
+  credit: "Rogbid 公式 YouTube"
+  source: "https://www.youtube.com/watch?v=WgJrUihZJy8"
 sources:
   - title: Rogbid Loop Y（公式ストア）
     url: https://store.rogbid.com/products/rogbid-loop-y
