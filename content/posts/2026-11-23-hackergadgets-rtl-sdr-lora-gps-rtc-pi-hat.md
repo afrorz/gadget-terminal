@@ -38,12 +38,6 @@ sources:
 - title: RTL-SDR/LoRa/GPS/RTC hat for Raspberry Pi（HackerGadgets 公式ストア）
   url: https://hackergadgets.com/products/rtl-sdr-lora-gps-rtc-hat-for-raspberry-pi
   publisher: HackerGadgets（公式）
-alternatives:
-  - name: RTL-SDR V4（アンテナ付き SDR受信機）
-    why: 国内の楽天市場で買える、受信専用のUSB型SDR。HATのSDR部分と同じ系統のRTL2832Uを使い、電波を送らないので送信の技適を気にせず試せる。LoRaやGPSは付かない。
-    url: https://item.rakuten.co.jp/zmart-shop/3406/
-    merchant: rakuten
-    image: "https://thumbnail.image.rakuten.co.jp/@0_mall/zmart-shop/cabinet/25/3406-1.jpg"
 faq:
 - q: いくらですか
   a: 公式ストアでは、基板のみが84.90ドル、アンテナ3本付きが108.50ドルです（掲載時点）。SMA版とU.FL版があり、どちらも同じ価格です。

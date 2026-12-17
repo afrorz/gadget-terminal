@@ -38,10 +38,10 @@ faq:
 - q: 何が新しいのですか
   a: 40mm DLC動的ドライバーと10mm LCPドライバーを同じ軸上に並べる「DCAA(デュアル同軸音響構造)」と、周囲の騒音レベルに応じてノイズキャンセリングの強さをリアルタイムに調整する「Adaptive Hybrid ANC」です。QualcommのSnapdragon S3 Gen 1 Sound Platform(QCC3095)を採用し、Bluetooth 6.0やAuracastにも対応します。
 alternatives:
-- name: EarFun Wave Pro ワイヤレスヘッドホン(Amazon.co.jp・EarFun公式店)
+- name: EarFun Wave Pro ワイヤレスヘッドホン(EarFun楽天市場店)
   why: 同じEarFunのANC搭載ワイヤレスヘッドホンで、VGP 2024 SUMMER受賞歴があり国内の正規代理店から今日購入できる。Wave Pro Xと同じDCAA・Bluetooth 6.0ではないが、EarFunのノイズキャンセリング機の実力を国内サポート付きで試せる。
-  url: https://www.amazon.co.jp/dp/B0CSDKW6DN
-  merchant: amazon
+  url: https://item.rakuten.co.jp/earfun/ra-hp200/
+  merchant: rakuten
   image: "https://thumbnail.image.rakuten.co.jp/@0_mall/earfun/cabinet/11055449/imgrc0095763400.jpg?_ex=400x400"
 japan:
   status: 発売済み

@@ -43,9 +43,9 @@ sources:
 alternatives:
   - name: バンダイ Tamagotchi Paradise Pink Land
     why: 国内正規品で、画面を見ながら世話をして育てる遊び方は同じ。スマホ連携やAI会話は無いが、国内の量販店で買え、すぐ遊べる。
-    url: https://item.rakuten.co.jp/edion/4582769733345/
+    url: https://item.rakuten.co.jp/cocos-life/4582769733345/
     merchant: rakuten
-    image: "https://thumbnail.image.rakuten.co.jp/@0_mall/edion/cabinet/goods/ll/img_345/4582769733345_1.jpg"
+    image: "https://thumbnail.image.rakuten.co.jp/@0_mall/cocos-life/cabinet/compass1759451158.jpg"
 faq:
 - q: Pollyはいくらですか
   a: Makuakeでは本体と保護ケースのセットが10,999円（税込）、ストラップ付きが12,288円（税込）の割引価格でした。一般販売予定価格は本体とケースで15,713円（税込）です。割引は11月24日10時までの設定で、掲載時点で受付が終わっている枠もあります。

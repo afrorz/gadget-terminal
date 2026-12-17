@@ -29,11 +29,11 @@ faq:
 - q: どのCPUソケットに対応していますか
   a: Intel LGA1851/1700/1200/115X、AMD AM5/AM4に対応します。AM5用にはコールドプレート位置を最適化するオフセットブラケットが付属します。
 alternatives:
-- name: DeepCool LS720 ブラック 水冷クーラー
-  why: 同じ360mm ARGB水冷クーラーで、国内で正規に流通しており保証・サポートも受けやすい。新興ブランドの流通不安を避けて同クラスの性能を今日から選べる。
-  url: https://item.rakuten.co.jp/freiheit-cars/ft-deep-2/
+- name: DeepCool LE360 V2 ブラック 水冷CPUクーラー
+  why: 同じ360mmラジエーター（120mmファン×3）の簡易水冷で、国内の家電量販店が扱うDeepCoolの製品。LGA1851/1700とAM5/AM4に対応し、新興ブランドの流通不安を避けて今日から選べる。
+  url: https://item.rakuten.co.jp/biccamera/4537694367189/
   merchant: rakuten
-  image: https://thumbnail.image.rakuten.co.jp/@0_mall/freiheit-cars/cabinet/pc2/deep-2-0.jpg?_ex=400x400
+  image: "https://thumbnail.image.rakuten.co.jp/@0_mall/biccamera/cabinet/product/12234/00000014079191_a01.jpg"
 sources:
 - title: XERON Launches NEX L360 ARGB AIO Liquid CPU Coolers at Gamescom 2026
   url: https://www.techpowerup.com/352052/xeron-launches-nex-l360-argb-aio-liquid-cpu-coolers-at-gamescom-2026

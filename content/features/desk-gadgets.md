@@ -66,8 +66,8 @@ products:
       Neoには、ページを切り替える2つのタッチ部分と、時計などを出す細長い表示部が付いています。ボタンを15個に増やした上位のMK.2もあります。
     url: https://www.elgato.com/jp/ja/p/stream-deck-neo-black
     rakuten:
-      url: https://item.rakuten.co.jp/r-kojima/0840440400578/
-      shop: コジマ楽天市場店
+      url: https://item.rakuten.co.jp/biccamera/0840440400578/
+      shop: 楽天ビック(ビックカメラ×楽天)
     source: https://www.elgato.com/jp/ja/p/stream-deck-neo-black
     availability: verified
   - name: MX Creative Console
@@ -173,8 +173,8 @@ products:
       ソニーのLSPX-S3が「静かな炎」なら、こちらは「音で踊る光」です。どちらも、机の上に光るものを1つ置きたいときの選択肢になります。
     url: https://www.balmuda.com/jp/speaker/
     rakuten:
-      url: https://item.rakuten.co.jp/a-price/4560330118234/
-      shop: XPRICE楽天市場店
+      url: https://item.rakuten.co.jp/plywood/14939014/
+      shop: plywood キッチン・インテリア雑貨
     source: https://www.balmuda.com/jp/speaker/
     availability: verified
 excluded:

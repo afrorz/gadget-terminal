@@ -44,9 +44,9 @@ sources:
 alternatives:
   - name: TAHORNG ORIPIA OP88（折りたたみ式88鍵MIDIキーボード）
     why: 折りたためる88鍵で、バッテリー内蔵・MIDI対応。国内の楽器店が扱っていて、今日から使える。
-    url: https://item.rakuten.co.jp/jeugia/10019188/
+    url: https://item.rakuten.co.jp/shimamuragakki/mt0133164/
     merchant: rakuten
-    image: "https://thumbnail.image.rakuten.co.jp/@0_mall/jeugia/cabinet/kumiyama/imgrc0075434945.jpg"
+    image: "https://thumbnail.image.rakuten.co.jp/@0_mall/shimamuragakki/cabinet/mt01331/mt0133164.jpg"
 faq:
 - q: Pliavoとは何ですか
   a: 7枚（84鍵）または5枚（60鍵）の板がつながった折りたたみ式の鍵盤です。内蔵音源128音色・リズム128種類、メトロノーム、外付けの小型スピーカーを備え、単体で演奏できます。USBとBluetoothのMIDIにも対応します。

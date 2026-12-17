@@ -46,9 +46,9 @@ sources:
 alternatives:
   - name: HOTO 精密ドライバーキット Pro（48種ビット・LED付き）
     why: 国内の販売店で買える電動の精密ドライバー。USB-C充電で、ビットは自分で選ぶ従来の使い方。国内保証の有無は店頭の表記で確認したい。
-    url: https://item.rakuten.co.jp/saedaonline/4582607129064/
+    url: https://item.rakuten.co.jp/atamira/hfe0002gl/
     merchant: rakuten
-    image: "https://thumbnail.image.rakuten.co.jp/@0_mall/saedaonline/cabinet/03076076/4582607129064_1.jpg"
+    image: "https://thumbnail.image.rakuten.co.jp/@0_mall/atamira/cabinet/hoto/hfe0002gl.jpg"
 faq:
 - q: Arrowspace S1とは何ですか
   a: 後端のHDカメラでネジ頭を撮影し、AIがドライブ形式とサイズを判定する精密電動ドライバーです。結果はスマートケースに送られ、合うビットのスロットが光ります。トルクは1〜10kgf·cmの範囲で、自動設定もできます。

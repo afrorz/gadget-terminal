@@ -51,9 +51,9 @@ gear:
   image: "https://thumbnail.image.rakuten.co.jp/@0_mall/biccamera/cabinet/product/11103/00000013587022_a01.jpg"
 - name: "エレコム LANケーブル CAT6A 3m 爪折れ防止 LD-GPAT/BK3/RS"
   why: "背面に10GbEポートがある。10Gbpsに対応するCAT6A以上のLANケーブルなら、ネットワーク側の帯域を使い切れる"
-  url: https://item.rakuten.co.jp/elecom/4549550278591/
+  url: https://item.rakuten.co.jp/ec-current/4549550278591/
   merchant: rakuten
-  image: "https://thumbnail.image.rakuten.co.jp/@0_mall/elecom/cabinet/s500_25/ld-gpatbk3rs_03r.jpg"
+  image: "https://thumbnail.image.rakuten.co.jp/@0_mall/ec-current/cabinet/9083/4549550278591.jpg"
 - name: "UGREEN HDMI 2.1 ケーブル 8K 48Gbps 1m"
   why: "背面のHDMI 2.1で高解像度のモニターをつなぐ。48Gbps対応のケーブルなら、帯域が足りなくなる心配がない"
   url: https://item.rakuten.co.jp/ugreen-gear/40178/

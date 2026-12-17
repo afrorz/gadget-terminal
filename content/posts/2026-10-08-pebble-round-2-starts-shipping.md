@@ -22,9 +22,9 @@ giteki:
 alternatives:
 - name: ガーミン Instinct E 40mm
   why: Pebbleと同じく、見やすいモノクロ表示の丸型で電池持ちを重視した腕時計。ガーミンの国内正規品で、今日から国内で買える。
-  url: https://item.rakuten.co.jp/biccamera/0753759345136/
+  url: https://item.rakuten.co.jp/garmin/010-02932-12/
   merchant: rakuten
-  image: "https://thumbnail.image.rakuten.co.jp/@0_mall/biccamera/cabinet/product/11372/00000013778340_a01.jpg"
+  image: "https://thumbnail.image.rakuten.co.jp/@0_mall/garmin/cabinet/newlp/12911483/13127416/imgrc0133548106.jpg"
 - name: Amazfit Active Max
   why: 丸型の画面で、公式の表示では電池が最大25日間もつ。日本正規代理店が扱い、Pebbleより安く今日から買える。
   url: https://item.rakuten.co.jp/jism/6972596109624-51-57518-n/

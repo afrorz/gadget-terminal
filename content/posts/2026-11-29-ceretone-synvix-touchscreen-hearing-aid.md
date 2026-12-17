@@ -48,9 +48,9 @@ sources:
 alternatives:
   - name: シャープ メディカルリスニングプラグ MH-L1
     why: 国内で売られている耳あな型の補聴器（軽度〜中等度難聴向け）。ハンズフリー通話にも対応し、国内の販売店で相談できる。
-    url: https://item.rakuten.co.jp/r-kojima/4974019190099/
+    url: https://item.rakuten.co.jp/ec-current/4974019190099/
     merchant: rakuten
-    image: "https://thumbnail.image.rakuten.co.jp/@0_mall/r-kojima/cabinet/n0000000444/4974019190099_1.jpg"
+    image: "https://thumbnail.image.rakuten.co.jp/@0_mall/ec-current/cabinet/9019/4974019190099.jpg"
 faq:
 - q: Ceretone Synvixとは何ですか
   a: 米国のCeretoneが出した、耳あな型の充電式補聴器です。画面付きの充電ケースで音量と聞こえ方のモードを切り替え、Bluetooth 5.3で通話と音楽に対応します。

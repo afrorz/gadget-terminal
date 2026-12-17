@@ -38,9 +38,9 @@ sources:
 alternatives:
   - name: Sony WH-1000XM6
     why: 国内正規流通のノイズキャンセリング対応ワイヤレスヘッドホン。技適取得済みで、国内保証も受けられる。
-    url: https://item.rakuten.co.jp/a-price/4548736162600/
+    url: https://item.rakuten.co.jp/try3/4548736162600/
     merchant: rakuten
-    image: "https://thumbnail.image.rakuten.co.jp/@0_mall/a-price/cabinet/pics/1039/4548736162600.jpg"
+    image: "https://thumbnail.image.rakuten.co.jp/@0_mall/try3/cabinet/11147956/12526520/4548736162600.jpg"
 faq:
 - q: Tacit Founder Editionとは何ですか
   a: 口パクした言葉を文字にするヘッドホンです。イヤーカップ内の電波センサーが舌・唇・顎の動きを読み取り、スマホやパソコンへテキスト、AIへの指示、コマンドとして送ります。通常のヘッドホンとしても使えます。

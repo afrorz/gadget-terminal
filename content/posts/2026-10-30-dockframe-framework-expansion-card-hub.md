@@ -36,11 +36,11 @@ sources:
   url: https://liliputing.com/intel-moon-lake-could-replace-intel-n100-n150-crowdfunding-begins-for-a-usb-dock-made-of-framework-expansion-cards-and-tuxedo-launches-a-linux-mini-pc-with-intel-panther-lake-liliputing-news-roundu/
   publisher: Liliputing
 alternatives:
-  - name: UGREEN Revodok 10-in-1 USB-Cドッキングステーション
-    why: HDMI2系統・LAN・100W PD給電まで入った10ポートの国内流通品。拡張カードを持っていなくても、机の上のポートを今日から増やせる。
-    url: https://item.rakuten.co.jp/ugreen-gear/45366/
+  - name: UGREEN Revodok Pro 9-in-1 USB-Cハブ
+    why: 4K@60HzのHDMI出力・1GbpsのLAN・100WのPD給電・SDカードスロットを1つにまとめた国内流通品で、UGREENの楽天公式店から買える。拡張カードを持っていなくても、机の上のポートを今日から増やせる。
+    url: https://item.rakuten.co.jp/ugreen-gear/15532/
     merchant: rakuten
-    image: "https://thumbnail.image.rakuten.co.jp/@0_mall/ugreen-gear/cabinet/10122288/45366.jpg"
+    image: "https://thumbnail.image.rakuten.co.jp/@0_mall/ugreen-gear/cabinet/10470932/10482044/15532.jpg"
 faq:
 - q: DockFrameはいくらですか
   a: Crowd Supplyの支援価格は119〜399ドルです（2026年10月30日時点）。ハブとミニハブカードの組は219ドル、ハブと3種のツールカードは369ドル、全部入りは399ドルで、いずれも送料込みと案内されています。

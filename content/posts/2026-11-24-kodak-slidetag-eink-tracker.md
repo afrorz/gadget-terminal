@@ -51,12 +51,6 @@ sources:
 - title: Kodak Slide Tag is a tiny color e-ink photo frame that doubles as a tracker
   url: https://www.gizmochina.com/2026/11/23/kodak-slide-tag-color-e-ink-photo-frame/
   publisher: Gizmochina
-alternatives:
-  - name: Chipolo ONE Point（Google「デバイスを探す」対応）
-    why: 国内のAmazonで買える、Androidの「デバイスを探す」に対応した鍵向けのタグ。画面は無いが、紛失防止の役目は今日から使える。Amazonの商品ページではAndroid専用と表記されている。
-    url: https://www.amazon.co.jp/dp/B0C4W2VGTX
-    merchant: amazon
-    image: "https://chipolo.net/assets/uploads/images/_1200x630_crop_center-center_82_none/ONE_Point_1pack.png?mtime=1683707725"
 faq:
 - q: Kodak SlideTagはいくらですか
   a: 国内では単品6,400円、全8種セット51,200円です（SAEDA、掲載時点）。海外の公式ストアのブラインドボックスは1個34.99ドルです。8種類が1個ずつ入った全種セットは280ドルで、1個ずつ買った場合と同額です。

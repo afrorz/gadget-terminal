@@ -56,12 +56,6 @@ faq:
   a: プロセッサ（AMD Ryzen AI Z2 Extreme）、メモリ（24GB）、ストレージ（1TB SSD）は共通。X20は7.4型・120Hz・ピーク輝度1,400ニトのOLEDディスプレイ、TMR（トンネル磁気抵抗）方式のジョイスティック、4方向/8方向を切り替えられるD-padなど、外装と入力系だけを強化した限定モデル。
 - q: いつ発売されますか
   a: 日本では2026年10月16日に発売された。米国は2026年10月15日。
-alternatives:
-- name: ASUS ROG Ally X（現行モデル・国内正規品）
-  why: X20と同じRyzen AI Z2 Extreme・24GB RAM・1TB SSD構成の前モデルを、国内正規品として今すぐ購入できる。OLED化前の液晶パネルだが、処理性能自体はX20と共通。
-  url: https://www.amazon.co.jp/ASUS-%E3%82%B2%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0PC-%E3%83%AA%E3%83%95%E3%83%AC%E3%83%83%E3%82%B7%E3%83%A5%E3%83%AC%E3%83%BC%E3%83%88120Hz-Windows11-RC72LA-Z1E24G1T/dp/B0D7M6KHS6
-  merchant: amazon
-  image: "https://thumbnail.image.rakuten.co.jp/@0_mall/e-cutestyle/cabinet/img048/p000000876021_1.jpg?_ex=400x400"
 images:
 - url: https://dlcdnwebimgs.asus.com/files/media/202607/e671a4a7-3325-4a83-9fbe-e1c7792b6a02/v1/images/large/1x/kv_xbox_ally_standalone.png
   caption: 本体前面。画面はROG20周年記念のブートスクリーンを表示
@@ -113,4 +107,4 @@ X20最大の変更点は、アナログスティックをポテンショメー�
 
 無線機能（Wi-Fi・Bluetooth）を積むハンドヘルドPCだが、ASUS JAPANが正規ルートで国内販売することが既に発表されているため、技適を含む国内基準への対応は発売までに整うとみられる。並行輸入品ではなく国内正規品を待てる状況にある点は、他の海外クラファン系ガジェットとは事情が異なる。
 
-**今すぐ触りたい場合は、処理性能が共通の現行「ROG Ally X」が選択肢になる。** OLED化前の液晶モデルだが、CPU・メモリ・ストレージはX20と同一構成で、国内正規品として既に流通している。X20の10月発売を待てるかどうかが判断の分かれ目になるだろう。
+**今すぐ触りたい場合は、処理性能が共通の現行「ROG Ally X」が選択肢になる。** OLED化前の液晶モデルだが、CPU・メモリ・ストレージはX20と同一構成で、国内正規品として流通していた。ただし2026年12月時点では、Amazonと楽天市場で新品の取り扱いが見当たらない。X20の10月発売を待てるかどうかが判断の分かれ目になるだろう。

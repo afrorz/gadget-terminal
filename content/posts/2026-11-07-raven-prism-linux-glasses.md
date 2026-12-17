@@ -42,10 +42,10 @@ sources:
   publisher: New Atlas
 alternatives:
   - name: XREAL 1S（One S）
-    why: Linux内蔵ではなくPC・スマホにつないで映すARグラスだが、視界に大きな画面を出す用途は今日から使える。公式の楽天市場店で買える国内正規品。
-    url: https://item.rakuten.co.jp/xreal/6976143801818/
+    why: Linux内蔵ではなくPC・スマホにつないで映すARグラスだが、視界に大きな画面を出す用途は今日から使える。楽天市場で買える国内正規品。
+    url: https://item.rakuten.co.jp/e-cutestyle/p000000930112/
     merchant: rakuten
-    image: "https://thumbnail.image.rakuten.co.jp/@0_mall/xreal/cabinet/1s/6976143801818-thum.jpg"
+    image: "https://thumbnail.image.rakuten.co.jp/@0_mall/ida-online/cabinet/gps28/x1113.jpg"
 faq:
 - q: いくらですか
   a: メガネ本体のRaven Prism 1は1,499ドルです。予約金は返金可能な49ドルで、残りは出荷前に支払います（公式の予約ページ、掲載時点）。

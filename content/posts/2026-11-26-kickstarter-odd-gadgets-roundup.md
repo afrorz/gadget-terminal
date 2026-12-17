@@ -48,9 +48,9 @@ faq:
 alternatives:
   - name: TAHORNG ORIPIA OP88（折りたたみ式88鍵MIDIキーボード）
     why: 折りたためる88鍵で、バッテリー内蔵・MIDI対応。国内の楽器店が扱っていて、今日から使える。
-    url: https://item.rakuten.co.jp/jeugia/10019188/
+    url: https://item.rakuten.co.jp/shimamuragakki/mt0133164/
     merchant: rakuten
-    image: "https://thumbnail.image.rakuten.co.jp/@0_mall/jeugia/cabinet/kumiyama/imgrc0075434945.jpg"
+    image: "https://thumbnail.image.rakuten.co.jp/@0_mall/shimamuragakki/cabinet/mt01331/mt0133164.jpg"
   - name: Bluetooth受話器（レトロ電話型・tecc-kuroden02）
     why: 昔の電話機の受話器の形をしたBluetooth受話器。電話機を用意しなくても、スマホやパソコンの通話を受話器で受けられる。国内の楽天市場で売られていて、今日から使える。
     url: https://item.rakuten.co.jp/seven-eight/tecc-kuroden02/

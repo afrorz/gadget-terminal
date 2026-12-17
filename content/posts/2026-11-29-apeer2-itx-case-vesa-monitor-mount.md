@@ -43,9 +43,9 @@ sources:
 alternatives:
   - name: Fractal Design Terra（Mini-ITXケース）
     why: アルミと木材のMini-ITXケース。モニター一体型ではないが、小型のまま自作でき、国内正規代理店の保証が付く。
-    url: https://item.rakuten.co.jp/ark/cs8273/
+    url: https://item.rakuten.co.jp/shoptsukumo/1545892013/
     merchant: rakuten
-    image: "https://thumbnail.image.rakuten.co.jp/@0_mall/ark/cabinet/product/cs8273_1.jpg"
+    image: "https://thumbnail.image.rakuten.co.jp/@0_mall/shoptsukumo/cabinet/pc9/4537694302722_1.jpg"
 faq:
 - q: Apeer2のITXケースとは何ですか
   a: Mini-ITX規格のアルミ製PCケースです。VESAマウントの拡張でモニターを筐体の前面に取り付ける設計で、モニターの高さ・傾き・縦向きに対応します。

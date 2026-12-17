@@ -50,12 +50,6 @@ sources:
 - title: The $179 Magic Screen gives any MacBook a touchscreen with stylus support
   url: https://www.yankodesign.com/2026/11/09/the-179-magic-screen-gives-any-macbook-a-touchscreen-with-stylus-support/
   publisher: Yanko Design
-alternatives:
-  - name: Wacom One 12
-    why: 国内の正規流通品で、ペン入力に特化した11.6型の液晶ペンタブレット。MacBookに有線でつなぎ、今日から絵を描ける。画面タッチではなくペンが主役。
-    url: https://item.rakuten.co.jp/biccamera/4949268707299/
-    merchant: rakuten
-    image: "https://thumbnail.image.rakuten.co.jp/@0_mall/biccamera/cabinet/product/8607/00000011899688_a01.jpg"
 faq:
 - q: いくらですか
   a: 公式サイトの掲載時点で、ペン付きの予約割引価格は179ドルです。公式ページは、通常価格より25%（60ドル）安いと案内しています。

@@ -48,11 +48,6 @@ faq:
   - q: "いちばん安いのはどれですか"
     a: "ANBERNIC RG 35で、海外の公式ストアで37.99ドル、日本語公式ストアで6,299円(送料別)でした(いずれも掲載時点)。3.5型の縦型レトロ機で、Wi-Fiは外付けのモジュールで足す設計です。"
 alternatives:
-  - name: ASUS ROG Ally X（現行モデル・国内正規品）
-    why: ROG Xbox Ally X20と同じRyzen AI Z2 Extreme・24GB RAM・1TB SSD構成の前モデルを、国内正規品として買える。画面はOLED化前の液晶だが、処理性能はX20と共通。
-    url: https://www.amazon.co.jp/ASUS-%E3%82%B2%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0PC-%E3%83%AA%E3%83%95%E3%83%AC%E3%83%83%E3%82%B7%E3%83%A5%E3%83%AC%E3%83%BC%E3%83%88120Hz-Windows11-RC72LA-Z1E24G1T/dp/B0D7M6KHS6
-    merchant: amazon
-    image: "https://thumbnail.image.rakuten.co.jp/@0_mall/e-cutestyle/cabinet/img048/p000000876021_1.jpg?_ex=400x400"
   - name: Anbernic RG35XXSP Flip 携帯型ゲーム機
     why: 3.5インチ画面の折りたたみ式で、日本語対応を掲げて国内の楽天ショップから買える。Wi-Fi・Bluetooth付きで、輸入の手間が要らない。海外のレトロ機の発売や日本上陸を待たずに試せる。
     url: https://item.rakuten.co.jp/netclickstore-r/4950537464431/
@@ -275,6 +270,6 @@ PCのゲームを手で持って遊ぶための機種で、価格は19機種の�
 
 **ほかの機種は無線を内蔵し、技適は確認できていない。** RG SP、RG 55G1、Odin 3 Portal、ARC X1、KONKR Pocket Block、Miyoo Mini Plus V2、Pocket Duo Lite、Legion C700、Mecha Cometは、Wi-FiやBluetoothを積むが、掲載時点で技適を確認できていない。RG DDSとYoniq Duoは無線の仕様そのものが未発表で、GameStation Retro GoはBluetoothの有無が確認できていない。エミュレーターのゲームは無線を切っても遊べるので、技適が確認できるまでは本体だけで遊ぶ使い方になる。Legion C700はクラウドやPCから映像を受けて遊ぶ機種なので、無線を切ると使い道がほぼ無くなる。
 
-**国内ですぐ試せる代わりもある。** ROG Xbox Ally X20と同じ中身の前モデル「ROG Ally X」は国内正規品として買える。レトロ機なら、日本語対応を掲げて国内の楽天ショップで売られている「RG35XXSP Flip」がある。
+**国内ですぐ試せる代わりもある。** ROG Xbox Ally X20と同じ中身の前モデル「ROG Ally X」は国内正規品として売られていたが、2026年12月時点ではAmazonと楽天市場で新品の取り扱いが見当たらない。レトロ機なら、日本語対応を掲げて国内の楽天ショップで売られている「RG35XXSP Flip」がある。
 
 19機種の続報(国内での発売、技適の取得、価格や出荷の変更)は、それぞれの個別記事に追記していく。

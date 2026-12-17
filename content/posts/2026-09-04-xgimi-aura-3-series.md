@@ -45,11 +45,11 @@ faq:
 - q: 技適は取得していますか
   a: 掲載時点で確認できていません。Wi-Fi・Bluetoothを内蔵するGoogle TV搭載機のため、国内で使うには技術基準適合証明(技適)が別途必要になります。
 alternatives:
-- name: XGIMI HORIZON Pro 4Kプロジェクター(Amazon.co.jp・XGIMI公式ストア)
-  why: 同じXGIMIブランドで国内の正規代理店(XGIMI-STORE)が販売しており、技適を含め国内向けに整った状態で今日購入できる。AURA 3のような超短焦点ではなく通常投影距離の機種だが、Google TV・Harman Kardonスピーカー・4K対応など基本コンセプトは共通する。
-  url: https://www.amazon.co.jp/dp/B095CF4LKV
-  merchant: amazon
-  image: "https://thumbnail.image.rakuten.co.jp/@0_mall/xgimi-store/cabinet/10953583/13834345/imgrc0108649458.jpg?_ex=400x400"
+- name: XGIMI HORIZON Pro 4Kプロジェクター（XK03H）
+  why: 同じXGIMIの4K対応ホームプロジェクターで、国内の家電量販店から今日購入できる。AURA 3のような超短焦点ではなく、通常の投影距離で使う機種。自動台形補正に対応する。
+  url: https://item.rakuten.co.jp/biccamera/6935670500168/
+  merchant: rakuten
+  image: "https://thumbnail.image.rakuten.co.jp/@0_mall/biccamera/cabinet/product/6610/00000009388835_a01.jpg"
 clips:
 - file: xgimi-aura-3-series/top.mp4
   caption: "本体の天面に触れると、投写部がせり上がる"

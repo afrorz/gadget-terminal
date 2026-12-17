@@ -60,11 +60,11 @@ buy:
   giteki: 未取得
   note: 日本への発送可否・送料・関税は購入手続きで確認が要る。保証は海外販売元の扱い。
 alternatives:
-  - name: Beelink MINI-S13 Pro（Intel N150、16GB+512GB、2.5GbE×2）
-    why: 同じくデュアル2.5GbEを持つ小型ミニPCで、国内の販売店から買える。CPUはN150で、Core 3 304とは別系統。
-    url: https://item.rakuten.co.jp/gadgetgarden/gr-e9g520nj36/
+  - name: GMKtec G3 Plus（Intel N150）
+    why: N150を載せた小型ミニPCで、GMKtecの楽天公式店から今日買える。CPUはCore 3 304とは別系統。
+    url: https://item.rakuten.co.jp/gmktecdirect/g3plus/
     merchant: rakuten
-    image: "https://thumbnail.image.rakuten.co.jp/@0_mall/gadgetgarden/cabinet/g/30/e9g520nj36-2.jpg"
+    image: "https://thumbnail.image.rakuten.co.jp/@0_mall/gmktecdirect/cabinet/10489774/14292248/g3plus_main3.jpg"
 faq:
 - q: Elite Mini M2 Slim-304はいくらですか
   a: 公式ストアの価格は、8GB+256GB版が399ドル（通常499ドル）、12GB+256GB版が423ドル（通常529ドル）、16GB+512GB版が503ドル（通常629ドル）です（2026年10月22日時点）。

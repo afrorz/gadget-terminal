@@ -26,9 +26,9 @@ x_hook: ChromebookでもWindowsノートでもない「Googlebook」という新
 alternatives:
 - name: Lenovo Chromebook Plus Gen10 14型
   why: ChromeOSを積む14型ノートPC。国内サポート付きで家電量販店から買える。Googlebookが日本で出るまでの代わりに。
-  url: https://item.rakuten.co.jp/yamada-denki/9420317019/
+  url: https://item.rakuten.co.jp/biccamera/4582764992082/
   merchant: rakuten
-  image: "https://thumbnail.image.rakuten.co.jp/@0_mall/yamada-denki/cabinet/a07000451/9420317019.jpg"
+  image: "https://thumbnail.image.rakuten.co.jp/@0_mall/biccamera/cabinet/product/13362/00000014216705_a01.jpg"
 faq:
   - q: 日本で買えますか
     a: 掲載時点で発表されているのは米国・英国・アイルランド・フランス・ドイツ・オーストラリアでの発売のみです。日本展開の発表は確認できていません。

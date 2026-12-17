@@ -42,9 +42,9 @@ origin: SZX 深圳
 alternatives:
   - name: ASUS ROG Flow Z13 (2025) GZ302EA-AI916C
     why: 同じRyzen AI Max+系の2-in-1で、国内の販売店から買える。メモリは32GBで、大きなAIモデルをローカルで動かす用途にはSuper X Proに及ばない。
-    url: https://item.rakuten.co.jp/rikusyouya/asus-gz302ea-ai916c/
+    url: https://item.rakuten.co.jp/r-kojima/0197105877160/
     merchant: rakuten
-    image: "https://thumbnail.image.rakuten.co.jp/@0_mall/rikusyouya/cabinet/itemimage/23c7badb624.jpg"
+    image: "https://thumbnail.image.rakuten.co.jp/@0_mall/r-kojima/cabinet/n0000001358/0197105877160_1.jpg"
     picked: 2026-11-15
 faq:
 - q: Super X Proはいくらですか

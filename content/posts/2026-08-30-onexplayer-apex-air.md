@@ -51,12 +51,6 @@ faq:
   a: 海外公式ストアの掲載価格は1,839ドルでした(公開時点)。国内版は税込298,000円です(2026年10月7日確認)。
 - q: MSI Claw 8 EX AI+とどちらが良いですか
   a: 同じIntel Arc G3 Extremeを搭載する競合機で、価格は1,799ドルとやや安く、重量も785gと軽量です。一方APEX AirはMini SSDスロットとmicroSDスロットを備え、最大2TBまでストレージを拡張できる点が異なります。
-alternatives:
-- name: ASUS ROG Ally X(Amazon.co.jp)
-  why: 技適取得済みの国内正規品で在庫があれば今日から購入できる。Intel Arc G3 Extremeほどの新しさはないが、7インチ・120Hzのゲーミングハンドヘルドとして国内サポート付きですぐ試せる。
-  url: https://www.amazon.co.jp/ASUS-%E3%82%B2%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0PC-%E3%83%AA%E3%83%95%E3%83%AC%E3%83%83%E3%82%B7%E3%83%A5%E3%83%AC%E3%83%BC%E3%83%88120Hz-Windows11-RC72LA-Z1E24G1T/dp/B0D7M6KHS6
-  merchant: amazon
-  image: "https://thumbnail.image.rakuten.co.jp/@0_mall/e-cutestyle/cabinet/img048/p000000876021_1.jpg?_ex=400x400"
 sources:
 - title: New OneXPlayer gaming handheld launches with Intel Arc G3 Extreme and 32GB RAM
   url: https://www.notebookcheck.net/New-OneXPlayer-gaming-handheld-launches-with-Intel-Arc-G3-Extreme-and-32GB-RAM.1382721.0.html
@@ -90,4 +84,4 @@ sources:
 
 **技適とWi-Fi/Bluetooth。** 海外発送のゲーミングハンドヘルドを国内で使う場合、無線機能(Wi-Fi・Bluetooth)を使うには技適の取得が前提になる。ONEXPLAYERの過去モデルは国内の並行輸入や代理店経由で入手できたケースがあるが、APEX Airの技適取得状況は参照した情報だけでは確認できない。価格はドル建てで、為替による円換算額の変動もある。
 
-**代替としてのASUS ROG Ally X。** 同じ7インチ級・120Hz以上のゲーミングハンドヘルドで技適取得済みの国内正規品を今すぐ試したい場合は、下記のROG Ally Xが選択肢になる。Intel Arc G3 Extremeほどの新しい処理性能ではないが、国内サポートと保証がある点はメリットだ。
+**代替としてのASUS ROG Ally X。** 同じ7インチ級・120Hz以上のゲーミングハンドヘルドで技適取得済みの国内正規品を今すぐ試したい場合は、ROG Ally Xが選択肢になる。Intel Arc G3 Extremeほどの新しい処理性能ではないが、国内サポートと保証がある点はメリットだ。ただし2026年12月時点では、Amazonと楽天市場で新品の取り扱いが見当たらない。
