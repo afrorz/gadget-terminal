@@ -56,6 +56,14 @@ sources:
   - title: "WLV-01: A Modular Digital Camera Made to Be Hacked"
     url: https://www.kickstarter.com/projects/malcolmjay/wlv-01-a-modular-digital-camera-made-to-be-hacked
     publisher: Kickstarter
+modified: 2026-12-18
+videos_after:
+  - id: TAj-ac0SMrw
+    title: "WLV-01: A Modular Digital Camera Made to Be Hacked"
+    channel: "INNOVATIONS - INVENTIONS - DEVELOPMENTS"
+    published: 2026-09-11
+    added: 2026-12-18
+    note: "開発者による製品紹介。実機の映像を含む動画（英語）"
 ---
 
 写真家でDIY愛好家のMalcolm-Jamal Wilson氏が、Raspberry Pi 5を内蔵したフルモジュラー式のハッカブルカメラ「WLV-01」をKickstarterで公開した。CNX Softwareによれば、本体は2025年11月から既に個人販売されている実績のある製品で、プロトタイプではないという。Kickstarterの公開データでは、目標額はUSD換算で1万730ドル、掲載時点で支援者54人から約3万9751ドル(USD換算、達成率370%)を集めており、募集は現地時間2026年10月1日23時59分(日本時間2026年10月2日0時59分)まで続く。**クラウドファンディングであり、まだ製品ではない。**

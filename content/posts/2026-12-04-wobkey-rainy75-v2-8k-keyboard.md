@@ -10,7 +10,6 @@ x_hook: |
 keyword: Rainy 75 V2
 category: pc
 date: 2026-12-04
-modified: 2026-12-04
 kicker: Rainy 75の後継「Rainy 75 V2」がKickstarterで募集中。有線も2.4GHz無線も8,000Hz、電池は1万mAhで、前側の高さ17.4mmの75%アルミキーボードが99ドルから。日本ではKIBUがMakuakeで日本語配列版を出す予定を告知している。
 tags:
 - WOBKEY
@@ -66,6 +65,20 @@ faq:
   a: V2は総務省のデータベースで確認できませんでした。型番が公開されておらず、取得していないと断定するものではありません。国内向けのMakuake版が出る際に確認が要ります。
 - q: いつ届きますか
   a: Kickstarterの予定は2027年1月（99〜115ドルの枠）と2月です。クラウドファンディングの納期は予定で、遅れることがあります。
+modified: 2026-12-18
+videos_after:
+  - id: UCCsulLH7Pw
+    title: "Wobkey Rainy 75 V2 (Unboxing and Early Review)"
+    channel: "Cameron Dougherty Tech"
+    published: 2026-11-17
+    added: 2026-12-18
+    note: "個人の YouTuber による実機の開封と first impressions（英語）"
+  - id: uQJp3uHfWrM
+    title: "【待望のWOBKEY Rainy75 V2レビュー】美しいデザインと極上の打鍵感！カスタマイズ性も大幅に向上した実力はいかに!?"
+    channel: "MAST DESIGN / マストデザイン"
+    published: 2026-12-06
+    added: 2026-12-18
+    note: "日本語の YouTuber による実機のレビュー"
 ---
 
 WOBKEYのアルミ製75%メカニカルキーボード「Rainy 75」の後継、**Rainy 75 V2**がKickstarterで募集中だ。2026年12月4日午前4時台（JST）の時点で調達額は647,066ドル、支援者4,069人、目標は1万ドル。締切は2027年1月6日。**まだ製品ではなく、出資は購入ではない**。納期は予定で、遅れや仕様変更がありうる。
