@@ -6,10 +6,10 @@
 
 ## 未処理
 
-- https://www.makuake.com/project/wyndme/
 
 ## 処理済み
 
+- 2026-12-18 https://www.makuake.com/project/wyndme/ → content/posts/2026-12-18-wyndme-o1-pro-ai-robot-makuake.md
 - 2026-11-13 https://www.kickstarter.com/projects/loda/slashvibe → content/posts/2026-11-13-slashvibe-ai-agent-desk-controller.md
 - 2026-11-08 https://9to5toys.com/2026/11/05/sony-revives-80s-style-new-wired-mdr-3r-usb-retro-headphones/ → content/posts/2026-11-08-sony-mdr-3r-usb-c-walkman-headphones.md
 - 2026-11-08 https://temple.com/ → content/posts/2026-11-08-temple-brainflow-temple-wearable.md
