@@ -1,10 +1,10 @@
 ---
 title: Razer「Hammerhead V3 Chroma」、ANCと両耳RGBを載せたUSB-C有線ゲーミングイヤホン、79.99ドル
 slug: razer-hammerhead-v3-chroma
-seo_title: Razer Hammerhead V3 Chromaは79.99ドル
+seo_title: Razer Hammerhead V3 Chroma、日本価格は14,280円
 x_hook: |
   有線なのに、ノイズキャンセリングが付いたイヤホン。
-  Razerの「Hammerhead V3 Chroma」はUSB-C直結の有線で、両耳がRGBで光る。米国価格は79.99ドル（約1.2万円）。
+  Razerの「Hammerhead V3 Chroma」が、日本公式サイトで14,280円で買えるようになった。USB-C直結で、両耳がRGBで光る。
   ・11mmと6mmのデュアルドライバー
   ・ゲーム機の端に沿う90度コネクター
 keyword: Hammerhead V3 Chroma
@@ -58,13 +58,25 @@ alternatives:
     url: https://item.rakuten.co.jp/e-earphone/4571585649879/
     merchant: rakuten
     image: "https://thumbnail.image.rakuten.co.jp/@0_mall/e-earphone/cabinet/razer/4571585649879-01.jpg"
+japan:
+  status: 発売済み
+  checked: 2026-12-18
+  summary: Razerの日本公式サイト（razer.com/jp-jp）で14,280円で販売されている（2026年12月18日確認。無料配送の案内は12月25〜29日お届け）。国内の大手家電店の楽天店でも取り扱いの掲載がある。USB-C接続の有線イヤホンで無線機能は無く、技適は対象外。
+  buy:
+  - name: Razer 日本公式サイト
+    url: https://www.razer.com/jp-jp/mobile-earphones/razer-hammerhead-v3-chroma/buy
+    price: 14,280円（掲載時点）
+    giteki: 対象外
+  source:
+    title: Razer Hammerhead V3 Chroma（Razer Japan公式）
+    url: https://www.razer.com/jp-jp/mobile-earphones/razer-hammerhead-v3-chroma
 faq:
 - q: いくらですか
   a: 米国で79.99ドル、英国で79.99ポンド、欧州で89.99ユーロです（Notebookcheck、掲載時点）。
 - q: ノイズキャンセリングはどんな方式ですか
   a: Razerの発表ではフィードフォワードANCです。性能の数値は公表されていません。
 - q: 日本で買えますか
-  a: Notebookcheckは日本での発売を12月、価格を14,280円と伝えています。Razerの公式発表文には日本の価格が書かれておらず、確認できたのはこの1媒体だけです。
+  a: 買えます。Razerの日本公式サイトで14,280円（2026年12月18日確認、掲載時点）で販売されています。
 - q: 技適は必要ですか
   a: 無線機能の無いUSB-C有線イヤホンなので、技適の対象外です。
 ---
