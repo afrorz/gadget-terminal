@@ -1,11 +1,12 @@
 ---
 title: Insta360「Toast」は3.7インチの色つき電子ペーパー写真立て、厚さ5.25mm・43gで1回の充電が最長195日
 slug: insta360-toast-color-epaper-photo-frame
-seo_title: Insta360 Toast、カラー電子ペーパーの写真立て
+seo_title: Insta360 Toast、国内は12月1日発売・13,400円
 x_hook: |
   Insta360が、今度は写真を「撮らない」機械を作った。
   「Insta360 Toast」は3.7インチのカラー電子ペーパーで写真を1枚ずつ見せる。厚さ5.25mm、43g。
   ・本体に30枚、クラウドに200枚
+  ・日本では12月1日発売、13,400円（税込）
   ・充電は最長195日に1回
 keyword: Insta360 Toast
 category: weird
@@ -22,6 +23,18 @@ giteki:
   checked: 2026-11-21
   radio: Bluetooth / Wi-Fi（アプリ連携）
   note: 国内向けの型番・技適番号は公表されていない
+japan:
+  status: 発売済み
+  checked: 2026-12-18
+  summary: Insta360 Japan株式会社が2026年12月1日に国内発売した。価格は13,400円(税込)で、Insta360 Japanの公式ページから買える。技適は総務省のデータベースで「Toast」に結びつく登録を特定できておらず、確認できていない。国内の販売元が売る製品だが、電波を出す製品なので技適の番号は公式の表記を待ちたい。
+  buy:
+  - name: Insta360 Japan公式ストア(Insta360 Toast)
+    url: https://www.insta360.com/jp/product/insta360-toast
+    price: 13,400円(税込、掲載時点)
+    giteki: 国内正規
+  source:
+    title: Impress Watch(Insta360 Japanの発売ニュース)
+    url: https://dc.watch.impress.co.jp/docs/news/2161245.html
 images:
 - url: "https://wassets.insta360.com/www/802318f93b664002a9576b3e74ad647d/toast-acc-eink-display-pc-EN.jpg"
   caption: 本体の正面。縦長の白い枠に3.7インチのカラー電子ペーパーが入り、右側面にボタンが2つある
@@ -52,7 +65,7 @@ faq:
 - q: 電池はどれくらい持ちますか
   a: 公式は最長195日としています。条件は、25℃前後で1日1回の画像更新、2週間に1回のアプリ接続です。実際の持ちは使い方で変わります。
 - q: 日本で買えますか
-  a: 掲載時点で、日本での価格と発売日は確認できていません。国内で同じ種類の製品を今すぐ使いたい場合は、SwitchBotのアートキャンバス2などが選択肢です。
+  a: 買えます。Insta360 Japan株式会社が2026年12月1日に13,400円（税込）で発売しました（12月18日確認）。本文は公開時点の記録で、そのときは国内の価格と発売日を確認できていませんでした。据え置きで使うならSwitchBotのアートキャンバス2も選択肢です。
 - q: 技適は取得していますか
   a: 掲載時点で確認できていません。アプリとの接続に無線を使うため、国内で使う製品には技適が必要です。
 ---

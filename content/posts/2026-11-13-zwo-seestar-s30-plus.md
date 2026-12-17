@@ -6,7 +6,7 @@ x_hook: |
   星空の撮影は、望遠鏡を組み立てるところから始まらなくなった。
   ZWOの「Seestar S30 Plus」は、望遠と広角の2つのカメラを載せた1.65kgのスマート望遠鏡。スマホで目標を選べば自動で導入して追尾する。
   ・海外価格は499ドル（約7万7千円）
-  ・日本ではビクセンが販売を決定
+  ・日本ではビクセンが11月20日に発売
 keyword: Seestar S30 Plus
 category: pc
 date: 2026-11-13
@@ -23,6 +23,13 @@ giteki:
   checked: 2026-11-13
   radio: Wi-Fi / Bluetooth
   note: 総務省DBでS30 Plusの型番は特定できない（Seestar S30は211-241017、S50系は217-263189で登録あり）
+japan:
+  status: 発売済み
+  checked: 2026-12-18
+  summary: 株式会社ビクセンが2026年11月20日(金)に国内発売した。価格はオープンで、希望小売価格は公表されていない。生産数が限られ、届くまで時間がかかる見込みとされる。販売店と技適は発表から読み取れず、総務省のデータベースでS30 Plusの型番も特定できていないため確認できていない。
+  source:
+    title: Impress Watch(ビクセンの発売ニュース)
+    url: https://dc.watch.impress.co.jp/docs/news/2156311.html
 images:
 - url: "https://www.seestar.com/cdn/shop/files/003.jpg"
   caption: 卓上三脚に載せたSeestar S30 Plus。白い本体の上に、傾けて星空へ向ける黒い鏡筒部が付く

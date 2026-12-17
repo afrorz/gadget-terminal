@@ -1,7 +1,7 @@
 ---
 title: Creality「K3」は4本のノズルを4.8秒で切り替えるCoreXY 3Dプリンター、予約は10月中旬に開始、価格は900ドル未満の見込み
 slug: creality-k3-four-nozzle-3d-printer
-seo_title: Creality K3は900ドル未満、4ノズル切替機
+seo_title: Creality K3、国内は12月1日発売・159,900円
 x_hook: ノズルを4本積み、4.8秒で切り替えるCreality「K3」。色が変わるたびに樹脂を捨てる従来の多色印刷とは違う作り方で、価格は900ドル未満の見込み。
 keyword: Creality K3
 category: pc
@@ -14,11 +14,23 @@ tags:
 - マルチカラー
 - ノズル交換
 giteki:
-  status: 確認できない
-  number: []
-  checked: 2026-10-12
-  radio: ""
-  note: 公式FAQは無線機能の有無に触れず
+  status: 取得済み
+  number: ["211-260906"]
+  checked: 2026-12-18
+  radio: 無線LAN(2.4GHz帯の機器の区分)
+  note: 型番K3, K3(A)で登録、登録日2026-10-19。登録者はShenzhen Creality 3D Technology
+japan:
+  status: 発売済み
+  checked: 2026-12-18
+  summary: Creality株式会社が2026年12月1日に国内発売した。価格は159,900円(税込)で、公式オンラインストア(日本語)で販売する。リリースによると標準は4色印刷の構成で、一部の多色・柔軟素材・ノズル径の混在には別売りの付属品が要る。技適は総務省のデータベースに型番「K3, K3(A)」の211-260906が2026年10月19日付で登録されている。
+  buy:
+  - name: Creality公式オンラインストア(日本)
+    url: https://store.creality.com/jp/products/k3-multi-material-multicolor-3d-printer
+    price: 159,900円(税込、掲載時点)
+    giteki: 取得済み
+  source:
+    title: Crealityのプレスリリース(PR TIMES配信、techno-edge掲載)
+    url: https://www.techno-edge.net/release/prtimes2/20261201/25622.html
 images:
 - url: "https://compress-file.creality.com/images/default/d4cff1f0-c573-4ee7-ae45-e27521cc61f9.webp"
   caption: K3本体。前面が透明な扉つきの筐体で、側面に4本のスプールを掛け、上部から4本のフィラメントが伸びる
@@ -47,7 +59,7 @@ faq:
 - q: いつ発売されますか
   a: 公式FAQは、予約受付が10月中旬に始まると説明しています。出荷時期は告知されていません。
 - q: 日本で買えますか
-  a: 国内向けの価格と発売日は、掲載時点で確認できていません。Crealityは日本語の公式サイトを持っていますが、K3の国内販売の告知は見つかりませんでした。
+  a: 買えます。Creality株式会社が2026年12月1日に159,900円（税込）で国内発売し、公式オンラインストア（日本語）で販売しています（12月18日確認）。本文は公開時点の記録で、そのときは国内販売の告知を確認できていませんでした。
 - q: 技適は必要ですか
   a: 公式FAQはWi-Fiなどの無線機能の有無に触れていません。無線機能を備える場合、日本で使うには技適が必要になります。
 ---

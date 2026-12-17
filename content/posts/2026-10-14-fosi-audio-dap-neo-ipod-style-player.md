@@ -1,9 +1,9 @@
 ---
 title: Fosi Audio「DAP Neo」はiPodそっくりのクリックホイール付きプレーヤー、16GBで79.99ドル
 slug: fosi-audio-dap-neo-ipod-style-player
-seo_title: "Fosi Audio DAP Neoの評判と価格、技適は取得済み"
+seo_title: "Fosi Audio DAP Neo、国内は12月4日発売・技適取得済み"
 x_hook: |
-  iPodのクリックホイールそっくりの音楽プレーヤー「DAP Neo」を、デスクトップ向けアンプで知られるFosi Audioが出した。ストリーミングなし、ロスレス再生、16GBで79.99ドル（約1万2千円）。
+  iPodのクリックホイールそっくりの音楽プレーヤー「Fosi Audio DAP Neo」が、国内で12月4日に発売される。ストリーミングなし、ロスレス再生で、16GB版の予想実売価格は18,667円前後。Amazon.co.jp、楽天市場、e☆イヤホンなどで扱う。
 keyword: DAP Neo
 category: pc
 date: 2026-10-14
@@ -22,6 +22,19 @@ giteki:
   radio: Bluetooth(SBC)
   note: "型番DAP Neoで登録、認証日2026-11-02。登録者のShenzhen Foresight Technologyは、Amazon.co.jpのFOSI AUDIOストアの販売業者名と同じ(2026-11-23 確認)"
   found: 2026-11-23
+japan:
+  status: 発売予定
+  checked: 2026-12-18
+  summary: Fosi Audio Japan株式会社が2026年12月4日(金)に国内発売を予定している。予想実売価格は税込で16GB版が18,667円前後、64GB版が24,222円前後(オープン価格、Phile web報道)。Amazon.co.jp、楽天市場、公式サイト(fosiaudio.co.jp)、e☆イヤホン、フジヤエービックで扱い、ヨドバシカメラ・ビックカメラは一部店舗で順次。技適は総務省のデータベースで型番「DAP Neo」の220-J12768が登録済み。国内正規の販売元がつくので、海外ストアから取り寄せる理由は薄れた。
+  buy:
+  - name: Amazon.co.jp(Fosi Audio Japan告知の販売ページ・DAP Neo ブラック16GB)
+    url: https://www.amazon.co.jp/dp/B0HQHR6FV7
+    merchant: amazon
+    price: 18,667円前後(16GB・予想実売価格・税込、掲載時点)
+    giteki: 取得済み
+  source:
+    title: Fosi Audio Japanのプレスリリース(PR TIMES)
+    url: https://prtimes.jp/main/html/rd/p/000000002.000195269.html
 images:
 - url: "https://fosiaudio.com/cdn/shop/files/1-1_6b97a85a-c807-49f6-aa36-8182d7b53edc.jpg"
   caption: DAP Neoの斜め前から。画面の下に白いクリックホイール、左側面にボタンが並び、下面に3.5mm端子とUSB-Cがある
@@ -59,9 +72,9 @@ alternatives:
   picked: 2026-11-15
 faq:
 - q: Fosi Audio DAP Neoはいくらですか
-  a: 公式ストアの価格は、16GBのmicroSDカード付きが79.99ドル、64GB付きが119.99ドルです（11月23日時点で発売時から変わっていません）。色はGalaxy（銀）とObsidian（濃いグレー）の2種類で、コンボ版は179.99ドルからです。英国の公式ストアでは79ポンドと119ポンドです。
+  a: 海外の公式ストアの価格は、16GBのmicroSDカード付きが79.99ドル、64GB付きが119.99ドルです（11月23日時点で発売時から変わっていません）。色はGalaxy（銀）とObsidian（濃いグレー）の2種類で、コンボ版は179.99ドルからです。英国の公式ストアでは79ポンドと119ポンドです。
 - q: 日本で買えますか
-  a: 公式ストア（fosiaudio.com）からドル建てで買えます。日本語表示のページもありますが、価格はドルのままで、日本への送料と関税は購入手続きの画面で確かめる必要があります。国内の販売店や代理店での扱いは、11月23日時点で確認できていません。
+  a: 買えます。Fosi Audio Japan株式会社が2026年12月4日に国内発売を予定しており、Amazon.co.jp、楽天市場、公式サイト、e☆イヤホン、フジヤエービックなどで扱います（12月18日確認）。本文は公開時点の記録で、11月23日時点では国内の扱いを確認できていませんでした。
 - q: Amazonで買えますか
   a: 11月23日時点で、Amazon.co.jpに本体の出品は見つかりませんでした。DAP Neo用のケースや保護フィルムは別の事業者が出品しています。Fosi Audio自身もAmazon.co.jpにストアを持ち、アンプなどを売っているので、本体が並ぶかはこのストアを見ておくのが早道です。
 - q: 技適は取得していますか
