@@ -26,8 +26,8 @@ giteki:
 images:
 - url: "https://www.8bitdo.com/images/hot/68he-keyboard-l.jpg"
   caption: GameCubeとコントローラーの隣に置いた Retro 68HE。上部にノブとボタン、LEDの半円メーターがあり、AとBのキーは赤と緑
-- url: "https://www.8bitdo.com/images/products/68he-keyboard.jpg"
-  caption: 製品ページの正面写真。シルバーの筐体に、左上は青いEscキー
+- url: "https://www.8bitdo.com/images/2026/68he-keyboard/03-l.jpg"
+  caption: ノートPCの手前に置いて打っている様子。シルバーの筐体に、左上は青いEscキー
 credit: 8BitDo 公式サイト
 sources:
 - title: 8BitDo Launches Retro 68HE - 8BitDo's First Hall Effect Gaming Keyboard
