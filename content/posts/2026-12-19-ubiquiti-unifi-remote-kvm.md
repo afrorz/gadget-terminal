@@ -51,6 +51,15 @@ faq:
   a: 確認できていません。公式ページには無線機能の記載が無く、PoE給電の有線機器と読めますが、無線の有無は仕様表で確かめられていません。
 - q: JetKVMなど安価なKVMとの違いは何ですか
   a: Ubiquiti製品らしく、UniFiのSite Managerから複数拠点・複数ユーザーで管理できる点が違いです。ライセンス料は不要とうたっています。
+clips:
+- file: ubiquiti-unifi-remote-kvm/hero.mp4
+  caption: "起動しないPCも遠くから操作（UniFi Remote KVM）"
+  credit: "Ubiquiti 公式 YouTube"
+  source: "https://www.youtube.com/watch?v=u35SYpK-NOU"
+- file: ubiquiti-unifi-remote-kvm/rack.mp4
+  caption: "8台まとめてラックに入る"
+  credit: "Ubiquiti 公式 YouTube"
+  source: "https://www.youtube.com/watch?v=u35SYpK-NOU"
 sources:
 - title: Introducing UniFi Remote
   url: https://blog.ui.com/article/introducing-unifi-remote

@@ -40,6 +40,11 @@ faq:
   a: 確認できていません。アプリと連携する首輪ですが、無線方式がキャンペーンページに書かれていません。
 - q: 猫の位置は追跡できますか
   a: できません。第1弾の製品にGPSは入っていません。作り手は、電池持ちを優先した設計上の判断で、位置追跡は今後の課題としています。
+clips:
+- file: petaira-ai-cat-collar-kickstarter/avatar.mp4
+  caption: "動きと声をアプリに記録（6軸センサーとマイク）"
+  credit: "Petaira 公式 YouTube"
+  source: "https://www.youtube.com/watch?v=S9wNp_LQaSc"
 sources:
 - title: "Petaira: An AI Cat Collar That Reads Your Cat's Day"
   url: https://www.kickstarter.com/projects/petaira/petaira-an-ai-cat-collar-that-reads-your-cats-day
