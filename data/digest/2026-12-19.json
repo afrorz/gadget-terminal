@@ -1,0 +1,805 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T06:17:39.958501+09:00",
+  "stats": {
+    "fetched": 768,
+    "unique": 727,
+    "new": 445,
+    "clusters": 431,
+    "selected": 30
+  },
+  "items": [
+    {
+      "title": "Makuake｜刻む、混ぜる、薄く、細く。 丸洗いできて、片手で簡単。電動スライス&チョッパー｜Makuake（マクアケ）",
+      "url": "https://www.makuake.com/project/bws2/",
+      "summary": "刻む。混ぜる。薄く切る。細く切る。この一台に、全部ある。片手サイズの電動スライサー&チョッパー【コードレス電動トリプルブレード＆ディスクスライサー】。トリプルブレードとディスクスライサーを差し替えるだけで、包丁・スライサー・チョッパーの仕事が1台にまとまります。料理の面倒、まとめて解決。みじん切り、千切り、薄切り。毎日の料理に欠かせない作業ほど、「ちょっと面倒」が積み重なっていきます。包丁を扱うの",
+      "image": "https://static.makuake.com/upload/project/55061/main_55061.jpg?version=1797483246&amp;width=690&amp;height=388",
+      "published": "2026-12-23T00:00:00+00:00",
+      "source_id": "makuake",
+      "source": "Makuake",
+      "category": "weird",
+      "tier": 1,
+      "kind": "crowdfunding",
+      "id": "5d5075dc89ba3aff",
+      "canonical": "https://www.makuake.com/project/bws2",
+      "score": 23,
+      "reasons": [
+        "+6 makuake",
+        "+3 電動",
+        "+8 クラファン発",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "title": "Makuake｜クラシカルなのに超機能的。【小さく収納できる】コーデュロイパッカブルキャスケット｜Makuake（マクアケ）",
+      "url": "https://www.makuake.com/project/zero_international_212/",
+      "summary": "【超機能】コーデュロイパッカブルキャスケット極上のコーデュロイ素材を使い、優れた「遮光一級＆ＵＶカット」「吸水速乾性」「超軽量」「イージーケア性」といった高機能素材を採用した【新感覚のパッカブルキャスケット】アウトドアからスポーツ、タウンユースまで「日常を快適にする」機能性を詰め込んだ極上の帽子を創ります。デザインについて1、キャスケット型コンパクトに収納可能なパッカブル性能を持ち、ふっくらと丸み",
+      "image": "https://static.makuake.com/upload/project/55082/main_55082.png?version=1797501978&amp;width=690&amp;height=388",
+      "published": "2026-12-23T00:00:00+00:00",
+      "source_id": "makuake",
+      "source": "Makuake",
+      "category": "weird",
+      "tier": 1,
+      "kind": "crowdfunding",
+      "id": "cd45f53b1287814d",
+      "canonical": "https://www.makuake.com/project/zero_international_212",
+      "score": 22,
+      "reasons": [
+        "+6 makuake",
+        "+2 軽量",
+        "+8 クラファン発",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "title": "Makuake｜【驚異の85g】軽さの、その先へ。独自の軽量設計が生み出す、新たな切れ味体験。｜Makuake（マクアケ）",
+      "url": "https://www.makuake.com/project/bunmei_yoshikin/",
+      "summary": "専門の職人が包丁の状態を見ながら手作業で刃付けをし直すので、購入当初のような切れ味に回復できます。普段はシャープナーや砥石でメンテナンスを行いながら、定期的に研ぎ直しを利用することで、包丁をより快適な状態で維持することができます。https://global.yoshikin.co.jp/hpgen/HPB/entries/4.html▲研ぎ直しサービスページはこちら名入れをした包丁は、日常の一コ",
+      "image": "https://static.makuake.com/upload/project/55097/main_55097.jpg?version=1797572996&amp;width=690&amp;height=388",
+      "published": "2026-12-23T00:00:00+00:00",
+      "source_id": "makuake",
+      "source": "Makuake",
+      "category": "weird",
+      "tier": 1,
+      "kind": "crowdfunding",
+      "id": "037343f7637b296b",
+      "canonical": "https://www.makuake.com/project/bunmei_yoshikin",
+      "score": 22,
+      "reasons": [
+        "+6 makuake",
+        "+2 軽量",
+        "+8 クラファン発",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "title": "Makuake｜【驚きの軽量30g】軽さと使いやすさを追求した、純チタン菜箸「TEtoTE」｜Makuake（マクアケ）",
+      "url": "https://www.makuake.com/project/te-to-te_chitan-saibashi/",
+      "summary": "",
+      "image": "https://static.makuake.com/upload/project/54854/main_54854.png?version=1796627212&amp;width=690&amp;height=388",
+      "published": "2026-12-23T00:00:00+00:00",
+      "source_id": "makuake",
+      "source": "Makuake",
+      "category": "weird",
+      "tier": 1,
+      "kind": "crowdfunding",
+      "id": "5b35002dac3ed3e3",
+      "canonical": "https://www.makuake.com/project/te-to-te_chitan-saibashi",
+      "score": 22,
+      "reasons": [
+        "+6 makuake",
+        "+2 軽量",
+        "+8 クラファン発",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "title": "Mimi Tape: The Pocket MP4 Player with Digital Cassettes by MIMI TAPE - Indiegogo",
+      "url": "https://www.indiegogo.com/en/projects/mimi-tape/mimi-tape-the-pocket-mp4-player-with-digital-cassettes",
+      "summary": "Your music. Your movies. Your little world. A pocket player with collectible digital cassettes, tactile controls and offline entertainment—made for files you own.",
+      "image": "https://cdn.images.indiegogo.com/og-image-fb/projects/449357/18025263-5be9-45b3-b616-b21154b3bbff.png",
+      "published": "2026-12-18T17:04:09.452108+00:00",
+      "source_id": "indiegogo_tech",
+      "source": "Indiegogo",
+      "category": "weird",
+      "tier": 1,
+      "kind": "crowdfunding",
+      "id": "4b326e61807237ba",
+      "canonical": "https://www.indiegogo.com/en/projects/mimi-tape/mimi-tape-the-pocket-mp4-player-with-digital-cassettes",
+      "score": 20,
+      "reasons": [
+        "+6 indiegogo",
+        "+8 クラファン発",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "title": "PatternFast: Turn Your Fashion Designs Into Patterns. In Minutes. Create Sustainable Fashion. by PatternFast - Indiegogo",
+      "url": "https://www.indiegogo.com/en/projects/patternfast/patternfast-ai-any-fashion-design-any-pattern-in-seconds",
+      "summary": "Most fashion AI tools today create great images or basic tech packs. PatternFast helps you create complete sample-ready assets. Turn your design ideas into production-ready patterns in all sizes and get ready for production.",
+      "image": "https://cdn.images.indiegogo.com/og-image-fb/projects/453028/299b303d-387f-4b44-a754-ba2a249af9ff.png",
+      "published": "2026-12-18T17:04:11.562323+00:00",
+      "source_id": "indiegogo_tech",
+      "source": "Indiegogo",
+      "category": "weird",
+      "tier": 1,
+      "kind": "crowdfunding",
+      "id": "8b4a2822beca98a2",
+      "canonical": "https://www.indiegogo.com/en/projects/patternfast/patternfast-ai-any-fashion-design-any-pattern-in-seconds",
+      "score": 20,
+      "reasons": [
+        "+6 indiegogo",
+        "+8 クラファン発",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "title": "Makuake｜光って守る、よるんぽ。愛犬の夜道を照らす「よるんぽ応援隊」LEDハーネス｜Makuake（マクアケ）",
+      "url": "https://www.makuake.com/project/yorunpo-harness/",
+      "summary": "光って守る、よるんぽ応援隊。夜のお散歩を、もっと見やすく。もっと楽しく。飼い主からは見えていても、周囲からは愛犬の姿が見えにくい。そんな夜道で、愛犬の存在を少しでも分かりやすくするために生まれたのが、「よるんぽ応援隊」です。愛犬と歩く夜道を、もっと見やすく。「よるんぽ応援隊」は、ハーネスそのものが光るLEDハーネス。愛犬の身体に沿ってLEDが発光することで、暗い場所でも愛犬の存在を周囲に知らせやす",
+      "image": "https://static.makuake.com/upload/project/55049/main_55049.png?version=1797583628&amp;width=690&amp;height=388",
+      "published": "2026-12-22T00:00:00+00:00",
+      "source_id": "makuake",
+      "source": "Makuake",
+      "category": "weird",
+      "tier": 1,
+      "kind": "crowdfunding",
+      "id": "8cc9e472df923b29",
+      "canonical": "https://www.makuake.com/project/yorunpo-harness",
+      "score": 20,
+      "reasons": [
+        "+6 makuake",
+        "+8 クラファン発",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "title": "Makuake｜ただつなぐだけじゃない。画面で接続状態を確認できる次世代ドッキングステーション｜Makuake（マクアケ）",
+      "url": "https://www.makuake.com/project/dockloom/",
+      "summary": "ノートPCは年々薄く軽くなり、そのぶんポートが減っています。モニター、外付けストレージ、ネットワーク、充電器——仕事に必要な機器をつなごうとすると、ポートが足りず、ハブや変換アダプターを何個も用意しなければなりません。しかも、多くのドッキングステーションは、接続したあとの状態が見えません。モニターをつないだとき、解像度が合っていないと画面がぼやける、なんだか遅く感じたりした",
+      "image": "https://static.makuake.com/upload/project/55041/main_55041.png?version=1797388212&amp;width=690&amp;height=388",
+      "published": "2026-12-23T00:00:00+00:00",
+      "source_id": "makuake",
+      "source": "Makuake",
+      "category": "weird",
+      "tier": 1,
+      "kind": "crowdfunding",
+      "id": "e2984a8e905951da",
+      "canonical": "https://www.makuake.com/project/dockloom",
+      "score": 20,
+      "reasons": [
+        "+6 makuake",
+        "+8 クラファン発",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "title": "Makuake｜【もう手で持たない！】両手が自由になる、わずか約44gの次世代4in1ライト｜Makuake（マクアケ）",
+      "url": "https://www.makuake.com/project/sparko/",
+      "summary": "リターン品の配送が完了するまで、株式会社LINKホールディングスは、 4-in-1ライト「SparkO」の日本における独占販売権を有する正規代理店です。詳細に関しては、以下の「リスク&チャレンジ」をご確認ください。（※日本での正規ルートにおける初めての販売となります。）ベッドでの読書も、両手を自由に使いながら快適に！夜の犬の散歩も、胸元にサッと装着して両手をふさがず、足元を明るく照らせます。マグネ",
+      "image": "https://static.makuake.com/upload/project/55028/main_55028.png?version=1797422192&amp;width=690&amp;height=388",
+      "published": "2026-12-23T00:00:00+00:00",
+      "source_id": "makuake",
+      "source": "Makuake",
+      "category": "weird",
+      "tier": 1,
+      "kind": "crowdfunding",
+      "id": "60f1bd31ba105408",
+      "canonical": "https://www.makuake.com/project/sparko",
+      "score": 20,
+      "reasons": [
+        "+6 makuake",
+        "+8 クラファン発",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "5cfb84d2a6853706",
+      "title": "Motorola Razr Flex 27 to be powered by an upcoming 'advanced' Snapdragon chip",
+      "url": "https://www.gsmarena.com/motorola_razr_flex_27_processor_tipped-news-75968.php",
+      "canonical": "https://www.gsmarena.com/motorola_razr_flex_27_processor_tipped-news-75968.php",
+      "summary": "Motorola will unveil the Razr Flex 27 on January 6, and rumors suggest it will use the Snapdragon 8 Gen 5 SoC. However, reliable leakster Evan Blass says the smartphone will be powered by an unannounced \"advanced\" version of that chip. It's unclear what exactly an advanced version means, but we might see higher clock speeds, if nothing else. The Razr Flex 27 will be Motorola's first wide foldable,",
+      "published": "2026-12-18T09:51:02+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 18,
+      "reasons": [
+        "+4 unveil",
+        "+3 announced",
+        "+3 foldable",
+        "+2 snapdragon",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "2bee3bd9eaa47a5a",
+      "title": "Moto Razr Flex pictured next to iPhone Duo, vivo S70 arrives, Week 51 in review",
+      "url": "https://www.gsmarena.com/moto_razr_flex_pictured_next_to_iphone_duo_vivo_s70_arrives_week_51_in_review-news-75985.php",
+      "canonical": "https://www.gsmarena.com/moto_razr_flex_pictured_next_to_iphone_duo_vivo_s70_arrives_week_51_in_review-news-75985.php",
+      "summary": "One week to go before the big two-seven; let's go! Motorola confirmed that its upcoming wide-screen foldable, rumored to be called the Razr Flex 27, will debut on January 6 at CES 2027. Leaked hands-on images showed the phone alongside Apple's iPhone Duo, revealing a shorter and narrower design. The Razr Flex 27 is rumored to feature a 6.92-inch inner display, a 4.97-inch cover screen, a Snapdrago",
+      "published": "2026-12-18T19:51:02+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 18,
+      "reasons": [
+        "+5 hands-on",
+        "+4 review",
+        "+3 foldable",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "eec186710146e935",
+      "title": "Honor details key features of the Magic9 Pro Max",
+      "url": "https://www.gsmarena.com/honor_magic9_pro_max_key_features-news-75971.php",
+      "canonical": "https://www.gsmarena.com/honor_magic9_pro_max_key_features-news-75971.php",
+      "summary": "The Honor Magic9 Pro Max made its international debut last month after its September unveiling. Ahead of its launch in more markets, Honor has detailed nine breakthroughs of the device, which it positions as a handheld cinema system. 1) Partnership with ARRI for a professional imaging experience: Honor teamed up with German filmmaking tech company ARRI to bring a professional imaging experience to",
+      "published": "2026-12-18T13:31:02+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 17,
+      "reasons": [
+        "+4 unveil",
+        "+3 launch",
+        "+4 handheld",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "779f5edc4b84c78b",
+      "title": "Samsung and Nvidia team up to bring HDR10+ Gaming to the cloud",
+      "url": "https://www.gsmarena.com/samsung_and_nvidia_team_up_to_bring_hdr10_gaming_to_the_cloud-news-75975.php",
+      "canonical": "https://www.gsmarena.com/samsung_and_nvidia_team_up_to_bring_hdr10_gaming_to_the_cloud-news-75975.php",
+      "summary": "HDR10+ Gaming has so far been limited to PC setups, but Samsung and Nvidia are now working together to bring it, along with HDR10+ Adaptive, to GeForce Now. The integration is planned to launch in the first half of 2027. GeForce Now is Nvidia's cloud gaming service, which runs games on remote servers and streams them over the internet, so you can play on a range of compatible devices without a hig",
+      "published": "2026-12-18T17:08:03+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 17,
+      "reasons": [
+        "+3 launch",
+        "+3 tier1",
+        "+3 fresh",
+        "+8 3媒体が報道"
+      ],
+      "also_covered_by": [
+        "IT之家（中国）",
+        "TechPowerUp"
+      ],
+      "related_urls": [
+        "https://www.techpowerup.com/355935/samsung-and-nvidia-collaborate-to-bring-hdr10-gaming-to-nvidia-geforce-now",
+        "https://www.ithome.com/1/044/260.htm"
+      ]
+    },
+    {
+      "id": "a1dae522555c0405",
+      "title": "nubia Z90 leak reveals colors and specs, global launch date tipped",
+      "url": "https://www.gsmarena.com/nubia_z90_leak_reveals_colors_and_specs_global_launch_date_tipped-news-75957.php",
+      "canonical": "https://www.gsmarena.com/nubia_z90_leak_reveals_colors_and_specs_global_launch_date_tipped-news-75957.php",
+      "summary": "The nubia Z80 Ultra was announced in October 2025 and then went on sale in global markets a month later. Now, its successor may be close, as a couple of tipsters on X have leaked marketing material for the Nubia Z90, saying it will launch globally on January 14. The Z90 is tipped to come in Black, Blue, White, and Starry Night, with the slogan \"Thin by Design. Power That Lasts.\" Black will reporte",
+      "published": "2026-12-18T02:34:02+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 15,
+      "reasons": [
+        "+3 announced",
+        "+3 launch",
+        "+3 specs",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "ac2888b6a46f56c7",
+      "title": "iPad mini (2026) teardown reveals moderately repairable design",
+      "url": "https://www.gsmarena.com/ipad_mini_2026_teardown_reveals_moderately_repairable_design_-news-75969.php",
+      "canonical": "https://www.gsmarena.com/ipad_mini_2026_teardown_reveals_moderately_repairable_design_-news-75969.php",
+      "summary": "It’s been just over a month since Apple unveiled its iPad mini (2026) and the team over at iFixit has now shared its teardown process. It reveals a much cleaner and easier-to-work-with internal structure. As with any modern gadget, the process begins with heating up the display and prying it open while cutting through the adhesive. That adhesive is actually a big factor, as it peeled off in clean ",
+      "published": "2026-12-18T11:01:02+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 15,
+      "reasons": [
+        "+5 teardown",
+        "+4 unveil",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "582984ecf0fad005",
+      "title": "Acer Predator Atlas 8 Review: The best-priced Arc G3 Extreme handheld yet, but still pricey",
+      "url": "https://www.tomshardware.com/video-games/handheld-gaming/acer-predator-atlas-8-review-the-best-priced-arc-g3-extreme-handheld-yet-but-still-pricey",
+      "canonical": "https://www.tomshardware.com/video-games/handheld-gaming/acer-predator-atlas-8-review-the-best-priced-arc-g3-extreme-handheld-yet-but-still-pricey",
+      "summary": "The Acer Predator Atlas 8 matches the MSI Claw 8 EX AI+ with Intel's Arc G3 Extreme at 1200p and costs $350 less at $1,449.99.",
+      "published": "2026-12-18T15:00:00+00:00",
+      "source_id": "tomshardware",
+      "source": "Tom's Hardware",
+      "category": "pc",
+      "tier": 2,
+      "kind": "news",
+      "score": 15,
+      "reasons": [
+        "+4 review",
+        "+3 price",
+        "+4 handheld",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "125d63b236c81697",
+      "title": "Nextorage’s Thunderbolt 5 dock drives four displays",
+      "url": "https://www.notebookcheck.net/Nextorage-s-Thunderbolt-5-dock-drives-four-displays.1481921.0.html",
+      "canonical": "https://www.notebookcheck.net/Nextorage-s-Thunderbolt-5-dock-drives-four-displays.1481921.0.html",
+      "summary": "Nextorage has launched a 14-in-1 Thunderbolt 5 dock in Japan with an estimated retail price of ¥47,980 (about $296). It can drive two 4K monitors at 144 Hz and another two at 60 Hz. On supported Macs, however, the two HDMI screens show the same image.",
+      "published": "2026-12-18T10:23:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 14,
+      "reasons": [
+        "+3 launch",
+        "+3 price",
+        "+4 japan",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "3407074755010a73",
+      "title": "iFixit tears down the new iPad mini, finds welcome repairability improvements",
+      "url": "https://9to5mac.com/2026/12/17/ifixit-tears-down-the-new-ipad-mini-finds-welcome-repairability-improvements/",
+      "canonical": "https://9to5mac.com/2026/12/17/ifixit-tears-down-the-new-ipad-mini-finds-welcome-repairability-improvements",
+      "summary": "Following its teardowns of the iPhone Duo , the touchscreen MacBook Pro , and the Apple HomeView , today it was the new iPad mini (A20 Pro) ’s turn to go under iFixit’s knife. Here are the details. more…",
+      "published": "2026-12-17T21:51:33+00:00",
+      "source_id": "9to5mac",
+      "source": "9to5Mac",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 13,
+      "reasons": [
+        "+5 teardown",
+        "+1 tier2",
+        "+3 fresh",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "TechEBlog"
+      ],
+      "related_urls": [
+        "https://www.techeblog.com/ifixit-teardown-oled-ipad-mini-8/"
+      ]
+    },
+    {
+      "id": "61d87dd5ef68e5b9",
+      "title": "Casio launches Gravitymaster GWR-B3000SC-1A in the US with Kevlar strap and self-correcting hands",
+      "url": "https://www.gizmochina.com/2026/12/17/casio-gravitymaster-gwrb3000sc1a-watch-launched-in-the-us-price-specs/",
+      "canonical": "https://www.gizmochina.com/2026/12/17/casio-gravitymaster-gwrb3000sc1a-watch-launched-in-the-us-price-specs",
+      "summary": "Casio is bringing its latest aviation-themed G-Shock to the US. The Gravitymaster GWR-B3000SC-1A, which launched in the Japanese and European markets earlier this month, is now available stateside for $1,100. It is a large, analog-only watch built specifically to handle physical impacts and magnetic interference. Design Details The watch moves away from standard resin bands, [&#8230;] The post Cas",
+      "published": "2026-12-17T22:19:49+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 13,
+      "reasons": [
+        "+3 launch",
+        "+4 japan",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "c4a7e1feba1621f4",
+      "title": "(PR) TP-Link Systems Changes Its Name to Arqorem",
+      "url": "https://www.techpowerup.com/355929/tp-link-systems-changes-its-name-to-arqorem",
+      "canonical": "https://www.techpowerup.com/355929/tp-link-systems-changes-its-name-to-arqorem",
+      "summary": "TP-Link Systems Inc. today announced that it has changed its corporate name to Arqorem Inc. The new name reflects the company's long-term commitment to the United States and its growth beyond consumer networking. TP-Link will remain the brand customers see on home networking products, including Archer routers and Deco mesh Wi-Fi systems. Investing in U.S. innovation and manufacturing Arqorem reaff",
+      "published": "2026-12-18T12:16:23+00:00",
+      "source_id": "techpowerup",
+      "source": "TechPowerUp",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 13,
+      "reasons": [
+        "+3 announced",
+        "+3 tier1",
+        "+3 fresh",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "Tom's Hardware"
+      ],
+      "related_urls": [
+        "https://www.tomshardware.com/networking/routers/tp-link-systems-changes-name-to-arqorem-in-desperate-effort-to-skirt-us-router-ban-parent-company-cites-confusion-over-chinese-ties-for-rebrand"
+      ]
+    },
+    {
+      "id": "996f1ac51e562680",
+      "title": "Apple TV’s hit film Greyhound is getting a sequel, release date announced",
+      "url": "https://9to5mac.com/2026/12/18/apple-tv-hit-greyhound-sequel-release-date/",
+      "canonical": "https://9to5mac.com/2026/12/18/apple-tv-hit-greyhound-sequel-release-date",
+      "summary": "The Apple TV hit film Greyhound , starring Tom Hanks and released during the pandemic, has been one of its most successful original movies and still charts highly on its Top 10 movies list, six years after it debuted. Given the success, a sequel was inevitable and it’s finally almost here. Apple has officially dated Greyhound 2 for a May 28, 2027 release. more…",
+      "published": "2026-12-18T12:19:08+00:00",
+      "source_id": "9to5mac",
+      "source": "9to5Mac",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 13,
+      "reasons": [
+        "+3 announced",
+        "+3 official",
+        "+3 release date",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "b42060696524a0d5",
+      "title": "AirPods Max 2 are back to their record-low price with $150 off",
+      "url": "https://www.androidauthority.com/airpods-max-2-deal-amazon-3748341/",
+      "canonical": "https://www.androidauthority.com/airpods-max-2-deal-amazon-3748341",
+      "summary": "Apple's H2-powered AirPods Max 2 are down to $399 on Amazon, matching their lowest price yet.",
+      "published": "2026-12-18T14:37:13+00:00",
+      "source_id": "androidauthority",
+      "source": "Android Authority",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 13,
+      "reasons": [
+        "+3 price",
+        "+3 tier1",
+        "+3 fresh",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "9to5Mac"
+      ],
+      "related_urls": [
+        "https://9to5mac.com/2026/12/18/deals-proled-xdr-macbook-airpods-doorbusters/"
+      ]
+    },
+    {
+      "id": "c9519f9f8075bc75",
+      "title": "Currently in review: Asus Vivobook S14 and S16 for under €700",
+      "url": "https://www.notebookcheck.net/Currently-in-review-Asus-Vivobook-S14-and-S16-for-under-EUR700.1480944.0.html",
+      "canonical": "https://www.notebookcheck.net/Currently-in-review-Asus-Vivobook-S14-and-S16-for-under-EUR700.1480944.0.html",
+      "summary": "We’re currently testing two new Asus Vivobook models that use Snapdragon processors and aim to offer good build quality for everyday use at a starting price below €700.",
+      "published": "2026-12-18T15:07:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 13,
+      "reasons": [
+        "+4 review",
+        "+3 price",
+        "+2 snapdragon",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "39ec5f8dc4738f2f",
+      "title": "ASUS’s New 560Hz OLED Gaming Monitor Addresses One of QD-OLED’s Biggest Weaknesses",
+      "url": "https://www.gizmochina.com/2026/12/18/asus-rog-strix-oled-xg259qdpg-ace/",
+      "canonical": "https://www.gizmochina.com/2026/12/18/asus-rog-strix-oled-xg259qdpg-ace",
+      "summary": "ASUS has confirmed the global launch of its ROG Strix OLED XG259QDPG Ace gaming monitor. First unveiled at Gamescom 2026 in August, the 24.5-inch monitor targets competitive gamers with a 560Hz refresh rate, a Tandem RGB QD-OLED panel and a 0.03ms response time. ASUS has yet to announce its pricing or exact retail availability date. [&#8230;] The post ASUS&#8217;s New 560Hz OLED Gaming Monitor Add",
+      "published": "2026-12-18T17:56:06+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 13,
+      "reasons": [
+        "+4 unveil",
+        "+3 launch",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "78cc48de815920a3",
+      "title": "(PR) ADATA Japan Announces Chainsaw Man: Reze Arc SSD & USB Drive Collaboration",
+      "url": "https://www.techpowerup.com/355948/adata-japan-announces-chainsaw-man-reze-arc-ssd-usb-drive-collaboration",
+      "canonical": "https://www.techpowerup.com/355948/adata-japan-announces-chainsaw-man-reze-arc-ssd-usb-drive-collaboration",
+      "summary": "ADATA Technology announces that its Japanese subsidiary, ADATA Japan, will launch the first wave of its collaboration with Chainsaw Man - The Movie: Reze Arc in Japan on December 18, 2026. The lineup includes the LEGEND 900 PRO CHAINSAW MAN EDITION ーREZEー SSD and the UC310 2-Pack MUSES EDITION USB flash drive set. This collaboration incorporates character artwork of Reze and Makima into the packag",
+      "published": "2026-12-18T20:19:17+00:00",
+      "source_id": "techpowerup",
+      "source": "TechPowerUp",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 13,
+      "reasons": [
+        "+3 launch",
+        "+4 japan",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "511476e0bb2575a0",
+      "title": "Moto G Power (2027) leaks with a fabric back and a new camera island",
+      "url": "https://www.gsmarena.com/moto_g_power_2027_leaks_with_a_fabric_back_and_a_new_camera_island-news-75963.php",
+      "canonical": "https://www.gsmarena.com/moto_g_power_2027_leaks_with_a_fabric_back_and_a_new_camera_island-news-75963.php",
+      "summary": "Motorola announced the Moto G Power (2026) on December 16, 2025, and it went on sale on January 8 this year. Its successor, the Moto G Power (2027), showed up in a certification listing earlier this month. Today, the upcoming phone has leaked in more detail, along with a few of its key specs. The Moto G Power (2027) will have a fabric-like back, and the leaked images show it in a deep blue finish.",
+      "published": "2026-12-18T04:02:02+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 12,
+      "reasons": [
+        "+3 announced",
+        "+3 specs",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "dcd4aaec4165a55e",
+      "title": "Ubiquiti UniFi Remote KVM Launched",
+      "url": "https://www.servethehome.com/ubiquiti-unifi-remote-kvm-launched/",
+      "canonical": "https://www.servethehome.com/ubiquiti-unifi-remote-kvm-launched",
+      "summary": "The new Ubiquiti UniFi Remote KVM is launched with a premium design and a premium price tag in what will be a popular design The post Ubiquiti UniFi Remote KVM Launched appeared first on ServeTheHome .",
+      "published": "2026-12-18T04:35:22+00:00",
+      "source_id": "servethehome",
+      "source": "ServeTheHome",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 12,
+      "reasons": [
+        "+3 launch",
+        "+3 price",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "c9ef8d89d9ccb742",
+      "title": "Redmi Pad 3 launches with a 10,000mAh battery and AI study features",
+      "url": "https://www.gizmochina.com/2026/12/18/redmi-pad-3-launched-10000mah-battery-ai-study-features/",
+      "canonical": "https://www.gizmochina.com/2026/12/18/redmi-pad-3-launched-10000mah-battery-ai-study-features",
+      "summary": "Redmi has spent the past few months letting details of its next affordable tablet slip through certification listings, and last week we reported on leaked Redmi Pad 3 renders that showed only modest changes over the older model. The brand has now made the tablet official and started selling it, with students as the main [&#8230;] The post Redmi Pad 3 launches with a 10,000mAh battery and AI study ",
+      "published": "2026-12-18T10:31:02+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 12,
+      "reasons": [
+        "+3 launch",
+        "+3 official",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "2ea27a97362c2d4d",
+      "title": "Redmi Pad 3 arrives with familiar looks and larger battery",
+      "url": "https://www.gsmarena.com/redmi_pad_3_arrives_with_familiar_looks_and_larger_battery_-news-75974.php",
+      "canonical": "https://www.gsmarena.com/redmi_pad_3_arrives_with_familiar_looks_and_larger_battery_-news-75974.php",
+      "summary": "The latest addition to Xiaomi’s tablet lineup is now official as the Redmi Pad 3 went official in China. This is positioned as a budget offering and is the direct successor to last year’s Redmi Pad 2 with most of the core specs remaining unchanged. Redmi Pad 3 The one area where the new model does hold an advantage is battery capacity. With its 10,000mAh cell, the Pad 3 offers a nice boost over th",
+      "published": "2026-12-18T14:41:02+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 12,
+      "reasons": [
+        "+3 official",
+        "+3 specs",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "06035bee35b2e354",
+      "title": "HUAWEI WATCH Air Review: At 6.9mm, It Is Too Thin to Bother You",
+      "url": "https://www.yankodesign.com/2026/12/18/huawei-watch-air-review-at-6-9mm-it-is-too-thin-to-bother-you/?utm_source=rss&utm_medium=rss&utm_campaign=huawei-watch-air-review-at-6-9mm-it-is-too-thin-to-bother-you",
+      "canonical": "https://www.yankodesign.com/2026/12/18/huawei-watch-air-review-at-6-9mm-it-is-too-thin-to-bother-you",
+      "summary": "HUAWEI WATCH Air Review: At 6.9mm, It Is Too Thin to Bother You Most smartwatches are thick. More sensors and a bigger battery need room, and the case grows to hold them. You feel that under a shirt...",
+      "published": "2026-12-18T16:20:41+00:00",
+      "source_id": "yankodesign",
+      "source": "Yanko Design",
+      "category": "weird",
+      "tier": 2,
+      "kind": "news",
+      "score": 12,
+      "reasons": [
+        "+4 review",
+        "+4 smartwatch",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    }
+  ],
+  "japan_launch": [
+    {
+      "title": "TVアニメ「忘却バッテリー」から冬らしいサンタ衣装の新規描きおろしイラストとかっこいい描き起こしイートゥーンイラストを使用した新商品がジャンプフェスタ2027「イーディス」ブースで先行販売決定！",
+      "url": "https://prtimes.com/main/html/rd/p/000000378.000066407.html",
+      "summary": "",
+      "published": "2026-12-18T09:00:02+00:00",
+      "source": "PR TIMES",
+      "source_id": "prtimes",
+      "kind": "japan_launch",
+      "id": "c921909883c3c8ce"
+    },
+    {
+      "title": "LAMZUのゲーミングマウス「Maya」シリーズがさらなる進化。「Maya X V2」「Maya S V2」国内発売決定！",
+      "url": "https://prtimes.com/main/html/rd/p/000000003.000179961.html",
+      "summary": "",
+      "published": "2026-12-18T08:00:02+00:00",
+      "source": "PR TIMES",
+      "source_id": "prtimes",
+      "kind": "japan_launch",
+      "id": "64e77787b4299bec"
+    },
+    {
+      "title": "「CAPCOM CUP 13」「SFL ワールドチャンピオンシップ 2026」会場観戦チケットの2次先着販売開始！　平日会場観戦限定で「バックステージツアー」「オンステージフォトエクスペリエンス」開催",
+      "url": "https://prtimes.com/main/html/rd/p/000006250.000013450.html",
+      "summary": "",
+      "published": "2026-12-18T06:00:02+00:00",
+      "source": "PR TIMES",
+      "source_id": "prtimes",
+      "kind": "japan_launch",
+      "id": "9dca1c89416d998b"
+    },
+    {
+      "title": "PREDUCTS：モニター裏からサブモニターを浮かせて設置する『Rod Adapter Set for BACKPACK』販売開始",
+      "url": "https://prtimes.com/main/html/rd/p/000000066.000090299.html",
+      "summary": "",
+      "published": "2026-12-18T06:00:02+00:00",
+      "source": "PR TIMES",
+      "source_id": "prtimes",
+      "kind": "japan_launch",
+      "id": "070b65a769e75627"
+    },
+    {
+      "title": "韓国の病理AI企業AIVIS、日本国内で研究目的の共同検証パートナーの募集を開始",
+      "url": "https://prtimes.com/main/html/rd/p/000000001.000194927.html",
+      "summary": "",
+      "published": "2026-12-18T04:30:02+00:00",
+      "source": "PR TIMES",
+      "source_id": "prtimes",
+      "kind": "japan_launch",
+      "id": "c981a15154518866"
+    },
+    {
+      "title": "【Anker】専用デスクトップアプリと連携してノートPCのバッテリー劣化を抑制するUSB急速充電器「Anker Laptop Charger Pro」を販売開始",
+      "url": "https://prtimes.com/main/html/rd/p/000000701.000016775.html",
+      "summary": "",
+      "published": "2026-12-18T02:00:03+00:00",
+      "source": "PR TIMES",
+      "source_id": "prtimes",
+      "kind": "japan_launch",
+      "id": "9c157df2b524d80c"
+    },
+    {
+      "title": "生成AIの効果を実感する会社は9割、期待を大きく上回る成果は10社に1社。差を生む「AIへの渡し方」を連続起業家が解説『一流のリーダーはAIに何を相談しているのか』12/18新発売！",
+      "url": "https://prtimes.com/main/html/rd/p/000000231.000009347.html",
+      "summary": "",
+      "published": "2026-12-18T01:10:01+00:00",
+      "source": "PR TIMES",
+      "source_id": "prtimes",
+      "kind": "japan_launch",
+      "id": "990875733099184d"
+    },
+    {
+      "title": "“据え置き型”AI同時翻訳機「ポケトークX」、本日12月18日（金）販売開始",
+      "url": "https://prtimes.com/main/html/rd/p/000000144.000108954.html",
+      "summary": "",
+      "published": "2026-12-18T01:00:02+00:00",
+      "source": "PR TIMES",
+      "source_id": "prtimes",
+      "kind": "japan_launch",
+      "id": "f23b6744d01ce0fb"
+    },
+    {
+      "title": "DTEN が Microsoft Teams Rooms 認定のオールインワン AI 会議ボード「DTEN D7X AI Board」を国内発売開始",
+      "url": "https://prtimes.com/main/html/rd/p/000000012.000129473.html",
+      "summary": "",
+      "published": "2026-12-18T01:00:02+00:00",
+      "source": "PR TIMES",
+      "source_id": "prtimes",
+      "kind": "japan_launch",
+      "id": "e007a02facd85c62"
+    }
+  ]
+}
