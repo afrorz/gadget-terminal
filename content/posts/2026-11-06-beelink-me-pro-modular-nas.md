@@ -70,6 +70,14 @@ faq:
   a: 確認できていません。無線機能の有無が公式の資料に書かれておらず、総務省のデータベースでも該当を見つけられませんでした。有線LANで使う分には技適の問題は起きません。
 - q: いつ届きますか
   a: Kickstarterのお届け予定は全リターンで2026年12月です。募集は12月6日に終わります。
+modified: 2026-12-19
+videos_after:
+  - id: IE1WiYMujxI
+    title: "Beelink ME PRO - A Disappointing NAS"
+    channel: "apalrd's adventures"
+    published: 2026-12-04
+    added: 2026-12-19
+    note: "個人の YouTuber による4ベイモデルの実機レビュー（英語）"
 ---
 
 Beelinkが、引き出し式のマザーボードを差し替えられるNAS「ME Pro」をKickstarterで募集している。2026年11月6日7時49分時点（日本時間）で、支援額は503,625ドル、支援者は673人。目標額10,000ドルの約50倍に達している。募集は12月6日まで。
