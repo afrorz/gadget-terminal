@@ -1,42 +1,47 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "days": 7,
  "source": "GA4",
  "paths": [
   {
    "path": "/posts/figurobot-fr-nia.html",
-   "visits": 38,
-   "views": 40
-  },
-  {
-   "path": "/posts/innioasis-y2-click-wheel-player.html",
-   "visits": 24,
-   "views": 24
+   "visits": 37,
+   "views": 39
   },
   {
    "path": "/posts/glinet-mango-2.html",
-   "visits": 20,
-   "views": 19
+   "visits": 22,
+   "views": 21
+  },
+  {
+   "path": "/posts/innioasis-y2-click-wheel-player.html",
+   "visits": 21,
+   "views": 21
   },
   {
    "path": "/posts/rogbid-model-v-android-pop-up-camera-watch.html",
-   "visits": 16,
-   "views": 17
+   "visits": 18,
+   "views": 18
   },
   {
    "path": "/posts/asus-ascent-qn10-snapdragon-x2-elite-mini-pc-review.html",
-   "visits": 16,
+   "visits": 17,
    "views": 15
   },
   {
-   "path": "/posts/xaistack-modular-ai-workstation-nas.html",
+   "path": "/posts/unihertz-titan-2-elite-white.html",
    "visits": 11,
    "views": 11
   },
   {
-   "path": "/posts/rokid-color-full-color-ai-glasses-kickstarter.html",
+   "path": "/posts/da1-camera-thermal-print-no-screen.html",
+   "visits": 11,
+   "views": 10
+  },
+  {
+   "path": "/posts/xaistack-modular-ai-workstation-nas.html",
    "visits": 10,
-   "views": 12
+   "views": 10
   },
   {
    "path": "/posts/vivifocal-s1-autofocus-glasses-kickstarter.html",
@@ -44,18 +49,18 @@
    "views": 9
   },
   {
-   "path": "/posts/m5stack-corep4x-esp32-p4x-touch-controller.html",
+   "path": "/posts/rokid-color-full-color-ai-glasses-kickstarter.html",
    "visits": 9,
-   "views": 9
-  },
-  {
-   "path": "/posts/da1-camera-thermal-print-no-screen.html",
-   "visits": 9,
-   "views": 8
+   "views": 11
   },
   {
    "path": "/posts/nitecore-utl19-flashlight-utility-blade.html",
-   "visits": 8,
+   "visits": 9,
+   "views": 10
+  },
+  {
+   "path": "/posts/m5stack-corep4x-esp32-p4x-touch-controller.html",
+   "visits": 9,
    "views": 9
   },
   {
@@ -74,7 +79,7 @@
    "views": 8
   },
   {
-   "path": "/posts/insta360-ace-pro-3-lens-mod-autofocus.html",
+   "path": "/posts/8bitdo-retro-68he-hall-effect-keyboard.html",
    "visits": 7,
    "views": 8
   },
@@ -84,7 +89,7 @@
    "views": 7
   },
   {
-   "path": "/posts/backbone-neo-playstation-edition-ps-link.html",
+   "path": "/posts/insta360-ace-pro-3-lens-mod-autofocus.html",
    "visits": 7,
    "views": 7
   },
@@ -94,14 +99,9 @@
    "views": 7
   },
   {
-   "path": "/posts/pico-space-pro-china-launch.html",
+   "path": "/posts/pliavo-folding-piano-kickstarter.html",
    "visits": 7,
    "views": 7
-  },
-  {
-   "path": "/posts/8bitdo-sn30-pro-2-4g-wireless.html",
-   "visits": 6,
-   "views": 6
   }
  ]
 }
