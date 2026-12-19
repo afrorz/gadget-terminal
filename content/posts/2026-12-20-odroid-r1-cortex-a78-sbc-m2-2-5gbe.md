@@ -33,8 +33,12 @@ images:
 credit: Hardkernel 公式製品ページ
 origin: ICN ソウル
 sources:
-- https://www.hardkernel.com/shop/odroid-r1/
-- https://www.notebookcheck.net/New-Raspberry-Pi-alternative-launches-with-M-2-SSD-slot-and-2-5-Gbps-Ethernet.1483452.0.html
+- title: ODROID-R1（メーカー公式）
+  url: https://www.hardkernel.com/shop/odroid-r1/
+  publisher: Hardkernel（公式）
+- title: New Raspberry Pi alternative launches with M.2 SSD slot and 2.5 Gbps Ethernet
+  url: https://www.notebookcheck.net/New-Raspberry-Pi-alternative-launches-with-M-2-SSD-slot-and-2-5-Gbps-Ethernet.1483452.0.html
+  publisher: Notebookcheck
 alternatives:
 - name: Raspberry Pi 5 8GB
   why: 国内の正規取扱店で買えるラズパイの現行上位機。Wi-Fi・Bluetooth内蔵で、日本向けの技適対応品として流通している。
