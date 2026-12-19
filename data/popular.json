@@ -1,27 +1,22 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "days": 7,
  "source": "GA4",
  "paths": [
   {
    "path": "/posts/figurobot-fr-nia.html",
    "visits": 37,
-   "views": 39
+   "views": 41
   },
   {
-   "path": "/posts/glinet-mango-2.html",
+   "path": "/posts/innioasis-y2-click-wheel-player.html",
    "visits": 22,
    "views": 21
   },
   {
-   "path": "/posts/innioasis-y2-click-wheel-player.html",
+   "path": "/posts/glinet-mango-2.html",
    "visits": 21,
    "views": 21
-  },
-  {
-   "path": "/posts/rogbid-model-v-android-pop-up-camera-watch.html",
-   "visits": 18,
-   "views": 18
   },
   {
    "path": "/posts/asus-ascent-qn10-snapdragon-x2-elite-mini-pc-review.html",
@@ -29,9 +24,9 @@
    "views": 15
   },
   {
-   "path": "/posts/unihertz-titan-2-elite-white.html",
-   "visits": 11,
-   "views": 11
+   "path": "/posts/rogbid-model-v-android-pop-up-camera-watch.html",
+   "visits": 16,
+   "views": 16
   },
   {
    "path": "/posts/da1-camera-thermal-print-no-screen.html",
@@ -39,28 +34,48 @@
    "views": 10
   },
   {
-   "path": "/posts/xaistack-modular-ai-workstation-nas.html",
+   "path": "/posts/aawireless-nexus-nano-wireless-android-auto.html",
    "visits": 10,
-   "views": 10
-  },
-  {
-   "path": "/posts/vivifocal-s1-autofocus-glasses-kickstarter.html",
-   "visits": 10,
-   "views": 9
-  },
-  {
-   "path": "/posts/rokid-color-full-color-ai-glasses-kickstarter.html",
-   "visits": 9,
-   "views": 11
-  },
-  {
-   "path": "/posts/nitecore-utl19-flashlight-utility-blade.html",
-   "visits": 9,
    "views": 10
   },
   {
    "path": "/posts/m5stack-corep4x-esp32-p4x-touch-controller.html",
+   "visits": 10,
+   "views": 10
+  },
+  {
+   "path": "/posts/unihertz-titan-2-elite-white.html",
+   "visits": 10,
+   "views": 10
+  },
+  {
+   "path": "/posts/pliavo-folding-piano-kickstarter.html",
    "visits": 9,
+   "views": 9
+  },
+  {
+   "path": "/posts/xaistack-modular-ai-workstation-nas.html",
+   "visits": 9,
+   "views": 9
+  },
+  {
+   "path": "/posts/vivifocal-s1-autofocus-glasses-kickstarter.html",
+   "visits": 8,
+   "views": 10
+  },
+  {
+   "path": "/posts/8bitdo-retro-68he-hall-effect-keyboard.html",
+   "visits": 8,
+   "views": 9
+  },
+  {
+   "path": "/posts/nitecore-utl19-flashlight-utility-blade.html",
+   "visits": 8,
+   "views": 9
+  },
+  {
+   "path": "/posts/rokid-color-full-color-ai-glasses-kickstarter.html",
+   "visits": 8,
    "views": 9
   },
   {
@@ -74,33 +89,18 @@
    "views": 8
   },
   {
+   "path": "/posts/mini-pupper-4-kickstarter-quadruped-robot.html",
+   "visits": 8,
+   "views": 8
+  },
+  {
    "path": "/posts/tecno-future-lens-one-sensor-three-lenses.html",
    "visits": 8,
    "views": 8
   },
   {
-   "path": "/posts/8bitdo-retro-68he-hall-effect-keyboard.html",
-   "visits": 7,
-   "views": 8
-  },
-  {
-   "path": "/posts/aawireless-nexus-nano-wireless-android-auto.html",
-   "visits": 7,
-   "views": 7
-  },
-  {
-   "path": "/posts/insta360-ace-pro-3-lens-mod-autofocus.html",
-   "visits": 7,
-   "views": 7
-  },
-  {
-   "path": "/posts/mini-pupper-4-kickstarter-quadruped-robot.html",
-   "visits": 7,
-   "views": 7
-  },
-  {
-   "path": "/posts/pliavo-folding-piano-kickstarter.html",
-   "visits": 7,
+   "path": "/posts/peyako-smart-cushion-pro-makuake.html",
+   "visits": 8,
    "views": 7
   }
  ]
