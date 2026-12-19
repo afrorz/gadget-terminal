@@ -1,17 +1,10 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-20",
  "hits": [
   {
    "file": "2026-08-16-mele-quieter-hd.md",
    "keyword": "MeLE Quieter HD",
    "reasons": [
-    {
-     "kind": "楽天",
-     "shop": "NewageOfficeflowing",
-     "price": 93339,
-     "name": "HiMeLE Quieter4C N150 ファンレスミニPC OS搭載（最大3.6GHz 4コア/4スレッド） 8GB DDR4 256GB デスクトップPC",
-     "url": "https://item.rakuten.co.jp/flowing-ando/pdtfbc7lv47lxafpqi62r6r76q/"
-    },
     {
      "kind": "楽天",
      "shop": "cocohi-nata",
@@ -21,13 +14,20 @@
     },
     {
      "kind": "楽天",
-     "shop": "cocohi-nata",
+     "shop": "デバイスコレクト",
+     "price": 154090,
+     "name": "HiMeLE Quieter4C N150 ファンレスミニPC OS搭載（最大3.6GHz 4コア/4スレッド） 16GB DDR4 512GB デスクトップP",
+     "url": "https://item.rakuten.co.jp/devicecollect/s-b0f3jhtwgs-20261106/"
+    },
+    {
+     "kind": "楽天",
+     "shop": "NewageOfficeflowing",
      "price": 134639,
      "name": "HiMeLE Quieter4C N150 ファンレスミニPC OS搭載（最大3.6GHz 4コア/4スレッド） 16GB DDR4 512GB デスクトップP",
-     "url": "https://item.rakuten.co.jp/cocohi-nata/4ppetdkkmw2tfp5sd5sjmst7hi/"
+     "url": "https://item.rakuten.co.jp/flowing-ando/rp57dihtwftmzlvvvckp4aytly/"
     }
    ],
-   "sig": "61ac3d90324a"
+   "sig": "d0cdb04e63c4"
   },
   {
    "file": "2026-08-17-qiqik-ai-bone-conduction-earphone.md",
@@ -35,17 +35,10 @@
    "reasons": [
     {
      "kind": "楽天",
-     "shop": "ALASショップ",
-     "price": 4500,
-     "name": "2025最新型&AI同時通訳 イヤホン Bluetooth ワイヤレスイヤホン イヤホン 骨伝導 AI翻訳機能付き 同時通訳 Bluetooth5.4 耳掛け ",
-     "url": "https://item.rakuten.co.jp/alascorp/yx-279/"
-    },
-    {
-     "kind": "楽天",
-     "shop": "ジャパンセレクト楽天市場店",
-     "price": 8260,
-     "name": "[翌日達] オープンイヤー イヤホン bluetooth ワイヤレスイヤホン AIノイズキャンセリング 長時間装着 疲れない スポーツ ランニング イヤホン ス",
-     "url": "https://item.rakuten.co.jp/japan-beauty/soundreasonsu7/"
+     "shop": "スペースshop",
+     "price": 2319,
+     "name": "【80%OFFクーポンで2,319円】2026年業界新登場！（高精度AI翻訳機能付き）Bluetooth6.1 ワイヤレスイヤホン 骨伝導 マイク付き こつでん",
+     "url": "https://item.rakuten.co.jp/spaceindustry/mwsp-earphone01-ss/"
     },
     {
      "kind": "楽天",
@@ -53,9 +46,16 @@
      "price": 13820,
      "name": "骨伝導イヤホン ＼ スマート AI 翻訳 眼鏡 メガネ ボイスレコーダー 自動文字起こし 録音／ 翻訳機能付き サングラス 中国語 英語 日本語 台湾語 ベトナ",
      "url": "https://item.rakuten.co.jp/fukuda-syouten/10001128/"
+    },
+    {
+     "kind": "楽天",
+     "shop": "ALASショップ",
+     "price": 4500,
+     "name": "2025最新型&AI同時通訳 イヤホン Bluetooth ワイヤレスイヤホン イヤホン 骨伝導 AI翻訳機能付き 同時通訳 Bluetooth5.4 耳掛け ",
+     "url": "https://item.rakuten.co.jp/alascorp/yx-279/"
     }
    ],
-   "sig": "15f946900484"
+   "sig": "1c031bae3410"
   },
   {
    "file": "2026-08-21-rayneo-io-gt-series.md",
@@ -147,13 +147,6 @@
    "reasons": [
     {
      "kind": "楽天",
-     "shop": "ワンダーデポ",
-     "price": 1090,
-     "name": "AI/T50HD/P50/P50S/T50MAX/T50Plus/ODEA/G64y/Insta360/P50/P50S/pro13/Sense5G/sense",
-     "url": "https://item.rakuten.co.jp/wonder-depo/b0hs17fqzb/"
-    },
-    {
-     "kind": "楽天",
      "shop": "mamaMedic 楽天市場店",
      "price": 1090,
      "name": "用 I9Plus/II/X-S10/III/X-T30/inspire3/iPlay60/R50/R8/R100/SC-54G/sense11/Series10",
@@ -167,7 +160,7 @@
      "url": "https://item.rakuten.co.jp/diomart/b0hvl2szr8/"
     }
    ],
-   "sig": "73e2d9fa7e99"
+   "sig": "de36fc900fbf"
   },
   {
    "file": "2026-09-25-yunzii-if75-tft-keyboard.md",
@@ -175,55 +168,27 @@
    "reasons": [
     {
      "kind": "楽天",
-     "shop": "りあんの通販",
-     "price": 19422,
-     "name": "YUNZII IF75 QMK VIA ワイヤレスメカニカルキーボード (ホワイト, キャンディスイッチ)",
-     "url": "https://item.rakuten.co.jp/lien0605/gr-e94gnqh04x/"
-    },
-    {
-     "kind": "楽天",
      "shop": "Serene Beauty 楽天市場店",
-     "price": 19412,
+     "price": 15058,
      "name": "YUNZII IF75 QMK VIA ワイヤレスメカニカルキーボード (ホワイト, キャンディスイッチ)",
      "url": "https://item.rakuten.co.jp/serenebeauty1/gr-e94gnqh04x/"
     },
     {
      "kind": "楽天",
+     "shop": "りあんの通販",
+     "price": 15068,
+     "name": "YUNZII IF75 QMK VIA ワイヤレスメカニカルキーボード (ホワイト, キャンディスイッチ)",
+     "url": "https://item.rakuten.co.jp/lien0605/gr-e94gnqh04x/"
+    },
+    {
+     "kind": "楽天",
      "shop": "NEXT STORE17",
-     "price": 19268,
+     "price": 14951,
      "name": "YUNZII IF75 QMK VIA ワイヤレスメカニカルキーボード (ホワイト, キャンディスイッチ)",
      "url": "https://item.rakuten.co.jp/nextstore0507/gr-e94gnqh04x/"
     }
    ],
    "sig": "37f3a3bfc169"
-  },
-  {
-   "file": "2026-10-01-shure-mv6-gen2.md",
-   "keyword": "MV6 Gen 2",
-   "reasons": [
-    {
-     "kind": "楽天",
-     "shop": "Hibino.com ストア(ヒビノ公式)",
-     "price": 29700,
-     "name": "Shure MV6 Gen2 MV6G2-W-J White USBゲーミングマイク USBマイク | ホワイト 白 ポッドキャスト ゲーミング 配信 実況 U",
-     "url": "https://item.rakuten.co.jp/fullten/20249541/"
-    },
-    {
-     "kind": "楽天",
-     "shop": "Hibino.com ストア(ヒビノ公式)",
-     "price": 29700,
-     "name": "Shure MV6 Gen2 MV6G2-K-J Black USBゲーミングマイク USBマイク | ポッドキャスト ゲーミング 配信 実況 USB 有線 ス",
-     "url": "https://item.rakuten.co.jp/fullten/20249532/"
-    },
-    {
-     "kind": "楽天",
-     "shop": "Shure(シュア)公式ストア",
-     "price": 29972,
-     "name": "SHURE公式ストア MV6G2 USBゲーミングマイクロホン Gen 2（ブラック）MV6G2-K-J （ホワイト）MV6G2-W-J : ゲーミング / 配",
-     "url": "https://item.rakuten.co.jp/shure-store/mv6g2/"
-    }
-   ],
-   "sig": "99929890556b"
   },
   {
    "file": "2026-10-02-razer-huntsman-v3-pro-mini-8khz.md",
@@ -322,34 +287,6 @@
    "sig": "6c0860ee1762"
   },
   {
-   "file": "2026-10-15-xbox-nano-controller.md",
-   "keyword": "Xbox Nano",
-   "reasons": [
-    {
-     "kind": "楽天",
-     "shop": "楽天スーパーDEALSHOP",
-     "price": 8800,
-     "name": "XBOX Nano コントローラー EP2-69817",
-     "url": "https://item.rakuten.co.jp/superdeal/17889nzc11038/"
-    },
-    {
-     "kind": "楽天",
-     "shop": "Joshin web 家電とPCの大型専門店",
-     "price": 8800,
-     "name": "マイクロソフト XBOX Nano コントローラー [EP2-69817 Xbox ナノ コントロ-ラ-]",
-     "url": "https://item.rakuten.co.jp/jism/4549576282695-54-56693-n/"
-    },
-    {
-     "kind": "楽天",
-     "shop": "楽天ブックス",
-     "price": 8800,
-     "name": "XBOX Nano コントローラー",
-     "url": "https://item.rakuten.co.jp/book/18862664/"
-    }
-   ],
-   "sig": "759857f7ba12"
-  },
-  {
    "file": "2026-10-16-amazon-bee-frontier-eclipse.md",
    "keyword": "Amazon Bee",
    "reasons": [
@@ -370,26 +307,12 @@
     {
      "kind": "楽天",
      "shop": "タビマート",
-     "price": 10839,
+     "price": 11839,
      "name": "Amazon Echo Dot Max エコードットマックス 2025年モデル アレクサ Alexa スマートスピーカー Bluetooth 5.3 Wi-Fi",
      "url": "https://item.rakuten.co.jp/soleiclo/b0dklwzy2z/"
     }
    ],
    "sig": "7c6b2aa51010"
-  },
-  {
-   "file": "2026-10-28-samsung-galaxy-buds-on-clip-earbuds.md",
-   "keyword": "Galaxy Buds On",
-   "reasons": [
-    {
-     "kind": "楽天",
-     "shop": "JYX公式楽天市場店",
-     "price": 4580,
-     "name": "【15％OFFクーポンあり】JYX Samsung/Galaxy専用 ワイヤレス充電器 15W 充電スタンド 急速充電 折りたたみ 充電器 軽量 持ち運び便利 ",
-     "url": "https://item.rakuten.co.jp/jyx-store/jyx-f16a/"
-    }
-   ],
-   "sig": "91613cb93f9f"
   },
   {
    "file": "2026-10-29-huawei-freeclip-2-dual-color.md",
@@ -399,14 +322,14 @@
      "kind": "楽天",
      "shop": "HUAWEI 公式楽天市場店",
      "price": 24800,
-     "name": "【公式】楽天1位 ワイヤレスイヤホン HUAWEI FreeClip 2 フリークリップツー オープンイヤー 2026最新Bluetooth 6.0 適応型リス",
+     "name": "【公式 大感謝祭特別クーポン】楽天1位 ワイヤレスイヤホン HUAWEI FreeClip 2 フリークリップツー オープンイヤー 2026最新Bluetoot",
      "url": "https://item.rakuten.co.jp/huawei-official/55037246copy/"
     },
     {
      "kind": "楽天",
      "shop": "HUAWEI 公式楽天市場店",
      "price": 24800,
-     "name": "【公式】MIYAVIさん着用 HUAWEI FreeClip 2 S ワイヤレスイヤホン Bluetooth イヤーカフ型 38時間再生 左右自動認識 IP57",
+     "name": "【公式 大感謝祭特別クーポン】MIYAVIさん着用 HUAWEI FreeClip 2 S ワイヤレスイヤホン Bluetooth イヤーカフ型 38時間再生 ",
      "url": "https://item.rakuten.co.jp/huawei-official/55037246/"
     },
     {
@@ -420,18 +343,32 @@
    "sig": "1431b2882882"
   },
   {
-   "file": "2026-10-29-turtle-beach-command-series-mc7-japan.md",
-   "keyword": "Turtle Beach MC7",
+   "file": "2026-11-03-satechi-extendview-usb4-dual-hdmi.md",
+   "keyword": "ExtendView",
    "reasons": [
     {
      "kind": "楽天",
-     "shop": "TurtleBeach Victrix 公式ストア",
-     "price": 23800,
-     "name": "タッチスクリーン搭載の高性能ワイヤレスゲーミングマウス　Turtle Beach COMMAND SERIES MC7 ワイヤレスゲーミングマウス タッチディス",
-     "url": "https://item.rakuten.co.jp/turtle-beach/0840454401660/"
+     "shop": "プリンストンダイレクトモール",
+     "price": 22000,
+     "name": "【予約(12/25発売)】Satechi ExtendView USB4 Dual HDMI Multiport Adapter エクステンドビュー USB4 ",
+     "url": "https://item.rakuten.co.jp/princeton/pstpu4evc/"
+    },
+    {
+     "kind": "楽天",
+     "shop": "Premium Selection 楽天市場店",
+     "price": 22000,
+     "name": "Satechi ExtendView USB4 デュアルHDMI マルチポートアダプター 8ポート USB4対応 PD対応 スペースブラック # PST-PU4",
+     "url": "https://item.rakuten.co.jp/kitcut-ps/548244/"
+    },
+    {
+     "kind": "楽天",
+     "shop": "Apple専門店 キットカット",
+     "price": 22000,
+     "name": "【予約】Satechi サテチ ExtendView USB4 デュアルHDMI 8ポート USB-Cハブ 4K/60Hz 最大140W PD対応 スペースブラ",
+     "url": "https://item.rakuten.co.jp/kitcut/kc-0100040192/"
     }
    ],
-   "sig": "79cd97fc236f"
+   "sig": "77ed6f70dc44"
   },
   {
    "file": "2026-11-06-beelink-me-pro-modular-nas.md",
@@ -446,69 +383,20 @@
     },
     {
      "kind": "楽天",
+     "shop": "HOMARINA 楽天市場店",
+     "price": 61162,
+     "name": "Beelink Mini S12 Pro N100 Mini PC Intel Alder Lake-N100 16GB DDR4 512GB M.2 SSD ",
+     "url": "https://item.rakuten.co.jp/homarina/gr-e9eaafdkd3/"
+    },
+    {
+     "kind": "楽天",
      "shop": "Happy Hour 1414",
      "price": 60162,
      "name": "Beelink Mini S12 Pro Mini PC Intel Alder Lake-N100 12GB LPDDR5 512GB M.2 SSD Win",
      "url": "https://item.rakuten.co.jp/happyhour1414/gr-e94tgqqun8/"
-    },
-    {
-     "kind": "楽天",
-     "shop": "NewageOfficeflowing",
-     "price": 108562,
-     "name": "Beelink SER5 MAX MINI PC AMD Ryzen7 7735U 24GB LPDDR5 500GB M.2 NVMe SSD 小型パソコン ",
-     "url": "https://item.rakuten.co.jp/flowing-ando/o6qb2vruvx4p4lwyq66cnuzn24/"
     }
    ],
-   "sig": "6afb5d294aca"
-  },
-  {
-   "file": "2026-11-07-razer-hammerhead-v3-chroma.md",
-   "keyword": "Hammerhead V3 Chroma",
-   "reasons": [
-    {
-     "kind": "楽天",
-     "shop": "eイヤホン楽天市場店",
-     "price": 14280,
-     "name": "【12/1-12/31限定★抽選で最大100%ポイントバック！(要エントリー)】Razer Razer Hammerhead V3 Chroma【RZ12-06",
-     "url": "https://item.rakuten.co.jp/e-earphone/8887910062487/"
-    },
-    {
-     "kind": "楽天",
-     "shop": "楽天ビック(ビックカメラ×楽天)",
-     "price": 14280,
-     "name": "RAZER｜レイザー ゲーミングヘッドセット Hammerhead V3 Chroma RZ12-06030100-R3A1 [USB-C /両耳 /イヤホンタ",
-     "url": "https://item.rakuten.co.jp/biccamera/8887910062487/"
-    },
-    {
-     "kind": "楽天",
-     "shop": "ツクモ 楽天市場店",
-     "price": 15032,
-     "name": "Razer Hammerhead V3 Chroma [RZ12-06030100-R3A1 ]",
-     "url": "https://item.rakuten.co.jp/shoptsukumo/1558251012/"
-    }
-   ],
-   "sig": "8d76f797d451"
-  },
-  {
-   "file": "2026-11-08-sony-mdr-3r-usb-c-walkman-headphones.md",
-   "keyword": "MDR-3R",
-   "reasons": [
-    {
-     "kind": "楽天",
-     "shop": "eイヤホン楽天市場店",
-     "price": 7700,
-     "name": "【予約受付中（納期：約4ヶ月以上） / お一人様2点まで】SONY MDR-3R SC シルバー 有線ヘッドホン ヘッドホン 有線 オンイヤー オープンエアー ",
-     "url": "https://item.rakuten.co.jp/e-earphone/4548736185159/"
-    },
-    {
-     "kind": "楽天",
-     "shop": "Joshin web 家電とPCの大型専門店",
-     "price": 7700,
-     "name": "ソニー 【※納期4月以降目安】オープンエアー型 ステレオヘッドホン MDR-3R SONY",
-     "url": "https://item.rakuten.co.jp/jism/4548736185159-35-37757-n/"
-    }
-   ],
-   "sig": "f3fdc37f9173"
+   "sig": "5b606599d5a4"
   },
   {
    "file": "2026-11-09-aina-ring-oled-joystick-ai-ring.md",
@@ -546,14 +434,14 @@
      "kind": "楽天",
      "shop": "Rock oN Line 楽天市場店",
      "price": 369800,
-     "name": "Blackmagic Design Blackmagic Ambisonic Microphone Kit【2026年12月中旬以降発売予定、ご予約受付中】",
+     "name": "Blackmagic Design Blackmagic Ambisonic Microphone Kit【2027年1月以降発売予定、ご予約受付中】",
      "url": "https://item.rakuten.co.jp/rockonline/113219/"
     },
     {
      "kind": "楽天",
      "shop": "Rock oN Line 楽天市場店",
      "price": 295800,
-     "name": "Blackmagic Design Blackmagic Ambisonic Microphone【2026年12月中旬以降発売予定、ご予約受付中】",
+     "name": "Blackmagic Design Blackmagic Ambisonic Microphone【2027年1月以降発売予定、ご予約受付中】",
      "url": "https://item.rakuten.co.jp/rockonline/113218/"
     }
    ],
@@ -569,65 +457,16 @@
      "price": 40113,
      "name": "Gator Frameworks Adjustable T-Stand Folding Workstation or Keyboard Stand, Weigh",
      "url": "https://item.rakuten.co.jp/glomarket/11618723/"
-    }
-   ],
-   "sig": "f72279d2e261"
-  },
-  {
-   "file": "2026-11-18-shure-mv360-spatial-audio-microphone.md",
-   "keyword": "Shure MV360",
-   "reasons": [
-    {
-     "kind": "楽天",
-     "shop": "マークスミュージック楽天市場店",
-     "price": 63360,
-     "name": "SHURE シュア MV360 空間オーディオマイクロホンキット",
-     "url": "https://item.rakuten.co.jp/marks/shure-mv360-a/"
     },
     {
      "kind": "楽天",
-     "shop": "Shure(シュア)公式ストア",
-     "price": 63993,
-     "name": "SHURE公式ストア MV360 空間オーディオマイクロホン MV360 : レコーディング / アクションカメラ / 360°カメラ / 楽器 / ASMR ",
-     "url": "https://item.rakuten.co.jp/shure-store/r0042406954099/"
-    },
-    {
-     "kind": "楽天",
-     "shop": "島村楽器",
-     "price": 64000,
-     "name": "SHURE MV360 空間オーディオマイクロホンキット シュア",
-     "url": "https://item.rakuten.co.jp/shimamuragakki/mt0208218/"
+     "shop": "Glomarket",
+     "price": 31615,
+     "name": "Gator Frameworks Adjustable X-Frame Style Keyboard Bench, (GFW-Key-BNCH-1)",
+     "url": "https://item.rakuten.co.jp/glomarket/11612231/"
     }
    ],
-   "sig": "ae8f9dcb716c"
-  },
-  {
-   "file": "2026-11-18-xiaomi-clip-open-ear-earbuds-europe.md",
-   "keyword": "Xiaomi Clip",
-   "reasons": [
-    {
-     "kind": "楽天",
-     "shop": "Xiaomi公式 楽天市場店",
-     "price": 19800,
-     "name": "【新発売！】Xiaomi Clip クリップ式 完全ワイヤレス Bluetoothイヤホン 5.5g 軽量設計 11mm ダイナミックドライバー 4マイクAIノ",
-     "url": "https://item.rakuten.co.jp/xiaomiofficial/m89928/"
-    }
-   ],
-   "sig": "c495b2bbd3ef"
-  },
-  {
-   "file": "2026-11-20-xiaomi-watch-s5-41mm-global.md",
-   "keyword": "Watch S5 41mm",
-   "reasons": [
-    {
-     "kind": "楽天",
-     "shop": "Xiaomi公式 楽天市場店",
-     "price": 33800,
-     "name": "【新発売即1位!】Xiaomi Watch S5 41mm スマートウォッチ 1.32インチ 有機EL（AMOLED）ディスプレイ 最長14日間 バッテリー持続",
-     "url": "https://item.rakuten.co.jp/xiaomiofficial/m77902/"
-    }
-   ],
-   "sig": "5ac36c102e9b"
+   "sig": "cd488fca3dd1"
   },
   {
    "file": "2026-11-21-satechi-findall-magnetic-wallet-stand.md",
@@ -635,17 +474,17 @@
    "reasons": [
     {
      "kind": "楽天",
-     "shop": "プリンストンダイレクトモール",
-     "price": 6220,
-     "name": "Satechi FindAll(TM) Card Find My 対応 カード 全3色 PST-LFAWCシリーズ サテチ カードサイズ 探す 忘れ物防止 紛失",
-     "url": "https://item.rakuten.co.jp/princeton/pstlfawc/"
-    },
-    {
-     "kind": "楽天",
      "shop": "Premium Selection 楽天市場店",
      "price": 6220,
      "name": "紛失防止タグ スマートタグ 忘れ物防止タグ カード型 財布 薄型 Apple iPhone 探す対応 ワイヤレス充電 充電式 1回の充電で最大16ヶ月 Sate",
      "url": "https://item.rakuten.co.jp/kitcut-ps/53918742971/"
+    },
+    {
+     "kind": "楽天",
+     "shop": "プリンストンダイレクトモール",
+     "price": 6220,
+     "name": "[5%OFFクーポン 25日朝まで]Satechi FindAll(TM) Card Find My 対応 カード 全3色 PST-LFAWCシリーズ サテチ ",
+     "url": "https://item.rakuten.co.jp/princeton/pstlfawc/"
     },
     {
      "kind": "楽天",
@@ -670,20 +509,20 @@
     },
     {
      "kind": "楽天",
-     "shop": "島村楽器",
-     "price": 104500,
-     "name": "Teenage Engineering BC-01 Bundle (EP/BC-1 / EP-35 / K.O. / DOCK KIT)セット ティーンエイジ ",
-     "url": "https://item.rakuten.co.jp/shimamuragakki/mt0207339/"
+     "shop": "イケベ楽器楽天ショップ",
+     "price": 52800,
+     "name": "EP / BC-1 professional CD player Teenage Engineering (新品)",
+     "url": "https://item.rakuten.co.jp/ikebe/873519/"
     },
     {
      "kind": "楽天",
-     "shop": "eイヤホン楽天市場店",
-     "price": 53333,
-     "name": "(お取り寄せ) Teenage Engineering EP/BC-1 professional CD player【TE036AS030】 ポータブルCDプレ",
-     "url": "https://item.rakuten.co.jp/e-earphone/4533940379975/"
+     "shop": "ワタナベ楽器 楽天SHOP",
+     "price": 52800,
+     "name": "Teenage Engineering ティーンエイジ エンジニアリング EP/BC-1 professional CD player CDプレイヤー",
+     "url": "https://item.rakuten.co.jp/gakkiwatanabe/a185093/"
     }
    ],
-   "sig": "1d1c150afac7"
+   "sig": "03307e755211"
   },
   {
    "file": "2026-12-02-insta360-ace-pro-3-lens-mod-autofocus.md",
