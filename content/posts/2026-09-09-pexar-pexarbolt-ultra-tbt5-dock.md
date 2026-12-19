@@ -47,7 +47,7 @@ sources:
 - title: "PexarBolt: The Thunderbolt 5 Dock That Shows Your Workflow"
   url: https://www.kickstarter.com/projects/1293510277/pexarbolt-the-thunderbolt-5-dock-that-shows-your-workflow
   publisher: Kickstarter
-modified: 2026-12-06
+modified: 2026-12-20
 videos_after:
   - id: duWCNfW9lLg
     title: "This Thunderbolt 5 Dock Has a Touchscreen — PexarBolt Ultra Review"
@@ -67,6 +67,12 @@ videos_after:
     published: 2026-09-09
     added: 2026-12-06
     note: "PexarBoltの実機レビュー動画（英語）"
+  - id: ey-7U6A_BeM
+    title: "I Tested the World's First Touchscreen TB5 Dock - PexarBolt Ultra TBT5 Extended Review"
+    channel: "Morgonaut"
+    published: 2026-09-28
+    added: 2026-12-20
+    note: "個人の YouTuber による実機の長期レビュー（英語）"
 ---
 
 Lexarが展開するスマートデバイスブランドPexarが、Thunderbolt 5対応のドッキングステーション「PexarBolt Ultra TBT5 Dock」をKickstarterで発表した。9月8日の募集開始から30分で10万ドル相当を集めたとしており、11月8日まで支援を受け付けている。

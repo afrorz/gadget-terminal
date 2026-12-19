@@ -47,7 +47,7 @@ sources:
 - title: Mondo Robotics 公式サイト
   url: https://www.mondorobotics.com/
   publisher: Mondo Robotics
-modified: 2026-11-05
+modified: 2026-12-20
 videos_after:
   - id: Vgn5s1XaRc8
     title: "BENI the Camera Robot Filmer FULL Review! (PROS & CONS)"
@@ -61,6 +61,18 @@ videos_after:
     published: 2026-07-17
     added: 2026-11-05
     note: "題名が「Beni を試した」とする動画（英語）"
+  - id: hfSRypjm2Vk
+    title: "I've Tested Beni the Robot From the Beginning… Here's My Final Verdict!"
+    channel: "51 Drones"
+    published: 2026-11-10
+    added: 2026-12-20
+    note: "個人の YouTuber による実機のレビュー（英語）"
+  - id: 7P4yTtVbWM0
+    title: "Robot Cameraman or Expensive Toy? Mondo Beni Review"
+    channel: "Julie Strietelmeier"
+    published: 2026-11-23
+    added: 2026-12-20
+    note: "個人の YouTuber による実機のレビュー（英語）"
 ---
 
 Mondo Roboticsが開発した「Beni」は、飼い主について歩く犬のように持ち主を自動追尾し、4K映像を撮影する四輪の小型ロボットだ。2026年7月8日にKickstarterで募集を始め、9月6日に目標額5万ドルの約93倍にあたる467万1752ドル、支援者7420人を集めて募集期間を終えた。

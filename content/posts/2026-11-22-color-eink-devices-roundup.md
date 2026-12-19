@@ -83,6 +83,14 @@ sources:
   - title: TICKEY 製品ページ
     url: https://www.eniacelec.com/pages/tickey
     publisher: ENILINX(eniacelec.com)
+modified: 2026-12-20
+videos_after:
+  - id: sTQH6voC7EE
+    title: "Inkanva Review: Solar-Powered Colour E-Ink Display + Home Assistant & AI"
+    channel: "Smart Home Australia"
+    published: 2026-10-01
+    added: 2026-12-20
+    note: "Inkanva の実機のレビュー。Home Assistant との連携を扱う（英語）"
 ---
 
 カラーの電子ペーパーを積んだ端末が、この夏から秋にかけて海外で相次いで出た。Gadget Terminalが8月から11月に取り上げた9機種は、スマホ、読書端末、電子ノート、PCのモニター、壁の額縁、ポケットの写真立て、名札と、形も使い道もばらばらだ。この記事は、9本の個別記事をもとに、画面の方式・価格・日本での扱いを種類別に並べ直したものだ。価格と状況はそれぞれの記事の掲載時点のもので、その後に変わっている可能性がある。
