@@ -1,0 +1,61 @@
+今週は「身近な相手や自分の体を、小さな機器で読み取る」製品が並びました。
+
+・開いても閉じても横長の画面になる折りたたみスマホ（Huawei Pura X Max）
+・スーファミ型パッドが、PC向けの2.4GHz無線になった（8BitDo SN30 Pro 2.4G）
+・猫の一日を、アバターと日記にする首輪（Petaira）
+・犬の頭にかぶせて、脳波から気分を探る帽子（Woofen）
+・指の動きでスマホやグラスを操作する指輪（KiWear Ring）
+・切手ほどの画面に心電図センサーを入れたバンド（Rogbid Loop Y）
+・録音と文字起こしに絞った、耳をふさがないイヤホン（Voca Labs Pro 05）
+・レーザー測距計を背負ったタフネススマホ（Ulefone Armor 35 Pro）
+・2輪で走って立つ、ChatGPTと話すロボット（Wyndme O1 PRO）
+・手のひらサイズの四足ロボットの第4世代（Mini Pupper 4）
+
+今週は10本です。気になるものから読んでください。
+
+1. Huawei Pura X Max（1,849ユーロから）
+中国で4月に出た機種が世界向けに発表されました。内側7.7インチ、外側5.4インチの2画面が同じ縦横比で、広げても畳んでもパスポートのような横長のままです。重さは229gです。
+https://gadgetterminal.com/posts/huawei-pura-x-max-global.html
+
+2. 8BitDo SN30 Pro 2.4G（34.99ドル）
+SFC型の定番パッドを、付属の受信機で使う無線版にしました。スティックはTMR式で、無線でも有線でも1,000Hz。受信機は背面に磁石で付けて持ち歩けます。
+https://gadgetterminal.com/posts/8bitdo-sn30-pro-2-4g-wireless.html
+
+3. Petaira（690香港ドルから）
+28gの首輪が猫の動きと声を拾い、普段との違いをアプリに出します。写真からAIアバターを作り、一日の記録を日記風のコミックにする機能もあります。
+https://gadgetterminal.com/posts/petaira-ai-cat-collar-kickstarter.html
+
+4. Woofen（価格は未発表）
+ゲル不要の8チャンネルEEGを、犬が被る帽子に収めました。気分や集中、睡眠、痛みの目安がアプリに出ます。2027年1月のCESで初公開の予定です。
+https://gadgetterminal.com/posts/woofen-dog-eeg-cap-ces.html
+
+5. KiWear Ring（支援299ドル）
+スクロールは指の上で滑らせる、再生と停止は2回つまむ、といった操作を指先だけで行います。重さは約5g。Kickstarterは77万ドル超を集めて終わり、出荷が始まっています。
+https://gadgetterminal.com/posts/kiwear-ring-gesture-smart-ring.html
+
+6. Rogbid Loop Y（69.99ドル）
+0.54型の小さな画面に、ECG、血中酸素、体温、睡眠の記録を詰めた26gのバンドです。通常使用で12〜15日もちます。数値はメーカーの公称です。
+https://gadgetterminal.com/posts/rogbid-loop-y-ecg-fitness-band.html
+
+7. Voca Labs Pro 05（99ドルから）
+オープンイヤー型のイヤホンで、通話の録音や会議の要約、リアルタイム翻訳までを手がけます。文字起こしは140以上の言語に対応するとされます。
+https://gadgetterminal.com/posts/voca-labs-pro-05-ai-note-taking-earbuds.html
+
+8. Ulefone Armor 35 Pro（429.99ドル）
+背面のレーザーで2〜1,200mを測れます。800ルーメンのキャンプライトと11,000mAhの電池も載った、野外向けの1台です。
+https://gadgetterminal.com/posts/ulefone-armor-35-pro-laser-rangefinder-rugged-phone.html
+
+9. Wyndme O1 PRO（54,980円から）
+大きな車輪で走り、立ち、座り、踊る小型ロボットです。ChatGPTとGeminiで会話でき、外出先からアプリで動かせます。Makuakeでの募集で、お届けは2027年4月末の予定です。
+https://gadgetterminal.com/posts/wyndme-o1-pro-ai-robot-makuake.html
+
+10. Mini Pupper 4（3,502香港ドルから）
+自社製の3軸アクチュエーターで、階段の上り下りや転倒からの復帰ができます。ROS 2や強化学習のSDKも使えます。Kickstarterで目標の5倍を超えて集まっています。
+https://gadgetterminal.com/posts/mini-pupper-4-kickstarter-quadruped-robot.html
+
+Kickstarterとマクアケの案件は、出資や応援購入は購入ではありません。価格は掲載時点です。
+
+毎朝3本、海外ガジェットを紹介しています。
+https://gadgetterminal.com/
+
+#ガジェット #海外ガジェット
