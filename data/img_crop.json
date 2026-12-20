@@ -301,6 +301,9 @@
  "https://cdn.ayaneo.com/ayaneo/article/2026/07/31/80e58202607311734122151.jpeg": null,
  "https://cdn.blog.svc.ui.com/large_Remote_KVM_02_426cb359d5.jpg": null,
  "https://cdn.blog.svc.ui.com/large_Remote_KVM_03_a5e5329c52.jpg": null,
+ "https://cdn.hardkernel.com/wp-content/uploads/2026/12/ODROID-R12.jpg": null,
+ "https://cdn.hardkernel.com/wp-content/uploads/2026/12/odroid-r1a.jpg": null,
+ "https://cdn.hardkernel.com/wp-content/uploads/2026/12/odroid-r1b.jpg": null,
  "https://cdn.images.indiegogo.com/richtextimage/richtext/1829a621-590f-4fe4-b7b6-b3ac6b4d0205.png": [
   234,
   85,
@@ -732,6 +735,25 @@
   1800,
   1800
  ],
+ "https://cdn.shopify.com/s/files/1/0963/6688/7202/files/FRAIMIC_Starry_Twilight_Frame.png?v=1793645045": [
+  397,
+  287,
+  1195,
+  989,
+  1292,
+  1218,
+  "#fdf6ee"
+ ],
+ "https://cdn.shopify.com/s/files/1/0963/6688/7202/files/White_Digital_Frame_with_Orange_Artwork.png?v=1793644468": [
+  178,
+  346,
+  1252,
+  1068,
+  1254,
+  1254,
+  "#fffbf0"
+ ],
+ "https://cdn.shopify.com/s/files/1/0963/6688/7202/files/test4-r03.png?v=1793635409": null,
  "https://cdn.shopify.com/s/files/1/1058/5856/4444/files/1-aawireless-nexus-front.png?v=1793975190&width=800": [
   171,
   190,
@@ -816,6 +838,15 @@
   "#f8e1c1"
  ],
  "https://clan.fastly.steamstatic.com/images/45479024/41ac1feaa13a1396844a31be91beb068eb2e509f.jpg": null,
+ "https://cms.kontron.com/kontron/news/pressreleases/kbox-a-151-ptl.png": [
+  91,
+  137,
+  1945,
+  1131,
+  2000,
+  1566,
+  "#ffffff"
+ ],
  "https://cn-exstatic-vivofs.iqoo.com/Br81IMbjh1IEtVmx/product/1790000566956/zip/img/kv-kv.jpg": null,
  "https://cn-exstatic-vivofs.iqoo.com/Br81IMbjh1IEtVmx/product/1793182712238/images/iqooneo12-kv-img1-lg.jpg": null,
  "https://compress-file.creality.com/images/default/547df25b-6714-47cd-a980-f6ab72094927.webp": [
