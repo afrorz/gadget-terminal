@@ -1,5 +1,5 @@
 ---
-title: Innioasis Y2は79.99ドル、iPodのようにホイールをなぞって選ぶ音楽プレーヤー。FLACとBluetoothに対応
+title: Innioasis Y2は65.99ドルから、iPodのようにホイールをなぞって選ぶ音楽プレーヤー。FLACとBluetoothに対応
 seo_title: Innioasis Y2は65.99ドルから、日本で使える？
 x_hook: |
   iPodのホイールの操作が、いま新品で買える。
@@ -9,7 +9,7 @@ keyword: Innioasis Y2
 category: weird
 date: 2026-11-27
 modified: 2026-12-20
-kicker: Innioasisの「Y2」は、画面の下に円形のタッチホイールを置いた小型の音楽プレーヤー。FLACなどのロスレスに対応し、米国の公式ストアで79.99ドルのセール価格が付いている。
+kicker: Innioasisの「Y2」は、画面の下に円形のタッチホイールを置いた小型の音楽プレーヤー。FLACなどのロスレスに対応し、米国の公式ストアでは、8GBが65.99ドル、72GBが79.99ドルのセール価格になっている（2026年12月20日時点）。
 tags:
   - Innioasis
   - Y2

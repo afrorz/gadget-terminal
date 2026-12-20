@@ -2,7 +2,7 @@ site:
   title: Gadget Terminal
   title_ja: ガジェットターミナル
   tagline: 海外ガジェットの「まだ日本語で読めない話」を、毎日。
-  description: スマホ・ウェアラブル、PC/自作、変わり種ガジェット。海外一次ソースを毎日クロールし、日本語で要点だけを届けるガジェットメディア。
+  description: スマホ・ウェアラブル、PC/自作、変わり種ガジェット。海外で発表されたばかりの製品を毎日日本語で紹介し、日本で買えるようになったら記事とメールでお知らせするガジェットメディア。
   base_url: https://gadgetterminal.com
   lang: ja
   locale: ja_JP

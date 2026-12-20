@@ -4,14 +4,14 @@ slug: aawireless-nexus-nano-wireless-android-auto
 seo_title: AAWireless NANOは69.99ドルで発売、国内で使える？
 x_hook: |
   車のUSBポートに挿すだけの端子が、旧型より8割以上小さくなった。
-  無線Android Autoアダプター「AAWireless NANO」は、USB-Aに直挿しするスティック型。Wi-Fi 6と新しいSoCを積み、69.99ドルで12月8日に発売される。
+  無線Android Autoアダプター「AAWireless NANO」は、USB-Aに直挿しするスティック型。Wi-Fi 6と新しいSoCを積み、69.99ドルで12月8日に発売された。
   ・丸型の「NEXUS」は旧型より約7割小さい
   ・CarPlayにも対応
 keyword: AAWireless NANO
 category: smartphone
 date: 2026-11-19
 modified: 2026-12-20
-kicker: 無線Android Autoアダプターの老舗AAWirelessが、新型の「NEXUS」と「NANO」を発表した。どちらもWi-Fi 6と新SoCを載せ、価格は69.99ドル、発売は12月8日。旧型のTWO Plusと比べ、NEXUSは約7割、NANOは8割以上小さい。
+kicker: 無線Android Autoアダプターの老舗AAWirelessが、新型の「NEXUS」と「NANO」を12月8日に発売した。どちらもWi-Fi 6と新SoCを載せ、価格は69.99ドル。旧型のTWO Plusと比べ、NEXUSは約7割、NANOは8割以上小さい。
 tags:
 - AAWireless
 - NEXUS
@@ -101,7 +101,7 @@ NEXUSは、ケーブルが交換できる。USB-AとUSB-Cのケーブルが両�
 | 事前登録 | 2026年11月18日〜27日。登録者には12月1日に先行購入のリンク |
 | 発売日 | 2026年12月8日（一般販売が始まった） |
 
-同じ市場では、MotorolaのMA2も出たばかりだと、元記事は触れている。価格・仕様はいずれもAAWireless側の発表と報道に基づく。今回、独立した実機レビューはまだ確認できていない。
+同じ市場では、MotorolaのMA2も出たばかりだと、元記事は触れている。価格・仕様はいずれもAAWireless側の発表と報道に基づく。発売後には、9to5GoogleのNANOのレビューと、Android Authorityの試用記事が出ている（上の追記を参照）。
 
 ## 日本で買える？使える？
 
