@@ -3,7 +3,7 @@ title: Fosi Audio「DAP Neo」はiPodそっくりのクリックホイール付�
 slug: fosi-audio-dap-neo-ipod-style-player
 seo_title: "Fosi Audio DAP Neo、国内は12月4日発売・技適取得済み"
 x_hook: |
-  iPodのクリックホイールそっくりの音楽プレーヤー「Fosi Audio DAP Neo」が、国内で12月4日に発売される。ストリーミングなし、ロスレス再生で、16GB版の予想実売価格は18,667円前後。Amazon.co.jp、楽天市場、e☆イヤホンなどで扱う。
+  iPodのクリックホイールそっくりの音楽プレーヤー「Fosi Audio DAP Neo」が、国内で12月4日に発売された。ストリーミングなし、ロスレス再生で、16GB版の予想実売価格は18,667円前後。Amazon.co.jp、楽天市場、e☆イヤホンなどで扱う。
 keyword: DAP Neo
 category: pc
 date: 2026-10-14
@@ -23,9 +23,9 @@ giteki:
   note: "型番DAP Neoで登録、認証日2026-11-02。登録者のShenzhen Foresight Technologyは、Amazon.co.jpのFOSI AUDIOストアの販売業者名と同じ(2026-11-23 確認)"
   found: 2026-11-23
 japan:
-  status: 発売予定
-  checked: 2026-12-18
-  summary: Fosi Audio Japan株式会社が2026年12月4日(金)に国内発売を予定している。予想実売価格は税込で16GB版が18,667円前後、64GB版が24,222円前後(オープン価格、Phile web報道)。Amazon.co.jp、楽天市場、公式サイト(fosiaudio.co.jp)、e☆イヤホン、フジヤエービックで扱い、ヨドバシカメラ・ビックカメラは一部店舗で順次。技適は総務省のデータベースで型番「DAP Neo」の220-J12768が登録済み。国内正規の販売元がつくので、海外ストアから取り寄せる理由は薄れた。
+  status: 発売済み
+  checked: 2026-12-21
+  summary: Fosi Audio Japan株式会社が2026年12月4日(金)に国内発売した。ビックカメラの楽天市場店では税込18,660円(16GB・シルバー)で在庫あり表示(2026-12-21 確認)。予想実売価格は税込で16GB版が18,667円前後、64GB版が24,222円前後(オープン価格、Phile web報道)。Amazon.co.jp、楽天市場、公式サイト(fosiaudio.co.jp)、e☆イヤホン、フジヤエービックで扱い、ヨドバシカメラ・ビックカメラは一部店舗で順次。技適は総務省のデータベースで型番「DAP Neo」の220-J12768が登録済み。国内正規の販売元がつくので、海外ストアから取り寄せる理由は薄れた。
   buy:
   - name: Amazon.co.jp(Fosi Audio Japan告知の販売ページ・DAP Neo ブラック16GB)
     url: https://www.amazon.co.jp/dp/B0HQHR6FV7
