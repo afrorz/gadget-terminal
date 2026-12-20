@@ -144,6 +144,9 @@ NEGATIVE_IN_TITLE = re.compile(r"未発売|未発表|未確認|未定|買えな�
 
 
 X_NEGATIVE_IN_HOOK = re.compile(r"日本未発売|技適未確認|未定")
+# 製品の紹介(## 1.〜 から「## 今週の日本上陸」の前まで)に、日本での入手性・技適の話を書かない
+# (2026-12-20 本人「ここで書いてしまうと、読者は Web サイトにこない。前にも指摘した」)
+JAPAN_AVAIL_IN_ITEMS = re.compile(r"技適|日本(で|へ|は|向け|への|未|語対応)|国内|個人輸入")
 
 
 def check_x_long(text: str) -> list[str]:
@@ -181,6 +184,13 @@ def cmd_check(args) -> int:
     fm = front_matter(text)
     body = text.split("\n---\n", 1)[1] if "\n---\n" in text else ""
     errors = []
+    items = re.split(r"(?m)^## 今週の日本上陸|^## Gadget Terminal について", body)[0]
+    for line in items.splitlines():
+        if line.startswith(("#", "!", "画像", "詳しくは")):
+            continue
+        for m in JAPAN_AVAIL_IN_ITEMS.finditer(line):
+            errors.append(f"製品の紹介に日本での入手性・技適の話があります(書かない): …{line[max(0, m.start() - 20):m.end() + 20]}…")
+            break
     for key in ("title", "hashtags"):
         if not fm.get(key):
             errors.append(f"front matter に {key} がありません")
