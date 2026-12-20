@@ -66,6 +66,20 @@ faq:
   a: 2027年1月の予定です。Kickstarterの締め切りは日本時間の2027年1月8日です。クラウドファンディングは出資であって購入ではなく、納期は遅れることがあります。
 - q: 日本で買えますか
   a: 日本法人のRevopoint Japanが、CAMPFIREでの公開を近日と発表しています。公開日と日本円の価格は、掲載時点で未発表です。
+modified: 2026-12-21
+videos_after:
+  - id: Gz1rdRHfAvo
+    title: "Replicating Car Parts with the Revopoint MIRACO 2 Standalone 3D Scanner"
+    channel: "Mike Martin"
+    published: 2026-11-18
+    added: 2026-12-21
+    note: "MIRACO 2 で車の部品を複製する使用例の動画（英語）"
+  - id: TKz9ko_BPR0
+    title: "Revopoint MIRACO 2: From 3D Scanning to Game-Ready Models"
+    channel: "Julien Roméo"
+    published: 2026-11-18
+    added: 2026-12-21
+    note: "MIRACO 2 でスキャンしたものをゲーム用モデルにする使用例の動画（英語）"
 ---
 
 3Dスキャナーの大手Revopointが、青色レーザー、近赤外線、VCSELの3方式を6つのモードにまとめた「MIRACO 2」をKickstarterで募集している。12月7日時点で833人から、目標6万ドルの約26倍にあたる154万7,078ドルを集めた。締め切りは日本時間の2027年1月8日。

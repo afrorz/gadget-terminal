@@ -52,6 +52,20 @@ faq:
   a: 2027年2月の予定です。支援の枠によって2027年1月から3月とばらつきがあります。Kickstarterの締め切りは2026年12月21日です。クラウドファンディングは出資であって購入ではなく、納期は遅れることがあります。
 - q: 日本で使えますか
   a: 日本向けの販売や技適は、掲載時点でページに書かれていません。Bluetooth機器なので日本で使うには技適が要ります。
+modified: 2026-12-21
+videos_after:
+  - id: QiGHTFICrD0
+    title: "Interface Ring Review: Is It Worth Backing?"
+    channel: "Infinity Insights"
+    published: 2026-11-27
+    added: 2026-12-21
+    note: "Interface Ring を扱ったレビュー動画（英語）。題名は「出資する価値はあるか」"
+  - id: euIvekkxmTo
+    title: "Interface Ring: $159 AI Smart Ring on Kickstarter — Worth Backing?"
+    channel: "Gadget & Gadget Reviews"
+    published: 2026-12-13
+    added: 2026-12-21
+    note: "Interface Ring を扱った出資の判断をめぐる動画（英語）"
 ---
 
 指輪に付けたボタンを押して話すと、その声がメモになり、AIエージェントへの依頼になる。Rolling Squareの作り手が立ち上げたスイスのNaturaが、スマートリング「Interface Ring」をKickstarterで募集している。12月7日時点で4,745人から、目標2万ドルの約42倍にあたる85万3,534ドルを集めている。締め切りは12月21日。
