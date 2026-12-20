@@ -98,8 +98,10 @@ def main() -> int:
         "html": markdown.markdown(autolink(body), extensions=["sane_lists"]),
         # 製品の写真(1製品1枚)。note に本文を貼って写真が落ちたとき、GT タブから
         # 保存して差し込めるように、節の見出し・出典と組で送る。
+        # 写真と「画像:」のあいだに空行があっても拾う(2026-12-20 の週は空行入りで、写真が0枚になり
+        # x-poster の JPEG 変換と見出し画像の合成が丸ごと飛んだ)
         "images": [{"section": s, "url": u, "credit": c} for s, u, c in re.findall(
-            r"(?m)^## (\d+\.[^\n]*)\n+!\[[^\]]*\]\(([^)\s]+)\)\n画像[:：]\s*([^\n]+)", body)],
+            r"(?m)^## (\d+\.[^\n]*)\n+!\[[^\]]*\]\(([^)\s]+)\)\n+画像[:：]\s*([^\n]+)", body)],
         # build.py が public/note/<日付>.png に作る見出し画像
         "headerImage": f"{base}/note/{path.stem}.png",
         # 見出し画像の元(文字だけ)。TamakoStock がここに製品写真を合成する(2026-10-18)。
