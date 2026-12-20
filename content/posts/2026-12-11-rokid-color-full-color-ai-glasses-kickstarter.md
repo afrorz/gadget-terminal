@@ -10,6 +10,7 @@ x_hook: |
 keyword: Rokid Color
 category: smartphone
 date: 2026-12-11
+modified: 2026-12-20
 kicker: 中国・杭州のRokidが、左右のレンズの両方にフルカラーのmicro-LED画面を入れたAIグラス「Rokid Color」を、近くKickstarterで募集すると発表した。重さは55gで、4Kの写真と動画を撮れる。中国での価格は4,999元から。米国での価格と募集の開始日は、まだ発表されていない。
 tags:
   - Rokid
@@ -33,7 +34,9 @@ faq:
   - q: Rokid Colorはいくらですか
     a: 中国での価格は、メモリ2GB・保存64GBのモデルが4,999元、4GB・64GBのモデルが5,499元です。米国やKickstarterでの価格は発表されていません。Gizmodoは約750ドルになりそうだと推測していますが、Rokidが示した数字ではありません。2026年12月11日時点の情報です。
   - q: いつ買えますか
-    a: Rokidは2026年12月10日に「近くKickstarterで募集する」と発表しましたが、開始日は出ていません。公式ストアの予告ページでメールの通知を申し込めます。中国では2027年4月から届け始める予定で、海外向けの版は2027年1月のCESで見せると報じられています。
+    a: Rokidは2026年12月10日に「近くKickstarterで募集する」と発表しましたが、開始日は出ていません。Notebookcheckによれば、2027年1月のCESで世界向けにお披露目したあとに募集を始める予定です（2026年12月20日時点）。公式ストアの予告ページでメールの通知を申し込めます。中国では2027年4月から届け始める予定です。
+  - q: 電池はどのくらいもちますか
+    a: Notebookcheckが伝えたRokidの初期の仕様表では、電池は263mAhです。何時間もつかは、Rokidはまだ示していません（2026年12月20日時点）。
   - q: 日本で使えますか
     a: Rokid Colorの技適は、型番が未公表のため確認できていません。ただ、Rokidは前の機種を日本で正規に売っていて、その機種は技適を取得済みです。公式ストアには日本語の予告ページもあります。Kickstarterの出資は購入ではありません。
 images:
@@ -62,11 +65,31 @@ sources:
   - title: ペットの気持ちもわかる?　AIグラス首位「Rokid」が攻める日本市場（2026年7月10日）
     url: https://www.watch.impress.co.jp/docs/news/2123575.html
     publisher: Impress Watch
+  - title: "Rokid Color smart glasses preview: Solid Meta Ray-Ban Display rival with a catch（2026年12月15日）"
+    url: https://www.notebookcheck.net/Rokid-Color-smart-glasses-preview-Solid-Meta-Ray-Ban-Display-rival-with-a-catch.1478859.0.html
+    publisher: Notebookcheck
+  - title: "Rokid Color goes to Kickstarter after CES 2027 with a wider, less sharp display than Meta's（2026年12月15日）"
+    url: https://idevice.com/rokid-color-goes-to-kickstarter-after-ces-2027-with-a-wider-less-sharp-display-t
+    publisher: iDevice
+  - title: Rokid Color 予告ページ（英語）
+    url: https://store.rokid.com/pages/rokid-color-pre-launch
+    publisher: Rokid（公式）
 ---
 
 中国・杭州のRokidが、左右のレンズの両方にフルカラーの画面を入れたAIグラス「Rokid Color」を、近くKickstarterで募集すると2026年12月10日に発表した。公式ストアには予告ページができていて、メールで開始の通知を受け取れる。募集の開始日と価格は、まだ出ていない。
 
 Rokid Colorは2026年10月下旬に中国で発表された製品で、Kickstarterはその海外向けの入り口になる。Kickstarterで募集が始まれば、それは**まだ製品ではなく、出資の募集**になり、届く時期や仕様が変わることがある。
+
+## 12月20日の追記：募集は1月のCESのあと、チップと電池が分かった
+
+公開から9日で分かったことをまとめる。
+
+- **Kickstarterは1月のCESのあとに始まる見込み。** Notebookcheckは12月15日の試用記事で、2027年1月のCESで世界向けにお披露目し、そのあとKickstarterを始める予定だと伝えた。12月20日時点で、開始日と海外での価格は出ていない。公式の予告ページも、通知の申し込みだけで日付は書いていない
+- **チップはSnapdragon AR1 Plus、電池は263mAh。** Notebookcheckが伝えたRokidの初期の仕様表による。省電力の処理を受け持つBestechnicのチップ（BES2800BP）も載せる。カメラは1,200万画素。何時間もつかは、Rokidはまだ示していない
+- **画面と重さの数字は、伝える媒体で違う。** Notebookcheckは、解像度480×300、明るさ最大1,500nit、重さ58gと書き、画面の数字は確定前だとしている。この記事の表の500×380・1,000nit・55gは、公開時点でGadget Pilipinasなどが伝えた値。確かな数字は正式発表を待ちたい
+- **短時間の試用では、見やすさとかけ心地は好評。** Notebookcheckの記者は試作機を1時間ほど使い、曇りの屋外でも画面が読めたこと、スピーカーの音が前の機種より良くなったことを挙げた。ソフトはまだベータ版で、アプリを自分で足す方法は見当たらなかったという
+- **気がかりは価格。** Notebookcheckは、中国以外での価格は中国より高くなる見込みだと書き、そうなるとMeta Ray-Ban Displayのほうが割安に見えるかもしれないとしている。中国では本体と別売りの指輪を合わせて約1,000ドル相当になる
+- **翻訳は89言語。** 英語の公式予告ページが、リアルタイム翻訳の対応言語を89としている
 
 ## どんなメガネか
 
@@ -78,8 +101,10 @@ Rokid Colorは2026年10月下旬に中国で発表された製品で、Kickstart
 | 視野角・解像度 | 25度、500×380 |
 | 明るさ | 最大1,000nit |
 | 色 | sRGBを100%カバー、色域の広さはsRGBの167% |
-| カメラ | 4Kの写真と動画。レンズ内の画面で構図を確かめて撮れる |
-| 重さ | 55g |
+| カメラ | 4Kの写真と動画、1,200万画素（Notebookcheck）。レンズ内の画面で構図を確かめて撮れる |
+| 重さ | 55g（Notebookcheckは58gと伝える） |
+| チップ | Snapdragon AR1 Plus＋BES2800BP（Notebookcheckが伝えた初期の仕様表） |
+| 電池 | 263mAh（同上。持ち時間は未発表） |
 | 操作 | つるのタッチ、声、視線。別売りの指輪「Rokid Ring」の指先の小さな動き |
 | 音 | Dolby Audioのスピーカーで音楽と通話 |
 | 主な機能 | 双方向のリアルタイム翻訳と字幕、カラーの道案内、話すと進むカンペ（テレプロンプター）、先回りして知らせるリマインダーと長期記憶を持つAI |

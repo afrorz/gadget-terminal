@@ -1,7 +1,7 @@
 ---
 title: M5Stack「CoreP4X」、ESP32-P4Xに2.64インチ480×480タッチ画面と有線LANを載せた54mm角の制御端末
 slug: m5stack-corep4x-esp32-p4x-touch-controller
-seo_title: M5Stack CoreP4Xのスペック、国内で買える？
+seo_title: M5Stack CoreP4Xは59ドル、国内は11,000円
 x_hook: |
   Wi-Fiが付いていないのに、IoT制御端末として売られている。
   M5Stackの「CoreP4X」は54mm角の筐体に2.64インチのタッチ画面と有線LANを収めた。Wi-Fi 6は別売の小さな基板を差して足す。
@@ -10,6 +10,7 @@ x_hook: |
 keyword: M5Stack CoreP4X
 category: pc
 date: 2026-12-05
+modified: 2026-12-20
 kicker: M5Stackが、ESP32-P4Xを載せた制御端末「CoreP4X」を出した。54mm角の筐体に2.64インチ・480×480のタッチ画面、10/100Mbpsの有線LAN、マイク2個と1Wスピーカーを収め、Wi-Fi 6は別売の拡張モジュールで足す。
 tags:
   - M5Stack
@@ -35,15 +36,15 @@ faq:
   - q: Wi-Fiは使えますか
     a: 本体には無線が内蔵されていません。2.4GHzのWi-Fi 6は、別売のStamp-AddOn C6 For P4を差して追加します。モジュールは付属しません。
   - q: 技適は取得していますか
-    a: CoreP4X本体の登録は総務省の情報では確認できていません。Wi-Fiを使う場合は、拡張モジュール側の技適の表示を確かめる必要があります。
+    a: CoreP4X本体の登録は総務省の情報では確認できていません。本体は無線を内蔵していません。Wi-Fiを足す別売のStamp-AddOn C6 For P4は、スイッチサイエンスの商品ページに「技適マークは本体ではなくパッケージに表示」と書かれています。
   - q: 日本で買えますか
-    a: 国内の取扱店スイッチサイエンスが商品ページを公開しており、12月7日夕方ごろの販売開始予定と案内していました（12月8日時点の検索結果では「未発売」表示・在庫0）。実際に販売が始まったか、円の価格は確認できていません。
+    a: 国内の取扱店スイッチサイエンスが2026年12月7日に発売しました。価格は11,000円（税込）です。12月20日時点では売り切れで、入荷通知の登録を受け付けています。M5Stackの公式ストアでも59ドルで売られています。
   - q: いくらですか
-    a: 今回確認できた公式ドキュメントとCNX Softwareの記事には、価格の記載がありません。
+    a: M5Stackの公式ストアで59ドル（送料別）です。国内ではスイッチサイエンスが11,000円（税込）で扱っています（いずれも2026年12月20日時点）。Wi-Fiを足すStamp-AddOn C6 For P4は別売で、スイッチサイエンスでは1,331円（税込）です。
 japan:
-  status: 発売予定
-  checked: 2026-12-08
-  summary: 国内の取扱店スイッチサイエンスが商品ページ（「未発売」表示・在庫0）を公開し、12月7日夕方ごろの販売開始予定と案内している。12月8日時点で販売が始まったか、円の価格は確認できていない。技適は本体の登録を確認できておらず、Wi-Fiは別売のStamp-AddOn C6 For P4で足す構成。
+  status: 発売済み
+  checked: 2026-12-20
+  summary: 国内の取扱店スイッチサイエンスが12月7日に11,000円（税込）で発売した。12月20日時点では売り切れで、再入荷を待つ形。本体にWi-Fiは無く、Wi-Fiを足す別売のStamp-AddOn C6 For P4（1,331円、税込）は、商品ページに技適マークをパッケージに表示していると書かれている。
   source:
     title: M5Stack CoreP4X（スイッチサイエンス）
     url: https://www.switch-science.com/products/11545
@@ -65,9 +66,26 @@ sources:
   - title: M5Stack CoreP4X – An ESP32-P4X IoT controller with a 2.64-inch touchscreen, Ethernet, and optional WiFi 6
     url: https://www.cnx-software.com/2026/12/05/m5stack-corep4x-an-esp32-p4x-iot-controller-with-a-2-64-inch-touchscreen-ethernet-and-optional-wifi-6/
     publisher: CNX Software
+  - title: M5Stack CoreP4X Dev Kit with 2.64 inch Display (ESP32-P4)
+    url: https://shop.m5stack.com/products/m5stack-corep4x-dev-kit-with-2-64-inch-display-esp32-p4
+    publisher: M5Stack（公式ストア）
+  - title: M5Stack CoreP4X - 2.64インチ液晶搭載 ESP32-P4開発キット
+    url: https://www.switch-science.com/products/11545
+    publisher: スイッチサイエンス
+  - title: M5Stamp ESP32P4用 Wi-Fi 6 拡張モジュール
+    url: https://www.switch-science.com/products/11127
+    publisher: スイッチサイエンス
 ---
 
 M5Stackが、ESP32-P4Xを載せた制御端末「CoreP4X」を公開した。ESP32を使った電子工作で知られるM5Stackの「Core」シリーズの新顔で、タッチ画面・音声・有線LANを1つの小さな筐体にまとめている。価格と発売日は、公式ドキュメントとCNX Softwareの記事では確認できなかった。
+
+## 12月20日の追記：59ドルで発売、国内は11,000円
+
+公開から2週間で分かったことをまとめる。
+
+- **公式ストアの価格は59ドル。** M5Stackの公式ストアに、型番C157として59ドル（送料別）で載っている。12月20日時点で注文できる表示だった
+- **国内ではスイッチサイエンスが12月7日に発売した。** 価格は11,000円（税込）。商品ページの発売日は12月7日で、12月20日時点では在庫0の売り切れ。入荷通知の登録を受け付けている
+- **Wi-Fiの拡張モジュールは国内で1,331円。** 別売のStamp-AddOn C6 For P4（型番A172）は、スイッチサイエンスで1,331円（税込）。こちらも12月20日時点では売り切れだった。商品ページには、技適マークはモジュール本体ではなくパッケージに表示していると書かれている
 
 ## どんな製品か
 
@@ -84,6 +102,7 @@ M5Stackが、ESP32-P4Xを載せた制御端末「CoreP4X」を公開した。ESP
 | 端子 | USB-C×2、USB-A×1、microSD、Grove、M5-Bus、MIPI CSI（2レーン） |
 | ほか | 6軸IMU、RTC、赤外線の送受信、PoE拡張コネクタ |
 | 大きさ・重さ | 54.0×54.0×23.5mm、51.7g |
+| 価格 | 59ドル（M5Stack公式ストア）、国内はスイッチサイエンスで11,000円（税込）。いずれも2026年12月20日時点 |
 
 特徴は電源管理だ。専用の管理チップで、画面・音声回路・USB・LANなどを個別に切れる。CNX Softwareの記事は、停止時の消費電流を9.59µA、全負荷で約381mAと伝えている（無線モジュール付き、画面最大輝度、スピーカー最大音量の条件）。プログラムはESP-IDF、Arduino IDE、M5Stack独自のUiFlow2で書ける。
 

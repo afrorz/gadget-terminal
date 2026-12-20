@@ -1,7 +1,7 @@
 ---
 title: GL.iNet「Mango 2」はWi-Fi 5の5GHzに対応する黄色い小型トラベルルーター、予約価格39.90ドル。総務省DBで技適番号も確認
 slug: glinet-mango-2
-seo_title: GL.iNet Mango 2は39.90ドル、技適は？
+seo_title: GL.iNet Mango 2は49.99ドル、技適は？
 x_hook: |
   定番トラベルルーターの初代Mangoは、2.4GHzしか使えなかった。
   後継の「Mango 2」はWi-Fi 5で5GHzが最大866Mbps、有線は1Gbps。重さ100gの黄色い箱に、VPNを入れて持ち歩ける。
@@ -10,6 +10,7 @@ x_hook: |
 keyword: Mango 2
 category: pc
 date: 2026-10-23
+modified: 2026-12-20
 kicker: GL.iNetが、VPN対応の小型トラベルルーター「Mango 2（GL-MG1300）」を出した。Wi-Fi 5の2×2で5GHzが最大866Mbps、89×63×15mmで100g。9月22日の予約開始時の価格は39.90ドル、通常価格は49.90ドルだ。
 tags:
 - GL.iNet
@@ -42,6 +43,12 @@ sources:
 - title: GL.iNet Mango 2 mini travel router features AC1300 WiFi 5 and dual Gigabit Ethernet
   url: https://www.cnx-software.com/2026/10/22/gl-inet-mango-2-mini-travel-router-features-ac1300-wifi-5-and-dual-gigabit-ethernet/
   publisher: CNX Software
+- title: Mango 2 (GL-MG1300) Dual-band Mini Travel Router（GL.iNet 公式ストア）
+  url: https://www.gl-inet.com/products/gl-mg1300
+  publisher: GL.iNet（公式）
+- title: GL.iNet Statement on Recent FCC Regulatory Developments
+  url: https://www.gl-inet.com/blogs/blog/glinet-statement-on-recent-fcc-regulatory-developments
+  publisher: GL.iNet（公式）
 origin: HKG 香港
 alternatives:
   - name: TP-Link TL-WR1502X
@@ -52,16 +59,25 @@ alternatives:
     picked: 2026-11-15
 faq:
 - q: Mango 2はいくらですか
-  a: 公式ストアの予約価格は39.90ドル、通常価格は49.90ドルです（GL.iNet公式ブログ、2026年10月23日時点）。電源アダプターは別売りです。
+  a: 公式ストアでは49.99ドルです（2026年12月20日時点）。9月22日から受け付けた予約の価格は39.90ドルでした。電源アダプターは別売りです。
 - q: 日本で使えますか
   a: 総務省の技適データベースにGL-MG1300の登録があります。技適番号は201-260546です。国内の販売店は、掲載時点で確認できていません。
 - q: 米国で買えますか
-  a: GL.iNetは、FCC関連の最近の動きのため、Mango 2は現在米国で入手できないと公式ブログに注記しています。
+  a: 買えません。GL.iNetの声明によると、米国のFCCの今の枠組みで必要な認証をまだ得ていない新製品は、米国では発売時に売らず、当面そのままにするとしています。Mango 2はその対象に入っています。
 - q: 初代Mangoとの違いは何ですか
   a: 初代は2.4GHzのみで300Mbps級でした。Mango 2は5GHzのWi-Fi 5に対応し、有線ポートも1Gbpsになっています。
 ---
 
 GL.iNetは、持ち歩き用の小型ルーター「Mango 2（GL-MG1300）」を発表した。同社初のデュアルバンドWi-Fi 5対応のミニルーターで、5GHzが最大866Mbps、2.4GHzが最大400Mbpsの2×2構成。サイズは89×63×15mm、重さは100g、色は黄色だ。2026年9月22日に公式ストアで予約が始まり、価格は予約価格が39.90ドル、通常価格が49.90ドル。
+
+## 12月20日の追記：予約が終わり、公式の仕様が出そろった
+
+公開から2か月で分かったことをまとめる。
+
+- **予約期間が終わり、価格は49.99ドルになった。** 12月20日時点の公式ストアは、49.99ドルで注文を受けている。地域別の版（US・EU・AU）を選ぶ形で、どれも中国の倉庫から出荷する表示になっている。
+- **CPUなどの仕様が公式に載った。** 製品ページの仕様表によると、CPUはMediaTekの2コア880MHz、メモリーはDDR3L 128MB、記憶領域はNOR 2MB＋NAND 128MB。有線はWANとLANが1ポートずつで1Gbps、USB 3.0が1ポートある。消費電力は5W未満、動作温度は0〜40℃。公開時に発売前の情報として紹介したCPUの数値は、公式の値と一致した。
+- **米国で買えない理由が分かった。** GL.iNetの声明によると、米国のFCCの今の枠組みで必要な認証をまだ得ていない新製品は、米国では発売時に売らず、当面そのままにする。Mango 2はその対象に入っている。すでに米国で売られている同社の製品には影響しないとしている。
+- **国内の販売店は、まだ見つからない。** 12月20日時点で、楽天市場にMango 2（GL-MG1300）の取り扱いは見つからなかった。手に入れるなら、いまは海外の公式ストアから取り寄せることになる。
 
 ## 主な仕様
 
@@ -72,7 +88,10 @@ GL.iNetは、持ち歩き用の小型ルーター「Mango 2（GL-MG1300）」を
 | 接続方法 | Wi-Fi中継、有線、USBテザリング、USB型セルラーモデム |
 | VPN | WireGuard・OpenVPNのクライアントとサーバー、30以上のVPNサービスに対応、Tailscale対応 |
 | サイズ・重さ | 89×63×15mm・100g |
-| 価格 | 予約39.90ドル / 通常49.90ドル |
+| CPU | MediaTek 2コア 880MHz |
+| メモリー・記憶領域 | DDR3L 128MB / NOR 2MB＋NAND 128MB |
+| 有線・USB | WAN・LAN 各1（1Gbps）、USB 3.0 ×1 |
+| 価格 | 49.99ドル（12月20日時点。予約時は39.90ドル） |
 
 接続が切れたときに別の回線へ自動で切り替えるフェイルオーバーと、ホテルのログイン画面（キャプティブポータル）への対応も、公式が挙げている点だ。一度VPNを設定すれば、スマホ・PC・ゲーム機などVPNアプリを入れられない機器にも共通で使える。
 
