@@ -34,6 +34,15 @@ images:
 - url: "https://i.kickstarter.com/assets/055/674/269/3fb6832ec0acdda16c0d47caa3dafd98_original.png?fit=scale-down&origin=ugc&q=100&v=1793093745&width=700&sig=DzFK7oyGlqvzrHfWC8MGONA52u0pwXiWaLlPyHG%2B6Sw%3D"
   caption: 主な特長の一覧。4秒のツール交換、8本の独立ヘッド、最高600mm/s、2,500点のレベリング、300mm角の造形範囲
 credit: AXILOOP 公式Kickstarterプロジェクトページ
+clips:
+- file: axiloop-mc8-eight-toolhead-3d-printer-kickstarter/swap.mp4
+  caption: "3Dプリンターがヘッドを持ち替える（AXILOOP MC8）"
+  credit: "Axiloop 公式 YouTube"
+  source: "https://www.youtube.com/watch?v=aLesEXfg-yk"
+- file: axiloop-mc8-eight-toolhead-3d-printer-kickstarter/swap2.mp4
+  caption: "色替えは4秒ノズルを拭かない"
+  credit: "Axiloop 公式 YouTube"
+  source: "https://www.youtube.com/watch?v=aLesEXfg-yk"
 sources:
 - title: "AXILOOP MC8 — 8 Independent Tool Head Multi-Color 3D Printer（Kickstarter。金額・支援者数は2026年12月21日時点）"
   url: https://www.kickstarter.com/projects/axiloop/axiloop-mc8-8-independent-tool-head-multi-color-3d-printer
