@@ -1,72 +1,72 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "days": 7,
  "source": "GA4",
  "paths": [
   {
    "path": "/posts/figurobot-fr-nia.html",
-   "visits": 41,
-   "views": 44
+   "visits": 46,
+   "views": 46
+  },
+  {
+   "path": "/posts/peyako-smart-cushion-pro-makuake.html",
+   "visits": 21,
+   "views": 19
   },
   {
    "path": "/posts/glinet-mango-2.html",
-   "visits": 21,
-   "views": 21
-  },
-  {
-   "path": "/posts/innioasis-y2-click-wheel-player.html",
-   "visits": 17,
-   "views": 17
+   "visits": 20,
+   "views": 20
   },
   {
    "path": "/posts/asus-ascent-qn10-snapdragon-x2-elite-mini-pc-review.html",
-   "visits": 17,
-   "views": 15
+   "visits": 18,
+   "views": 16
   },
   {
    "path": "/posts/petaira-ai-cat-collar-kickstarter.html",
-   "visits": 16,
-   "views": 23
+   "visits": 17,
+   "views": 25
   },
   {
-   "path": "/posts/rogbid-model-v-android-pop-up-camera-watch.html",
-   "visits": 15,
-   "views": 15
+   "path": "/posts/innioasis-y2-click-wheel-player.html",
+   "visits": 16,
+   "views": 16
   },
   {
    "path": "/posts/aawireless-nexus-nano-wireless-android-auto.html",
-   "visits": 12,
-   "views": 12
+   "visits": 13,
+   "views": 13
   },
   {
    "path": "/posts/m5stack-corep4x-esp32-p4x-touch-controller.html",
+   "visits": 13,
+   "views": 13
+  },
+  {
+   "path": "/posts/da1-camera-thermal-print-no-screen.html",
+   "visits": 13,
+   "views": 12
+  },
+  {
+   "path": "/posts/rogbid-model-v-android-pop-up-camera-watch.html",
    "visits": 12,
    "views": 12
   },
   {
-   "path": "/posts/da1-camera-thermal-print-no-screen.html",
-   "visits": 12,
+   "path": "/posts/tecno-future-lens-one-sensor-three-lenses.html",
+   "visits": 10,
    "views": 11
+  },
+  {
+   "path": "/posts/8bitdo-retro-68he-hall-effect-keyboard.html",
+   "visits": 9,
+   "views": 10
   },
   {
    "path": "/posts/typixdeck-pro-palm-linux-pc-kickstarter.html",
    "visits": 9,
    "views": 10
-  },
-  {
-   "path": "/posts/tecno-future-lens-one-sensor-three-lenses.html",
-   "visits": 9,
-   "views": 9
-  },
-  {
-   "path": "/posts/peyako-smart-cushion-pro-makuake.html",
-   "visits": 9,
-   "views": 8
-  },
-  {
-   "path": "/posts/8bitdo-retro-68he-hall-effect-keyboard.html",
-   "visits": 8,
-   "views": 9
   },
   {
    "path": "/posts/mini-pupper-4-kickstarter-quadruped-robot.html",
@@ -89,17 +89,17 @@
    "views": 9
   },
   {
-   "path": "/posts/nitecore-utl19-flashlight-utility-blade.html",
-   "visits": 7,
-   "views": 8
-  },
-  {
-   "path": "/posts/8bitdo-sn30-pro-2-4g-wireless.html",
+   "path": "/posts/insta360-ace-pro-3-lens-mod-autofocus.html",
    "visits": 7,
    "views": 7
   },
   {
-   "path": "/posts/insta360-ace-pro-3-lens-mod-autofocus.html",
+   "path": "/posts/kiwear-ring-gesture-smart-ring.html",
+   "visits": 7,
+   "views": 7
+  },
+  {
+   "path": "/posts/pico-space-pro-china-launch.html",
    "visits": 7,
    "views": 7
   }
