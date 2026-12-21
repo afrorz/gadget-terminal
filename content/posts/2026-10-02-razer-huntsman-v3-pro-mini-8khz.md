@@ -20,6 +20,13 @@ giteki:
   checked: 2026-10-02
   radio: ""
   note: 有線(USB-C)接続のみ
+japan:
+  status: 発売済み
+  checked: 2026-12-22
+  summary: Razer日本公式ストアで30,880円(税込)から購入できる表示を12月22日に確認した。有線(USB-C)接続のみで技適は対象外。この国内発表は記事公開と同じ2026年10月2日に出ており、公開時点で把握済みだった。
+  source:
+    title: Razer Huntsman V3 Pro Mini 8KHz(Razer日本公式)
+    url: https://www.razer.com/jp-jp/gaming-keyboards/razer-huntsman-v3-pro-mini-8khz
 alternatives:
 - name: "Logicool G PRO X 60 LIGHTSPEED"
   why: "60%サイズのゲーミングキーボード。ロジクール公式ストアが販売する日本語配列の国内正規品"

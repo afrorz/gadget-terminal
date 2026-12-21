@@ -1,5 +1,5 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "hits": [
   {
    "file": "2026-08-16-mele-quieter-hd.md",
@@ -7,17 +7,17 @@
    "reasons": [
     {
      "kind": "楽天",
-     "shop": "デバイスコレクト",
-     "price": 154090,
-     "name": "HiMeLE Quieter4C N150 ファンレスミニPC OS搭載（最大3.6GHz 4コア/4スレッド） 16GB DDR4 512GB デスクトップP",
-     "url": "https://item.rakuten.co.jp/devicecollect/s-b0f3jhtwgs-20261106/"
+     "shop": "カラーズストア2号店",
+     "price": 114144,
+     "name": "HiMeLEミニPC Quieter HD3Q Celeron N5105プ16GB 512GB SSD 搭載 Win11 Pro",
+     "url": "https://item.rakuten.co.jp/colorsstorenigoten/65082845848/"
     },
     {
      "kind": "楽天",
-     "shop": "NewageOfficeflowing",
-     "price": 93339,
-     "name": "HiMeLE Quieter4C N150 ファンレスミニPC OS搭載（最大3.6GHz 4コア/4スレッド） 8GB DDR4 256GB デスクトップPC",
-     "url": "https://item.rakuten.co.jp/flowing-ando/pdtfbc7lv47lxafpqi62r6r76q/"
+     "shop": "cocohi-nata",
+     "price": 134639,
+     "name": "HiMeLE Quieter4C N150 ファンレスミニPC OS搭載（最大3.6GHz 4コア/4スレッド） 16GB DDR4 512GB デスクトップP",
+     "url": "https://item.rakuten.co.jp/cocohi-nata/4ppetdkkmw2tfp5sd5sjmst7hi/"
     },
     {
      "kind": "楽天",
@@ -27,7 +27,7 @@
      "url": "https://item.rakuten.co.jp/matsukageya/mk-0f3jhtwgs/"
     }
    ],
-   "sig": "48dfc750eee3"
+   "sig": "d932852c1b43"
   },
   {
    "file": "2026-08-17-qiqik-ai-bone-conduction-earphone.md",
@@ -42,20 +42,20 @@
     },
     {
      "kind": "楽天",
-     "shop": "スペースshop",
-     "price": 2319,
-     "name": "【80%OFFクーポンで2,319円】2026年業界新登場！（高精度AI翻訳機能付き）Bluetooth6.1 ワイヤレスイヤホン 骨伝導 マイク付き こつでん",
-     "url": "https://item.rakuten.co.jp/spaceindustry/mwsp-earphone01-ss/"
-    },
-    {
-     "kind": "楽天",
      "shop": "ジャパンセレクト楽天市場店",
      "price": 8260,
      "name": "[月間優良ショップ] オープンイヤー イヤホン su7 ワイヤレスイヤホン AIノイズキャンセリング 長時間装着 疲れない ランニング イヤホン 耳栓しない ス",
      "url": "https://item.rakuten.co.jp/japan-beauty/soundreasonsu7-3/"
+    },
+    {
+     "kind": "楽天",
+     "shop": "福田商店",
+     "price": 13820,
+     "name": "骨伝導イヤホン ＼ スマート AI 翻訳 眼鏡 メガネ ボイスレコーダー 自動文字起こし 録音／ 翻訳機能付き サングラス 中国語 英語 日本語 台湾語 ベトナ",
+     "url": "https://item.rakuten.co.jp/fukuda-syouten/10001128/"
     }
    ],
-   "sig": "dc2b48be35da"
+   "sig": "21d67d587158"
   },
   {
    "file": "2026-08-21-rayneo-io-gt-series.md",
@@ -70,17 +70,17 @@
     },
     {
      "kind": "楽天",
-     "shop": "つむぎハウス",
-     "price": 6822,
-     "name": "【送料無料】B-C 変換ケーブル 2.5m 4K@60Hz 60W給電対応 Studio Display対応、Xbox PS5 Steam Deckドック・Xr",
-     "url": "https://item.rakuten.co.jp/tsumugi33/b0cjc913g4/"
-    },
-    {
-     "kind": "楽天",
      "shop": "Shop Presidente 楽天市場店",
      "price": 6234,
      "name": "【まとめ買いで最大500円OFFクーポン!】【送料無料】to USB-C 変換ケーブル 2.5m 4K@60Hz 60W給電対応 Studio Display対",
      "url": "https://item.rakuten.co.jp/shoppresidente/xl0350141/"
+    },
+    {
+     "kind": "楽天",
+     "shop": "つむぎハウス",
+     "price": 6822,
+     "name": "【送料無料】B-C 変換ケーブル 2.5m 4K@60Hz 60W給電対応 Studio Display対応、Xbox PS5 Steam Deckドック・Xr",
+     "url": "https://item.rakuten.co.jp/tsumugi33/b0cjc913g4/"
     }
    ],
    "sig": "18a0675a4402"
@@ -182,17 +182,17 @@
     },
     {
      "kind": "楽天",
-     "shop": "りあんの通販",
-     "price": 15068,
-     "name": "YUNZII IF75 QMK VIA ワイヤレスメカニカルキーボード (ホワイト, キャンディスイッチ)",
-     "url": "https://item.rakuten.co.jp/lien0605/gr-e94gnqh04x/"
-    },
-    {
-     "kind": "楽天",
      "shop": "NEXT STORE17",
      "price": 14951,
      "name": "YUNZII IF75 QMK VIA ワイヤレスメカニカルキーボード (ホワイト, キャンディスイッチ)",
      "url": "https://item.rakuten.co.jp/nextstore0507/gr-e94gnqh04x/"
+    },
+    {
+     "kind": "楽天",
+     "shop": "りあんの通販",
+     "price": 15068,
+     "name": "YUNZII IF75 QMK VIA ワイヤレスメカニカルキーボード (ホワイト, キャンディスイッチ)",
+     "url": "https://item.rakuten.co.jp/lien0605/gr-e94gnqh04x/"
     }
    ],
    "sig": "37f3a3bfc169"
@@ -252,46 +252,6 @@
     }
    ],
    "sig": "6a00fb96f0a1"
-  },
-  {
-   "file": "2026-10-09-asus-proart-gr1x-rtx-spark.md",
-   "keyword": "ProArt GR1X",
-   "reasons": [
-    {
-     "kind": "PR TIMES",
-     "name": "ASUS、NVIDIA RTX Spark搭載のクリエイター向けミニPC「ProArt GR1X」を全国の家電量販店およびECサイトにて発売開始",
-     "url": "https://prtimes.com/main/html/rd/p/000001843.000017808.html"
-    }
-   ],
-   "sig": "ecff55454409"
-  },
-  {
-   "file": "2026-10-14-fosi-audio-dap-neo-ipod-style-player.md",
-   "keyword": "DAP Neo",
-   "reasons": [
-    {
-     "kind": "楽天",
-     "shop": "コジマ楽天市場店",
-     "price": 18660,
-     "name": "FOSIAUDIO　DAP Neo ハイレゾポータブルプレーヤー マイクロSDカード16GB付属 シルバー　DAPNeoS16G",
-     "url": "https://item.rakuten.co.jp/r-kojima/4595432996992/"
-    },
-    {
-     "kind": "楽天",
-     "shop": "楽天ビック(ビックカメラ×楽天)",
-     "price": 18660,
-     "name": "【エントリーで最大2万ポイント当たる｜12/25まで】 Fosi Audio｜フォシオーディオ DAP Neo ハイレゾポータブルプレーヤー マイクロSDカード",
-     "url": "https://item.rakuten.co.jp/biccamera/4595432996992/"
-    },
-    {
-     "kind": "楽天",
-     "shop": "コジマ楽天市場店",
-     "price": 24220,
-     "name": "FOSIAUDIO　DAP Neo ハイレゾポータブルプレーヤー マイクロSDカード64GB付属 ブラック　DAPNeoB64G",
-     "url": "https://item.rakuten.co.jp/r-kojima/4570284330088/"
-    }
-   ],
-   "sig": "6c0860ee1762"
   },
   {
    "file": "2026-10-16-amazon-bee-frontier-eclipse.md",
@@ -383,13 +343,13 @@
     },
     {
      "kind": "楽天",
-     "shop": "プリンストンダイレクトモール",
+     "shop": "ムラウチ",
      "price": 22000,
-     "name": "【予約(12/25発売)】Satechi ExtendView USB4 Dual HDMI Multiport Adapter エクステンドビュー USB4 ",
-     "url": "https://item.rakuten.co.jp/princeton/pstpu4evc/"
+     "name": "Satechi サテチ ExtendView USB4 デュアルHDMI マルチポートアダプター 8ポート USB4対応 スペースブラック PST-PU4EVC",
+     "url": "https://item.rakuten.co.jp/murauchi-denki/4988481914961/"
     }
    ],
-   "sig": "10e81ea15418"
+   "sig": "dd54c1c798ea"
   },
   {
    "file": "2026-11-06-beelink-me-pro-modular-nas.md",
@@ -411,13 +371,13 @@
     },
     {
      "kind": "楽天",
-     "shop": "NewageOfficeflowing",
-     "price": 108562,
-     "name": "Beelink SER5 MAX MINI PC AMD Ryzen7 7735U 24GB LPDDR5 500GB M.2 NVMe SSD 小型パソコン ",
-     "url": "https://item.rakuten.co.jp/flowing-ando/o6qb2vruvx4p4lwyq66cnuzn24/"
+     "shop": "HOMARINA 楽天市場店",
+     "price": 61671,
+     "name": "Beelink Mini S12 Pro N100 Mini PC Intel Alder Lake-N100 16GB DDR4 512GB M.2 SSD ",
+     "url": "https://item.rakuten.co.jp/homarina/gr-e9eaafdkd3/"
     }
    ],
-   "sig": "6afb5d294aca"
+   "sig": "5b606599d5a4"
   },
   {
    "file": "2026-11-09-aina-ring-oled-joystick-ai-ring.md",
@@ -432,17 +392,17 @@
     },
     {
      "kind": "楽天",
-     "shop": "楽天ブックス",
-     "price": 1963,
-     "name": "Wayfaring Suite [ Kama Aina + Hochzeitskapelle ]",
-     "url": "https://item.rakuten.co.jp/book/16055212/"
-    },
-    {
-     "kind": "楽天",
      "shop": "ぐるぐる王国FS 楽天市場店",
      "price": 1949,
      "name": "Kama Aina ＋ Hochzeitskapelle / Wayfaring Suite [CD]",
      "url": "https://item.rakuten.co.jp/mifsoft/fete-4/"
+    },
+    {
+     "kind": "楽天",
+     "shop": "楽天ブックス",
+     "price": 1963,
+     "name": "Wayfaring Suite [ Kama Aina + Hochzeitskapelle ]",
+     "url": "https://item.rakuten.co.jp/book/16055212/"
     }
    ],
    "sig": "9900fb840584"
@@ -502,25 +462,18 @@
     },
     {
      "kind": "楽天",
-     "shop": "ムラウチ",
-     "price": 9440,
-     "name": "Satechi サテチ FindAll マグネティックウォレットスタンド MagSafe対応 Apple探す対応 ブラック PST-LFMWSK",
-     "url": "https://item.rakuten.co.jp/murauchi-denki/4988481914978/"
+     "shop": "エムスタ",
+     "price": 7180,
+     "name": "Satechi サテチ ヴィーガンレザー FindAll ラゲージタグ ブラック PST-LFALTK",
+     "url": "https://item.rakuten.co.jp/murauchi-dvd/4988481896182/"
     }
    ],
-   "sig": "80f835621563"
+   "sig": "383440449669"
   },
   {
    "file": "2026-11-23-teenage-engineering-ep-bc-1-cd-player.md",
    "keyword": "EP/BC-1",
    "reasons": [
-    {
-     "kind": "楽天",
-     "shop": "島村楽器",
-     "price": 52800,
-     "name": "Teenage Engineering EP/BC-1 professional CD player ポータブルプCDプレーヤー ティーンエイジ エンジニアリン",
-     "url": "https://item.rakuten.co.jp/shimamuragakki/mt0207338/"
-    },
     {
      "kind": "楽天",
      "shop": "イケベ楽器楽天ショップ",
@@ -534,9 +487,16 @@
      "price": 53333,
      "name": "(お取り寄せ) Teenage Engineering EP/BC-1 professional CD player【TE036AS030】 ポータブルCDプレ",
      "url": "https://item.rakuten.co.jp/e-earphone/4533940379975/"
+    },
+    {
+     "kind": "楽天",
+     "shop": "ワタナベ楽器 楽天SHOP",
+     "price": 52800,
+     "name": "Teenage Engineering ティーンエイジ エンジニアリング EP/BC-1 professional CD player CDプレイヤー",
+     "url": "https://item.rakuten.co.jp/gakkiwatanabe/a185093/"
     }
    ],
-   "sig": "6cfdfe347aa3"
+   "sig": "285d995014d2"
   },
   {
    "file": "2026-12-02-insta360-ace-pro-3-lens-mod-autofocus.md",
@@ -552,7 +512,7 @@
     {
      "kind": "楽天",
      "shop": "サンフラワーJapan",
-     "price": 2776,
+     "price": 2690,
      "name": "Insta360 Ace/Ace Pro/Ace Pro 2 /Ace Pro3/X5/ X4 air/X6専用クイックリリースマウント",
      "url": "https://item.rakuten.co.jp/sunflowerjapan/sunfe01c1f3f9c/"
     }
