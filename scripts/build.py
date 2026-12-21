@@ -3220,6 +3220,12 @@ def render_post(site: dict, p: dict, others: list[dict]) -> str:
     embeds_html = ('<section class="embeds"><h2>関連する投稿・動画</h2>'
                    + "".join(others) + '</section>') if others else ""
     sources = ""
+    # 出典の下の一文。メール取材など海外報道が元でない記事は front matter の
+    # sources_note で差し替える(2026-12-21 anyway の開発元からの指摘)。
+    _note = p.get("sources_note")
+    if _note is None:
+        _note = "本記事は上記の海外報道をもとに編集部が構成したものです。日本国内の発売・価格は各社の公式発表をご確認ください。"
+    note_html = f'<p class="sources-note">{html.escape(str(_note))}</p>' if str(_note).strip() else ""
     if p["sources"]:
         rows = "".join(
             f'<li><a href="{html.escape(src["url"])}" rel="nofollow noopener" target="_blank">'
@@ -3231,7 +3237,7 @@ def render_post(site: dict, p: dict, others: list[dict]) -> str:
 <section class="sources">
   <h2>参照した一次ソース</h2>
   <ol>{rows}</ol>
-  <p class="sources-note">本記事は上記の海外報道をもとに編集部が構成したものです。日本国内の発売・価格は各社の公式発表をご確認ください。</p>
+  {note_html}
 </section>"""
 
     # 関連記事はタグの一致数で選ぶ。同数ならカテゴリ一致、それも同じなら新しい順。
