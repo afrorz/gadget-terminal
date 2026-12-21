@@ -39,9 +39,9 @@ credit: abxylute 公式ストア
 alternatives:
 - name: Brook StarRay（PS5対応ワイヤレスコントローラー）
   why: ホール効果スティックと背面ボタンを備えたPS5対応機。国内の楽天市場で販売されており、P5を待たずに今日から使える。
-  url: https://item.rakuten.co.jp/attasa/starray/
+  url: https://item.rakuten.co.jp/jism/4713291625888-41-14611-n/
   merchant: rakuten
-  image: "https://thumbnail.image.rakuten.co.jp/@0_mall/attasa/cabinet/brook/starray/imgrc0108618392.jpg"
+  image: "https://thumbnail.image.rakuten.co.jp/@0_mall/jism/cabinet/0066/4713291625888.jpg"
 - name: DualSense Edge ワイヤレスコントローラー（ソニー純正）
   why: PS5の純正品で、背面ボタンと交換式スティックを備える。国内正規品で保証が付く。
   url: https://www.amazon.co.jp/dp/B0HFVZ4Y22

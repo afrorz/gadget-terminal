@@ -41,9 +41,9 @@ sources:
 alternatives:
   - name: Kenko PIENIFLEX M KC-FM12（二眼レフ風トイデジタルカメラ）
     why: 上蓋を開けて液晶を上から覗く、ウエストレベルの構えで撮れる国内メーカーのトイデジタルカメラ。Campixのような交換レンズや36枚の仕組みは無いが、撮り方は近い。
-    url: https://item.rakuten.co.jp/kenko-k/4961607446560/
+    url: https://item.rakuten.co.jp/topcamera/4961607446560/
     merchant: rakuten
-    image: "https://thumbnail.image.rakuten.co.jp/@0_mall/kenko-k/cabinet/digitalcamera/4961607446560_04.jpg?_ex=400x400"
+    image: "https://thumbnail.image.rakuten.co.jp/@0_mall/topcamera/cabinet/08180572/12149701/imgrc0094112717.jpg"
     picked: 2026-11-15
 faq:
 - q: Campixはいくらですか

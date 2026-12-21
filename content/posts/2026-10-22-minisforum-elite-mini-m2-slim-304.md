@@ -61,10 +61,10 @@ buy:
   note: 日本への発送可否・送料・関税は購入手続きで確認が要る。保証は海外販売元の扱い。
 alternatives:
   - name: GMKtec G3 Plus（Intel N150）
-    why: N150を載せた小型ミニPCで、GMKtecの楽天公式店から今日買える。CPUはCore 3 304とは別系統。
-    url: https://item.rakuten.co.jp/gmktecdirect/g3plus/
-    merchant: rakuten
-    image: "https://thumbnail.image.rakuten.co.jp/@0_mall/gmktecdirect/cabinet/10489774/14292248/g3plus_main3.jpg"
+    why: N150を載せた小型ミニPCで、GMKtecの日本公式ストアから今日買える。CPUはCore 3 304とは別系統。
+    url: https://jp.gmktec.com/products/gmktec-nucbox-g3-plus-mini-pc-intel-twin-lake-n150
+    merchant: a8_gmktec
+    image: "https://jp.gmktec.com/cdn/shop/files/original-design-files_3_1.jpg?v=1778582216"
 faq:
 - q: Elite Mini M2 Slim-304はいくらですか
   a: 公式ストアの価格は、8GB+256GB版が399ドル（通常499ドル）、12GB+256GB版が423ドル（通常529ドル）、16GB+512GB版が503ドル（通常629ドル）です（2026年10月22日時点）。

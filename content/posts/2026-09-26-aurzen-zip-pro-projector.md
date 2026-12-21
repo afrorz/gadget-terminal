@@ -30,9 +30,9 @@ credit: Aurzen公式サイト(aurzen.com)
 alternatives:
 - name: "Anker Nebula Capsule 3"
   why: "Google TV搭載のモバイルプロジェクター。アンカー製で国内正規品"
-  url: https://item.rakuten.co.jp/d-shop1one/4571411215179/
+  url: https://item.rakuten.co.jp/anker/d2425/
   merchant: rakuten
-  image: "https://thumbnail.image.rakuten.co.jp/@0_mall/d-shop1one/cabinet/point3/4571411215179.jpg"
+  image: "https://thumbnail.image.rakuten.co.jp/@0_mall/anker/cabinet/deal/202612m2/d2425_12m2.jpg"
 faq:
   - q: 日本で買えますか
     a: New Atlasの報道によれば予約受付の対象地域は米国・英国・EUで、日本への発送は掲載時点で確認できていません。

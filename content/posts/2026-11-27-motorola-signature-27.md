@@ -44,9 +44,9 @@ alternatives:
     image: "https://thumbnail.image.rakuten.co.jp/@0_mall/samsungonline/cabinet/prd/13017849/smp_s26ultra.jpg"
   - name: motorola razr 60 ultra（SIMフリー・国内版）
     why: Motorolaの上位機を国内正規品として今日買える。折りたたみ型なので板型のSignature 27とは形が違う。
-    url: https://item.rakuten.co.jp/ebest/4582239434079/
+    url: https://item.rakuten.co.jp/biccamera/4582239434079/
     merchant: rakuten
-    image: "https://thumbnail.image.rakuten.co.jp/@0_mall/ebest/cabinet/495/4582239434079.jpg"
+    image: "https://thumbnail.image.rakuten.co.jp/@0_mall/biccamera/cabinet/product/15108/00000014670091_a01.jpg"
 faq:
   - q: Motorola Signature 27はいくらですか
     a: Android Authorityの紹介では、メーカー希望価格は1,599.99ドルです（米国、掲載時点）。メモリ12GB・ストレージ512GBの構成が紹介されています。

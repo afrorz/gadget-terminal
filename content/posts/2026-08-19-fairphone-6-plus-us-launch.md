@@ -28,9 +28,9 @@ faq:
 gear:
 - name: "SanDisk microSDXC 128GB Extreme(SDSQXAA-128G-JN3MD)"
   why: "Fairphone 6+は本体の256GBに加えて、microSDで最大2TBまで増やせる"
-  url: https://www.amazon.co.jp/dp/B0D473KTZW
-  merchant: amazon
-  image: "https://thumbnail.image.rakuten.co.jp/@0_mall/kazamidori/cabinet/thum_sd/0619659188467.jpg"
+  url: https://item.rakuten.co.jp/ksdenki/4523052025211/
+  merchant: rakuten
+  image: "https://thumbnail.image.rakuten.co.jp/@0_mall/ksdenki/cabinet/images/n0000000002/4523052025211_1.jpg"
 - name: "Anker 511 Charger (Nano 3, 30W)"
   why: "Fairphone 6+の充電は最大30W。その出力に合わせた小型のUSB-C充電器"
   url: https://www.amazon.co.jp/dp/B0B2QQDKR8

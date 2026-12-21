@@ -42,9 +42,9 @@ sources:
 alternatives:
   - name: Insta360 GO 3S 128GB
     why: 親指サイズで4K動画を撮れる国内正規品。Aura6のような「撮るだけ」の軽さを、今日から日本で試せる。再生用の画面も付く。
-    url: https://item.rakuten.co.jp/insta360-shop2/insta360-go3s-128gb/
+    url: https://item.rakuten.co.jp/biccamera/4537694349802/
     merchant: rakuten
-    image: "https://thumbnail.image.rakuten.co.jp/@0_mall/insta360-shop2/cabinet/12177189/12177192/imgrc0100380043.jpg"
+    image: "https://thumbnail.image.rakuten.co.jp/@0_mall/biccamera/cabinet/product/10406/00000013010046_a01.jpg"
 faq:
 - q: Aura6はいくらですか
   a: New Atlasによると、Kickstarterの支援は189ドルからで、製品化された場合の予定小売価格は249ドルです（掲載時点）。別の報道では早期価格179ドルとも伝えられており、枠によって異なる可能性があります。

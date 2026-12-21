@@ -56,11 +56,11 @@ sources:
   url: https://www.smartwatchlife.jp/81560/
   publisher: スマートウォッチライフ
 alternatives:
-  - name: Xiaomi Watch S4 41mm
-    why: 前作にあたる同サイズのモデルで、Xiaomi公式の楽天市場店が国内向けに販売している。1.32インチAMOLEDで丸形の小型という作りは同じ。電池は小さいが、国内の保証が付く。
-    url: https://item.rakuten.co.jp/xiaomiofficial/m65118/
+  - name: Xiaomi Watch S5 46mm
+    why: 同じS5の大きい46mmモデルで、Xiaomi公式の楽天市場店が国内向けに販売している。画面は1.48インチの有機ELで41mmより大きいが、国内の保証が付く。
+    url: https://item.rakuten.co.jp/xiaomiofficial/m58893/
     merchant: rakuten
-    image: "https://thumbnail.image.rakuten.co.jp/@0_mall/xiaomiofficial/cabinet/12894714/13024071/m65118.jpg"
+    image: "https://thumbnail.image.rakuten.co.jp/@0_mall/xiaomiofficial/cabinet/13183530/13261742/imgrc0110424988.jpg"
 faq:
 - q: Xiaomi Watch S5 41mmはいくらですか
   a: 世界販売の価格は260ユーロです。GSMArenaが2026年11月19日に伝えた値です。日本ではXiaomi Japanが11月27日に発売し、ブラックとライトブルーが33,800円、セラミックホワイトが36,800円です（掲載時点）。12月7日までの早割は29,800円と32,800円です。
@@ -94,8 +94,8 @@ Xiaomiが小型版のスマートウォッチ「Xiaomi Watch S5 41mm」を世界
 
 **S5 41mmの国内発売は、掲載時点で告知を確認できていない。** 日本語では、中国での発売を伝える記事が出ている段階だ。
 
-前作のXiaomi Watch S4 41mmは、Xiaomi公式の楽天市場店で17,800円（掲載時点）で売られている。S5 41mmにも国内の取り扱いが付く可能性はあるが、確認できたわけではない。
+前作のXiaomi Watch S4 41mmは、Xiaomi公式の楽天市場店で在庫切れになった（2026-12-21時点）。同じS5の46mmモデルは、同じ店で25,800円（2026-12-21時点）で売られている。S5 41mmにも国内の取り扱いが付く可能性はあるが、確認できたわけではない。
 
 海外から取り寄せる場合は、Bluetoothを使う無線機器なので技適が論点になる。国内向けの型番が分からず、総務省のデータベースで特定できなかった。Google Payは国内の銀行に対応するとは限らない点にも注意したい。技適を気にするなら、国内の取り扱いを待つのが確実だ。
 
-小型の丸形ウォッチを今すぐ使いたい人は、前作のS4 41mmが国内で選べる。国内の取り扱いが確認できたら、この記事に追記する。
+S5を今すぐ使いたい人は、大きい46mmなら国内で選べる。国内の取り扱いが確認できたら、この記事に追記する。
