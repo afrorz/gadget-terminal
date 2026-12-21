@@ -68,7 +68,7 @@ faq:
   a: 掲載時点で日本の販売元は確認できていません。Kickstarterの配送先は世界中とされていますが、日本への送料や関税は支援後に決まります。
 - q: 技適は取得していますか
   a: 確認できていません。本体の無線仕様と型番が公表されておらず、総務省のデータベースでも特定できませんでした。
-modified: 2026-12-08
+modified: 2026-12-22
 videos_after:
   - id: sNAKyLGp6cc
     title: "CoPrint Quadro First Look: 4 Nozzles, No Purge Waste, and Impressive Results!"
@@ -82,6 +82,12 @@ videos_after:
     published: 2026-11-27
     added: 2026-12-08
     note: "個人の YouTuber による実機の最初の印象レビュー（英語）"
+  - id: GFt96ZWqqTs
+    title: "This Isn't A Printer.... It's 4 in 1 - Co-Print Quadro Review"
+    channel: "YGK3D"
+    published: 2026-11-27
+    added: 2026-12-22
+    note: "実機のレビュー動画（英語）"
 ---
 
 Co Print Quadroは、4本のプリントヘッドを1つの横梁に並べ、それぞれを独立して動かす3Dプリンターだ。Kickstarterの調達額は2026年11月24日時点で391,492ポンド、支援者は676人。目標の7,492ポンドの約52倍で、募集は12月8日（日本時間1時）まで。作り手のCo Printは英国ロンドンの会社とされる。

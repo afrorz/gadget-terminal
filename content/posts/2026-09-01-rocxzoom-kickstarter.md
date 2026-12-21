@@ -55,6 +55,20 @@ sources:
 - title: RocXZoom, World's First Robotic Extreme Zoom Camera
   url: https://www.kickstarter.com/projects/farseer/rocx-worlds-first-robotic-extreme-zoom-camera
   publisher: Kickstarter(FarseerTech)
+modified: 2026-12-22
+videos_after:
+  - id: sF-thR5DjpQ
+    title: "RocXZoom Camera Full Review Real‑World Tests  Extreme Zoom Performance"
+    channel: "Sky Vanya"
+    published: 2026-08-24
+    added: 2026-12-22
+    note: "実機の動作テストを謳うレビュー動画（英語）"
+  - id: X5Zh84eOxXg
+    title: "Testing RocXZoom — Hands‑On Preview Before Kickstarter Launch"
+    channel: "Farseer"
+    published: 2026-08-25
+    added: 2026-12-22
+    note: "Kickstarter開始前の実機ハンズオン動画（英語）"
 ---
 
 DJIでInspireやOsmo Pocket、Ronin 4Dの研究開発・量産を手がけてきたという技術者たちが立ち上げた香港のFarseerTechが、Kickstarterで「RocXZoom」を公開した。重さ400gの手のひらサイズながら、20倍光学(ハイブリッドでは50倍相当、35mm換算40〜2,000mm)のズームと、AIによる被写体追尾を一体化したカメラで、コピーでは「世界初のロボティック超望遠カメラ」を名乗る。
