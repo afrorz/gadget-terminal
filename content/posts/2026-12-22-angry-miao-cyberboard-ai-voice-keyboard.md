@@ -31,6 +31,15 @@ images:
 - url: "https://store.angrymiao.com/cdn/shop/files/cb-r6-ks-page10.png"
   caption: 白い電気泳動仕上げの「Cloud White」。LEDマトリクスに文字を表示できる
 credit: Angry Miao 公式ストア（CYBERBOARD AI ページ）
+clips:
+- file: angry-miao-cyberboard-ai-voice-keyboard/voice.mp4
+  caption: "キーボードに声で文字が入る（CYBERBOARD AI）"
+  credit: "Angry Miao 公式 YouTube"
+  source: "https://www.youtube.com/watch?v=sJ_RYb5ohqU"
+- file: angry-miao-cyberboard-ai-voice-keyboard/leds.mp4
+  caption: "上に200個のLEDマトリクス"
+  credit: "Angry Miao 公式 YouTube"
+  source: "https://www.youtube.com/watch?v=W5Rmv6KIs6I"
 sources:
 - title: CYBERBOARD AI（Angry Miao 公式ストア。仕様・特長）
   url: https://store.angrymiao.com/pages/cyberboard-ai-kickstarter
