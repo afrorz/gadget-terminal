@@ -18,7 +18,7 @@ tags:
 giteki:
   status: 確認できない
   number: []
-  checked: 2026-12-12
+  checked: 2026-12-23
   radio: Wi-Fi・Bluetooth
   note: 国内向けモデルが未発表で、総務省DBに該当する登録は見つからない
 images:

@@ -21,7 +21,7 @@ tags:
 giteki:
   status: 確認できない
   number: []
-  checked: 2026-12-09
+  checked: 2026-12-23
   radio: なし（Wi-Fi 6は別売の拡張モジュールで追加）
   note: CoreP4X本体の登録は確認できない。本体は無線を内蔵せず、Wi-Fiは別売のStamp-AddOn C6 For P4で足す構成。そのモジュールは、スイッチサイエンスの商品ページに技適マークをパッケージに表示していると書かれている
 alternatives:

@@ -29,7 +29,7 @@ tags: [プロジェクター, 超短焦点, RGBレーザー, クラウドファ�
 giteki:
   status: 確認できない
   number: []
-  checked: 2026-11-23
+  checked: 2026-12-23
   radio: "Wi-Fi 7 / Bluetooth 5.4"
   note: "Makuakeページ・日本公式サイトの製品ページに技適の記載なし。総務省DBに「AWOL VISION」名義の登録が1件(211-260803、2026-09-11、型式YZ11002-01・HC-PM02-T1)あるが、Aetherionとの対応は確認できない(2026-11-23)"
 embeds:

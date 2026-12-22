@@ -11,7 +11,7 @@ tags: [E Ink, スマートフォン, Hisense, 中国, 電子ペーパー]
 giteki:
   status: 確認できない
   number: []
-  checked: 2026-11-23
+  checked: 2026-12-23
   radio: "5G / Wi-Fi 6 / NFC"
   note: "総務省DBで「Hisense」「ハイセンス」と型番「A10 Pro」「A10 Ultra」を引いて該当なし（2026-11-23）。中国向け製品"
 embeds:

@@ -20,7 +20,7 @@ tags:
 giteki:
   status: 確認できない
   number: []
-  checked: 2026-12-16
+  checked: 2026-12-23
   radio: Wi-Fi 7 / Bluetooth 6.0
   note: 日本向けモデルの型番が公表されておらず、総務省DBで特定できない
 images:

@@ -18,7 +18,7 @@ tags:
 giteki:
   status: 確認できない
   number: []
-  checked: 2026-12-14
+  checked: 2026-12-23
   radio: 5G / Wi-Fi / Bluetooth
   note: 総務省DBに該当する登録は見つからない（Huaweiの2026年4月以降の認証に本機は無い）
 images:

@@ -17,7 +17,7 @@ tags:
 giteki:
   status: 確認できない
   number: []
-  checked: 2026-12-09
+  checked: 2026-12-23
   radio: Wi-Fi 7 / Bluetooth 6.0
   note: 型式QN10は別メーカー品のみ
 faq:

@@ -18,7 +18,7 @@ tags:
 giteki:
   status: 確認できない
   number: []
-  checked: 2026-12-14
+  checked: 2026-12-23
   radio: 2.4GHz無線
   note: 8BitDoの他機種は総務省DBに登録があるが、本機の型番は公開されておらず特定できない
 images:
