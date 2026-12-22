@@ -34,7 +34,7 @@ embeds:
   - type: youtube
     id: x35Qs89WP_g
     caption: Openterface KeyModのベータ版を試すハンズオン動画（Valleytech Custom Solutions）
-modified: 2026-12-09
+modified: 2026-12-23
 videos_after:
   - id: MydkuIGCO3o
     title: "Openterface KeyMod: Full Keyboard and Mouse in Your Pocket"
@@ -48,6 +48,12 @@ videos_after:
     published: 2026-09-11
     added: 2026-12-09
     note: "題名に KeyMod を掲げた動画。42ドルのスティックでスマホをキーボード・マウスにする紹介（英語）"
+  - id: zrJYZlWuuHE
+    title: "Openterface KeyMod — Your Phone as Keyboard, Mouse, Terminal & Gamepad"
+    channel: "Crowd Supply"
+    published: 2026-08-20
+    added: 2026-12-23
+    note: "YouTube 動画。題名は KeyMod をスマホのキーボード・ターミナル・ゲームパッドとして使う内容（英語）"
 ---
 
 Openterface Mini-KVMとKVM-GOを手がけてきたTechxArtisanが、スマートフォンをUSB・Bluetooth経由のキーボード／マウス／SSHクライアントに変えるポケットサイズの道具「Openterface KeyMod」をCrowd Supplyで公開した。PC・サーバー・キオスク端末・Raspberry PiなどのUSBホストに挿すだけで、手元にキーボードが無い状況でもスマホから直接文字入力や操作ができる。価格は42ドルから、目標額15,000ドルに対して掲載時点で8,820ドル・133人の支援を集めている（59%達成）。締切は2026年10月2日。
