@@ -1,62 +1,62 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "days": 7,
  "source": "GA4",
  "paths": [
   {
    "path": "/posts/figurobot-fr-nia.html",
-   "visits": 46,
+   "visits": 49,
    "views": 46
   },
   {
    "path": "/posts/peyako-smart-cushion-pro-makuake.html",
-   "visits": 21,
-   "views": 19
-  },
-  {
-   "path": "/posts/glinet-mango-2.html",
-   "visits": 20,
-   "views": 20
-  },
-  {
-   "path": "/posts/asus-ascent-qn10-snapdragon-x2-elite-mini-pc-review.html",
-   "visits": 18,
-   "views": 16
+   "visits": 25,
+   "views": 23
   },
   {
    "path": "/posts/petaira-ai-cat-collar-kickstarter.html",
-   "visits": 17,
-   "views": 25
+   "visits": 21,
+   "views": 28
+  },
+  {
+   "path": "/posts/asus-ascent-qn10-snapdragon-x2-elite-mini-pc-review.html",
+   "visits": 20,
+   "views": 18
   },
   {
    "path": "/posts/innioasis-y2-click-wheel-player.html",
-   "visits": 16,
-   "views": 16
+   "visits": 15,
+   "views": 15
   },
   {
    "path": "/posts/aawireless-nexus-nano-wireless-android-auto.html",
-   "visits": 13,
+   "visits": 14,
+   "views": 14
+  },
+  {
+   "path": "/posts/pliavo-folding-piano-kickstarter.html",
+   "visits": 12,
+   "views": 13
+  },
+  {
+   "path": "/posts/typixdeck-pro-palm-linux-pc-kickstarter.html",
+   "visits": 12,
    "views": 13
   },
   {
    "path": "/posts/m5stack-corep4x-esp32-p4x-touch-controller.html",
-   "visits": 13,
-   "views": 13
-  },
-  {
-   "path": "/posts/da1-camera-thermal-print-no-screen.html",
-   "visits": 13,
-   "views": 12
-  },
-  {
-   "path": "/posts/rogbid-model-v-android-pop-up-camera-watch.html",
    "visits": 12,
    "views": 12
   },
   {
-   "path": "/posts/tecno-future-lens-one-sensor-three-lenses.html",
-   "visits": 10,
+   "path": "/posts/da1-camera-thermal-print-no-screen.html",
+   "visits": 11,
    "views": 11
+  },
+  {
+   "path": "/posts/ubiquiti-unifi-remote-kvm.html",
+   "visits": 10,
+   "views": 10
   },
   {
    "path": "/posts/8bitdo-retro-68he-hall-effect-keyboard.html",
@@ -64,9 +64,19 @@
    "views": 10
   },
   {
-   "path": "/posts/typixdeck-pro-palm-linux-pc-kickstarter.html",
+   "path": "/posts/glinet-mango-2.html",
    "visits": 9,
+   "views": 9
+  },
+  {
+   "path": "/posts/vivifocal-s1-autofocus-glasses-kickstarter.html",
+   "visits": 8,
    "views": 10
+  },
+  {
+   "path": "/posts/kiwear-ring-gesture-smart-ring.html",
+   "visits": 8,
+   "views": 8
   },
   {
    "path": "/posts/mini-pupper-4-kickstarter-quadruped-robot.html",
@@ -74,14 +84,14 @@
    "views": 8
   },
   {
-   "path": "/posts/pliavo-folding-piano-kickstarter.html",
+   "path": "/posts/rokid-color-full-color-ai-glasses-kickstarter.html",
    "visits": 8,
    "views": 8
   },
   {
-   "path": "/posts/unihertz-titan-2-elite-white.html",
+   "path": "/posts/rogbid-model-v-android-pop-up-camera-watch.html",
    "visits": 8,
-   "views": 8
+   "views": 6
   },
   {
    "path": "/posts/anyway-game-boy-music-cartridge.html",
@@ -89,19 +99,9 @@
    "views": 9
   },
   {
-   "path": "/posts/insta360-ace-pro-3-lens-mod-autofocus.html",
+   "path": "/posts/nothing-ear-note-ai-recorder.html",
    "visits": 7,
-   "views": 7
-  },
-  {
-   "path": "/posts/kiwear-ring-gesture-smart-ring.html",
-   "visits": 7,
-   "views": 7
-  },
-  {
-   "path": "/posts/pico-space-pro-china-launch.html",
-   "visits": 7,
-   "views": 7
+   "views": 9
   }
  ]
 }
