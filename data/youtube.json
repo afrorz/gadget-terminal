@@ -83,6 +83,10 @@
   "id": "aCc9AnVhqSQ",
   "title": "Blackmagic Ambisonic Microphone｜球の穴がぜんぶマイク、108個で全方向の音を録る"
  },
+ "bosgame-vta-439-ryzen-ai-7-pro-360": {
+  "id": "ixn_W5PqXmI",
+  "title": "Bosgame VTA-439｜小さなPCにグラボを外付けできる、OCuLink付きミニPCの新構成"
+ },
  "caimera-caim1-proof-camera": {
   "id": "Ewlwx3f4Gg0",
   "title": "CAIM1｜シャッターを切った瞬間、写真に「本物」の署名が付くカメラ"
@@ -178,6 +182,10 @@
  "hellbender-tendryl-camera-raspberry-pi-cm5-hailo": {
   "id": "kwt-fS-QiqE",
   "title": "Tendryl Camera｜映った物を、カメラの箱の中で見分けるAIカメラ"
+ },
+ "heypcb-aura-open-source-smart-ring": {
+  "id": "k22PUHbrJWQ",
+  "title": "HeyPCB Aura Ring｜設計データが丸ごと公開された、ブラウザで改造できるスマートリング"
  },
  "hiyd-watch-back-health-sensor": {
   "id": "FIVwPHTTdNU",
@@ -390,6 +398,10 @@
  "redmagic-12-pro-global": {
   "id": "fY8GTRme11g",
   "title": "RedMagic 12 Pro｜自撮りカメラが画面の下に消えた、背中でファンが回るスマホ"
+ },
+ "retroid-pocket-nova-amazon-price": {
+  "id": "AyJPH2E4tJo",
+  "title": "Retroid Pocket Nova｜4:3の有機ELが120Hzで動く、手のひらのゲーム機"
  },
  "retroline-rotary-phone-bluetooth-adapter": {
   "id": "DHA2suqmKEA",
