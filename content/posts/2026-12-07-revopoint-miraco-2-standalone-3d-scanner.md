@@ -22,14 +22,15 @@ deadline: 2027-01-08
 origin: LAX ロサンゼルス
 japan:
   status: 発売予定
-  checked: 2026-12-07
-  summary: 日本法人のRevopoint Japanが、CAMPFIREで近日公開すると11月2日に発表した。超早割は38%引きとされるが、公開日と円の価格は掲載時点で未発表。
+  checked: 2026-12-23
+  summary: 日本法人のRevopoint Japanが、CAMPFIREで近日公開すると11月2日に発表した。超早割は38%引きとされるが、公開日と円の価格は12月23日時点でも確認できていない。技適は、MIRACO 2系の型番(220-J12808)が12月11日付で総務省のデータベースに載った。
 giteki:
-  status: 確認できない
-  number: []
-  checked: 2026-12-07
+  status: 取得済み
+  number: ["220-J12808"]
+  checked: 2026-12-23
   radio: Wi-Fi 6、USB-C
-  note: 型番が非公開で、総務省の検索で特定できない
+  note: "型番MIRACO 2系(MIRACO 2 / Lite / Pro / Plus / LP)で2026-12-11に登録。国内販売ページとの突き合わせは未確認"
+  found: 2026-12-23
 images:
 - url: "https://i.kickstarter.com/assets/055/923/196/e358183d19b48426e97279869186744a_original.png?fit=scale-down&origin=ugc&q=100&v=1794911466&width=700&sig=%2Frl%2BQUCXTb97bNlC9cRqpYjtjy5X%2BdI9RZUC1NrIrCc%3D"
   caption: 本体の前面と背面。前面に2つのカメラとレーザーの窓が並び、背面に大きなタッチ画面（恐竜の骨格をスキャンしている画面）がある

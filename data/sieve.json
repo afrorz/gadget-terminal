@@ -1,5 +1,5 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "hits": [
   {
    "file": "2026-08-16-mele-quieter-hd.md",
@@ -14,20 +14,20 @@
     },
     {
      "kind": "楽天",
-     "shop": "cocohi-nata",
-     "price": 134639,
+     "shop": "デバイスコレクト",
+     "price": 143817,
      "name": "HiMeLE Quieter4C N150 ファンレスミニPC OS搭載（最大3.6GHz 4コア/4スレッド） 16GB DDR4 512GB デスクトップP",
-     "url": "https://item.rakuten.co.jp/cocohi-nata/4ppetdkkmw2tfp5sd5sjmst7hi/"
+     "url": "https://item.rakuten.co.jp/devicecollect/s-b0f3jhtwgs-20261106/"
     },
     {
      "kind": "楽天",
-     "shop": "松陰屋 楽天市場店",
-     "price": 109035,
-     "name": "HiMeLE Quieter4C N150 ファンレスミニPC OS搭載（最大3.6GHz 4コア/4スレッド） 16GB LPDDR5 512GB デスクトッ",
-     "url": "https://item.rakuten.co.jp/matsukageya/mk-0f3jhtwgs/"
+     "shop": "cocohi-nata",
+     "price": 107971,
+     "name": "HiMeLE Quieter4C N150 ファンレスミニPC OS搭載（最大3.6GHz 4コア/4スレッド） 16GB DDR4 512GB デスクトップP",
+     "url": "https://item.rakuten.co.jp/cocohi-nata/4ppetdkkmw2tfp5sd5sjmst7hi/"
     }
    ],
-   "sig": "d932852c1b43"
+   "sig": "291bed047ed5"
   },
   {
    "file": "2026-08-17-qiqik-ai-bone-conduction-earphone.md",
@@ -182,17 +182,17 @@
     },
     {
      "kind": "楽天",
-     "shop": "NEXT STORE17",
-     "price": 14951,
-     "name": "YUNZII IF75 QMK VIA ワイヤレスメカニカルキーボード (ホワイト, キャンディスイッチ)",
-     "url": "https://item.rakuten.co.jp/nextstore0507/gr-e94gnqh04x/"
-    },
-    {
-     "kind": "楽天",
      "shop": "Serene Beauty 楽天市場店",
      "price": 15058,
      "name": "YUNZII IF75 QMK VIA ワイヤレスメカニカルキーボード (ホワイト, キャンディスイッチ)",
      "url": "https://item.rakuten.co.jp/serenebeauty1/gr-e94gnqh04x/"
+    },
+    {
+     "kind": "楽天",
+     "shop": "NEXT STORE17",
+     "price": 14951,
+     "name": "YUNZII IF75 QMK VIA ワイヤレスメカニカルキーボード (ホワイト, キャンディスイッチ)",
+     "url": "https://item.rakuten.co.jp/nextstore0507/gr-e94gnqh04x/"
     }
    ],
    "sig": "37f3a3bfc169"
@@ -301,17 +301,17 @@
    "reasons": [
     {
      "kind": "楽天",
-     "shop": "Premium Selection 楽天市場店",
-     "price": 22000,
-     "name": "Satechi ExtendView USB4 デュアルHDMI マルチポートアダプター 8ポート USB4対応 PD対応 スペースブラック # PST-PU4",
-     "url": "https://item.rakuten.co.jp/kitcut-ps/548244/"
-    },
-    {
-     "kind": "楽天",
      "shop": "ムラウチ",
      "price": 22000,
      "name": "Satechi サテチ ExtendView USB4 デュアルHDMI マルチポートアダプター 8ポート USB4対応 スペースブラック PST-PU4EVC",
      "url": "https://item.rakuten.co.jp/murauchi-denki/4988481914961/"
+    },
+    {
+     "kind": "楽天",
+     "shop": "Apple専門店 キットカット",
+     "price": 22000,
+     "name": "【予約】Satechi サテチ ExtendView USB4 デュアルHDMI 8ポート USB-Cハブ 4K/60Hz 最大140W PD対応 スペースブラ",
+     "url": "https://item.rakuten.co.jp/kitcut/kc-0100040192/"
     },
     {
      "kind": "楽天",
@@ -321,28 +321,7 @@
      "url": "https://item.rakuten.co.jp/murauchi-dvd/4988481914961/"
     }
    ],
-   "sig": "bc58dadf4042"
-  },
-  {
-   "file": "2026-11-04-bambu-lab-h3c-nine-tool-changer.md",
-   "keyword": "Bambu Lab H3C",
-   "reasons": [
-    {
-     "kind": "楽天",
-     "shop": "みやらび",
-     "price": 7509,
-     "name": "両面 ホログラフィック H2C/H3C/A2L ビルドプレート 335x325mm、柔軟で滑らかな H2C プリントプレート for Bambu Lab H2C",
-     "url": "https://item.rakuten.co.jp/miyarabi10513/gr-e9dv5aa6x4/"
-    },
-    {
-     "kind": "楽天",
-     "shop": "みやらび",
-     "price": 7509,
-     "name": "‌IdeaFormer IR3 両面 H2C/H3C/A2L用 プレートスムーズ ダイヤモンド PEO + カーボンファイバー PET ビルドプレート 335x",
-     "url": "https://item.rakuten.co.jp/miyarabi10513/gr-e9dv2gd02o/"
-    }
-   ],
-   "sig": "525dafc897e9"
+   "sig": "dd54c1c798ea"
   },
   {
    "file": "2026-11-06-beelink-me-pro-modular-nas.md",
@@ -431,16 +410,9 @@
      "price": 40113,
      "name": "Gator Frameworks Adjustable T-Stand Folding Workstation or Keyboard Stand, Weigh",
      "url": "https://item.rakuten.co.jp/glomarket/11618723/"
-    },
-    {
-     "kind": "楽天",
-     "shop": "Glomarket",
-     "price": 31615,
-     "name": "Gator Frameworks Adjustable X-Frame Style Keyboard Bench, (GFW-Key-BNCH-1)",
-     "url": "https://item.rakuten.co.jp/glomarket/11612231/"
     }
    ],
-   "sig": "cd488fca3dd1"
+   "sig": "f72279d2e261"
   },
   {
    "file": "2026-11-21-satechi-findall-magnetic-wallet-stand.md",
@@ -462,13 +434,13 @@
     },
     {
      "kind": "楽天",
-     "shop": "プリンストンダイレクトモール",
-     "price": 7180,
-     "name": "[5%OFFクーポン 25日朝まで]Satechi Vegan-Leather FindAll(TM) Luggage Tag Find My 対応 ラゲージタ",
-     "url": "https://item.rakuten.co.jp/princeton/pstlfalt/"
+     "shop": "エムスタ",
+     "price": 6220,
+     "name": "Satechi サテチ FindAll カード デザートローズ PST-LFAWCR",
+     "url": "https://item.rakuten.co.jp/murauchi-dvd/4988481896632/"
     }
    ],
-   "sig": "79952325a72c"
+   "sig": "52de7bb38a04"
   },
   {
    "file": "2026-11-23-teenage-engineering-ep-bc-1-cd-player.md",
@@ -546,6 +518,20 @@
     }
    ],
    "sig": "175ababa1c07"
+  },
+  {
+   "file": "2026-12-07-revopoint-miraco-2-standalone-3d-scanner.md",
+   "keyword": "MIRACO 2",
+   "reasons": [
+    {
+     "kind": "技適",
+     "model": "MIRACO 2, MIRACO 2 Lite, MIRACO 2 Pro, MIRACO 2 Plus, MIRACO 2 LP",
+     "holder": "Revopoint 3D Technologies Inc",
+     "date": "2026-12-11",
+     "number": "220-J12808"
+    }
+   ],
+   "sig": "8e1643aea20b"
   },
   {
    "file": "2026-12-09-owc-usb4-portable-dock-dual-hdmi-2-5gbe.md",
