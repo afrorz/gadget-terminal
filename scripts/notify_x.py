@@ -103,6 +103,10 @@ def image_urls(fm: dict) -> list[str]:
     for it in fm.get("images") or []:
         url = it if isinstance(it, str) else (it or {}).get("url")
         url = str(url or "").strip()
+        # x-poster は https の写真しか受けない。http のまま送ると写真0枚で Threads に出た
+        # (2026-12-23 Retroid Pocket Nova。Shopify の公式ストアの写真は https でも同じ物が開ける)
+        if url.startswith("http://"):
+            url = "https://" + url[len("http://"):]
         if url and url not in urls:
             urls.append(url)
     if not urls and fm.get("thumbnail"):
