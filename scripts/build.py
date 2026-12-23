@@ -2035,6 +2035,52 @@ def md_link(t: str) -> str:
     return MD_LINK.sub(r'<a href="\2">\1</a>', t)
 
 
+# 特集の写真の枠を、写真の背景の色で塗る(2026-12-23 本人「左右に白の余白があるのやだなぁ」)。
+# 正方形の写真を 3:2 の枠に原寸比のまま入れると左右が空く。写真の背景が真っ白でない(ごく薄い灰色など)と、
+# 枠の白との境目が帯になって見える。写真は切らず(PLAYBOOK 2.9)、四隅の色を一度だけ測って data/img_bg.json に
+# 覚え、枠をその色にする。四隅の色がそろわない写真(景色ごとの写真)は測った結果を "" にして、今までの枠のまま
+IMG_BG_FILE = ROOT / "data" / "img_bg.json"
+IMG_BG = json.loads(IMG_BG_FILE.read_text(encoding="utf-8")) if IMG_BG_FILE.exists() else {}
+_IMG_BG_NEW = False
+
+
+def img_bg(url: str) -> str:
+    global _IMG_BG_NEW
+    url = url.strip()
+    if not url.startswith("http"):
+        return ""
+    if url in IMG_BG:
+        return IMG_BG[url]
+    color = ""
+    try:
+        import io
+        from PIL import Image
+        req = urllib.request.Request(quote(url, safe=":/?&=%#+,@;~"), headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+                                                   "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36"})
+        im = Image.open(io.BytesIO(urllib.request.urlopen(req, timeout=20).read())).convert("RGBA")
+        bg = Image.new("RGBA", im.size, (255, 255, 255, 255))
+        im = Image.alpha_composite(bg, im).convert("RGB")  # 透明な所は白として見る
+        w, h = im.size
+        k = max(4, min(w, h) // 40)
+        cs = []
+        for x0, y0 in ((0, 0), (w - k, 0), (0, h - k), (w - k, h - k)):
+            px = list(im.crop((x0, y0, x0 + k, y0 + k)).resize((1, 1), Image.Resampling.BOX).getdata())[0]
+            cs.append(px)
+        if max(max(c[i] for c in cs) - min(c[i] for c in cs) for i in range(3)) <= 12:
+            color = "#%02x%02x%02x" % tuple(sum(c[i] for c in cs) // 4 for i in range(3))
+    except Exception as e:  # 取れなければ今までの枠のまま。毎回測り直すとビルドが遅くなるので "" と覚える
+        print(f"  ! 特集の写真の背景色を測れませんでした(今までの枠のまま。測り直すなら data/img_bg.json から消す): "
+              f"{url[:80]} ({e.__class__.__name__})")
+    IMG_BG[url] = color
+    _IMG_BG_NEW = True
+    return color
+
+
+def save_img_bg() -> None:
+    if _IMG_BG_NEW:
+        IMG_BG_FILE.write_text(json.dumps(IMG_BG, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+
+
 def feature_product(s: dict, item: dict, n: int = 0) -> tuple[str, bool]:
     """製品1件を、記事の一節として縦に組む。
 
@@ -2068,7 +2114,9 @@ def feature_product(s: dict, item: dict, n: int = 0) -> tuple[str, bool]:
     if img:
         cap = (f'<figcaption class="fp-credit">出典: {html.escape(credit)}</figcaption>'
                if credit else "")
-        shot = f'<figure class="fp-shot">{ext_img(img, name)}{cap}</figure>'
+        bg0 = img_bg(img)
+        bg_st = f' style="background:{bg0}"' if bg0 else ""
+        shot = f'<figure class="fp-shot"{bg_st}>{ext_img(img, name)}{cap}</figure>'
         # 2枚目以降(images:)があれば、下に小さい写真を並べ、押すと上の大きい写真が切り替わる。
         # 写真1枚ではガジェットの形が伝わらない(2026-11-01 本人指摘)。出典は写真ごとに出す。
         extra = [x for x in (item.get("images") or []) if str(x.get("url") or "").strip()]
@@ -2078,6 +2126,7 @@ def feature_product(s: dict, item: dict, n: int = 0) -> tuple[str, bool]:
                 shot = shot.replace("</figure>", '<figcaption class="fp-credit"></figcaption></figure>')
             swap = ("var g=this.closest('.fp-gallery'),i=g.querySelector('.fp-shot img'),"
                     "c=g.querySelector('.fp-credit');i.src=this.dataset.src;"
+                    "g.querySelector('.fp-shot').style.background=this.dataset.bg||'';"
                     "c.textContent=this.dataset.credit?'出典: '+this.dataset.credit:'';"
                     "g.querySelectorAll('.fp-thumb').forEach(function(b){b.classList.remove('on')});"
                     "this.classList.add('on')")
@@ -2085,6 +2134,7 @@ def feature_product(s: dict, item: dict, n: int = 0) -> tuple[str, bool]:
                 f'<button type="button" class="fp-thumb{" on" if n == 0 else ""}" '
                 f'data-src="{html.escape(str(x["url"]).strip())}" '
                 f'data-credit="{html.escape(str(x.get("credit") or "").strip())}" '
+                f'data-bg="{html.escape(img_bg(str(x["url"])))}" '
                 f'aria-label="{name}の写真 {n + 1}" onclick="{html.escape(swap)}">'
                 f'<img src="{html.escape(str(x["url"]).strip())}" alt="" loading="lazy" decoding="async" '
                 f'referrerpolicy="no-referrer" onerror="this.closest(\'button\').remove()"></button>'
@@ -5389,6 +5439,7 @@ def main() -> int:
         for f in features:
             (PUBLIC / f["path"]).write_text(render_feature(site, f, posts),
                                             encoding="utf-8")
+        save_img_bg()  # 特集の写真の背景色を覚える(次のビルドから測らない)
         # 入手性の判定が抜けている製品はビルド時に見えるようにする。
         # 判定こそが特集ページの存在理由なので、黙って通してはいけない。
         bad = [(f["slug"], x.get("name"), "入手性の判定なし")
