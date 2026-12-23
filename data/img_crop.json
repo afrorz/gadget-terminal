@@ -10,6 +10,16 @@
  "http://global.redmagic.gg/cdn/shop/files/728_360_0b4a191d-1aa1-4f1d-aaa5-5021a281ef57.png?v=1792065483": null,
  "http://rugone.net/cdn/shop/articles/xsnap-7-pro-ifa-blog-1.webp?v=1788340478&width=1024": null,
  "http://smartlet.io/cdn/shop/files/smartlet-one-titanium-3190805.png?v=1788931571": null,
+ "http://www.goretroid.com/cdn/shop/files/1_0ab3b9bf-beae-4d9e-abdc-7c90a8b1a799_1200x1200.jpg?v=1782382557": [
+  0,
+  0,
+  1200,
+  1130,
+  1200,
+  1200,
+  "#171717"
+ ],
+ "http://www.goretroid.com/cdn/shop/files/4_36c914da-b58f-426c-8054-52c25f129c5b_1200x1200.jpg?v=1782382557": null,
  "https://about.fb.com/ja/wp-content/uploads/sites/15/2026/09/Meta_VR_Glasses_ProductShot_16x9-1.png?w=1200": null,
  "https://abxylute.com/cdn/shop/files/2_1cd93f59-b18c-4c3f-92e3-c917f34e3c31.jpg?v=1789021854": [
   0,
@@ -1198,6 +1208,16 @@
   2000,
   "#ffffff"
  ],
+ "https://heypcb.ai/ring/files/close-parts.webp?v=73abfe9367c8": null,
+ "https://heypcb.ai/ring/files/still-whole.webp?v=73abfe9367c8": [
+  270,
+  55,
+  1268,
+  1102,
+  1600,
+  1200,
+  "#ffffff"
+ ],
  "https://i.kickstarter.com/assets/053/275/099/64151bdc2424bc29f4584c7f66296c23_original.jpg?anim=false&fit=cover&gravity=auto&height=873&origin=ugc&q=92&v=1775737452&width=1552&sig=XYad0XHvPn9UkPpwBw9t1O9MshEbkVRKYoqFVqdCamk%3D": null,
  "https://i.kickstarter.com/assets/054/567/926/6617702f916cdad2e25eba5e553951e2_original.jpg?fit=scale-down&origin=ugc&q=92&v=1785159726&width=3072&sig=qQVShXIWvdMbyl3lXa237n2s%2B%2F6CmbK99t7heUnGHX8%3D": null,
  "https://i.kickstarter.com/assets/054/569/497/55b254071d5bd729c46ce8bb8fe1fb00_original.jpg?fit=scale-down&origin=ugc&q=92&v=1785169470&width=680&sig=AGY4CGisIqr%2F9A8I9kJI%2B7zraRFF4vQDrLWk6vVpcz4%3D": null,
@@ -1724,6 +1744,15 @@
   "#ffffff"
  ],
  "https://images.prismic.io/frameworkmarketplace/Z1HJDbHwe9yTmXXB_fw12-family-meta-image.jpg?auto=format%2Ccompress&rect=2%2C0%2C2396%2C1260&w=1200&h=631": null,
+ "https://img-va.myshopline.com/image/store/1673232660007/1580x2000-04-0_1580x.jpg?w=1580&h=2000": [
+  33,
+  78,
+  1580,
+  1970,
+  1580,
+  2000,
+  "#000000"
+ ],
  "https://img.global.news.samsung.com/global/wp-content/uploads/2026/09/28160735/Samsung-Mobile-The-new-Galaxy-Book6-Galaxy-Book6-LIneup-Galaxy-AI_main1.jpg": null,
  "https://img.global.news.samsung.com/global/wp-content/uploads/2026/09/28161317/Samsung-Mobile-The-new-Galaxy-Book6-Galaxy-Book6-LIneup-Galaxy-AI_main2-1024x576.jpg": null,
  "https://img.global.news.samsung.com/global/wp-content/uploads/2026/09/28161510/Samsung-Mobile-The-new-Galaxy-Book6-Galaxy-Book6-LIneup-Galaxy-AI_main3.jpg": null,

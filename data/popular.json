@@ -1,36 +1,36 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "days": 7,
  "source": "GA4",
  "paths": [
   {
    "path": "/posts/figurobot-fr-nia.html",
-   "visits": 49,
-   "views": 46
+   "visits": 50,
+   "views": 47
   },
   {
    "path": "/posts/peyako-smart-cushion-pro-makuake.html",
-   "visits": 25,
-   "views": 23
+   "visits": 28,
+   "views": 26
   },
   {
    "path": "/posts/petaira-ai-cat-collar-kickstarter.html",
-   "visits": 21,
+   "visits": 22,
    "views": 28
-  },
-  {
-   "path": "/posts/asus-ascent-qn10-snapdragon-x2-elite-mini-pc-review.html",
-   "visits": 20,
-   "views": 18
-  },
-  {
-   "path": "/posts/innioasis-y2-click-wheel-player.html",
-   "visits": 15,
-   "views": 15
   },
   {
    "path": "/posts/aawireless-nexus-nano-wireless-android-auto.html",
    "visits": 14,
+   "views": 14
+  },
+  {
+   "path": "/posts/typixdeck-pro-palm-linux-pc-kickstarter.html",
+   "visits": 14,
+   "views": 14
+  },
+  {
+   "path": "/posts/innioasis-y2-click-wheel-player.html",
+   "visits": 13,
    "views": 14
   },
   {
@@ -39,19 +39,9 @@
    "views": 13
   },
   {
-   "path": "/posts/typixdeck-pro-palm-linux-pc-kickstarter.html",
-   "visits": 12,
-   "views": 13
-  },
-  {
-   "path": "/posts/m5stack-corep4x-esp32-p4x-touch-controller.html",
-   "visits": 12,
-   "views": 12
-  },
-  {
-   "path": "/posts/da1-camera-thermal-print-no-screen.html",
+   "path": "/posts/asus-ascent-qn10-snapdragon-x2-elite-mini-pc-review.html",
    "visits": 11,
-   "views": 11
+   "views": 10
   },
   {
    "path": "/posts/ubiquiti-unifi-remote-kvm.html",
@@ -64,34 +54,24 @@
    "views": 10
   },
   {
-   "path": "/posts/glinet-mango-2.html",
+   "path": "/posts/color-eink-devices-roundup.html",
    "visits": 9,
    "views": 9
   },
   {
-   "path": "/posts/vivifocal-s1-autofocus-glasses-kickstarter.html",
-   "visits": 8,
-   "views": 10
+   "path": "/posts/da1-camera-thermal-print-no-screen.html",
+   "visits": 9,
+   "views": 9
   },
   {
-   "path": "/posts/kiwear-ring-gesture-smart-ring.html",
+   "path": "/posts/m5stack-corep4x-esp32-p4x-touch-controller.html",
+   "visits": 9,
+   "views": 9
+  },
+  {
+   "path": "/posts/spark-ring-ai-voice-smart-ring-kickstarter.html",
    "visits": 8,
    "views": 8
-  },
-  {
-   "path": "/posts/mini-pupper-4-kickstarter-quadruped-robot.html",
-   "visits": 8,
-   "views": 8
-  },
-  {
-   "path": "/posts/rokid-color-full-color-ai-glasses-kickstarter.html",
-   "visits": 8,
-   "views": 8
-  },
-  {
-   "path": "/posts/rogbid-model-v-android-pop-up-camera-watch.html",
-   "visits": 8,
-   "views": 6
   },
   {
    "path": "/posts/anyway-game-boy-music-cartridge.html",
@@ -102,6 +82,26 @@
    "path": "/posts/nothing-ear-note-ai-recorder.html",
    "visits": 7,
    "views": 9
+  },
+  {
+   "path": "/posts/vivifocal-s1-autofocus-glasses-kickstarter.html",
+   "visits": 7,
+   "views": 9
+  },
+  {
+   "path": "/posts/kiwear-ring-gesture-smart-ring.html",
+   "visits": 7,
+   "views": 7
+  },
+  {
+   "path": "/posts/glinet-mango-2.html",
+   "visits": 6,
+   "views": 6
+  },
+  {
+   "path": "/posts/rokid-color-full-color-ai-glasses-kickstarter.html",
+   "visits": 6,
+   "views": 6
   }
  ]
 }
