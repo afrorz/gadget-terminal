@@ -304,10 +304,12 @@ related:
 
 並べ方は、AIに使えるメモリの小さい順です。
 
-- **64GBまで（約30万〜46万円）:** Mac mini、A9 Mega（388）、EVO-X2（64GB）、MS-S1 MAX（64GB）
-- **128GB（約57万〜69万円）:** A9 Mega（395）、EVO-X2（128GB）、EVO-X3、MS-S1 MAX（128GB）
-- **128GBでCUDAが使える（見積もり）:** DGX Spark
-- **192GB（100万円以上）:** MS-S1 MAX（495）、EVO-X5 Pro
+| AIに使えるメモリ | 値段の目安（掲載時点） | 機種 |
+|---|---|---|
+| 64GBまで | 約30万〜46万円 | Mac mini<br>A9 Mega（388）<br>EVO-X2（64GB）<br>MS-S1 MAX（64GB） |
+| 128GB | 約57万〜69万円 | A9 Mega（395）<br>EVO-X2（128GB）<br>EVO-X3<br>MS-S1 MAX（128GB） |
+| 128GB＋CUDA | 見積もりで決まる | DGX Spark |
+| 192GB | 100万円以上 | MS-S1 MAX（495）<br>EVO-X5 Pro |
 
 技適を一次の情報で確かめられた機種は「買える」「公式直販で買える」、確かめきれなかった機種や買いにくい機種は「条件つき」にしています。
 
