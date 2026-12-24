@@ -44,8 +44,8 @@ embeds:
     id: kDQd297_6Qg
     caption: 実機のゲームボーイでanywayから曲を再生する様子（nanu公式、約2分）
 images:
-- url: "/clips/anyway-game-boy-music-cartridge/real-playing.jpg"
-  caption: 試作のanywayを挿したゲームボーイで、曲を再生しているところ
+- url: "/clips/anyway-game-boy-music-cartridge/real-meter.jpg"
+  caption: 試作のanywayを挿した実機のゲームボーイ。曲に合わせて音量メーターが動く
 - url: "/clips/anyway-game-boy-music-cartridge/player.jpg"
   caption: anywayのカートリッジと初代ゲームボーイのコンセプト画像。製品版の見た目とは違う場合がある
 - url: "/clips/anyway-game-boy-music-cartridge/album-art.jpg"
@@ -54,6 +54,8 @@ images:
   caption: 曲はアーティスト別・アルバム別に選べる（開発中の画面のシミュレーター表示）
 - url: "/clips/anyway-game-boy-music-cartridge/getting-started.jpg"
   caption: 使い方は3つの手順。microSDカードに曲をコピーし、カードをカートリッジに挿して、再生する
+- url: "/clips/anyway-game-boy-music-cartridge/real-playing.jpg"
+  caption: 実機で出した再生設定の画面。日本語で表示できる（試作機）
 - url: "/clips/anyway-game-boy-music-cartridge/real-headphone.jpg"
   caption: 有線イヤホンはカートリッジの側に挿す。挿すと音がイヤホンに切り替わる（試作機）
 - url: "/clips/anyway-game-boy-music-cartridge/real-board.jpg"
@@ -111,7 +113,7 @@ nanuがKickstarterに出すのは2回目だ。前回は、ゲームボーイ用�
 
 開発中の画面には、聴くだけではない機能も並ぶ。曲に入っている歌詞を十字キーで送りながら読める画面と、低音から高音までを20本に分けた音量メーター。さらにRHYTHMという画面では、曲から音符の並びを作り、AとBのボタンで叩くリズムゲームになる。曲はアーティスト別・アルバム別に選べる。
 
-いずれもシミュレーターで再現した開発中の画面で、製品版で変わることがある。
+下の動く画面はシミュレーターで再現した開発中のもので、製品版で変わることがある。
 
 ## 主な仕様
 
@@ -168,4 +170,4 @@ nanuがKickstarterに出すのは2回目だ。前回は、ゲームボーイ用�
 
 用意する物は2つ。ゲームボーイ本体（初代・カラー。ポケットは対応に向けて開発中）と、microSDカードだ。本体は付かないので、手元に無ければ中古で探すことになる。アドバンスとアドバンスSPで使えるかはまだ決まっていないので、アドバンスしか無い人は対応の発表を待ちたい。
 
-なお、anywayは任天堂の公式品ではない。Kickstarterのページは、ゲームボーイとゲームボーイカラーは任天堂の商標で、任天堂はこのプロジェクトに関わっておらず、許諾も受けていないと明記している。またページは、キャンペーンに生成AIで作った素材を使っていると申告している。この記事の最初の画像はnanuのコンセプト画像で、実物を撮った写真ではない。実物は、最後の試作ケースの写真のほうが近い。
+なお、anywayは任天堂の公式品ではない。Kickstarterのページは、ゲームボーイとゲームボーイカラーは任天堂の商標で、任天堂はこのプロジェクトに関わっておらず、許諾も受けていないと明記している。またページは、キャンペーンに生成AIで作った素材を使っていると申告している。この記事では、青い背景の画像がnanuのコンセプト画像で、実物を撮った写真ではない。最初の写真など、実機に挿して撮った写真に写っているのは試作機で、製品版では変わることがある。
