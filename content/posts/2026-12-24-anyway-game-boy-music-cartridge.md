@@ -44,15 +44,23 @@ embeds:
     id: kDQd297_6Qg
     caption: 実機のゲームボーイでanywayから曲を再生する様子（nanu公式、約2分）
 images:
+- url: "/clips/anyway-game-boy-music-cartridge/real-playing.jpg"
+  caption: 試作のanywayを挿したゲームボーイで、曲を再生しているところ
 - url: "/clips/anyway-game-boy-music-cartridge/player.jpg"
   caption: anywayのカートリッジと初代ゲームボーイのコンセプト画像。製品版の見た目とは違う場合がある
 - url: "/clips/anyway-game-boy-music-cartridge/album-art.jpg"
   caption: 同じ曲の再生画面。左が初代ゲームボーイの4階調、右がゲームボーイカラーで、ジャケットから選んだ4色。開発中の画面をシミュレーターで再現したもの
 - url: "/clips/anyway-game-boy-music-cartridge/library.jpg"
   caption: 曲はアーティスト別・アルバム別に選べる（開発中の画面のシミュレーター表示）
+- url: "/clips/anyway-game-boy-music-cartridge/getting-started.jpg"
+  caption: 使い方は3つの手順。microSDカードに曲をコピーし、カードをカートリッジに挿して、再生する
+- url: "/clips/anyway-game-boy-music-cartridge/real-headphone.jpg"
+  caption: 有線イヤホンはカートリッジの側に挿す。挿すと音がイヤホンに切り替わる（試作機）
+- url: "/clips/anyway-game-boy-music-cartridge/real-board.jpg"
+  caption: 試作のケース（左）と基板（右）。基板の上側に、イヤホンの端子とmicroSDカードの差し込み口がある
 - url: "/clips/anyway-game-boy-music-cartridge/prototype.jpg"
   caption: 初期の試作ケース。製品版では形が変わることがある
-credit: nanu（開発元）提供
+credit: nanu（開発元）提供（プレスキット）
 clips:
 - file: anyway-game-boy-music-cartridge/04-rhythm.mp4
   caption: "リズムゲーム。曲から音符の並びを作り、AとBのボタンで叩く（見本の譜面、シミュレーター表示）"
@@ -91,7 +99,7 @@ faq:
   a: 開発版ではMP3、WAV（整数PCM）、FLAC、M4A（AAC-LC）に対応しています。ファイルをmicroSDカードにコピーするだけで再生できます。試作機では32GBのカードで再生を確かめていて、製品版で保証する容量の上限はまだ決まっていません。
 ---
 
-好きなアルバムを、ゲームのカセットのように挿して聴く。東京のnanuが作るゲームボーイ用の音楽カートリッジ「anyway」の支援受付が、2026年12月24日17時（日本時間）にKickstarterで始まった。支援額は円建てで、通常版が1万6,000円、2本セットが3万1,000円。先着25本の早割（1万4,800円）は、開始当日に埋まった。ゲームボーイ本体とmicroSDカードは付かず、送料は別。お届けは2027年3月中旬を予定している。
+好きなアルバムを、ゲームのカセットのように挿して聴く。東京のnanuが作るゲームボーイ用の音楽カートリッジ「anyway」の支援受付が、2026年12月24日17時（日本時間）にKickstarterで始まった。目標額は200万円で、募集期間は30日間。支援額は円建てで、通常版が1万6,000円、2本セットが3万1,000円。先着25本の早割（1万4,800円）は、開始当日に埋まった。ゲームボーイ本体とmicroSDカードは付かず、送料は別。お届けは2027年3月中旬を予定している。
 
 使い方は、曲をmicroSDカードにコピーして、カードをカートリッジに挿し、ゲームボーイの電源を入れるだけ。差し込み口も有線イヤホンの端子もカートリッジの側にある。音はゲームボーイのスピーカーか、イヤホンから出る。再生画面の左上には、曲のファイルに入っているジャケットが出る。
 
