@@ -1,5 +1,5 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "hits": [
   {
    "file": "2026-08-16-mele-quieter-hd.md",
@@ -21,13 +21,13 @@
     },
     {
      "kind": "楽天",
-     "shop": "cocohi-nata",
-     "price": 107971,
-     "name": "HiMeLE Quieter4C N150 ファンレスミニPC OS搭載（最大3.6GHz 4コア/4スレッド） 16GB DDR4 512GB デスクトップP",
-     "url": "https://item.rakuten.co.jp/cocohi-nata/4ppetdkkmw2tfp5sd5sjmst7hi/"
+     "shop": "デバイスコレクト",
+     "price": 124090,
+     "name": "HiMeLE Quieter4C N150 ファンレスミニPC OS搭載（最大3.6GHz 4コア/4スレッド） 8GB DDR4 256GB デスクトップPC",
+     "url": "https://item.rakuten.co.jp/devicecollect/s-b0f3jfrzz2-20261004/"
     }
    ],
-   "sig": "291bed047ed5"
+   "sig": "de6055cdd84c"
   },
   {
    "file": "2026-08-17-qiqik-ai-bone-conduction-earphone.md",
@@ -35,10 +35,10 @@
    "reasons": [
     {
      "kind": "楽天",
-     "shop": "ALASショップ",
-     "price": 4500,
-     "name": "2025最新型&AI同時通訳 イヤホン Bluetooth ワイヤレスイヤホン イヤホン 骨伝導 AI翻訳機能付き 同時通訳 Bluetooth5.4 耳掛け ",
-     "url": "https://item.rakuten.co.jp/alascorp/yx-279/"
+     "shop": "ジャパンセレクト楽天市場店",
+     "price": 8260,
+     "name": "[翌日達] オープンイヤー イヤホン bluetooth ワイヤレスイヤホン AIノイズキャンセリング 長時間装着 疲れない スポーツ ランニング イヤホン ス",
+     "url": "https://item.rakuten.co.jp/japan-beauty/soundreasonsu7/"
     },
     {
      "kind": "楽天",
@@ -49,10 +49,10 @@
     },
     {
      "kind": "楽天",
-     "shop": "ジャパンセレクト楽天市場店",
-     "price": 8260,
-     "name": "[翌日達] オープンイヤー イヤホン bluetooth ワイヤレスイヤホン AIノイズキャンセリング 長時間装着 疲れない スポーツ ランニング イヤホン ス",
-     "url": "https://item.rakuten.co.jp/japan-beauty/soundreasonsu7/"
+     "shop": "ALASショップ",
+     "price": 4500,
+     "name": "2025最新型&AI同時通訳 イヤホン Bluetooth ワイヤレスイヤホン イヤホン 骨伝導 AI翻訳機能付き 同時通訳 Bluetooth5.4 耳掛け ",
+     "url": "https://item.rakuten.co.jp/alascorp/yx-279/"
     }
    ],
    "sig": "15f946900484"
@@ -106,13 +106,6 @@
     {
      "kind": "楽天",
      "shop": "Xiaomi公式 楽天市場店",
-     "price": 99980,
-     "name": "【楽天1位】POCO X8 Pro Max 12GB+256GB スマートフォン 3nm 製造プロセス 最大3.73GHz 8500mAh大容量バッテリー 50",
-     "url": "https://item.rakuten.co.jp/xiaomiofficial/m74916/"
-    },
-    {
-     "kind": "楽天",
-     "shop": "Xiaomi公式 楽天市場店",
      "price": 79980,
      "name": "【楽天1位】POCO X8 Pro 8+256GB スマートフォン 4nm 製造プロセス 最大3.4GHz 6500mAhバッテリー Sony IMX882搭載",
      "url": "https://item.rakuten.co.jp/xiaomiofficial/m74300/"
@@ -123,9 +116,16 @@
      "price": 109980,
      "name": "【楽天1位】POCO X8 Pro Max 12GB+512GB スマートフォン 3nm 製造プロセス 最大3.73GHz 8500mAh大容量バッテリー 50",
      "url": "https://item.rakuten.co.jp/xiaomiofficial/m74933/"
+    },
+    {
+     "kind": "楽天",
+     "shop": "Xiaomi公式 楽天市場店",
+     "price": 89980,
+     "name": "【楽天1位】POCO X8 Pro 8+512GB スマートフォン 4nm 製造プロセス 最大3.4GHz 6500mAhバッテリー Sony IMX882搭載",
+     "url": "https://item.rakuten.co.jp/xiaomiofficial/m74300copy2/"
     }
    ],
-   "sig": "9af663f5604a"
+   "sig": "403114e059e6"
   },
   {
    "file": "2026-09-14-syitren-rm1-transparent-cd-player.md",
@@ -162,7 +162,7 @@
     {
      "kind": "楽天",
      "shop": "goodsgarden",
-     "price": 1140,
+     "price": 1060,
      "name": "wnunbg 2枚セット/3枚セット/5枚セット a9III/Alpha2/F-51G/Go4/Go3/Go2/Go/ILCE-6700/redmiwatch5",
      "url": "https://item.rakuten.co.jp/goodsgarden/b0hvl2szr8-l3/"
     }
@@ -173,6 +173,13 @@
    "file": "2026-09-25-yunzii-if75-tft-keyboard.md",
    "keyword": "YUNZII IF75",
    "reasons": [
+    {
+     "kind": "楽天",
+     "shop": "みやらび",
+     "price": 15171,
+     "name": "YUNZII IF75 QMK VIA ワイヤレスメカニカルキーボード (ホワイト, キャンディスイッチ)",
+     "url": "https://item.rakuten.co.jp/miyarabi10513/gr-e94gnqh04x/"
+    },
     {
      "kind": "楽天",
      "shop": "りあんの通販",
@@ -186,16 +193,9 @@
      "price": 15058,
      "name": "YUNZII IF75 QMK VIA ワイヤレスメカニカルキーボード (ホワイト, キャンディスイッチ)",
      "url": "https://item.rakuten.co.jp/serenebeauty1/gr-e94gnqh04x/"
-    },
-    {
-     "kind": "楽天",
-     "shop": "NEXT STORE17",
-     "price": 14951,
-     "name": "YUNZII IF75 QMK VIA ワイヤレスメカニカルキーボード (ホワイト, キャンディスイッチ)",
-     "url": "https://item.rakuten.co.jp/nextstore0507/gr-e94gnqh04x/"
     }
    ],
-   "sig": "37f3a3bfc169"
+   "sig": "8300167c3414"
   },
   {
    "file": "2026-10-07-razer-wolverine-v4-pro-capacitive-sticks.md",
@@ -224,6 +224,27 @@
     }
    ],
    "sig": "6a00fb96f0a1"
+  },
+  {
+   "file": "2026-10-09-asus-proart-gr1x-rtx-spark.md",
+   "keyword": "ProArt GR1X",
+   "reasons": [
+    {
+     "kind": "楽天",
+     "shop": "ECJOY!楽天市場店",
+     "price": 1362199,
+     "name": "ASUS エイスース ProArt GR1X GR1X-VG0043AN",
+     "url": "https://item.rakuten.co.jp/ecjoy/22414562/"
+    },
+    {
+     "kind": "楽天",
+     "shop": "ECJOY!楽天市場店",
+     "price": 1251199,
+     "name": "ASUS エイスース ProArt GR1X GR1X-VG0042AN",
+     "url": "https://item.rakuten.co.jp/ecjoy/22414561/"
+    }
+   ],
+   "sig": "e92821c1281c"
   },
   {
    "file": "2026-10-16-amazon-bee-frontier-eclipse.md",
@@ -301,13 +322,6 @@
    "reasons": [
     {
      "kind": "楽天",
-     "shop": "ムラウチ",
-     "price": 22000,
-     "name": "Satechi サテチ ExtendView USB4 デュアルHDMI マルチポートアダプター 8ポート USB4対応 スペースブラック PST-PU4EVC",
-     "url": "https://item.rakuten.co.jp/murauchi-denki/4988481914961/"
-    },
-    {
-     "kind": "楽天",
      "shop": "Apple専門店 キットカット",
      "price": 22000,
      "name": "【予約】Satechi サテチ ExtendView USB4 デュアルHDMI 8ポート USB-Cハブ 4K/60Hz 最大140W PD対応 スペースブラ",
@@ -319,6 +333,13 @@
      "price": 22000,
      "name": "Satechi サテチ ExtendView USB4 デュアルHDMI マルチポートアダプター 8ポート USB4対応 スペースブラック PST-PU4EVC",
      "url": "https://item.rakuten.co.jp/murauchi-dvd/4988481914961/"
+    },
+    {
+     "kind": "楽天",
+     "shop": "ムラウチ",
+     "price": 22000,
+     "name": "Satechi サテチ ExtendView USB4 デュアルHDMI マルチポートアダプター 8ポート USB4対応 スペースブラック PST-PU4EVC",
+     "url": "https://item.rakuten.co.jp/murauchi-denki/4988481914961/"
     }
    ],
    "sig": "dd54c1c798ea"
@@ -343,13 +364,13 @@
     },
     {
      "kind": "楽天",
-     "shop": "NewageOfficeflowing",
-     "price": 108562,
-     "name": "Beelink SER5 MAX MINI PC AMD Ryzen7 7735U 24GB LPDDR5 500GB M.2 NVMe SSD 小型パソコン ",
-     "url": "https://item.rakuten.co.jp/flowing-ando/o6qb2vruvx4p4lwyq66cnuzn24/"
+     "shop": "フローイングgt",
+     "price": 60182,
+     "name": "Beelink Mini S12 Pro Mini PC Intel Alder Lake-N100 12GB LPDDR5 512GB M.2 SSD Win",
+     "url": "https://item.rakuten.co.jp/flowing2/n7kvkfozizdedsecphvauqyuh4/"
     }
    ],
-   "sig": "6afb5d294aca"
+   "sig": "e6747814df99"
   },
   {
    "file": "2026-11-09-aina-ring-oled-joystick-ai-ring.md",
@@ -410,21 +431,21 @@
      "price": 40113,
      "name": "Gator Frameworks Adjustable T-Stand Folding Workstation or Keyboard Stand, Weigh",
      "url": "https://item.rakuten.co.jp/glomarket/11618723/"
+    },
+    {
+     "kind": "楽天",
+     "shop": "Glomarket",
+     "price": 31615,
+     "name": "Gator Frameworks Adjustable X-Frame Style Keyboard Bench, (GFW-Key-BNCH-1)",
+     "url": "https://item.rakuten.co.jp/glomarket/11612231/"
     }
    ],
-   "sig": "f72279d2e261"
+   "sig": "cd488fca3dd1"
   },
   {
    "file": "2026-11-21-satechi-findall-magnetic-wallet-stand.md",
    "keyword": "FindAll",
    "reasons": [
-    {
-     "kind": "楽天",
-     "shop": "プリンストンダイレクトモール",
-     "price": 6220,
-     "name": "[5%OFFクーポン 25日朝まで]Satechi FindAll(TM) Card Find My 対応 カード 全3色 PST-LFAWCシリーズ サテチ ",
-     "url": "https://item.rakuten.co.jp/princeton/pstlfawc/"
-    },
     {
      "kind": "楽天",
      "shop": "Premium Selection 楽天市場店",
@@ -434,13 +455,20 @@
     },
     {
      "kind": "楽天",
-     "shop": "エムスタ",
+     "shop": "プリンストンダイレクトモール",
      "price": 6220,
-     "name": "Satechi サテチ FindAll カード デザートローズ PST-LFAWCR",
-     "url": "https://item.rakuten.co.jp/murauchi-dvd/4988481896632/"
+     "name": "[5%OFFクーポン 25日朝まで]Satechi FindAll(TM) Card Find My 対応 カード 全3色 PST-LFAWCシリーズ サテチ ",
+     "url": "https://item.rakuten.co.jp/princeton/pstlfawc/"
+    },
+    {
+     "kind": "楽天",
+     "shop": "ムラウチ",
+     "price": 9440,
+     "name": "Satechi サテチ FindAll マグネティックウォレットスタンド MagSafe対応 Apple探す対応 ブラック PST-LFMWSK",
+     "url": "https://item.rakuten.co.jp/murauchi-denki/4988481914978/"
     }
    ],
-   "sig": "52de7bb38a04"
+   "sig": "80f835621563"
   },
   {
    "file": "2026-11-23-teenage-engineering-ep-bc-1-cd-player.md",
@@ -469,6 +497,18 @@
     }
    ],
    "sig": "d0a3a9983474"
+  },
+  {
+   "file": "2026-12-01-lit-keyring-camera-kickstarter.md",
+   "keyword": "LIT カメラ",
+   "reasons": [
+    {
+     "kind": "PR TIMES",
+     "name": "飾りたくなる電動ドライバー「Mechtron G1 Lite」、思わず手に取りたくなる仕掛けを凝縮し、DIYに大人の遊び心をプラス。12月16日にCoSTORY",
+     "url": "https://prtimes.com/main/html/rd/p/000000005.000195842.html"
+    }
+   ],
+   "sig": "45ab3f042605"
   },
   {
    "file": "2026-12-02-insta360-ace-pro-3-lens-mod-autofocus.md",

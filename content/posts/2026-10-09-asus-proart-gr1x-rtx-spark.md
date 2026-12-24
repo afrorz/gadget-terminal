@@ -1,12 +1,9 @@
 ---
 title: ASUS「ProArt GR1X」はNVIDIA RTX Spark搭載の1.1リットルミニPC、統合メモリ最大128GBで120BパラメータのLLMを動かす
 slug: asus-proart-gr1x-rtx-spark
-seo_title: ASUS ProArt GR1X、128GBメモリのミニPC
+seo_title: ASUS ProArt GR1Xは国内発売済み、108万円から
 x_hook: |
-  1.1リットルの箱1台で、1200億パラメータのLLMを本体だけで動かす。ASUSの「ProArt GR1X」は、NVIDIA RTX Sparkと最大128GBの統合メモリを150mm四方に収めたWindowsミニPC。
-  ・CPUは20コア、GPUは6,144コア
-  ・10GbE、Wi-Fi 7
-  ・発売は年内の予定
+  NVIDIAの新チップ「RTX Spark」を載せた1.1リットルのミニPC「ProArt GR1X」を、ASUS JAPANが12月18日から全国の家電量販店とECサイトで売り出した。税込1,085,220円から。128GBの統合メモリで大きなLLMも動かせる。
 keyword: ProArt GR1X
 category: pc
 date: 2026-10-09
@@ -17,6 +14,13 @@ tags:
 - GR1X
 - RTX Spark
 - ミニPC
+japan:
+  status: 発売済み
+  checked: 2026-12-25
+  summary: ASUS JAPANは2026年12月18日から、GR1X-VG0042AN(税込1,085,220円)とGR1X-VG0043AN(税込1,185,120円)を全国の家電量販店とECサイトで順次発売した。GR1X-VG0045AN(税込1,944,720円)は2027年1月15日の発売予定。価格は ASCII.jp の報道による(掲載時点)。国内の法人向けには11月18日に先行して取り扱いを発表していた。型番ごとのメモリ容量は確認できていない。技適は、総務省のデータベースで GR1X を検索したが該当が出ず、確認できていない。国内販売元が売る製品なので、国内向けの型番は技適を取った前提で売られるはずだが、番号は確認できていない。
+  source:
+    title: ASUS、NVIDIA RTX Spark搭載のクリエイター向けミニPC「ProArt GR1X」を全国の家電量販店およびECサイトにて発売開始(ASUS JAPAN プレスリリース)
+    url: https://prtimes.jp/main/html/rd/p/000001843.000017808.html
 giteki:
   status: 確認できない
   number: []
@@ -61,11 +65,11 @@ gear:
   image: "https://thumbnail.image.rakuten.co.jp/@0_mall/ugreen-gear/cabinet/11871349/40178-all-new.jpg"
 faq:
 - q: ProArt GR1Xの価格はいくらですか
-  a: 掲載時点でASUSは価格を発表していません。64GBと128GBの2構成を、一部の販売店で売るとしています。
+  a: 国内では税込1,085,220円・1,185,120円・1,944,720円の3型番です(ASUS JAPAN発表、掲載時点)。型番ごとのメモリ容量は確認できていません。
 - q: いつ発売されますか
-  a: 年内に発売される予定と報じられています。具体的な日付は発表されていません。
+  a: 国内では2026年12月18日から順次発売されています。
 - q: 日本で買えますか
-  a: 国内の発売・価格の発表は、掲載時点で確認できていません。ASUS公式ページには、発売通知の登録欄があります。
+  a: 買えます。ASUS JAPANが2026年12月18日から、全国の家電量販店とECサイトで順次発売しています(一部型番は2027年1月15日発売予定)。
 - q: 技適は取得していますか
   a: Wi-Fi 7とBluetooth 5.4を備えますが、技適の取得は掲載時点で確認できていません。国内で発売されるなら、取得した型番で売られる見込みです。
 ---
