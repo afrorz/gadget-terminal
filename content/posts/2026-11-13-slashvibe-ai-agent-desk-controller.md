@@ -50,6 +50,20 @@ faq:
   a: 掲載時点で日本の販売元や国内発売の告知は確認できていません。Kickstarterのリターンは世界中への発送とされており、作り手は日本への発送実績があると書いています。
 - q: 技適は取得していますか
   a: 掲載時点で確認できていません。コントローラーは2.4GHzの無線で本体と接続しますが、リスク欄で触れられている認証はFCC（米国）のみです。
+modified: 2026-12-25
+videos_after:
+  - id: 2ix8XG1PB8k
+    title: "This Gadget CONTROLS All Your AI Agents at Once! 🤯 SlashVibe Review"
+    channel: "Idea Innovators"
+    published: 2026-11-18
+    added: 2026-12-25
+    note: "SlashVibe の個人 YouTuber によるレビュー（英語）"
+  - id: JGtBPhdO80E
+    title: "This Device Controls All of Your AI Agents at Once."
+    channel: "Hardware Nation"
+    published: 2026-11-12
+    added: 2026-12-25
+    note: "SlashVibe で複数の AI エージェントを操作する様子を紹介する動画（英語）"
 ---
 
 SlashVibeは、AIエージェントを動かしながら働く人のために作られた、机の上の小さなディスプレイと取り外せるコントローラーの組み合わせだ。Kickstarterの調達額は2026年11月13日時点で92,388ドル、支援者は411人。目標の10,000ドルの約9倍で、募集は12月11日（日本時間0時54分）まで。

@@ -51,6 +51,20 @@ alternatives:
   url: https://item.rakuten.co.jp/biccamera/4537694370417/
   merchant: rakuten
   image: "https://thumbnail.image.rakuten.co.jp/@0_mall/biccamera/cabinet/product/13226/00000014195584_a01.jpg"
+modified: 2026-12-25
+videos_after:
+  - id: kwingIX-V1g
+    title: "XAIStack Review: Can One Box Replace Your NAS and PC?"
+    channel: "Family Pop TV"
+    published: 2026-11-18
+    added: 2026-12-25
+    note: "XAIStack の実機を扱うレビュー動画（英語）"
+  - id: 0GgyBSOxW5U
+    title: "XAIStack AI Workstation NAS Review: The Most Powerful AI-expandable Nas We've Ever Test"
+    channel: "gizmochina"
+    published: 2026-11-04
+    added: 2026-12-25
+    note: "XAIStack の実機レビュー。メーカー提供機での検証（英語）"
 ---
 
 **XAIStack** は、香港のXAIStackがKickstarterで募集している、AIワークステーションとNASを兼ねた筐体だ。ホスト本体に、GPUモジュールとストレージモジュールを工具なしで取り付けて増設できる。開発元は法人向け機器を作るCentermで、Kickstarterのページと報道では「23年以上の実績」をうたっている。クラウドファンディングの案件なので、**まだ製品ではなく、出資は購入ではない**。納期の遅れや仕様の変更はありうる。

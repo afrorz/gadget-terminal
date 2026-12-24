@@ -44,6 +44,14 @@ sources:
 - title: "SnowPod: Real Metal 3D Printing on Your Desktop"
   url: https://www.kickstarter.com/projects/snowx/snowpod-real-metal-3d-printing-on-your-desktop
   publisher: Kickstarter
+modified: 2026-12-25
+videos_after:
+  - id: 03PIsi8xu_A
+    title: "Desktop Metal 3D Printer… What’s the Catch? - SnowX SnowPod - Formnext 2026"
+    channel: "FauxHammer"
+    published: 2026-12-01
+    added: 2026-12-25
+    note: "Formnext 2026 の会場で SnowPod の実機を見るレポート（英語）"
 ---
 
 **SnowPod** は、香港のSnowXがKickstarterで募集している卓上の金属3Dプリンターだ。金属の粉をレーザーで溶かして固める方式（SLM／LPBF）で、キットにはステンレス316Lの粉が2.5kgのカートリッジ2本ぶん入る。クラウドファンディングの案件なので、**まだ製品ではなく、出資は購入ではない**。
