@@ -1,413 +1,14 @@
 {
   "date": "2026-12-26",
-  "generated_at": "2026-12-26T06:31:32.105177+09:00",
+  "generated_at": "2026-12-26T07:06:09.730162+09:00",
   "stats": {
-    "fetched": 764,
-    "unique": 723,
-    "new": 241,
-    "clusters": 233,
-    "selected": 30
+    "fetched": 757,
+    "unique": 716,
+    "new": 33,
+    "clusters": 32,
+    "selected": 28
   },
   "items": [
-    {
-      "title": "Makuake｜紫外線だけじゃない！近赤外線も約94％カットする、超軽量トリプル機能サングラス｜Makuake（マクアケ）",
-      "url": "https://www.makuake.com/project/triple-care-lens/",
-      "summary": "リターン品の配送が完了するまで、COCOBASE Japanはfunity（日本メーカー）の日本における独占販売権を有する正規代理店です。詳細に関しては、ページ下部のリスク＆チャレンジをご確認ください。おしゃれを楽しみながら、　　　　　　　　　　　　3つの光にも対策を。お気に入りの服に合わせて、かけるだけ。　　　　　　　　　　　　　　　紫外線・近赤外線・ブルーライトを",
-      "image": "https://static.makuake.com/upload/project/55188/main_55188.png?version=1798101039&amp;width=690&amp;height=388",
-      "published": "2027-01-04T00:00:00+00:00",
-      "source_id": "makuake",
-      "source": "Makuake",
-      "category": "weird",
-      "tier": 1,
-      "kind": "crowdfunding",
-      "id": "abea570a7595fd67",
-      "canonical": "https://www.makuake.com/project/triple-care-lens",
-      "score": 26,
-      "reasons": [
-        "+6 makuake",
-        "+4 japan",
-        "+2 軽量",
-        "+8 クラファン発",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "title": "Makuake｜さらに軽く、もっと自分らしく。わずか9gのチタン合金ボトルホルダーに新色登場｜Makuake（マクアケ）",
-      "url": "https://www.makuake.com/project/tibh2/",
-      "summary": "⬛︎ 軽量・高強度・耐腐食性に優れた「チタン合金」を採用⬛︎ 従来モデルから約18％軽量化。わずか約9gの超軽量設計⬛︎ ペットボトルのキャップ下部へワンタッチ装着⬛︎ バッグやベルトループに取り付け、両手を塞がず快適に携帯⬛︎ CNC精密加工による軽量性・耐久性・造形美の両立⬛︎ 機能性だけでなく、所有欲を満たす“持ちたくなる”EDCギア⬛︎ 重厚感のある「ブラック」と、",
-      "image": "https://static.makuake.com/upload/project/55170/main_55170.png?version=1798014267&amp;width=690&amp;height=388",
-      "published": "2027-01-02T00:00:00+00:00",
-      "source_id": "makuake",
-      "source": "Makuake",
-      "category": "weird",
-      "tier": 1,
-      "kind": "crowdfunding",
-      "id": "46eac0d10d2fc950",
-      "canonical": "https://www.makuake.com/project/tibh2",
-      "score": 24,
-      "reasons": [
-        "+6 makuake",
-        "+2 登場",
-        "+2 軽量",
-        "+8 クラファン発",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "title": "Makuake｜【吊るす布団収納】さらにタフに、さらに速く！進化した圧縮袋「HANG PACK」｜Makuake（マクアケ）",
-      "url": "https://www.makuake.com/project/newhangpack/",
-      "summary": "▶ SMART AIR PUMPのご購入はこちら（Even公式ストア）https://even-official.com/products/smart-air-pump",
-      "image": "https://static.makuake.com/upload/project/55122/main_55122.png?version=1797841000&amp;width=690&amp;height=388",
-      "published": "2027-01-04T00:00:00+00:00",
-      "source_id": "makuake",
-      "source": "Makuake",
-      "category": "weird",
-      "tier": 1,
-      "kind": "crowdfunding",
-      "id": "6e0d372ac507090f",
-      "canonical": "https://www.makuake.com/project/newhangpack",
-      "score": 23,
-      "reasons": [
-        "+6 makuake",
-        "+3 official",
-        "+8 クラファン発",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "877542048b6b4f44",
-      "title": "Rollme launches G9 Pro smartwatch with 1,500-nit AMOLED display, offline maps & dual-band GPS",
-      "url": "https://www.gizmochina.com/2026/12/25/rollme-g9-pro-smartwatch-launched-specs-price/",
-      "canonical": "https://www.gizmochina.com/2026/12/25/rollme-g9-pro-smartwatch-launched-specs-price",
-      "summary": "Rollme has launched a new rugged smartwatch called the G9 Pro. The smartwatch targets outdoor enthusiasts and brings several features typically found on more expensive wearables at a relatively affordable price. Rollme G9 Pro Specifications The Rollme G9 Pro features an aluminum alloy case with Corning Gorilla Glass protection. The watch comes with multiple physical [&#8230;] The post Rollme launc",
-      "published": "2026-12-25T11:21:49+00:00",
-      "source_id": "gizmochina",
-      "source": "Gizmochina",
-      "category": "weird",
-      "tier": 1,
-      "kind": "news",
-      "score": 20,
-      "reasons": [
-        "+3 launch",
-        "+3 price",
-        "+4 smartwatch",
-        "+4 wearable",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "title": "Makuake｜1950年代の美しさを現代に。信州の時計技師が仕立てる34mmの日本製機械式時計｜Makuake（マクアケ）",
-      "url": "https://www.makuake.com/project/azusa_classic2/",
-      "summary": "時代を超えて、愛される美しさ。腕時計が、今よりもずっと⼩さく、上品であった1950年代。緩やかに弧を描く⽂字盤、光を受けて美しく浮かび上がるインデックス、丸みを帯びた⾵防。そこには、時刻を知るための道具というだけではない、時計を⾝に着ける喜びがありました。私たちは、そんな古き良き時代の時計の美しさを、現代の技術と信州の時計づくりの技で再創造しました。Azusa CLASSIC Ⅱ直径わずか34mm",
-      "image": "https://static.makuake.com/upload/project/55158/main_55158.png?version=1798170607&amp;width=690&amp;height=388",
-      "published": "2027-01-02T00:00:00+00:00",
-      "source_id": "makuake",
-      "source": "Makuake",
-      "category": "weird",
-      "tier": 1,
-      "kind": "crowdfunding",
-      "id": "68b471edcf2d6e22",
-      "canonical": "https://www.makuake.com/project/azusa_classic2",
-      "score": 20,
-      "reasons": [
-        "+6 makuake",
-        "+8 クラファン発",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "title": "Makuake｜【ソーラー式】COBテープライト×大容量バッテリーが創る、明るい庭と災害時の安心｜Makuake（マクアケ）",
-      "url": "https://www.makuake.com/project/led_seamless/",
-      "summary": "リターン品の配送が完了するまで、弊社は「LEDシンフォニー　シームレス」の日本における独占販売権を有する正規代理店です。詳細に関しては、ページ下部のリスク＆チャレンジをご確認ください。切れ目のない光の帯で光量も美しさも、バッテリーのスタミナもパワーアップした「LEDシンフォニー　シームレス」としてバージョンアップしました！光量の差は一目瞭然点灯した時は、まるで室内灯と同等レベルの明るさで周囲を照ら",
-      "image": "https://static.makuake.com/upload/project/55060/main_55060.png?version=1797430692&amp;width=690&amp;height=388",
-      "published": "2027-01-02T00:00:00+00:00",
-      "source_id": "makuake",
-      "source": "Makuake",
-      "category": "weird",
-      "tier": 1,
-      "kind": "crowdfunding",
-      "id": "444c54d544117a3d",
-      "canonical": "https://www.makuake.com/project/led_seamless",
-      "score": 20,
-      "reasons": [
-        "+6 makuake",
-        "+8 クラファン発",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "title": "Makuake｜【寝心地も快適性も収納性も進化】テイジン超省スペース寝具3in1 BED 3.0｜Makuake（マクアケ）",
-      "url": "https://www.makuake.com/project/sleep-optimizer_3/",
-      "summary": "夜は寝室、昼はリビング。ひとつの部屋を、時間に合わせて使い分けられたら。そんな発想から生まれたのが、マットレス、掛け布団、枕をひとつにまとめた「3 in 1 BED」です。3.0では、これまでのブラックに加え、明るい部屋にもなじむライトグレーを用意しました。朝、寝具を片づけると、夜まで使わないベッドの場所が空きます。たとえば、ふたり分を並べた部屋なら、空いた床に小さなテーブルを出したり、ヨガマット",
-      "image": "https://static.makuake.com/upload/project/55182/main_55182.jpg?version=1798081942&amp;width=690&amp;height=388",
-      "published": "2027-01-03T00:00:00+00:00",
-      "source_id": "makuake",
-      "source": "Makuake",
-      "category": "weird",
-      "tier": 1,
-      "kind": "crowdfunding",
-      "id": "5fc78726caa2170d",
-      "canonical": "https://www.makuake.com/project/sleep-optimizer_3",
-      "score": 20,
-      "reasons": [
-        "+6 makuake",
-        "+8 クラファン発",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "title": "Makuake｜心地よい温めと、清潔な乾燥を叶えるタオルウォーマー Morus AirCare1｜Makuake（マクアケ）",
-      "url": "https://www.makuake.com/project/morus_m3/",
-      "summary": "※専用アプリ「morus」（無料・日本語対応）は、App Store／Google Playよりダウンロードいただけます。※対応OS：iOS 17.0以上、Android 7.0以上※ご利用には2.4GHz帯のWi-Fi環境、Bluetooth、アカウント登録が必要です。通信料はお客様のご負担となります。Morusは、多くの人が不便に感じながらも、「こういうものだから」と受け入れてきたことに目を向",
-      "image": "https://static.makuake.com/upload/project/55227/main_55227.png?version=1798194580&amp;width=690&amp;height=388",
-      "published": "2027-01-03T00:00:00+00:00",
-      "source_id": "makuake",
-      "source": "Makuake",
-      "category": "weird",
-      "tier": 1,
-      "kind": "crowdfunding",
-      "id": "bf05d0265f68dd2f",
-      "canonical": "https://www.makuake.com/project/morus_m3",
-      "score": 20,
-      "reasons": [
-        "+6 makuake",
-        "+8 クラファン発",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "f000066386c976bc",
-      "title": "New 13.3-inch E Ink tablet launches with 300 PPI display, Wi-Fi 7 and offline AI",
-      "url": "https://www.gizmochina.com/2026/12/24/hanvon-m10-max-e-ink-tablet-launched-specs-price/",
-      "canonical": "https://www.gizmochina.com/2026/12/24/hanvon-m10-max-e-ink-tablet-launched-specs-price",
-      "summary": "Hanvon has launched a new E Ink tablet called the M10 Max in China. The device focuses on office productivity, document management, and AI-powered features, with an emphasis on data privacy. It is priced at 6,999 yuan ($1,044) and is available on JD.com. Hanvon M10 Max Specifications Also Read Best E-ink Readers and E-notebooks in [&#8230;] The post New 13.3-inch E Ink tablet launches with 300 PPI",
-      "published": "2026-12-24T23:56:48+00:00",
-      "source_id": "gizmochina",
-      "source": "Gizmochina",
-      "category": "weird",
-      "tier": 1,
-      "kind": "news",
-      "score": 16,
-      "reasons": [
-        "+3 launch",
-        "+3 price",
-        "+4 e ink",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "36e26ce63815a8bb",
-      "title": "AMD Strix Halo mini PCs launch with Radeon 8060S graphics, up to 96 GB VRAM and dual 10GbE ports",
-      "url": "https://www.notebookcheck.net/AMD-Strix-Halo-mini-PCs-launch-with-Radeon-8060S-graphics-up-to-96-GB-VRAM-and-dual-10GbE-ports.1487752.0.html",
-      "canonical": "https://www.notebookcheck.net/AMD-Strix-Halo-mini-PCs-launch-with-Radeon-8060S-graphics-up-to-96-GB-VRAM-and-dual-10GbE-ports.1487752.0.html",
-      "summary": "Galax has announced two new Strix Halo mini PCs powered by AMD's Ryzen AI Max+ 395. The XTR Station 395 and 395 PLUS come with up to 128 GB of unified memory, 2 TB of storage, a built-in AI assistant, and plenty of ports. Both appear to be made by Palit.",
-      "published": "2026-12-24T23:00:00+00:00",
-      "source_id": "notebookcheck_smart",
-      "source": "Notebookcheck (Smartphone)",
-      "category": "smartphone",
-      "tier": 2,
-      "kind": "news",
-      "score": 14,
-      "reasons": [
-        "+3 announced",
-        "+3 launch",
-        "+4 mini pc",
-        "+1 tier2",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "0d11d52257d2b1cc",
-      "title": "Gaming mini PC with up to 128 GB RAM and powerful iGPU teased ahead of launch",
-      "url": "https://www.notebookcheck.net/Gaming-mini-PC-with-up-to-128-GB-RAM-and-powerful-iGPU-teased-ahead-of-launch.1488075.0.html",
-      "canonical": "https://www.notebookcheck.net/Gaming-mini-PC-with-up-to-128-GB-RAM-and-powerful-iGPU-teased-ahead-of-launch.1488075.0.html",
-      "summary": "GMKtec has teased two new upcoming mini PCs, the Neo X6 and the Neo X3. Both systems are expected to arrive at CES 2027, featuring high-end specs including powerful iGPUs.",
-      "published": "2026-12-25T00:18:00+00:00",
-      "source_id": "notebookcheck_smart",
-      "source": "Notebookcheck (Smartphone)",
-      "category": "smartphone",
-      "tier": 2,
-      "kind": "news",
-      "score": 14,
-      "reasons": [
-        "+3 launch",
-        "+3 specs",
-        "+4 mini pc",
-        "+1 tier2",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "title": "NightPod: Your Personal Sleep & Sound Sanctuary",
-      "url": "https://www.kickstarter.com/projects/1137640075/nightpod-your-personal-sleep-and-sound-sanctuary",
-      "summary": "Total Blackout | 12 Built-in Soothing Sounds | Bluetooth Audio | Non-In-Ear Speakers | 3D Eye Comfort | Voice & Remote Control — Hardware / US / 目標 1,000 USD に対して 90%・支援者 14人 / 締切 2027-01-09（取得時点）",
-      "image": "https://i.kickstarter.com/assets/056/214/870/f1cb2e31d382ae889ff314e70a492780_original.png?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1797432368&width=560&sig=2t643xMj%2FIZsPrJcr14IozaOC2R3JUzTe5n3aRZUCb4%3D",
-      "published": "2026-12-25T11:30:13+00:00",
-      "source_id": "kickstarter_json",
-      "source": "Kickstarter",
-      "category": "weird",
-      "tier": 1,
-      "kind": "crowdfunding",
-      "id": "a85b927b9a99cb30",
-      "canonical": "https://www.kickstarter.com/projects/1137640075/nightpod-your-personal-sleep-and-sound-sanctuary",
-      "score": 14,
-      "reasons": [
-        "+8 クラファン発",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "d1efc5a66921a904",
-      "title": "vivo teases a new Pro Max phone, could belong to the Y600 series",
-      "url": "https://www.gsmarena.com/vivo_teases_a_new_pro_max_phone_could_belong_to_the_y600_series-news-76065.php",
-      "canonical": "https://www.gsmarena.com/vivo_teases_a_new_pro_max_phone_could_belong_to_the_y600_series-news-76065.php",
-      "summary": "vivo unveiled the Y600 Pro in April this year with a 10,200mAh battery, followed by the standard Y600, which packs a 10,000mAh cell. The company has now started teasing a new Pro Max phone, which we suspect could be part of the Y600 lineup. In a video shared on Weibo, vivo offered a first look at the upcoming phone's design. The \"Flare\" element could also be a dedicated button for activating the L",
-      "published": "2026-12-25T16:00:02+00:00",
-      "source_id": "gsmarena",
-      "source": "GSMArena",
-      "category": "smartphone",
-      "tier": 1,
-      "kind": "news",
-      "score": 14,
-      "reasons": [
-        "+4 first look",
-        "+4 unveil",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "ef59b458349aa206",
-      "title": "Intel's Arc A380 Resurfaces as a Single-Slot Card for Compact PCs",
-      "url": "https://www.techpowerup.com/356109/intels-arc-a380-resurfaces-as-a-single-slot-card-for-compact-pcs",
-      "canonical": "https://www.techpowerup.com/356109/intels-arc-a380-resurfaces-as-a-single-slot-card-for-compact-pcs",
-      "summary": "If your compact PC build has just one slot to spare, there's now an Intel card for you to consider. Crowxis has announced an Arc A380 6 GB model that is just 18 mm thick, 146 mm long, and weighs 192 g. The most important feature of this card is that it draws all of its power from the PCIe slot itself, which makes it a great fit for small-form-factor PCs. It has a single fan and also comes with a l",
-      "published": "2026-12-24T22:43:53+00:00",
-      "source_id": "techpowerup",
-      "source": "TechPowerUp",
-      "category": "pc",
-      "tier": 1,
-      "kind": "news",
-      "score": 13,
-      "reasons": [
-        "+3 announced",
-        "+3 tier1",
-        "+3 fresh",
-        "+4 2媒体が報道"
-      ],
-      "also_covered_by": [
-        "Notebookcheck (Smartphone)"
-      ],
-      "related_urls": [
-        "https://www.notebookcheck.net/Crowxis-packs-Intel-Arc-A380-with-6-GB-VRAM-into-18-mm-single-slot-GPU.1487984.0.html"
-      ]
-    },
-    {
-      "id": "6567f69e2ac5885d",
-      "title": "Lexar announces SD 9.0 and microSD 9.0 memory cards with PCIe Gen4 speeds",
-      "url": "https://www.gizmochina.com/2026/12/25/lexar-announces-sd-9-0-and-microsd-9-0-memory-cards-with-pcie-gen4-speeds/",
-      "canonical": "https://www.gizmochina.com/2026/12/25/lexar-announces-sd-9-0-and-microsd-9-0-memory-cards-with-pcie-gen4-speeds",
-      "summary": "Memory cards have mostly been about fitting more photos, videos and files into a smaller space. Lexar wants to give them a bigger role in the hardware itself. The company has announced what it calls the world&#8217;s first new-generation SD 9.0 and microSD 9.0 cards, with a PCIe Gen4 interface and security features for AI [&#8230;] The post Lexar announces SD 9.0 and microSD 9.0 memory cards with ",
-      "published": "2026-12-25T09:44:59+00:00",
-      "source_id": "gizmochina",
-      "source": "Gizmochina",
-      "category": "weird",
-      "tier": 1,
-      "kind": "news",
-      "score": 13,
-      "reasons": [
-        "+3 announced",
-        "+3 tier1",
-        "+3 fresh",
-        "+4 2媒体が報道"
-      ],
-      "also_covered_by": [
-        "Notebookcheck (Smartphone)"
-      ],
-      "related_urls": [
-        "https://www.notebookcheck.net/Lexar-launches-SD-9-0-memory-cards-with-PCIe-Gen4-interface-for-AI-devices.1488473.0.html"
-      ]
-    },
-    {
-      "id": "69e79c89993849da",
-      "title": "Samsung Galaxy A38 appears on Geekbench with more RAM than before",
-      "url": "https://www.gsmarena.com/samsung_galaxy_a38_8gb_ram_key_specs_geekbench-news-76061.php",
-      "canonical": "https://www.gsmarena.com/samsung_galaxy_a38_8gb_ram_key_specs_geekbench-news-76061.php",
-      "summary": "The unannounced Samsung Galaxy A38 had popped up on Geekbench last month with 6GB RAM. Now, it has appeared in the benchmark database with 8GB RAM, confirming the smartphone will offer at least two RAM options. The Galaxy A37 also had a 12GB RAM option, so it remains to be seen whether the Galaxy A38 will also have a 12GB RAM model. The new Geekbench listing for the Galaxy A38 has the same feature",
-      "published": "2026-12-25T12:30:02+00:00",
-      "source_id": "gsmarena",
-      "source": "GSMArena",
-      "category": "smartphone",
-      "tier": 1,
-      "kind": "news",
-      "score": 13,
-      "reasons": [
-        "+4 benchmark",
-        "+3 announced",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "be9f6e8f1db4a55c",
-      "title": "GMKtec teases upcoming powerful mini PCs ahead of the launch",
-      "url": "https://www.gizmochina.com/2026/12/25/gmktec-teases-upcoming-powerful-mini-pcs-ahead-of-the-launch/",
-      "canonical": "https://www.gizmochina.com/2026/12/25/gmktec-teases-upcoming-powerful-mini-pcs-ahead-of-the-launch",
-      "summary": "Launching at CES 2027, the GMKtec Neo X3 packs an AMD Ryzen AI Max+ 388 and Radeon 8060S, while the Neo X6 arrives as a flagship gaming mini PC. The post GMKtec teases upcoming powerful mini PCs ahead of the launch appeared first on Gizmochina .",
-      "published": "2026-12-25T14:26:47+00:00",
-      "source_id": "gizmochina",
-      "source": "Gizmochina",
-      "category": "weird",
-      "tier": 1,
-      "kind": "news",
-      "score": 13,
-      "reasons": [
-        "+3 launch",
-        "+4 mini pc",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
     {
       "id": "3ab68fdaf5b7a2d0",
       "title": "Flipper One pocket-sized Linux multi-tool, Framework’s wireless keyboard, and GPD Win Mini Ultra specs: Liliputing News Roundup",
@@ -433,116 +34,6 @@
       "related_urls": [
         "https://liliputing.com/gpd-win-mini-ultra-e-ink-spectra-6-and-reactos-liliputing-news-roundup/"
       ]
-    },
-    {
-      "id": "8038954adff1cacc",
-      "title": "Oppo Find N7 leak with bigger battery, higher price",
-      "url": "https://www.gizmochina.com/2026/12/25/oppo-find-n7-leak-with-bigger-battery-higher-price/",
-      "canonical": "https://www.gizmochina.com/2026/12/25/oppo-find-n7-leak-with-bigger-battery-higher-price",
-      "summary": "Oppo&#8217;s next wide foldable could arrive with a much bigger battery than previously expected. The Find N7 has reportedly entered trial production with a typical capacity of around 7,000mAh, according to tipster Digital Chat Station. That&#8217;s roughly 500mAh more than the 6,500mAh battery reported in an earlier July leak. The phone reportedly carries the internal [&#8230;] The post Oppo Find",
-      "published": "2026-12-25T02:17:36+00:00",
-      "source_id": "gizmochina",
-      "source": "Gizmochina",
-      "category": "weird",
-      "tier": 1,
-      "kind": "news",
-      "score": 12,
-      "reasons": [
-        "+3 price",
-        "+3 foldable",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "a0e73b48f0dd668c",
-      "title": "LG unveils lightweight 17-inch laptop with up to 26.5 hours of battery life and Intel Core Ultra X9 processor",
-      "url": "https://www.notebookcheck.net/LG-unveils-lightweight-17-inch-laptop-with-up-to-26-5-hours-of-battery-life-and-Intel-Core-Ultra-X9-processor.1488342.0.html",
-      "canonical": "https://www.notebookcheck.net/LG-unveils-lightweight-17-inch-laptop-with-up-to-26-5-hours-of-battery-life-and-Intel-Core-Ultra-X9-processor.1488342.0.html",
-      "summary": "LG has announced a new Gram Pro laptop with a 17-inch IPS display and Intel Core Ultra X9 processor. The 17-inch model weighs just 1.54 kg (3.39 lb) and offers up to 26.5 hours of battery life.",
-      "published": "2026-12-25T09:22:00+00:00",
-      "source_id": "notebookcheck_smart",
-      "source": "Notebookcheck (Smartphone)",
-      "category": "smartphone",
-      "tier": 2,
-      "kind": "news",
-      "score": 11,
-      "reasons": [
-        "+4 unveil",
-        "+3 announced",
-        "+1 tier2",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "ecef4c8c3e6f95dd",
-      "title": "Retroid Pocket Flip 3: Display and chipset for new clamshell revealed",
-      "url": "https://www.notebookcheck.net/Retroid-Pocket-Flip-3-Display-and-chipset-for-new-clamshell-revealed.1488192.0.html",
-      "canonical": "https://www.notebookcheck.net/Retroid-Pocket-Flip-3-Display-and-chipset-for-new-clamshell-revealed.1488192.0.html",
-      "summary": "Retroid has shared key specs of its upcoming handheld, the Pocket Flip 3. The new info reveals the clamshell handheld is getting a display and performance upgrade. However, it has also added some weight.",
-      "published": "2026-12-25T09:37:00+00:00",
-      "source_id": "notebookcheck_smart",
-      "source": "Notebookcheck (Smartphone)",
-      "category": "smartphone",
-      "tier": 2,
-      "kind": "news",
-      "score": 11,
-      "reasons": [
-        "+3 specs",
-        "+4 handheld",
-        "+1 tier2",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "4c40ba823d39d829",
-      "title": "Refreshed 3-in-1 Windows tablet debuts with powerful Panther Lake CPU and 8.8-inch OLED display",
-      "url": "https://www.notebookcheck.net/Refreshed-3-in-1-Windows-tablet-debuts-with-powerful-Panther-Lake-CPU-and-8-8-inch-OLED-display.1488273.0.html",
-      "canonical": "https://www.notebookcheck.net/Refreshed-3-in-1-Windows-tablet-debuts-with-powerful-Panther-Lake-CPU-and-8-8-inch-OLED-display.1488273.0.html",
-      "summary": "The OneXPlayer 3 is set to get the EVA limited edition, just like some of its predecessors. It will be a special version of the 3-in-1 Windows tablet, featuring a purple and green color theme. The specs are set to remain the same, including the powerful Panther Lake gaming handheld processor and an 8.8-inch OLED display.",
-      "published": "2026-12-25T09:46:00+00:00",
-      "source_id": "notebookcheck_smart",
-      "source": "Notebookcheck (Smartphone)",
-      "category": "smartphone",
-      "tier": 2,
-      "kind": "news",
-      "score": 11,
-      "reasons": [
-        "+3 specs",
-        "+4 handheld",
-        "+1 tier2",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "3f8bd12d679d9164",
-      "title": "Honor Tablet X10 Note launches as a smartphone-tablet hybrid with 9,000mAh battery and 7.5-inch display",
-      "url": "https://www.gizmochina.com/2026/12/25/honor-tablet-x10-note-launches-as-a-smartphone-tablet-hybrid-with-9000mah-battery-and-7-5-inch-display/",
-      "canonical": "https://www.gizmochina.com/2026/12/25/honor-tablet-x10-note-launches-as-a-smartphone-tablet-hybrid-with-9000mah-battery-and-7-5-inch-display",
-      "summary": "Under the hood sits Qualcomm’s 4 nm Snapdragon 4 Gen 4 processor. Storage configurations reach up to 8 GB of RAM paired with 512 GB of internal storage, with expandable memory support also included. The post Honor Tablet X10 Note launches as a smartphone-tablet hybrid with 9,000mAh battery and 7.5-inch display appeared first on Gizmochina .",
-      "published": "2026-12-25T16:38:36+00:00",
-      "source_id": "gizmochina",
-      "source": "Gizmochina",
-      "category": "weird",
-      "tier": 1,
-      "kind": "news",
-      "score": 11,
-      "reasons": [
-        "+3 launch",
-        "+2 snapdragon",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
     },
     {
       "title": "VIVIFoCAL S1: All-Sight Smart Adaptive Eyewear",
@@ -591,63 +82,242 @@
       "related_urls": []
     },
     {
-      "id": "579ad2d0f30be82e",
-      "title": "Google Could Be Working on Its First Desktop Googlebook",
-      "url": "https://www.techpowerup.com/356111/google-could-be-working-on-its-first-desktop-googlebook",
-      "canonical": "https://www.techpowerup.com/356111/google-could-be-working-on-its-first-desktop-googlebook",
-      "summary": "Google's polarizing Googlebook lineup is currently limited to laptops, but it looks like Google may be working to change that. Chrome Unboxed has spotted a device codenamed Lime in the Chromium code, where developers call it a desktop/Mini PC variant. It's based on Fatcat, the same baseboard behind the Panther Lake Googlebooks from Acer, ASUS, and Lenovo, so it should also use an Intel Core Ultra ",
-      "published": "2026-12-24T23:33:48+00:00",
-      "source_id": "techpowerup",
-      "source": "TechPowerUp",
-      "category": "pc",
+      "title": "AXILOOP MC8 — 8 Independent Tool Head Multi-Color 3D Printer",
+      "url": "https://www.kickstarter.com/projects/axiloop/axiloop-mc8-8-independent-tool-head-multi-color-3d-printer",
+      "summary": "4s Tool Changes | No-Wipe Alignment | 600mm/s Speed | 300³ Build Volume | 2500-Point Eddy Current Leveling | AI Smart Monitoring — 3D Printing / HK / 目標 392,210 HKD に対して 1327%・支援者 431人 / 締切 2026-12-27（取得時点）",
+      "image": "https://i.kickstarter.com/assets/056/303/518/f394f17c74aa105ab76d71c619fb1b22_original.png?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1798211303&width=560&sig=UIWmTRFWUdos75AcErMmxdWqsFcqWn9XTYJcQr7bZwU%3D",
+      "published": "2026-11-12T15:00:06+00:00",
+      "source_id": "kickstarter_json",
+      "source": "Kickstarter",
+      "category": "weird",
       "tier": 1,
-      "kind": "news",
-      "score": 10,
+      "kind": "crowdfunding",
+      "id": "e55f6618b48b4873",
+      "canonical": "https://www.kickstarter.com/projects/axiloop/axiloop-mc8-8-independent-tool-head-multi-color-3d-printer",
+      "score": 9,
       "reasons": [
-        "+4 mini pc",
+        "+3 3d printer",
+        "+8 クラファン発",
         "+3 tier1",
-        "+3 fresh"
+        "-5 stale"
       ],
       "also_covered_by": [],
       "related_urls": []
     },
     {
-      "id": "c578d22b8841fddb",
-      "title": "Amazfit T-Rex 3 Smartwatch Provides Strong Endurance and Tracking for Active Users, Gets $85 Price Cut",
-      "url": "https://www.techeblog.com/amazfit-t-rex-3-smartwatch-specs-price-review-unboxing-2026/",
-      "canonical": "https://www.techeblog.com/amazfit-t-rex-3-smartwatch-specs-price-review-unboxing-2026",
-      "summary": "Active people who spend time outside often need a watch that can handle long sessions without constant recharging. Amazfit&#8217;s T-Rex 3 Smartwatch, priced at $194 (was $280), meets those needs through a durable case, extended battery runtime, and tools for tracking movement across different environments. Its design supports hiking, running, swimming, and other outdoor pursuits [...]",
-      "published": "2026-12-25T00:22:02+00:00",
+      "title": "Rainy 75 V2: Redefining the $100 Mechanical Keyboard. Again.",
+      "url": "https://www.kickstarter.com/projects/keeb/rainy75v2",
+      "summary": "Best-sounding wireless mechanical keyboard for work & gaming: 10000 mAh battery, 17.4mm front height and 8kHz wired & wireless polling. — Hardware / US / 目標 10,000 USD に対して 10830%・支援者 6780人 / 締切 2027-01-06（取得時点）",
+      "image": "https://i.kickstarter.com/assets/055/968/259/65ad52f5cdb29ff02cebd2f37985401d_original.jpg?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1795252901&width=560&sig=YD5MCispbtTfLndvm2Lx2ZajoYgs6RqeTATV2mTqQUc%3D",
+      "published": "2026-11-17T14:00:23+00:00",
+      "source_id": "kickstarter_json",
+      "source": "Kickstarter",
+      "category": "weird",
+      "tier": 1,
+      "kind": "crowdfunding",
+      "id": "b6d93944625ec34c",
+      "canonical": "https://www.kickstarter.com/projects/keeb/rainy75v2",
+      "score": 9,
+      "reasons": [
+        "+3 keyboard",
+        "+8 クラファン発",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "title": "SnapHub: Portable 7-in-1 Magnetic SSD Hub & Foldable Stand",
+      "url": "https://www.kickstarter.com/projects/snap-hub/snaphub-the-all-in-one-magnetic-ssd-hub-and-foldable-stand",
+      "summary": "7-in-1 USB-C Hub | Up to 4TB M.2 NVMe SSD Expansion | Dual-Sided Magnetic Design | 3-in-1 Foldable Stand for Laptops, Tablets & Phones — Gadgets / US / 目標 1,000 USD に対して 5307%・支援者 341人 / 締切 2026-12-31（取得時点）",
+      "image": "https://i.kickstarter.com/assets/056/018/968/6d88f1f759d41da65e4923a770bfaa59_original.jpg?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1795683129&width=560&sig=BxGC%2FXvuUgs0W4eESRSZniOdir%2Ff1W725Qsbno1WHLk%3D",
+      "published": "2026-11-25T14:24:14+00:00",
+      "source_id": "kickstarter_json",
+      "source": "Kickstarter",
+      "category": "weird",
+      "tier": 1,
+      "kind": "crowdfunding",
+      "id": "18aa51b3fb98ce72",
+      "canonical": "https://www.kickstarter.com/projects/snap-hub/snaphub-the-all-in-one-magnetic-ssd-hub-and-foldable-stand",
+      "score": 9,
+      "reasons": [
+        "+3 foldable",
+        "+8 クラファン発",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "4dc547313eb38432",
+      "title": "One Key Module Developer Program Recap",
+      "url": "https://frame.work/blog/one-key-module-developer-program-recap",
+      "canonical": "https://frame.work/blog/one-key-module-developer-program-recap",
+      "summary": "Last year, we announced the One Key Module to enable development of custom ultra-low-profile keyboards and Input Modules for Framework Laptop 16. After around three years of design and prototyping along with an extensive Developer Program that we launched earlier this year, we’ve come to the conclusion that unfortunately we won’t be able to turn this into a sellable product. As a general rule, we ",
+      "published": "2026-09-10T20:41:46+00:00",
+      "source_id": "framework_blog",
+      "source": "Framework（公式ブログ）",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 7,
+      "reasons": [
+        "+3 announced",
+        "+3 launch",
+        "+3 keyboard",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "ed024cc06f12f8ac",
+      "title": "Purism Is Crowdfunding A RISC-V Smartphone, and FiiO launches a USB DAC that’s also a Gamepad: Liliputing News Roundup",
+      "url": "https://liliputing.com/a-usb-dac-thats-also-a-gamepad-and-purism-is-crowdfunding-a-risc-v-smartphone-liliputing-news-roundup/",
+      "canonical": "https://liliputing.com/a-usb-dac-thats-also-a-gamepad-and-purism-is-crowdfunding-a-risc-v-smartphone-liliputing-news-roundup",
+      "summary": "Purism has begun crowfunding for the Librem 5 v2, a Linux smartphone with a SpacemiT K1 RISC-V processor, a 5.7 inch display, 8GB of RAM, 128GB of storage, WiFi and camera kill switches, and modular design [+3 more news items in this roundup] The post Purism Is Crowdfunding A RISC-V Smartphone, and FiiO launches a USB DAC that&#8217;s also a Gamepad: Liliputing News Roundup appeared first on Lilip",
+      "published": "2026-11-14T22:42:54+00:00",
+      "source_id": "liliputing",
+      "source": "Liliputing",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 7,
+      "reasons": [
+        "+6 crowdfunding",
+        "+3 launch",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "title": "ClearX: Fully Automated Shoe Care: Wash, Dry & Sanitize",
+      "url": "https://www.kickstarter.com/projects/clearx/brolan-clearx-automated-shoe-care-wash-dry-and-sanitize",
+      "summary": "All-in-One Care | 90-Min Cycle | Inside-Out Cleaning | Gentle on Shoes | Micro-Nano Bubbles | No-Tumble Wash | Low-Heat Drying — Gadgets / HK / 目標 200,000 HKD に対して 2561%・支援者 1087人 / 締切 2027-01-09（取得時点）",
+      "image": "https://i.kickstarter.com/assets/056/151/191/0d8246d8f03183489ec7f9dab3420441_original.png?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1796866808&width=560&sig=cvrHGgJJf7ypdtIRVt1zo6ZiFXcdydYdL1ZTARO929o%3D",
+      "published": "2026-11-10T14:32:30+00:00",
+      "source_id": "kickstarter_json",
+      "source": "Kickstarter",
+      "category": "weird",
+      "tier": 1,
+      "kind": "crowdfunding",
+      "id": "c23bb38f2f32b61b",
+      "canonical": "https://www.kickstarter.com/projects/clearx/brolan-clearx-automated-shoe-care-wash-dry-and-sanitize",
+      "score": 6,
+      "reasons": [
+        "+8 クラファン発",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "title": "Wolfbox FlexPilot: Multi-Angle Monitoring with Dash Cam",
+      "url": "https://www.kickstarter.com/projects/wolfbox/wolfbox-flexpilot-multi-angle-monitoring-with-dash-cam",
+      "summary": "Custom Views | 1500-Nit Adaptive Display™ | QuadFlex™4-Channel Recording | Dual 4K Front & Rear | Blind-Spot Coverage | Adventure Ready — Gadgets / US / 目標 10,000 USD に対して 10574%・支援者 1626人 / 締切 2026-12-31（取得時点）",
+      "image": "https://i.kickstarter.com/assets/055/717/688/7384727034fbcf9a2844e48136e5532f_original.jpg?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1793354655&width=560&sig=jqAA1Cty5fG%2BPNnonrjP8vPo3ffC9fu0ueCX5%2BIE2w4%3D",
+      "published": "2026-11-17T10:17:16+00:00",
+      "source_id": "kickstarter_json",
+      "source": "Kickstarter",
+      "category": "weird",
+      "tier": 1,
+      "kind": "crowdfunding",
+      "id": "5e6914bf6ec3258e",
+      "canonical": "https://www.kickstarter.com/projects/wolfbox/wolfbox-flexpilot-multi-angle-monitoring-with-dash-cam",
+      "score": 6,
+      "reasons": [
+        "+8 クラファン発",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "title": "LIT: Tiny Retro Camera for Life’s Brightest Memories",
+      "url": "https://www.kickstarter.com/projects/litcamera/lit-tiny-retro-camera-for-lifes-brightest-memories",
+      "summary": "Pocket-Sized Digital Camera | Rotating Screen | 6 Creative Lenses | Retro Filters | Photo & Video | App Connectivity | Extra Battery | — Gadgets / US / 目標 10,000 USD に対して 952%・支援者 624人 / 締切 2026-12-28（取得時点）",
+      "image": "https://i.kickstarter.com/assets/055/950/807/fc2ad2dea78c7f20d973110137bae117_original.png?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1795096513&width=560&sig=pyLM9gArGPgd%2FHi%2Fo1SXtj79mJFUTQ0X1i8WrFFHaP4%3D",
+      "published": "2026-11-17T14:00:59+00:00",
+      "source_id": "kickstarter_json",
+      "source": "Kickstarter",
+      "category": "weird",
+      "tier": 1,
+      "kind": "crowdfunding",
+      "id": "e7ae689be34b61d1",
+      "canonical": "https://www.kickstarter.com/projects/litcamera/lit-tiny-retro-camera-for-lifes-brightest-memories",
+      "score": 6,
+      "reasons": [
+        "+8 クラファン発",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "title": "Revopoint MIRACO 2 Standalone 3D Scanner",
+      "url": "https://www.kickstarter.com/projects/revopoint3d/revopoint-miraco-2-standalone-3d-scanner",
+      "summary": "Industrial-Grade Accuracy | 10M Points/s | 6 Scan Modes| Standalone & PC | Scan-to-CAD & Inspection | Photogrammetry | Agentic Workflow — 3D Printing / US / 目標 60,000 USD に対して 3261%・支援者 1037人 / 締切 2027-01-08（取得時点）",
+      "image": "https://i.kickstarter.com/assets/055/956/689/a85973a46c9aa9258b6c1bb2712cbeeb_original.png?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1795139401&width=560&sig=4ORFdrTZa4EjVQT5VPSYsYS2jlOOGTbe1U3logtbu58%3D",
+      "published": "2026-11-18T13:00:01+00:00",
+      "source_id": "kickstarter_json",
+      "source": "Kickstarter",
+      "category": "weird",
+      "tier": 1,
+      "kind": "crowdfunding",
+      "id": "5addf7a940bb364c",
+      "canonical": "https://www.kickstarter.com/projects/revopoint3d/revopoint-miraco-2-standalone-3d-scanner",
+      "score": 6,
+      "reasons": [
+        "+8 クラファン発",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "b22afba81e8efff7",
+      "title": "Insta360 X5 Boasts Dual Sensors and Triple AI Chips That Deliver Sharp 8K 360 Video, Gets $110 Price Cut",
+      "url": "https://www.techeblog.com/insta360-x5-360-degree-camera-specs-review-unboxing-2026/",
+      "canonical": "https://www.techeblog.com/insta360-x5-360-degree-camera-specs-review-unboxing-2026",
+      "summary": "Insta360&#8217;s X5, priced at $439.99 (was $550), records 8K 360 video at 30 frames per second from dual 1/1.28-inch sensors that gather 144 percent more light than the prior model. Each sensor measures larger in surface area, so more photons reach the pixels during any given exposure. That extra light preserves fine detail in shadows [...]",
+      "published": "2026-12-25T21:55:31+00:00",
       "source_id": "techeblog",
       "source": "TechEBlog",
       "category": "weird",
       "tier": 3,
       "kind": "news",
-      "score": 10,
+      "score": 6,
       "reasons": [
         "+3 price",
-        "+4 smartwatch",
         "+3 fresh"
       ],
       "also_covered_by": [],
       "related_urls": []
     },
     {
-      "id": "ae1bb555cb16b0b9",
-      "title": "Affordable 7.5-inch Snapdragon tablet with 9,000 mAh battery and up to 512 GB storage up for pre-order",
-      "url": "https://www.notebookcheck.net/Affordable-7-5-inch-Snapdragon-tablet-with-9-000-mAh-battery-and-up-to-512-GB-storage-up-for-pre-order.1488265.0.html",
-      "canonical": "https://www.notebookcheck.net/Affordable-7-5-inch-Snapdragon-tablet-with-9-000-mAh-battery-and-up-to-512-GB-storage-up-for-pre-order.1488265.0.html",
-      "summary": "Honor's pocket-sized Tablet X10 Note is now up for pre-order in China. The affordable 5G tablet combines a 9,000 mAh battery with a 120 Hz display, up to 512 GB of storage and IP69K dust and water resistance.",
-      "published": "2026-12-25T13:50:00+00:00",
-      "source_id": "notebookcheck_smart",
-      "source": "Notebookcheck (Smartphone)",
+      "id": "0092847b3ada824c",
+      "title": "I stopped using online PDF websites thanks to this free and offline open source alternative",
+      "url": "https://www.androidpolice.com/pdf-edit-merge-paperknife-open-source-app/",
+      "canonical": "https://www.androidpolice.com/pdf-edit-merge-paperknife-open-source-app",
+      "summary": "Working with PDFs is no longer frustating",
+      "published": "2026-12-25T22:00:10+00:00",
+      "source_id": "androidpolice",
+      "source": "Android Police",
       "category": "smartphone",
       "tier": 2,
       "kind": "news",
-      "score": 10,
+      "score": 6,
       "reasons": [
-        "+4 pre-order",
-        "+2 snapdragon",
+        "+2 open source",
         "+1 tier2",
         "+3 fresh"
       ],
@@ -655,236 +325,300 @@
       "related_urls": []
     },
     {
-      "id": "238ba6beacd764f5",
-      "title": "REDMI Turbo 6 Pro Max leak hints at over 10,000mAh battery and 7-inch display",
-      "url": "https://www.gizmochina.com/2026/12/25/redmi-turbo-6-pro-max-leak-hints-at-over-10000mah-battery-and-7-inch-display/",
-      "canonical": "https://www.gizmochina.com/2026/12/25/redmi-turbo-6-pro-max-leak-hints-at-over-10000mah-battery-and-7-inch-display",
-      "summary": "According to the latest report, the phone will be powered by a MediaTek Dimensity 9-series chipset. The post REDMI Turbo 6 Pro Max leak hints at over 10,000mAh battery and 7-inch display appeared first on Gizmochina .",
-      "published": "2026-12-25T14:56:20+00:00",
-      "source_id": "gizmochina",
-      "source": "Gizmochina",
+      "id": "90490dbb6b4f43c7",
+      "title": "Reviews of the new Framework Laptop 12 are live",
+      "url": "https://frame.work/blog/reviews-of-the-new-framework-laptop-12-are-live",
+      "canonical": "https://frame.work/blog/reviews-of-the-new-framework-laptop-12-are-live",
+      "summary": "Reviews are live on the new Framework Laptop 12 powered by Intel Core Series 3! We designed Framework Laptop 12 from the start to be a fun, colorful, portable, Linux-ready 2-in-1. With this generation, we focused on power efficiency, CPU performance, and improvements to quality of life with options for fingerprint reader and backlit keyboard. Reviewers confirmed we maintained what makes this form ",
+      "published": "2026-10-13T18:35:03+00:00",
+      "source_id": "framework_blog",
+      "source": "Framework（公式ブログ）",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 5,
+      "reasons": [
+        "+4 review",
+        "+3 keyboard",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "e9eb48f74ce85805",
+      "title": "Pre-orders open for Framework Wireless Touchpad Keyboard",
+      "url": "https://frame.work/blog/pre-orders-open-for-framework-wireless-touchpad-keyboard",
+      "canonical": "https://frame.work/blog/pre-orders-open-for-framework-wireless-touchpad-keyboard",
+      "summary": "It’s time! Pre-orders are now open for Framework Wireless Touchpad Keyboard. We know a lot of you have been waiting for this (by far the largest email waitlist we’ve had on any product), and we’re excited to get it into your hands. A fully refundable $50 deposit is all you need to place your pre-order. The first batches ship in Q1 2027 to every region we serve, and we’re cranking up manufacturing ",
+      "published": "2026-11-17T16:20:02+00:00",
+      "source_id": "framework_blog",
+      "source": "Framework（公式ブログ）",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 5,
+      "reasons": [
+        "+4 pre-order",
+        "+3 keyboard",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "c907fc30a63e0c66",
+      "title": "Another mini-laptop for distraction-free writing, Fedora Asahi Remix 45 released, and Microsoft improves Windows 11 performance for PCs with 8GB: Liliputing News Roundup",
+      "url": "https://liliputing.com/another-mini-laptop-for-distraction-free-writing-fedora-asahi-remix-45-released-and-microsoft-improves-windows-11-performance-for-pcs-with-8gb-liliputing-news-roundup/",
+      "canonical": "https://liliputing.com/another-mini-laptop-for-distraction-free-writing-fedora-asahi-remix-45-released-and-microsoft-improves-windows-11-performance-for-pcs-with-8gb-liliputing-news-roundup",
+      "summary": "With the RAM shortage driving up prices for memory, Microsoft has announced steps taken to make Windows 11 run better on PCs with 8GB of RAM, and now says the OS is 20% more responsive and multitasking is 40% faster. • The enough phone is a smartphone with a 5.3 inch screen, a MTK 7500 chip, 8GB RAM, 128GB storage, a single camera, Android or a minimal \"Oydssey OS\" experience, and a replaceable 35",
+      "published": "2026-11-04T21:18:08+00:00",
+      "source_id": "liliputing",
+      "source": "Liliputing",
       "category": "weird",
       "tier": 1,
       "kind": "news",
-      "score": 10,
+      "score": 4,
       "reasons": [
+        "+3 announced",
+        "+3 price",
         "+3 tier1",
-        "+3 fresh",
-        "+4 2媒体が報道"
+        "-5 stale"
       ],
-      "also_covered_by": [
-        "IT之家（中国）"
-      ],
-      "related_urls": [
-        "https://www.ithome.com/1/047/668.htm"
-      ]
+      "also_covered_by": [],
+      "related_urls": []
     },
     {
-      "id": "834331d08608417d",
-      "title": "Here's another look at the iPhone 20 Pro's quad-curved front glass",
-      "url": "https://www.gsmarena.com/heres_another_look_at_the_iphone_20_pros_quadcurved_front_glass-news-76062.php",
-      "canonical": "https://www.gsmarena.com/heres_another_look_at_the_iphone_20_pros_quadcurved_front_glass-news-76062.php",
-      "summary": "Back in November, a tipster shared a video of what was claimed to be the quad-curved front glass of Apple's rumored iPhone 20 Pro lineup. The same tipster has now posted a set of images showing the alleged front glass panels for the 20th-anniversary iPhone Pro models. The iPhone 20 Pro lineup is rumored to include four models, two with flat front glass panels and two with quad-curved displays. Tip",
-      "published": "2026-12-25T15:00:02+00:00",
-      "source_id": "gsmarena",
-      "source": "GSMArena",
-      "category": "smartphone",
+      "id": "79428840faacd4d5",
+      "title": "Beelink Me Pro Modular NAS, Alpine Linux For The Kindle Paperwhite, and an ultra slim Panther Lake PC: Liliputing News Roundup",
+      "url": "https://liliputing.com/beelink-me-pro-modular-nas-alpine-linux-for-the-kindle-paperwhite-and-ai-liliputing-news-roundup/",
+      "canonical": "https://liliputing.com/beelink-me-pro-modular-nas-alpine-linux-for-the-kindle-paperwhite-and-ai-liliputing-news-roundup",
+      "summary": "The Beelink ME Pro modular NAS hits Kickstarter for $299 and (way) up, with a choice of processors ranging from Intel Gemini Lake/Alder Lake-N at the low-end to Raptor Lake or Ryzen AI 300/400 at the high end [3 more news items in this roundup] The post Beelink Me Pro Modular NAS, Alpine Linux For The Kindle Paperwhite, and an ultra slim Panther Lake PC: Liliputing News Roundup appeared first on L",
+      "published": "2026-11-11T22:00:09+00:00",
+      "source_id": "liliputing",
+      "source": "Liliputing",
+      "category": "weird",
       "tier": 1,
       "kind": "news",
-      "score": 10,
+      "score": 4,
       "reasons": [
+        "+6 kickstarter",
         "+3 tier1",
-        "+3 fresh",
-        "+4 2媒体が報道"
+        "-5 stale"
       ],
-      "also_covered_by": [
-        "9to5Mac"
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "083373e06193cd50",
+      "title": "Santa’s Eyes Tell Time in a Watch With a Hidden Snowfall",
+      "url": "https://www.yankodesign.com/2026/12/25/santas-eyes-tell-time-in-a-watch-with-a-hidden-snowfall/?utm_source=rss&utm_medium=rss&utm_campaign=santas-eyes-tell-time-in-a-watch-with-a-hidden-snowfall",
+      "canonical": "https://www.yankodesign.com/2026/12/25/santas-eyes-tell-time-in-a-watch-with-a-hidden-snowfall",
+      "summary": "Santa’s Eyes Tell Time in a Watch With a Hidden Snowfall Santa’s eyes aren’t quite looking in the same direction. One is peering off to the side while the other seems occupied with something else entirely....",
+      "published": "2026-12-25T21:45:46+00:00",
+      "source_id": "yankodesign",
+      "source": "Yanko Design",
+      "category": "weird",
+      "tier": 2,
+      "kind": "news",
+      "score": 4,
+      "reasons": [
+        "+1 tier2",
+        "+3 fresh"
       ],
-      "related_urls": [
-        "https://9to5mac.com/2026/12/24/iphone-20-pro-quad-curved-leak/"
-      ]
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "9aa6d96682f6276b",
+      "title": "Some Samsung Galaxy Watch Ultra 2 owners say the November update finally fixed a long-standing issue",
+      "url": "https://www.phonearena.com/news/Some-Samsung-Galaxy-Watch-Ultra-2-owners-say-the-November-update-finally-fixed-a-long-standing-issue_id185790",
+      "canonical": "https://www.phonearena.com/news/Some-Samsung-Galaxy-Watch-Ultra-2-owners-say-the-November-update-finally-fixed-a-long-standing-issue_id185790",
+      "summary": "The step counter had been dying on owners since August, and Samsung never acknowledged the bug.",
+      "published": "2026-12-25T21:56:06+00:00",
+      "source_id": "phonearena",
+      "source": "PhoneArena",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 4,
+      "reasons": [
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "c1165eddaef340bf",
+      "title": "If your gigabit internet keeps topping out at 94Mbps, I know exactly where I'd look first",
+      "url": "https://www.xda-developers.com/if-gigabit-internet-keeps-topping-out-at-94mbps-i-know-exactly-where-id-look-first/",
+      "canonical": "https://www.xda-developers.com/if-gigabit-internet-keeps-topping-out-at-94mbps-i-know-exactly-where-id-look-first",
+      "summary": "Oddly specific number, I know.",
+      "published": "2026-12-25T22:00:21+00:00",
+      "source_id": "xda",
+      "source": "XDA Developers",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 4,
+      "reasons": [
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "bc1c9bbae555a60d",
+      "title": "COROS Vertix 4 In-Depth Review: Flashlight & Satellite Maps!",
+      "url": "https://www.dcrainmaker.com/2026/11/coros-vertix-4-in-depth-review-flashlight-satellite.html",
+      "canonical": "https://www.dcrainmaker.com/2026/11/coros-vertix-4-in-depth-review-flashlight-satellite.html",
+      "summary": "COROS has just announced the new COROS Vertix 4, which takes all of the hardware innovations that COROS has implemented in various watches over the last 18 months (e.g., new HR sensor, microphones, speaker, action button, etc.) and rolled them &#8230; Read More Here &#8594;",
+      "published": "2026-11-24T13:00:00+00:00",
+      "source_id": "dcrainmaker",
+      "source": "DC Rainmaker",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 3,
+      "reasons": [
+        "+4 review",
+        "+3 announced",
+        "+1 tier2",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "da52217c08f6ac37",
+      "title": "192GB Framework Desktop open for pre-order",
+      "url": "https://frame.work/blog/192gb-framework-desktop-open-for-pre-order",
+      "canonical": "https://frame.work/blog/192gb-framework-desktop-open-for-pre-order",
+      "summary": "Today, we opened pre-orders for the new 192GB configuration of Framework Desktop with AMD’s new Ryzen AI Max+ PRO 495 processor, enabling much larger and more capable AI models to run locally, entirely under your control. This config has both slightly higher clock speeds on the CPU and GPU and runs the LPDDR5X memory at slightly faster 8,533MT/s speeds, both of which enable an increase in AI infer",
+      "published": "2026-10-13T18:12:07+00:00",
+      "source_id": "framework_blog",
+      "source": "Framework（公式ブログ）",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 2,
+      "reasons": [
+        "+4 pre-order",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "f1231d0a7c75ad3a",
+      "title": "Zotac’s new fanless Wildcat Lake Mini PC, A new RISC-V Compute Module, repositioning the Windows 11 Taskbar: Liliputing News Roundup",
+      "url": "https://liliputing.com/zotacs-new-fanless-wildcat-lake-mini-pc-a-new-risc-v-compute-module-repositioning-the-windows-11-taskbar-liliputing-news-roundup/",
+      "canonical": "https://liliputing.com/zotacs-new-fanless-wildcat-lake-mini-pc-a-new-risc-v-compute-module-repositioning-the-windows-11-taskbar-liliputing-news-roundup",
+      "summary": "This Raspberry Pi CM5-sized compute module features an ESP32-P4 chip with two 32-bit, 400 MHz RISC-V CPU cores, a 40 MHz low-power core, and ESP32-C6 for WiFi 6 and Bluetooth 5. • This credit card-sized computer has 2 Arm Cortex-A76 CPU cores, 6 Cortex-A55 cores, a RISC-V E902 real-time core, 4GB RAM, multiple storage options, display and camera interfaces, and wired and wireless connectivity opti",
+      "published": "2026-11-02T21:56:05+00:00",
+      "source_id": "liliputing",
+      "source": "Liliputing",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 2,
+      "reasons": [
+        "+4 mini pc",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "dd6de52fa45cd647",
+      "title": "Android Developer Verification enforcement begins in January, Debian explores handheld gaming, a NAS for 3.5 inch floppies: Liliputing News Roundup",
+      "url": "https://liliputing.com/android-developer-verification-enforcement-begins-in-january-debian-explores-handheld-gaming-a-nas-for-3-5-inch-floppies-liliputing-news-roundup/",
+      "canonical": "https://liliputing.com/android-developer-verification-enforcement-begins-in-january-debian-explores-handheld-gaming-a-nas-for-3-5-inch-floppies-liliputing-news-roundup",
+      "summary": "Floppy3.5 is a portable WiFi network-attached storage device (NAS) that reads 3.5 inch floppy disks with a whopping 1.44MB of storage. Why? To access photos from old digital cameras, display them on a website, or copy to an SD card [plus 7 more news items in this roundup] The post Android Developer Verification enforcement begins in January, Debian explores handheld gaming, a NAS for 3.5 inch flop",
+      "published": "2026-11-20T19:40:58+00:00",
+      "source_id": "liliputing",
+      "source": "Liliputing",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 2,
+      "reasons": [
+        "+4 handheld",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "73df5e99934b2303",
+      "title": "Next-gen MacBook Neo, Kodak’s keychain-sized E Ink photo frame, and Ladybird Browser Alpha: Liliputing News Roundup",
+      "url": "https://liliputing.com/next-gen-macbook-neo-kodaks-keychain-sized-e-ink-photo-frame-and-ladybird-browser-alpha-liliputing-news-roundup/",
+      "canonical": "https://liliputing.com/next-gen-macbook-neo-kodaks-keychain-sized-e-ink-photo-frame-and-ladybird-browser-alpha-liliputing-news-roundup",
+      "summary": "Apple's next-gen MacBook Neo should bring a modest spec bump from an A18 Pro processor to A19 Pro. But that also means it could support a 50% RAM increase (from 8GB to 12GB) [plus 4 more news items in this roundup] The post Next-gen MacBook Neo, Kodak&#8217;s keychain-sized E Ink photo frame, and Ladybird Browser Alpha: Liliputing News Roundup appeared first on Liliputing .",
+      "published": "2026-11-23T17:57:14+00:00",
+      "source_id": "liliputing",
+      "source": "Liliputing",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 2,
+      "reasons": [
+        "+4 e ink",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "ff6aac1b4e7ca468",
+      "title": "Choosing a Framework Desktop for Local AI: 32GB, 64GB, and 128GB",
+      "url": "https://frame.work/blog/choosing-a-framwork-desktop-for-local-ai",
+      "canonical": "https://frame.work/blog/choosing-a-framwork-desktop-for-local-ai",
+      "summary": "The Framework Desktop comes with three memory configurations built around AMD's Ryzen AI Max APU, codenamed Strix Halo: 32GB, 64GB, and 128GB. When Framework Desktop launched in 2025, much of the local AI community naturally focused on the 128GB version. It's easy to see why: Ryzen AI Max brought 128GB of memory shared between the CPU and integrated GPU to a desktop system, making it possible to r",
+      "published": "2026-09-03T16:41:08+00:00",
+      "source_id": "framework_blog",
+      "source": "Framework（公式ブログ）",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 1,
+      "reasons": [
+        "+3 launch",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "0e1f104d63dbc284",
+      "title": "A 4-key keyboard (for vibe coding, apparently), Bazzite 45 (Linux distro for gaming), and a Desktop OS for Microcontrollers: Liliputing News Roundup",
+      "url": "https://liliputing.com/a-4-key-keyboard-for-vibe-coding-apparently-bazzite-45-linux-distro-for-gaming-and-a-desktop-os-for-microcontrollers-liliputing-news-roundup/",
+      "canonical": "https://liliputing.com/a-4-key-keyboard-for-vibe-coding-apparently-bazzite-45-linux-distro-for-gaming-and-a-desktop-os-for-microcontrollers-liliputing-news-roundup",
+      "summary": "Keychron made a 4-key mechanical keyboard for Vibe Coding, because who needs 80+ keys when all you're doing is talking to your computer? [5 more news items in this roundup] The post A 4-key keyboard (for vibe coding, apparently), Bazzite 45 (Linux distro for gaming), and a Desktop OS for Microcontrollers: Liliputing News Roundup appeared first on Liliputing .",
+      "published": "2026-11-05T18:55:00+00:00",
+      "source_id": "liliputing",
+      "source": "Liliputing",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 1,
+      "reasons": [
+        "+3 keyboard",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
     }
   ],
-  "japan_launch": [
-    {
-      "title": "日本初「パーソナルAI白書2026」を一般社団法人Japan Personal AI Forumが公開",
-      "url": "https://prtimes.jp/main/html/rd/p/000000004.000186325.html",
-      "summary": "[一般社団法人Japan Personal AI Forum] [画像1: https://prcdn.freetls.fastly.net/release_image/186325/4/186325-4-3cc19e0136bb172f54c0d4594713aa02-1734x907.png?width=536&amp;quality=85%2C75&amp;format=jpeg&amp;auto=webp&amp;fit=bounds&amp...",
-      "published": "2026-12-25T19:10:02+00:00",
-      "source": "PR TIMES",
-      "source_id": "prtimes",
-      "kind": "japan_launch",
-      "id": "36256e138e0a0797"
-    },
-    {
-      "title": "支援者の一票で、次に届ける機能を決めるAI伴走アプリ「TimeBridge」、CAMPFIREでクラウドファンディングへ",
-      "url": "https://prtimes.com/main/html/rd/p/000000003.000190509.html",
-      "summary": "",
-      "published": "2026-12-25T12:28:34+00:00",
-      "source": "PR TIMES",
-      "source_id": "prtimes",
-      "kind": "japan_launch",
-      "id": "dbaca15f00aa79ad"
-    },
-    {
-      "title": "パン業界で日本初！そしゃく配慮食品のJAS認証を取得した「おばあちゃんぱん」。品川区のウェルビーイング・SDGs推進ファンド事業として、オンラインモニター販売開始！全国で無料試食会も！",
-      "url": "https://prtimes.com/main/html/rd/p/000000011.000175756.html",
-      "summary": "",
-      "published": "2026-12-25T08:57:01+00:00",
-      "source": "PR TIMES",
-      "source_id": "prtimes",
-      "kind": "japan_launch",
-      "id": "0a1d3ac0c7ac61d7"
-    },
-    {
-      "title": "薄さ約19mmのスリムボディに5つの差込口を搭載。最大65WのUSB PD急速充電と充電状況のリアルタイム表示に対応した電源タップ「OWL-OT201-BK」が新発売",
-      "url": "https://prtimes.jp/main/html/rd/p/000000337.000078302.html",
-      "summary": "[株式会社オウルテック] 株式会社オウルテック（本社：神奈川県海老名市、代表取締役：山本哲也）は、コンセント2口とUSBポート3口を搭載した電源タップ「OWL-OT201-BK」を発売いたします。 本製品は、ACコンセント2口に加え、USB Type-...",
-      "published": "2026-12-25T08:15:23+00:00",
-      "source": "PR TIMES",
-      "source_id": "prtimes",
-      "kind": "japan_launch",
-      "id": "ec4091e3f3ba4045"
-    },
-    {
-      "title": "【予約販売開始】新型RAV4 60系専用「サイドテント」で“アウトドアの秘密基地”へ。約5分で広がる270°オーニング、昼も夜も楽しめる2色LED搭載モデルが登場",
-      "url": "https://prtimes.com/main/html/rd/p/000001311.000079792.html",
-      "summary": "",
-      "published": "2026-12-25T08:00:01+00:00",
-      "source": "PR TIMES",
-      "source_id": "prtimes",
-      "kind": "japan_launch",
-      "id": "0c3c07cd88d156dc"
-    },
-    {
-      "title": "薄さ約19mmのスリムボディに5つの差込口を搭載。最大65WのUSB PD急速充電と充電状況のリアルタイム表示に対応した電源タップ「OWL-OT201-BK」が新発売",
-      "url": "https://prtimes.com/main/html/rd/p/000000337.000078302.html",
-      "summary": "",
-      "published": "2026-12-25T07:20:01+00:00",
-      "source": "PR TIMES",
-      "source_id": "prtimes",
-      "kind": "japan_launch",
-      "id": "ef22d2bb33547def"
-    },
-    {
-      "title": "日本初「パーソナルAI白書2026」を一般社団法人Japan Personal AI Forumが公開",
-      "url": "https://prtimes.com/main/html/rd/p/000000004.000186325.html",
-      "summary": "",
-      "published": "2026-12-25T07:00:01+00:00",
-      "source": "PR TIMES",
-      "source_id": "prtimes",
-      "kind": "japan_launch",
-      "id": "450955f5ca4974c5"
-    },
-    {
-      "title": "超無課金氏監修、人気TikTokerがオリジナルキャラクターに変身！集めて遊べるカードパックを「OSHIAI」で発売開始！",
-      "url": "https://prtimes.com/main/html/rd/p/000000030.000155819.html",
-      "summary": "",
-      "published": "2026-12-25T06:30:01+00:00",
-      "source": "PR TIMES",
-      "source_id": "prtimes",
-      "kind": "japan_launch",
-      "id": "c83336466fc5a823"
-    },
-    {
-      "title": "JBLのカーオーディオ製品が日本市場に再登場スピーカー、DSPアンプ、サブウーファーの3モデルを新たに展開",
-      "url": "https://prtimes.com/main/html/rd/p/000000585.000012767.html",
-      "summary": "",
-      "published": "2026-12-25T06:00:02+00:00",
-      "source": "PR TIMES",
-      "source_id": "prtimes",
-      "kind": "japan_launch",
-      "id": "db9b7e148f336712"
-    },
-    {
-      "title": "ボタンを押すだけで大きなエアーテント設置！広々空間で快適に！車連結もOK！エアーテント「CRESTA AIR SHLTR」をマクアケにて先行予約販売開始！",
-      "url": "https://prtimes.com/main/html/rd/p/000000180.000043758.html",
-      "summary": "",
-      "published": "2026-12-25T04:41:32+00:00",
-      "source": "PR TIMES",
-      "source_id": "prtimes",
-      "kind": "japan_launch",
-      "id": "2862f3712792bff8"
-    },
-    {
-      "title": "日本初※、スーツ姿の人型ロボットたちがランウェイを歩くファッションショー「ROBOT RUNWAY」を開催",
-      "url": "https://prtimes.com/main/html/rd/p/000000544.000034617.html",
-      "summary": "",
-      "published": "2026-12-25T03:00:02+00:00",
-      "source": "PR TIMES",
-      "source_id": "prtimes",
-      "kind": "japan_launch",
-      "id": "9338aa98b6a45c1d"
-    },
-    {
-      "title": "TAICHIRO MORINAGA 「キャラメルバウム」がリニューアル国産バターを新たに加え、素材の風味を生かした味わいにパッケージデザインも刷新し、1月1日(金)　より新発売",
-      "url": "https://prtimes.com/main/html/rd/p/000000954.000019896.html",
-      "summary": "",
-      "published": "2026-12-25T02:00:02+00:00",
-      "source": "PR TIMES",
-      "source_id": "prtimes",
-      "kind": "japan_launch",
-      "id": "8605bd50d763d5d1"
-    },
-    {
-      "title": "クリックの深さも手応えも自分好みに。Keychron初のハプティックゲーミングマウス「G24 HE Haptic」がギズマート第21弾として登場。1月4日より国内先行販売開始",
-      "url": "https://prtimes.com/main/html/rd/p/000000350.000055369.html",
-      "summary": "",
-      "published": "2026-12-25T02:00:02+00:00",
-      "source": "PR TIMES",
-      "source_id": "prtimes",
-      "kind": "japan_launch",
-      "id": "fcd4ca4667a805e0"
-    },
-    {
-      "title": "フランス発のレストラン「Les 110 de Taillevent」が日本初上陸。Shu Ha Resorts、メゾン・タイユヴァンとライセンス契約およびサービス契約を締結し、日本1号店を出店へ",
-      "url": "https://prtimes.com/main/html/rd/p/000000005.000195599.html",
-      "summary": "",
-      "published": "2026-12-25T02:00:02+00:00",
-      "source": "PR TIMES",
-      "source_id": "prtimes",
-      "kind": "japan_launch",
-      "id": "e0845440397cd816"
-    },
-    {
-      "title": "【応援購入総額500万円突破】画面のないスケルトンデジタルカメラ「V01D（ヴォイド）」がMakuakeで先行発売中",
-      "url": "https://prtimes.com/main/html/rd/p/000000003.000192123.html",
-      "summary": "",
-      "published": "2026-12-25T01:10:01+00:00",
-      "source": "PR TIMES",
-      "source_id": "prtimes",
-      "kind": "japan_launch",
-      "id": "afbd37f1486fc58a"
-    },
-    {
-      "title": "【FRONTIER】新春恒例「福箱2027」が元日より販売開始！ゲーミングPCや周辺機器など全20種類 -12月25日（金）10時よりラインナップを先行公開-",
-      "url": "https://prtimes.com/main/html/rd/p/000000687.000008196.html",
-      "summary": "",
-      "published": "2026-12-25T01:00:03+00:00",
-      "source": "PR TIMES",
-      "source_id": "prtimes",
-      "kind": "japan_launch",
-      "id": "0b37d4fabfc9dcbb"
-    },
-    {
-      "title": "M18 5.0Ah パワーブーストバッテリー2種　新発売",
-      "url": "https://prtimes.com/main/html/rd/p/000000117.000089576.html",
-      "summary": "",
-      "published": "2026-12-25T01:00:03+00:00",
-      "source": "PR TIMES",
-      "source_id": "prtimes",
-      "kind": "japan_launch",
-      "id": "3dee698defe40b7c"
-    },
-    {
-      "title": "【水道・コンセント不要】約1.1kgの折りたたみ式コードレス高圧洗浄機「X9」が12月25日よりCAMPFIREにて販売開始",
-      "url": "https://prtimes.com/main/html/rd/p/000000461.000059927.html",
-      "summary": "",
-      "published": "2026-12-25T00:00:01+00:00",
-      "source": "PR TIMES",
-      "source_id": "prtimes",
-      "kind": "japan_launch",
-      "id": "51fcab1ac842d9d3"
-    }
-  ]
+  "japan_launch": []
 }
