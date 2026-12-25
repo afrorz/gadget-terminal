@@ -39,7 +39,7 @@ alternatives:
     why: 64×64のLEDドットに時計や天気、ドット絵を出せる。専用アプリで操作でき、国内の通販で今日から使える。
     url: https://item.rakuten.co.jp/raspberrymarket/gr-e90o8i6woa/
     merchant: rakuten
-    image: "https://thumbnail.image.rakuten.co.jp/@0_mall/raspberrymarket/cabinet/g/29/e90o8i6woa-1.jpg"
+    image: "https://thumbnail.image.rakuten.co.jp/@0_mall/raspberrymarket/cabinet/g/19/e90o8i6woa-2.jpg"
 faq:
 - q: LEDABLEとは何ですか
   a: 64×32のフルカラーLEDドットに、時刻、天気、予定、カウントダウン、空気質、株価、暗号資産、スポーツ、ニュースなどを出す卓上の表示器です。50本以上のアプリが最初から入る予定で、自作のアプリも作れます。

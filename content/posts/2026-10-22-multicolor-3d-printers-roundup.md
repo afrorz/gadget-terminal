@@ -38,7 +38,7 @@ alternatives:
     why: 同じCreality製で、CFSユニットによる色替えに対応する多色機。Sparkx i8やK3の新方式ではないが、国内から今日購入できる。
     url: https://www.amazon.co.jp/dp/B0DNMVSCR2
     merchant: amazon
-    image: "https://thumbnail.image.rakuten.co.jp/@0_mall/konanonline/cabinet/root_sniper_folder/sniper_folder_00020/imgrc0373213389.jpg?_ex=400x400"
+    image: "https://cdn.shopify.com/s/files/1/0893/0603/8637/files/PNG.png?width=600"
 sources:
   - title: "Creality Sparkx i8 uses clever QuarTeks system for zero waste, live now on Indiegogo"
     url: https://www.notebookcheck.net/Creality-Sparkx-i8-uses-clever-QuarTeks-system-for-zero-waste-live-now-on-Indiegogo.1404985.0.html

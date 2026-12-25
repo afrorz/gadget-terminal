@@ -4,6 +4,7 @@ seo_title: JetKVM Mini Wは42ドル、10月26日発売
 slug: jetkvm-mini-w-wireless-kvm
 category: pc
 date: 2026-09-21
+modified: 2026-12-25
 kicker: KVM over IP機器「JetKVM」の開発元が、42×42×23mmのマッチ箱サイズに小型化した新モデル「JetKVM Mini」シリーズを発表した。有線(Ethernet)版のMiniは1個39ドル・3個パック33ドル/個、無線(Wi-Fi)版のMini Wは1個42ドル・3個パック36ドル/個(いずれも掲載時点)。発売は2026年10月26日を予定する。
 tags:
 - JetKVM
@@ -19,9 +20,9 @@ giteki:
   note: 有線版Miniは無線なしで対象外
 x_hook: 遠隔からPCのBIOS画面まで操作できるKVM機器が、マッチ箱サイズで42ドルまで下がった。無線版はWi-Fi 6を積むが、技適の取得状況は公式サイトに記載が無く未確認だ
 images:
-- url: "https://jetkvm.com/assets/jetkvm_mini_w_angle-Jauzu1Hr.webp"
+- url: "https://jetkvm.com/assets/jetkvm_mini_w_angle-Dw6aNlye.webp"
   caption: JetKVM Mini Wの斜め上からの外観。天面のディスプレイにIPアドレスと接続中のWi-Fi名、USB・HDMIの接続状態が表示されている
-- url: "https://jetkvm.com/assets/jetkvm_mini_w_back-CyYmvkRp.webp"
+- url: "https://jetkvm.com/assets/jetkvm-mini-w-back-BZ4sYUhc.webp"
   caption: 背面のポート部。USB-C(電源または映像取り込み用と思われる端子)が2つとHDMI入力を1つ備える
 credit: JetKVM 公式サイト(jetkvm.com)
 buy:
@@ -42,7 +43,7 @@ alternatives:
   why: HDMI入力とEthernetを備えるリモートKVMで、Tailscaleに対応し、4K@30Hzのパススルーをうたう。楽天市場で今すぐ購入できる。
   url: https://item.rakuten.co.jp/daily-store/gr-e9duis7x3e/
   merchant: rakuten
-  image: "https://thumbnail.image.rakuten.co.jp/@0_mall/daily-store/cabinet/g/40/e9duis7x3e-6.jpg"
+  image: "https://thumbnail.image.rakuten.co.jp/@0_mall/daily-store/cabinet/g/40/e9duis7x3e-7.jpg"
 faq:
 - q: 日本で買えますか
   a: 公式サイトから直接注文できますが、日本への国際発送に対応するかどうかは掲載時点でページ上に明記されておらず、確認できていません。発売は2026年10月26日の予定です。

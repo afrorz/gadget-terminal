@@ -5,6 +5,7 @@ keyword: reTerminal Sticky
 slug: seeed-reterminal-sticky
 category: pc
 date: 2026-09-11
+modified: 2026-12-25
 kicker: Seeed Studioが、磁石で冷蔵庫などに貼り付けられる3.97インチ電子ペーパー端末「reTerminal Sticky」を49.90ドルで予約受付中。ESP32-S3を搭載し、有志が公開する複数のオープンソースファームウェアを書き込んで挙動を変えられる。
 tags:
 - Seeed Studio
@@ -19,12 +20,12 @@ giteki:
   radio: "Wi-Fi 4 / Bluetooth 5.0"
 x_hook: 本体価格49.90ドルの電子ペーパー端末に、天気表示・電卓・カードゲームのライフカウンターなど有志製のファームウェアを自由に書き込める。Wi-FiとBluetoothを積むが、技適に関する記載はどこにも見当たらない。
 images:
-- url: "https://www.seeedstudio.com/sticky/playground-registry/sticky-voice-companion/assets/preview.webp"
-  caption: 天気・時刻・室内の温湿度を表示する「Voice Companion」ファームウェアを書き込んだ状態
-- url: "https://www.seeedstudio.com/sticky/playground-registry/sticky-calculator/assets/preview.webp"
-  caption: レトロな電卓アプリ「Datamath」を模したファームウェアの例。タッチ操作で計算できる
-- url: "https://www.seeedstudio.com/sticky/playground-registry/sticky-lotus/assets/sticky-lotus.webp"
-  caption: カードゲーム用のライフカウンター表示。有志によるオープンソースファームウェアの一つ
+- url: "https://media-cdn.seeedstudio.com/media/catalog/product/f/r/frame_74.png"
+  caption: 本体の裏と表。側面にボタンが並び、画面にはメモ・天気・時計・写真などのメニューが出ている
+- url: "https://www.seeedstudio.com/sticky/scene-kitchen.webp"
+  caption: やることの一覧を表示し、指でタッチして操作する様子
+- url: "https://www.seeedstudio.com/sticky/scene-door.webp"
+  caption: 扉に2台を貼った例。上は天気と温度、下は家族への伝言
 credit: Seeed Studio 公式製品ページ
 alternatives:
 - name: SwitchBot スマートデイリーステーション(Amazon.co.jp)

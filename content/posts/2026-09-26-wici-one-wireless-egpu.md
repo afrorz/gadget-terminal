@@ -5,7 +5,7 @@ slug: wici-one-wireless-egpu
 keyword: Wici One
 category: pc
 date: 2026-09-26
-modified: 2026-11-26
+modified: 2026-12-25
 kicker: 米カリフォルニア州パロアルトのスタートアップWiciが、ケーブルを使わずWi-Fi 7経由で外部GPUを利用する「Wici One」を発表した。RTX 5060 Ti搭載モデルは早期登録価格1,999ドル(通常2,599ドル)、出荷は2026年第4四半期を見込むという。
 tags:
   - Wici One
@@ -23,11 +23,11 @@ origin: SJC サンノゼ
 status: ARRIVED
 status_note: 公式サイトで受注中、注文から8週間以内に発送
 images:
-  - url: "https://wici.ai/images/home/hero-device.webp"
-    caption: 波状のアルミ外装とパンチング仕上げのグリルを持つWici One本体。上面に「WiCi」のロゴが刻印されている
+  - url: "https://wici.ai/images/product/hero-device-desk-1600.webp"
+    caption: 机に置いたWici One。前面は波状のパネルと、細かい穴の開いたグリルで、グリルの下に「WiCi」のロゴが入る
   - url: "https://wici.ai/images/product/hero-device-ledge.webp"
     caption: 別アングルから見たWici One。左側は波状のアルミパネル、右側は通気用のパンチンググリル
-  - url: "https://wici.ai/images/product/device-exploded.webp"
+  - url: "https://wici.ai/images/product/device-exploded-turn-poster.webp"
     caption: 分解図。電源ユニット(1000W)、マザーボード、GPU基板、冷却ファンが積層構造で収まっている様子がわかる
 credit: Wici公式サイト(wici.ai)
 alternatives:

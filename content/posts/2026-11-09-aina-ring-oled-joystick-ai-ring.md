@@ -10,6 +10,7 @@ x_hook: |
 keyword: Aina Ring
 category: smartphone
 date: 2026-11-09
+modified: 2026-12-25
 kicker: 米Ainaが、0.9インチのOLEDと親指で操作するスイッチを載せたチタン製の指輪「Aina Ring」の予約を始めた。AIエージェントの提案を親指のフリックで承認する発想で、先行価格は399ドル、出荷は2027年初めの予定。
 tags:
 - Aina
@@ -27,7 +28,7 @@ giteki:
 images:
 - url: "https://www.aina.com/_next/static/immutable/media/aina-ring-hero.40so_0-j6y90q.png"
   caption: 本体。長方形のOLEDが指の上にせり出し、バンドの側面に親指で操作するスイッチがある
-- url: "https://www.aina.com/_next/static/immutable/media/aina-ring-eclipse-black-display-on.3c9wtzi4lwjx2.webp"
+- url: "https://www.aina.com/img/hero/aina-ring-screen-notifications.webp"
   caption: Eclipse Blackで画面を点灯した状態。通知の件数と時刻が出ている
 credit: Aina 公式サイト
 clips:

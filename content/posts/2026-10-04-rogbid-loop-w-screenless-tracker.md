@@ -6,6 +6,7 @@ x_hook: 画面が無い代わりに、30秒の心電図（ECG）、血中酸素�
 keyword: Rogbid Loop W
 category: smartphone
 date: 2026-10-04
+modified: 2026-12-25
 kicker: 画面を持たず、心拍・血中酸素・皮膚温・睡眠に加えて30秒のECGまで記録するRogbidのバンド「Loop W」。電池は25〜30日、価格は59.99ドル。
 tags:
 - Rogbid
@@ -29,10 +30,6 @@ faq:
 - q: 電池はどれくらい持ちますか
   a: メーカー公称で通常使用25〜30日、待機は最大60日です。150mAhの電池で、充電は付属の磁気ケーブルで約1時間です。
 images:
-- url: "https://cdn.shopify.com/s/files/1/0596/1999/9929/files/4_90a3236d-6d6e-4001-8dcc-8a2c319a92aa.png?v=1790217493&width=1200"
-  caption: Tech Black。画面は無く、紺色の編みバンドに金属のバックルと側面ボタンだけが付く
-- url: "https://cdn.shopify.com/s/files/1/0596/1999/9929/files/4_e1d21724-a1ea-4e5b-9fcc-7f75e597e543.png?v=1790217493&width=1200"
-  caption: Moonlight Silver。薄い灰緑のバンドに銀色の金属パーツ
 - url: "https://cdn.shopify.com/s/files/1/0596/1999/9929/files/Loop_W_5.jpg?v=1790216656"
   caption: 公式ページのECGの説明。30秒の測定で心リズムの変化を記録するとある
 credit: Rogbid 公式ストア
@@ -56,6 +53,8 @@ alternatives:
 ---
 
 Rogbidが、画面を持たない健康トラッカー「Loop W」を公式ストアで売り始めた。価格は59.99ドル（掲載時点）。色はTech BlackとMoonlight Silverの2色で、同額だ。公式ストアの商品ページは2026年9月24日に公開されている。
+
+**2026年12月25日追記:** 公式ストアのLoop Wの商品ページが開けなくなっていて、ストア内の検索にも出てこない。販売を終えたのか一時的なものかは、発表が見つからず確認できていない。下の内容は記事の公開時点のもの。
 
 ## 何を測るバンドか
 

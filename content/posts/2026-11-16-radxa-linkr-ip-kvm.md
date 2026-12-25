@@ -46,7 +46,7 @@ alternatives:
     why: 国内の通販で買える、Tailscale対応のIP KVM。Linkrより大きく高価だが、同じレビュアーはGL-RM1系を「より完成度が高い」と評価している。
     url: https://item.rakuten.co.jp/daily-store/gr-e9duis7x3e/
     merchant: rakuten
-    image: "https://thumbnail.image.rakuten.co.jp/@0_mall/daily-store/cabinet/g/40/e9duis7x3e-6.jpg"
+    image: "https://thumbnail.image.rakuten.co.jp/@0_mall/daily-store/cabinet/g/40/e9duis7x3e-7.jpg"
 faq:
 - q: Radxa Linkrはいくらですか
   a: CNX Softwareによると、AliExpress、Amazon、Arace、Allnetなどで59ドルからです。送料・税・手数料で販売先ごとに変わります。

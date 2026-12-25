@@ -10,6 +10,7 @@ x_hook: |
 keyword: Meerkat
 category: pc
 date: 2026-12-09
+modified: 2026-12-25
 kicker: 米国のLinux PCメーカーSystem76が、ミニPC「Meerkat」の新世代2機種を発売した。最上位のMeerkat UltraはCore Ultra 7 356Hとメモリ最大96GBを選べ、2.5GbEを2口、Thunderbolt 4を2口備える。Meerkat Coreは1,099ドルから。
 tags:
 - System76
@@ -17,7 +18,7 @@ tags:
 - Linux
 - Intel
 images:
-- url: "https://cdn11.bigcommerce.com/s-pywjnxrcr2/images/stencil/1280w/products/1787/2258/meer11-quarter-right__25012.1793382779.jpg"
+- url: "https://cdn11.bigcommerce.com/s-pywjnxrcr2/images/stencil/1280w/products/1792/2264/meer11-quarter-right__25012.1793382779.1280.1280__14848.1793388086.jpg?c=1"
   caption: 黒い小型の筐体。前面にUSBポート2つ、USB-C、電源ボタン。天面にsystem76のロゴ、側面に通気口
 credit: System76 公式サイト
 giteki:

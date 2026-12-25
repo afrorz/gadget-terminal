@@ -10,6 +10,7 @@ x_hook: |
 keyword: ANAVI TPM 2.0
 category: pc
 date: 2026-11-20
+modified: 2026-12-25
 kicker: オープンソースハードウェアのANAVIが、Raspberry Pi向けの「ANAVI I2C TPM 2.0」をCrowd Supplyで募集している。Infineon OPTIGA SLB 9673を載せた16.5×12.8mmの小型基板で、価格は20ドルから。出荷は2027年3月18日の予定。
 tags:
 - ANAVI
@@ -18,8 +19,8 @@ tags:
 - Crowd Supply
 - オープンソースハードウェア
 images:
-- url: "https://anavi.technology/images/anavi-i2c-tpm-20.jpg"
-  caption: ANAVI I2C TPM 2.0の基板。5ピンのI2Cヘッダー（3.3V・SDA・SCL・RST・GND）を持ち、表と裏、横向きと縦向きの2種類が並ぶ
+- url: "https://blog.anavi.technology/wp-content/uploads/2026/11/anavi-i2c-tpm-20-compared-with-1-eur-coin.jpg"
+  caption: ANAVI I2C TPM 2.0の基板2枚と1ユーロ硬貨。5ピンのI2Cヘッダー（3.3V・SDA・SCL・RST・GND）を持ち、硬貨と並べても小さい
 credit: ANAVI Technology 公式サイト
 giteki:
   status: 対象外
