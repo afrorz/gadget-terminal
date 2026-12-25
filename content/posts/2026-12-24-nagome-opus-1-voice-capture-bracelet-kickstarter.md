@@ -8,6 +8,7 @@ x_hook: |
 keyword: nagome Opus 1
 category: smartphone
 date: 2026-12-24
+modified: 2026-12-25
 kicker: ベルギーのnagomeが、ボタンを押して話した内容をAIがメモ・タスク・カレンダーに整理する画面なしのブレスレット「Opus 1」をKickstarterで募集している。調達額は178,403ユーロ、支援者は1,187人（2026年12月24日朝時点）で、価格は149ユーロ。
 tags:
   - nagome
@@ -29,6 +30,10 @@ alternatives:
     url: https://item.rakuten.co.jp/plaud/0199284031340/
     merchant: rakuten
     image: "https://thumbnail.image.rakuten.co.jp/@0_mall/plaud/cabinet/12090111/13193056/imgrc0144375370.jpg"
+embeds:
+  - type: youtube
+    id: 5f4O2z2bnOM
+    caption: メーカー公式の紹介動画。腕輪を押して話した内容が、メモや予定になる流れを見られる（nagome）
 images:
   - url: "https://www.nagome.com/web/image/4042-f20ea546/bracelet-midnight.webp"
     caption: 紺色のバンドに金属色の本体「Opus 1」を載せた腕輪。画面は無い

@@ -10,6 +10,7 @@ x_hook: |
 keyword: Ring PRO
 category: smartphone
 date: 2026-12-22
+modified: 2026-12-25
 kicker: インドのUltrahumanがスマートリングの旗艦「Ring PRO」を出した。GSMArenaが開封と実機の第一印象を公開し、リングはチタン製で最大15日、充電ケースを使うと最大45日もつ。日本の公式ストアでも77,800円で買える。
 tags:
 - Ultrahuman
@@ -23,6 +24,10 @@ giteki:
   checked: 2026-12-22
   radio: Bluetooth
   note: 総務省DBでUltrahumanの登録は2件あるが、Ring PROの型番が公表されておらず特定できない
+embeds:
+- type: youtube
+  id: KFqD7Kh5AHg
+  caption: メーカー公式の紹介動画。充電ケースが光って開き、リングが収まるところまで見られる（Ultrahuman Official）
 images:
 - url: "https://public-web-assets.uh-static.com/web_v2/ring-pro/buy-v2/carousel-v4/desktop/bionic-gold/1.png"
   caption: Bionic Goldの本体。リングの内側にセンサーが見える

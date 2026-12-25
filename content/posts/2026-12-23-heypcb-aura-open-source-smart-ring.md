@@ -10,7 +10,8 @@ x_hook: |
 keyword: Aura Ring
 category: smartphone
 date: 2026-12-23
-kicker: HeyPCBが、Oura Ring 4に着想したスマートリングと充電ケースを一から作り直し、基板・CAD・組み立てデータをオープンソースで公開した。ブラウザ上で3D表示して改造もできる。
+modified: 2026-12-25
+kicker: HeyPCBが、Oura Ring 4に着想したスマートリングと充電ケースを一から作り直し、基板・CAD・組み立てデータをオープンソースで公開した。ただし12月25日の時点で、公式の公開ページは見られなくなっている。
 tags:
 - HeyPCB
 - Aura Ring
@@ -23,19 +24,14 @@ giteki:
   checked: 2026-12-23
   radio: Bluetooth
   note: 製品として販売されておらず、型番も無い
-images:
-- url: "https://heypcb.ai/ring/files/still-whole.webp?v=73abfe9367c8"
-  caption: チタン調のリング本体。内側に基板が見える
-- url: "https://heypcb.ai/ring/files/close-parts.webp?v=73abfe9367c8"
-  caption: リングと充電ケースの部品。基板、電池、コイル、ケースの外装に分かれる
-credit: HeyPCB 公式ページ（heypcb.ai/ring）
+embeds:
+- type: youtube
+  id: k22PUHbrJWQ
+  caption: 公開時の公式写真で、リングと充電ケースの中身を紹介した動画（Gadget Terminal）
 sources:
 - title: This open-source smart ring is inspired by the Oura Ring 4
   url: https://www.gsmarena.com/this_opensource_smart_ring_is_inspired_by_the_oura_ring_4-news-76011.php
   publisher: GSMArena
-- title: Aura Ring by HeyPCB
-  url: https://heypcb.ai/ring
-  publisher: HeyPCB
 alternatives:
 - name: RingConn スマートリング Gen2
   why: 国内の公式ストアで売られている完成品のスマートリング。月額無料で、睡眠・心拍・血中酸素・体温を測れる。Auraのように改造はできないが、今日から使える。
@@ -44,16 +40,18 @@ alternatives:
   image: "https://thumbnail.image.rakuten.co.jp/@0_mall/ringconn/cabinet/12664059/021401.jpg"
 faq:
 - q: 日本で買えますか
-  a: Auraは完成品として売られていません。公開されているのは設計データで、掲載時点で販売や価格の告知はありません。
-- q: 何が公開されていますか
-  a: GSMArenaによると、リングと充電ドックの編集できる基板、CAD、組み立てデータです。heypcb.ai/ringでフォークして編集できます。
+  a: Auraは完成品として売られていません。公開されたのは設計データで、その公式ページも2026年12月25日の時点では見られません。
+- q: 何が公開されていましたか
+  a: GSMArenaによると、リングと充電ドックの編集できる基板、CAD、組み立てデータです。公式ページ(heypcb.ai/ring)は2026年12月25日の時点で「ページが見つかりません」と表示され、今は手に入れられません。
 - q: 技適はどうなりますか
   a: 確認できていません。製品として売られておらず、型番もありません。
 ---
 
+**2026年12月25日の追記:** HeyPCBの公開ページ（heypcb.ai/ring）と、告知のX投稿が見られなくなっている。理由の説明は見つかっていない。公式の写真も表示できなくなったため、この記事から外した。以下は、公開されていた12月23日時点の内容。
+
 HeyPCBが、スマートリングと無線充電ケースを一から作り直し、設計データごと公開した。名前は「Aura」。GSMArenaによると、Oura Ring 4に着想した設計で、HeyPCBはOuraとは無関係だと断っている。
 
-## 公開されているもの
+## 公開されていたもの
 
 編集できる基板、CAD、組み立てデータが、リングと充電ドックの両方分ある。heypcb.ai/ringでブラウザ上でフォークして編集できる。3Dビューアで部品や配線を見られ、AIアシスタントに振動モーターの追加、電池の大型化、ジェスチャーコントローラー化のような改造を頼める。
 

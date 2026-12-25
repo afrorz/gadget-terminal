@@ -2836,7 +2836,9 @@ def ext_img(src: str, alt: str, *, lazy: bool = True, fallback: str = "") -> str
     ホットリンクを弾くため、これが無いと他サイトからの表示だけ壊れる。
     読み込めなかったときは、生成アイキャッチに差し替えるか、figure ごと消す。
     """
-    onerr = ("this.onerror=null;this.src=" + repr(fallback) if fallback
+    # 余白を切る指定(crop_wrap の style)は元の写真の寸法用。残すと差し替えたカードが拡大されて文字が切れる
+    onerr = ("this.onerror=null;this.style.cssText='inset:0;width:100%;height:100%;object-fit:contain;"
+             "background:#0b0c0f';this.src=" + repr(fallback) if fallback
              else "this.closest('figure').remove()")
     lazy_attr = 'loading="lazy" ' if lazy else ""
     return (f'<img src="{html.escape(src)}" alt="{html.escape(alt)}" '
@@ -3159,6 +3161,8 @@ def gt_video_section(p: dict) -> str:
     """
     v = YT_MAP.get(p.get("slug") or "")
     if not v or not re.match(r"^[A-Za-z0-9_-]{11}$", str(v.get("id") or "")):
+        return ""
+    if any(e.get("id") == v["id"] for e in (p.get("embeds") or [])):  # 本文にもう出している動画は二重に出さない
         return ""
     vid = html.escape(v["id"])
     title = html.escape(str(v.get("title") or "動画"))

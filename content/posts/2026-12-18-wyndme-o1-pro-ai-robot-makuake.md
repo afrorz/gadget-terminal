@@ -8,6 +8,7 @@ x_hook: |
 keyword: Wyndme O1 PRO
 category: weird
 date: 2026-12-18
+modified: 2026-12-25
 pick: true
 kicker: 中国・広州の奎牛智能科技が展開するAIロボット「Wyndme（ワイミー）O1 PRO」が、日本のMakuakeで応援購入を始めた。2輪で走って立って回り、ChatGPTとGeminiで会話し、アプリで遠隔操作もできる。一般販売予定価格は80,900円で、公開記念の特別価格は54,980円だった。
 tags:
@@ -28,6 +29,10 @@ alternatives:
     url: https://item.rakuten.co.jp/horiku/2bj2urx9rd/
     merchant: rakuten
     image: "https://thumbnail.image.rakuten.co.jp/@0_mall/horiku/cabinet/1126/2bj2urx9rd_0.jpg"
+embeds:
+  - type: youtube
+    id: ByBL58Jwkh0
+    caption: メーカー公式の紹介動画。男の子と会話しながら、家の中を一緒に冒険する（wyndme_official）
 images:
   - url: "https://static.makuake.com/upload/project/54986/detail_54986_17963504692445.jpg?quality=75&width=712"
     caption: オレンジの本体。大きな2輪の上に、2つの目を持つ頭部が載る。ChatGPTとGeminiを搭載すると紹介されている
