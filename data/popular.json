@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "days": 7,
  "source": "GA4",
  "paths": [
   {
    "path": "/posts/figurobot-fr-nia.html",
-   "visits": 48,
+   "visits": 49,
    "views": 48
   },
   {
    "path": "/posts/peyako-smart-cushion-pro-makuake.html",
-   "visits": 26,
-   "views": 24
+   "visits": 25,
+   "views": 23
   },
   {
    "path": "/posts/petaira-ai-cat-collar-kickstarter.html",
@@ -20,33 +20,33 @@
   },
   {
    "path": "/posts/spark-ring-ai-voice-smart-ring-kickstarter.html",
-   "visits": 16,
-   "views": 16
+   "visits": 22,
+   "views": 22
   },
   {
    "path": "/posts/typixdeck-pro-palm-linux-pc-kickstarter.html",
-   "visits": 14,
-   "views": 13
-  },
-  {
-   "path": "/posts/innioasis-y2-click-wheel-player.html",
-   "visits": 13,
+   "visits": 15,
    "views": 14
   },
   {
-   "path": "/posts/pliavo-folding-piano-kickstarter.html",
+   "path": "/posts/anyway-game-boy-music-cartridge.html",
+   "visits": 14,
+   "views": 16
+  },
+  {
+   "path": "/posts/innioasis-y2-click-wheel-player.html",
    "visits": 12,
    "views": 13
   },
   {
    "path": "/posts/aawireless-nexus-nano-wireless-android-auto.html",
-   "visits": 12,
-   "views": 12
+   "visits": 10,
+   "views": 10
   },
   {
-   "path": "/posts/anyway-game-boy-music-cartridge.html",
-   "visits": 11,
-   "views": 13
+   "path": "/posts/rokid-color-full-color-ai-glasses-kickstarter.html",
+   "visits": 10,
+   "views": 10
   },
   {
    "path": "/posts/ubiquiti-unifi-remote-kvm.html",
@@ -54,14 +54,24 @@
    "views": 10
   },
   {
+   "path": "/posts/vivifocal-s1-autofocus-glasses-kickstarter.html",
+   "visits": 9,
+   "views": 11
+  },
+  {
    "path": "/posts/color-eink-devices-roundup.html",
-   "visits": 10,
+   "visits": 9,
    "views": 9
   },
   {
-   "path": "/posts/vivifocal-s1-autofocus-glasses-kickstarter.html",
+   "path": "/posts/retroid-pocket-nova-amazon-price.html",
+   "visits": 9,
+   "views": 8
+  },
+  {
+   "path": "/posts/lilygo-t-deck-max-eink-lora-4g-handheld.html",
    "visits": 8,
-   "views": 10
+   "views": 9
   },
   {
    "path": "/posts/kiwear-ring-gesture-smart-ring.html",
@@ -74,8 +84,13 @@
    "views": 8
   },
   {
-   "path": "/posts/rokid-color-full-color-ai-glasses-kickstarter.html",
-   "visits": 8,
+   "path": "/posts/pliavo-folding-piano-kickstarter.html",
+   "visits": 7,
+   "views": 8
+  },
+  {
+   "path": "/posts/wyndme-o1-pro-ai-robot-makuake.html",
+   "visits": 7,
    "views": 8
   },
   {
@@ -87,21 +102,6 @@
    "path": "/posts/brolan-clearx-shoe-cleaner-kickstarter.html",
    "visits": 6,
    "views": 5
-  },
-  {
-   "path": "/posts/kickstarter-odd-gadgets-roundup.html",
-   "visits": 6,
-   "views": 5
-  },
-  {
-   "path": "/posts/retroid-pocket-nova-amazon-price.html",
-   "visits": 6,
-   "views": 5
-  },
-  {
-   "path": "/posts/camp-snap-cs-8-mini.html",
-   "visits": 5,
-   "views": 6
   }
  ]
 }
