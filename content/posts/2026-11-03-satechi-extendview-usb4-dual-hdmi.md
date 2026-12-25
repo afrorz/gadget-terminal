@@ -1,7 +1,7 @@
 ---
 title: Satechi「ExtendView」、USB4ケーブル1本でMacにも4Kモニター2台をつなぐ。ドライバ不要で119.99ドル
 slug: satechi-extendview-usb4-dual-hdmi
-seo_title: ExtendViewは119.99ドル、4K2画面ハブ
+seo_title: ExtendView、国内は楽天で22,000円の取り扱い
 x_hook: |
   Macの外部モニター2台に、ドライバはいらない。
   Satechiの「ExtendView」はUSB4ケーブル1本で4K/60Hzを2画面出し、140Wの給電も通す。
@@ -17,6 +17,19 @@ tags:
 - ドッキング
 - デュアルモニター
 - Mac
+japan:
+  status: 発売済み
+  checked: 2026-12-26
+  summary: 国内ではSatechi製品を扱うプリンストンが、楽天市場の「プリンストンダイレクトモール」に型番PST-PU4EVCの商品ページを出しており、掲載価格は22,000円(掲載時点)。USB4接続で4K/60Hzのモニター2台をつなぐ仕様は海外版と同じと確認できた。発売日はページから確認できていない。無線機能のない有線ハブのため技適の対象外。公開時点では国内の取り扱いを確認できていなかった。
+  buy:
+  - name: プリンストンダイレクトモール(楽天市場)
+    url: https://item.rakuten.co.jp/princeton/pstpu4evc/
+    merchant: rakuten
+    price: 22,000円(掲載時点)
+    giteki: 対象外
+  source:
+    title: プリンストンダイレクトモール 商品ページ(PST-PU4EVC)
+    url: https://item.rakuten.co.jp/princeton/pstpu4evc/
 giteki:
   status: 対象外
   number: []
@@ -47,13 +60,13 @@ alternatives:
     image: "https://thumbnail.image.rakuten.co.jp/@0_mall/shimecpfp/cabinet/54249.jpg"
 faq:
 - q: ExtendViewはいくらですか
-  a: Satechi公式で119.99ドルです。ドイツでの希望小売価格は119.99ユーロと報じられています（掲載時点）。
+  a: Satechi公式で119.99ドルです。ドイツでの希望小売価格は119.99ユーロと報じられています。国内の楽天ストアの掲載価格は22,000円です（掲載時点）。
 - q: ドライバは必要ですか
   a: 不要と説明されています。多くのMac向け2画面アダプターが使うDisplayLinkではなく、USB4のディスプレイ出力をそのまま使う方式です。
 - q: どのMacで2画面を使えますか
   a: 公式ページは、M3/M4/M5/M6のMacとUSB4対応のWindows機で2画面の拡張表示ができるとしています。M1/M2の無印モデルとiPadOSでは、拡張表示は1画面のみです。
 - q: 日本で買えますか
-  a: 掲載時点で、日本向けの販売や価格は確認できていません。
+  a: 国内ではプリンストンが楽天市場の「プリンストンダイレクトモール」で取り扱い、掲載価格は22,000円です(掲載時点)。公開時点では国内の取り扱いを確認できていませんでした。
 ---
 
 Satechiが、USB4接続で4K/60Hzのモニター2台をつなげる小型ハブ「ExtendView USB4 Dual HDMI Multiport Adapter」を発売した。価格は米国のSatechi公式で119.99ドル。ドイツでの希望小売価格は119.99ユーロと報じられている（2026年11月3日時点）。

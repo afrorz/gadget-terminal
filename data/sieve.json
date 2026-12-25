@@ -1,5 +1,5 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "hits": [
   {
    "file": "2026-08-16-mele-quieter-hd.md",
@@ -14,10 +14,10 @@
     },
     {
      "kind": "楽天",
-     "shop": "デバイスコレクト",
-     "price": 143817,
+     "shop": "cocohi-nata",
+     "price": 107971,
      "name": "HiMeLE Quieter4C N150 ファンレスミニPC OS搭載（最大3.6GHz 4コア/4スレッド） 16GB DDR4 512GB デスクトップP",
-     "url": "https://item.rakuten.co.jp/devicecollect/s-b0f3jhtwgs-20261106/"
+     "url": "https://item.rakuten.co.jp/cocohi-nata/4ppetdkkmw2tfp5sd5sjmst7hi/"
     },
     {
      "kind": "楽天",
@@ -27,7 +27,7 @@
      "url": "https://item.rakuten.co.jp/devicecollect/s-b0f3jfrzz2-20261004/"
     }
    ],
-   "sig": "de6055cdd84c"
+   "sig": "33609b0bf033"
   },
   {
    "file": "2026-08-17-qiqik-ai-bone-conduction-earphone.md",
@@ -35,10 +35,10 @@
    "reasons": [
     {
      "kind": "楽天",
-     "shop": "ジャパンセレクト楽天市場店",
-     "price": 8260,
-     "name": "[翌日達] オープンイヤー イヤホン bluetooth ワイヤレスイヤホン AIノイズキャンセリング 長時間装着 疲れない スポーツ ランニング イヤホン ス",
-     "url": "https://item.rakuten.co.jp/japan-beauty/soundreasonsu7/"
+     "shop": "ALASショップ",
+     "price": 4500,
+     "name": "2025最新型&AI同時通訳 イヤホン Bluetooth ワイヤレスイヤホン イヤホン 骨伝導 AI翻訳機能付き 同時通訳 Bluetooth5.4 耳掛け ",
+     "url": "https://item.rakuten.co.jp/alascorp/yx-279/"
     },
     {
      "kind": "楽天",
@@ -49,10 +49,10 @@
     },
     {
      "kind": "楽天",
-     "shop": "ALASショップ",
-     "price": 4500,
-     "name": "2025最新型&AI同時通訳 イヤホン Bluetooth ワイヤレスイヤホン イヤホン 骨伝導 AI翻訳機能付き 同時通訳 Bluetooth5.4 耳掛け ",
-     "url": "https://item.rakuten.co.jp/alascorp/yx-279/"
+     "shop": "ジャパンセレクト楽天市場店",
+     "price": 8260,
+     "name": "[翌日達] オープンイヤー イヤホン bluetooth ワイヤレスイヤホン AIノイズキャンセリング 長時間装着 疲れない スポーツ ランニング イヤホン ス",
+     "url": "https://item.rakuten.co.jp/japan-beauty/soundreasonsu7/"
     }
    ],
    "sig": "15f946900484"
@@ -64,7 +64,7 @@
     {
      "kind": "楽天",
      "shop": "サンティチュール",
-     "price": 8272,
+     "price": 6859,
      "name": "【送料無料】HDMI to USB-C 変換ケーブル 2.5m 4K@60Hz 60W給電対応 Studio Display対応、Xbox PS5 Steam ",
      "url": "https://item.rakuten.co.jp/scintitur/b0cjc913g4/"
     },
@@ -142,32 +142,46 @@
    "sig": "e0f2ca789cc5"
   },
   {
+   "file": "2026-09-22-creality-sparkx-i8-indiegogo.md",
+   "keyword": "Creality Sparkx i8",
+   "reasons": [
+    {
+     "kind": "技適",
+     "model": "SPARKX i8",
+     "holder": "Shenzhen Creality 3D Technology Co., Ltd.",
+     "date": "2026-11-30",
+     "number": "211-261109"
+    }
+   ],
+   "sig": "c52e3a9be30a"
+  },
+  {
    "file": "2026-09-22-vivo-watch-6-titanium.md",
    "keyword": "vivo Watch 6",
    "reasons": [
     {
      "kind": "楽天",
-     "shop": "mamaMedic 楽天市場店",
-     "price": 1090,
-     "name": "用 I9Plus/II/X-S10/III/X-T30/inspire3/iPlay60/R50/R8/R100/SC-54G/sense11/Series10",
-     "url": "https://item.rakuten.co.jp/mamamedic/b0hvkv6ywq-l11/"
-    },
-    {
-     "kind": "楽天",
-     "shop": "DIOマート",
-     "price": 1220,
-     "name": "ガラス 2枚/3枚 F53E/F-53E/G64y/iPhone13/iPhone13pro/KY-41C/M09/FCG04/F-52G/SC-54G/Ser",
-     "url": "https://item.rakuten.co.jp/diomart/b0hvl2szr8/"
+     "shop": "迅熟堂",
+     "price": 1040,
+     "name": "A605SH/bip6/G64y/Sense5G/sense9/sense10/sense11/Series11/SH-51E/SH-51G/SH-52E/SH",
+     "url": "https://item.rakuten.co.jp/zinzyukudou/b0hvl2szr8/"
     },
     {
      "kind": "楽天",
      "shop": "goodsgarden",
-     "price": 1060,
+     "price": 1010,
      "name": "wnunbg 2枚セット/3枚セット/5枚セット a9III/Alpha2/F-51G/Go4/Go3/Go2/Go/ILCE-6700/redmiwatch5",
      "url": "https://item.rakuten.co.jp/goodsgarden/b0hvl2szr8-l3/"
+    },
+    {
+     "kind": "楽天",
+     "shop": "mamaMedic 楽天市場店",
+     "price": 1090,
+     "name": "用 I9Plus/II/X-S10/III/X-T30/iPlay60/R50/R8/R100/SC-54G/sense11/Series10/SH-51D/S",
+     "url": "https://item.rakuten.co.jp/mamamedic/b0hvkv6ywq-l11/"
     }
    ],
-   "sig": "7c875ff28ced"
+   "sig": "0d43d1f931ae"
   },
   {
    "file": "2026-09-25-yunzii-if75-tft-keyboard.md",
@@ -176,21 +190,21 @@
     {
      "kind": "楽天",
      "shop": "みやらび",
-     "price": 15171,
+     "price": 19599,
      "name": "YUNZII IF75 QMK VIA ワイヤレスメカニカルキーボード (ホワイト, キャンディスイッチ)",
      "url": "https://item.rakuten.co.jp/miyarabi10513/gr-e94gnqh04x/"
     },
     {
      "kind": "楽天",
      "shop": "りあんの通販",
-     "price": 15068,
+     "price": 19422,
      "name": "YUNZII IF75 QMK VIA ワイヤレスメカニカルキーボード (ホワイト, キャンディスイッチ)",
      "url": "https://item.rakuten.co.jp/lien0605/gr-e94gnqh04x/"
     },
     {
      "kind": "楽天",
      "shop": "Serene Beauty 楽天市場店",
-     "price": 15058,
+     "price": 19412,
      "name": "YUNZII IF75 QMK VIA ワイヤレスメカニカルキーボード (ホワイト, キャンディスイッチ)",
      "url": "https://item.rakuten.co.jp/serenebeauty1/gr-e94gnqh04x/"
     }
@@ -226,27 +240,6 @@
    "sig": "6a00fb96f0a1"
   },
   {
-   "file": "2026-10-09-asus-proart-gr1x-rtx-spark.md",
-   "keyword": "ProArt GR1X",
-   "reasons": [
-    {
-     "kind": "楽天",
-     "shop": "ECJOY!楽天市場店",
-     "price": 1362199,
-     "name": "ASUS エイスース ProArt GR1X GR1X-VG0043AN",
-     "url": "https://item.rakuten.co.jp/ecjoy/22414562/"
-    },
-    {
-     "kind": "楽天",
-     "shop": "ECJOY!楽天市場店",
-     "price": 1251199,
-     "name": "ASUS エイスース ProArt GR1X GR1X-VG0042AN",
-     "url": "https://item.rakuten.co.jp/ecjoy/22414561/"
-    }
-   ],
-   "sig": "e92821c1281c"
-  },
-  {
    "file": "2026-10-16-amazon-bee-frontier-eclipse.md",
    "keyword": "Amazon Bee",
    "reasons": [
@@ -275,35 +268,21 @@
    "sig": "7c6b2aa51010"
   },
   {
-   "file": "2026-10-28-samsung-galaxy-buds-on-clip-earbuds.md",
-   "keyword": "Galaxy Buds On",
-   "reasons": [
-    {
-     "kind": "楽天",
-     "shop": "JYX公式楽天市場店",
-     "price": 4580,
-     "name": "【15％OFFクーポンあり】JYX Samsung/Galaxy専用 ワイヤレス充電器 15W 充電スタンド 急速充電 折りたたみ 充電器 軽量 持ち運び便利 ",
-     "url": "https://item.rakuten.co.jp/jyx-store/jyx-f16a/"
-    }
-   ],
-   "sig": "91613cb93f9f"
-  },
-  {
    "file": "2026-10-29-huawei-freeclip-2-dual-color.md",
    "keyword": "FreeClip 2",
    "reasons": [
     {
      "kind": "楽天",
      "shop": "HUAWEI 公式楽天市場店",
-     "price": 24800,
-     "name": "【公式 大感謝祭特別クーポン】楽天1位 ワイヤレスイヤホン HUAWEI FreeClip 2 フリークリップツー オープンイヤー 2026最新Bluetoot",
+     "price": 22320,
+     "name": "【公式 楽天1位】 ワイヤレスイヤホン HUAWEI FreeClip 2 フリークリップツー オープンイヤー 2026最新Bluetooth 6.0 適応型リ",
      "url": "https://item.rakuten.co.jp/huawei-official/55037246copy/"
     },
     {
      "kind": "楽天",
      "shop": "HUAWEI 公式楽天市場店",
-     "price": 24800,
-     "name": "【公式 大感謝祭特別クーポン】MIYAVIさん着用 HUAWEI FreeClip 2 S ワイヤレスイヤホン Bluetooth イヤーカフ型 38時間再生 ",
+     "price": 22320,
+     "name": "【公式 楽天1位】MIYAVIさん着用 HUAWEI FreeClip 2 S ワイヤレスイヤホン Bluetooth イヤーカフ型 38時間再生 左右自動認識",
      "url": "https://item.rakuten.co.jp/huawei-official/55037246/"
     },
     {
@@ -322,10 +301,17 @@
    "reasons": [
     {
      "kind": "楽天",
-     "shop": "Apple専門店 キットカット",
+     "shop": "プリンストンダイレクトモール",
      "price": 22000,
-     "name": "【予約】Satechi サテチ ExtendView USB4 デュアルHDMI 8ポート USB-Cハブ 4K/60Hz 最大140W PD対応 スペースブラ",
-     "url": "https://item.rakuten.co.jp/kitcut/kc-0100040192/"
+     "name": "Satechi ExtendView USB4 Dual HDMI Multiport Adapter エクステンドビュー USB4 デュアルHDMI マルチポ",
+     "url": "https://item.rakuten.co.jp/princeton/pstpu4evc/"
+    },
+    {
+     "kind": "楽天",
+     "shop": "Premium Selection 楽天市場店",
+     "price": 22000,
+     "name": "Satechi ExtendView USB4 デュアルHDMI マルチポートアダプター 8ポート USB4対応 PD対応 スペースブラック # PST-PU4",
+     "url": "https://item.rakuten.co.jp/kitcut-ps/548244/"
     },
     {
      "kind": "楽天",
@@ -333,16 +319,23 @@
      "price": 22000,
      "name": "Satechi サテチ ExtendView USB4 デュアルHDMI マルチポートアダプター 8ポート USB4対応 スペースブラック PST-PU4EVC",
      "url": "https://item.rakuten.co.jp/murauchi-dvd/4988481914961/"
-    },
-    {
-     "kind": "楽天",
-     "shop": "ムラウチ",
-     "price": 22000,
-     "name": "Satechi サテチ ExtendView USB4 デュアルHDMI マルチポートアダプター 8ポート USB4対応 スペースブラック PST-PU4EVC",
-     "url": "https://item.rakuten.co.jp/murauchi-denki/4988481914961/"
     }
    ],
-   "sig": "dd54c1c798ea"
+   "sig": "3d38c5ea64ea"
+  },
+  {
+   "file": "2026-11-04-bambu-lab-h3c-nine-tool-changer.md",
+   "keyword": "Bambu Lab H3C",
+   "reasons": [
+    {
+     "kind": "楽天",
+     "shop": "楽天Kobo電子書籍ストア",
+     "price": 1616,
+     "name": "The Bambu Lab H Series (H2C, H2D, H2S and H3C) Handbook 2027 An Unofficial Guide",
+     "url": "https://item.rakuten.co.jp/rakutenkobo-ebooks/1087c8491f2830f69c50d979c0e12d88/"
+    }
+   ],
+   "sig": "bce4a0890e37"
   },
   {
    "file": "2026-11-06-beelink-me-pro-modular-nas.md",
@@ -364,13 +357,13 @@
     },
     {
      "kind": "楽天",
-     "shop": "フローイングgt",
-     "price": 60182,
-     "name": "Beelink Mini S12 Pro Mini PC Intel Alder Lake-N100 12GB LPDDR5 512GB M.2 SSD Win",
-     "url": "https://item.rakuten.co.jp/flowing2/n7kvkfozizdedsecphvauqyuh4/"
+     "shop": "Happy Hour 1414",
+     "price": 66062,
+     "name": "Beelink SER3 3500U Mini PC AMD Ryzen 5 3500U 4 コア 8 スレッド 最大 3.7GHz 16GB DDR4 500",
+     "url": "https://item.rakuten.co.jp/happyhour1414/gr-e9rrgpj54f/"
     }
    ],
-   "sig": "e6747814df99"
+   "sig": "7ae040791a95"
   },
   {
    "file": "2026-11-09-aina-ring-oled-joystick-ai-ring.md",
@@ -385,17 +378,17 @@
     },
     {
      "kind": "楽天",
-     "shop": "ぐるぐる王国FS 楽天市場店",
-     "price": 1949,
-     "name": "Kama Aina ＋ Hochzeitskapelle / Wayfaring Suite [CD]",
-     "url": "https://item.rakuten.co.jp/mifsoft/fete-4/"
-    },
-    {
-     "kind": "楽天",
      "shop": "楽天ブックス",
      "price": 1963,
      "name": "Wayfaring Suite [ Kama Aina + Hochzeitskapelle ]",
      "url": "https://item.rakuten.co.jp/book/16055212/"
+    },
+    {
+     "kind": "楽天",
+     "shop": "ぐるぐる王国FS 楽天市場店",
+     "price": 1949,
+     "name": "Kama Aina ＋ Hochzeitskapelle / Wayfaring Suite [CD]",
+     "url": "https://item.rakuten.co.jp/mifsoft/fete-4/"
     }
    ],
    "sig": "9900fb840584"
@@ -428,7 +421,7 @@
     {
      "kind": "楽天",
      "shop": "Glomarket",
-     "price": 40113,
+     "price": 41421,
      "name": "Gator Frameworks Adjustable T-Stand Folding Workstation or Keyboard Stand, Weigh",
      "url": "https://item.rakuten.co.jp/glomarket/11618723/"
     },
@@ -448,6 +441,13 @@
    "reasons": [
     {
      "kind": "楽天",
+     "shop": "プリンストンダイレクトモール",
+     "price": 6220,
+     "name": "Satechi FindAll(TM) Card Find My 対応 カード 全3色 PST-LFAWCシリーズ サテチ カードサイズ 探す 忘れ物防止 紛失",
+     "url": "https://item.rakuten.co.jp/princeton/pstlfawc/"
+    },
+    {
+     "kind": "楽天",
      "shop": "Premium Selection 楽天市場店",
      "price": 6220,
      "name": "紛失防止タグ スマートタグ 忘れ物防止タグ カード型 財布 薄型 Apple iPhone 探す対応 ワイヤレス充電 充電式 1回の充電で最大16ヶ月 Sate",
@@ -455,25 +455,25 @@
     },
     {
      "kind": "楽天",
-     "shop": "プリンストンダイレクトモール",
-     "price": 6220,
-     "name": "[5%OFFクーポン 25日朝まで]Satechi FindAll(TM) Card Find My 対応 カード 全3色 PST-LFAWCシリーズ サテチ ",
-     "url": "https://item.rakuten.co.jp/princeton/pstlfawc/"
-    },
-    {
-     "kind": "楽天",
-     "shop": "ムラウチ",
-     "price": 9440,
-     "name": "Satechi サテチ FindAll マグネティックウォレットスタンド MagSafe対応 Apple探す対応 ブラック PST-LFMWSK",
-     "url": "https://item.rakuten.co.jp/murauchi-denki/4988481914978/"
+     "shop": "エムスタ",
+     "price": 7180,
+     "name": "Satechi サテチ ヴィーガンレザー FindAll ラゲージタグ デザートローズ PST-LFALTR",
+     "url": "https://item.rakuten.co.jp/murauchi-dvd/4988481896625/"
     }
    ],
-   "sig": "80f835621563"
+   "sig": "f8ee7dbe44eb"
   },
   {
    "file": "2026-11-23-teenage-engineering-ep-bc-1-cd-player.md",
    "keyword": "EP/BC-1",
    "reasons": [
+    {
+     "kind": "楽天",
+     "shop": "Rock oN Line 楽天市場店",
+     "price": 52800,
+     "name": "Teenage Engineering EP/BC-1 professional CD player",
+     "url": "https://item.rakuten.co.jp/rockonline/113349/"
+    },
     {
      "kind": "楽天",
      "shop": "島村楽器",
@@ -487,16 +487,9 @@
      "price": 53333,
      "name": "(お取り寄せ) Teenage Engineering EP/BC-1 professional CD player【TE036AS030】 ポータブルCDプレ",
      "url": "https://item.rakuten.co.jp/e-earphone/4533940379975/"
-    },
-    {
-     "kind": "楽天",
-     "shop": "ワタナベ楽器 楽天SHOP",
-     "price": 52800,
-     "name": "Teenage Engineering ティーンエイジ エンジニアリング EP/BC-1 professional CD player CDプレイヤー",
-     "url": "https://item.rakuten.co.jp/gakkiwatanabe/a185093/"
     }
    ],
-   "sig": "d0a3a9983474"
+   "sig": "1f309725dc19"
   },
   {
    "file": "2026-12-01-lit-keyring-camera-kickstarter.md",
