@@ -57,6 +57,14 @@ alternatives:
   url: https://item.rakuten.co.jp/tplinkdirect/8885020625103/
   merchant: rakuten
   image: "https://thumbnail.image.rakuten.co.jp/@0_mall/tplinkdirect/cabinet/06321509/tapo-c4kit.jpg"
+modified: 2026-12-26
+videos_after:
+  - id: SAwjR_09LA8
+    title: "Glascam: Turn Your Window Into a SECURITY CAMERA!"
+    channel: "GregglesTV"
+    published: 2026-11-23
+    added: 2026-12-26
+    note: "Glascam を窓用セキュリティカメラとして紹介する動画（英語）"
 ---
 
 **Glascam Solar Window Camera** は、米ロサンゼルスのGlascamがKickstarterで募集している、窓の内側に貼って使う防犯カメラだ。クラウドファンディングの案件なので、**まだ製品ではなく、出資は購入ではない**。納期の遅れや仕様の変更はありうる。
