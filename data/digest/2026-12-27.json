@@ -1,0 +1,709 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T06:02:37.459288+09:00",
+  "stats": {
+    "fetched": 761,
+    "unique": 720,
+    "new": 225,
+    "clusters": 218,
+    "selected": 30
+  },
+  "items": [
+    {
+      "title": "Makuake｜キャンプに必携！超軽量エアポンプ＆ランタン｜OUTZAC BEAM PUMP｜Makuake（マクアケ）",
+      "url": "https://www.makuake.com/project/outzac-beam-pump/",
+      "summary": "OUTZAC BEAM PUMPは、スリーピングパッドの空気入れ・空気抜きと、暗闇を照らす機能を1本に集約した多機能ギア。わずか78gの軽量ボディながら、最大5kPa・風量300L/minのパワフルな送風性能を備え、キャンプの準備から片付けまでしっかりサポート。直径38mm・高さ90mmのコンパクトな円柱形で、持ち運びも簡単。さらに、ランタンシェードを付け替えれば、光の雰囲気やデザインも自由にアレ",
+      "image": "https://static.makuake.com/upload/project/55057/main_55057.png?version=1797417498&amp;width=690&amp;height=388",
+      "published": "2027-01-04T00:00:00+00:00",
+      "source_id": "makuake",
+      "source": "Makuake",
+      "category": "weird",
+      "tier": 1,
+      "kind": "crowdfunding",
+      "id": "87944f06326b0e87",
+      "canonical": "https://www.makuake.com/project/outzac-beam-pump",
+      "score": 22,
+      "reasons": [
+        "+6 makuake",
+        "+2 軽量",
+        "+8 クラファン発",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "title": "FEARLESS: Advanced 108-LED Foldable Desk Lamp",
+      "url": "https://www.kickstarter.com/projects/1355251272/fearless-advanced-108-led-foldable-desk-lamp",
+      "summary": "108 LEDs, 5 lighting modes, 6 brightness levels, and a flexible foldable design. One lamp for every task. — Hardware / US / 目標 1,300 USD に対して 60%・支援者 10人 / 締切 2027-01-10（取得時点）",
+      "image": "https://i.kickstarter.com/assets/056/270/296/2c55a24a745bf5d211d4a0a7d45938ef_original.png?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1797927666&width=560&sig=7pcmROpcfCqrspDcfCZj4AlI18e37wZDA5VnMCEnZyw%3D",
+      "published": "2026-12-26T11:29:00+00:00",
+      "source_id": "kickstarter_json",
+      "source": "Kickstarter",
+      "category": "weird",
+      "tier": 1,
+      "kind": "crowdfunding",
+      "id": "bf4dbe7ee461e727",
+      "canonical": "https://www.kickstarter.com/projects/1355251272/fearless-advanced-108-led-foldable-desk-lamp",
+      "score": 17,
+      "reasons": [
+        "+3 foldable",
+        "+8 クラファン発",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "da12c91de2eb0757",
+      "title": "涨价与供应短缺：Steam Deck 2026 年销量预计仅 27 万台，同比下降约 76%",
+      "url": "https://www.ithome.com/1/047/981.htm",
+      "canonical": "https://www.ithome.com/1/047/981.htm",
+      "summary": "IT之家 12 月 26 日消息，据 Wccftech 今日报道，Valve 旗下掌机 Steam Deck 2026 年销量大幅下滑，全年预计仅售出约 27 万台，较上一年下降约 76%。 Boiling Steam 最新统计数据显示，内存和存储成本上涨导致产品涨价，加上此前出现的供应短缺问题，共同影响了这款掌上游戏 PC 的销售表现。 Boiling Steam 根据 Steam 平台每周销量排名进行估算，Valve 2025 年售出的 Steam Deck 约为 90 万至 140 万台，中位数约为 113 万台；2026 年销量则降至 20 万至 34 万台，中位数约为 27 万台。按照两年销量中位数计算，Steam Deck 2026 年销量同比下降约 76.1%。 Boiling Steam 指出，Steam Deck 在 2026 年上半年曾经历较强需求，但随后受到供应短缺影",
+      "published": "2026-12-26T13:54:31+00:00",
+      "source_id": "ithome_cn",
+      "source": "IT之家（中国）",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 17,
+      "reasons": [
+        "+3 steam deck",
+        "+3 tier1",
+        "+3 fresh",
+        "+8 3媒体が報道"
+      ],
+      "also_covered_by": [
+        "Notebookcheck (Smartphone)",
+        "Wccftech"
+      ],
+      "related_urls": [
+        "https://wccftech.com/price-hikes-cause-steam-deck-sales-to-plummet-by-75/",
+        "https://www.notebookcheck.net/Steam-Deck-sales-reportedly-plunge-76-in-2026-with-an-estimated-270-000-units-sold-after-a-steep-price-hike.1488845.0.html"
+      ]
+    },
+    {
+      "id": "db709861d50a0a3b",
+      "title": "New budget Android 17 smartphone with 6.56-inch 90 Hz display and 2 TB microSD support unveiled",
+      "url": "https://www.notebookcheck.net/New-budget-Android-17-smartphone-with-6-56-inch-90-Hz-display-and-2-TB-microSD-support-unveiled.1488667.0.html",
+      "canonical": "https://www.notebookcheck.net/New-budget-Android-17-smartphone-with-6-56-inch-90-Hz-display-and-2-TB-microSD-support-unveiled.1488667.0.html",
+      "summary": "Blackview has introduced the Wave 5C, a budget Android 17 smartphone that comes with wireless earbuds. The phone is available for pre-order in Spain and features a 90 Hz display, a 5,000 mAh battery and microSD support.",
+      "published": "2026-12-26T09:22:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 15,
+      "reasons": [
+        "+4 unveil",
+        "+4 pre-order",
+        "+3 earbuds",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "e6afd93557409062",
+      "title": "New Game Boy cartridge that turns retro handheld into MP3 music player hits Kickstarter",
+      "url": "https://www.tomshardware.com/video-games/retro-gaming/new-game-boy-cartridge-that-turns-retro-handheld-into-mp3-music-player-hits-kickstarter-usd99-anyway-packs-a-3-5-mm-jack-microsd-slot-album-art-display-and-beat-matching-mini-game",
+      "canonical": "https://www.tomshardware.com/video-games/retro-gaming/new-game-boy-cartridge-that-turns-retro-handheld-into-mp3-music-player-hits-kickstarter-usd99-anyway-packs-a-3-5-mm-jack-microsd-slot-album-art-display-and-beat-matching-mini-game",
+      "summary": "This cartridge lets you load up your music library into a microSD card to play your favorite tunes on the retro handheld.",
+      "published": "2026-12-26T12:40:00+00:00",
+      "source_id": "tomshardware",
+      "source": "Tom's Hardware",
+      "category": "pc",
+      "tier": 2,
+      "kind": "news",
+      "score": 14,
+      "reasons": [
+        "+6 kickstarter",
+        "+4 handheld",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "e27fd3df78c8fd2f",
+      "title": "Logitech G Pro X2 Rapid review: Surprisingly refined but still mainstream",
+      "url": "https://www.tomshardware.com/peripherals/gaming-keyboards/logitech-g-pro-x2-rapid-review",
+      "canonical": "https://www.tomshardware.com/peripherals/gaming-keyboards/logitech-g-pro-x2-rapid-review",
+      "summary": "Logitech's G Pro X2 Rapid keyboard features a solid build and a refined typing experience, as well as a built-in OLED screen for adjusting settings without G Hub and up to an 8,000 Hz polling rate. But it's still a mainstream keyboard, and it's on the pricey side.",
+      "published": "2026-12-26T17:00:00+00:00",
+      "source_id": "tomshardware",
+      "source": "Tom's Hardware",
+      "category": "pc",
+      "tier": 2,
+      "kind": "news",
+      "score": 14,
+      "reasons": [
+        "+4 review",
+        "+3 price",
+        "+3 keyboard",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "246384e1d94fddb7",
+      "title": "Apple reportedly plans to launch its first smart glasses, camera-equipped AirPods in 2027",
+      "url": "https://www.gizmochina.com/2026/12/26/apple-expected-to-launch-18-new-products-in-2027-including-smart-glasses-camera-equipped-airpods-and-iphone-20-pro/",
+      "canonical": "https://www.gizmochina.com/2026/12/26/apple-expected-to-launch-18-new-products-in-2027-including-smart-glasses-camera-equipped-airpods-and-iphone-20-pro",
+      "summary": "Two of the most closely watched projects are Apple’s first smart glasses and camera-equipped AirPods. The glasses are described as iPhone-connected devices with cameras, microphones, and speakers, supporting Siri, calls, messages, music, and Visual Intelligence features. The post Apple reportedly plans to launch its first smart glasses, camera-equipped AirPods in 2027 appeared first on Gizmochina ",
+      "published": "2026-12-26T02:28:14+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 13,
+      "reasons": [
+        "+3 launch",
+        "+4 smart glasses",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "7302a752412cb180",
+      "title": "The Honor Tablet X10 Note is going on sale before the year ends",
+      "url": "https://www.gsmarena.com/the_honor_tablet_x10_note_is_going_on_sale_before_the_year_ends-news-76063.php",
+      "canonical": "https://www.gsmarena.com/the_honor_tablet_x10_note_is_going_on_sale_before_the_year_ends-news-76063.php",
+      "summary": "Honor has been teasing the Tablet X10 Note for a couple of weeks now, and today pre-orders have opened in China ahead of a December 30 first sale. Pricing starts at CNY1,899 (about $284) for the 6GB of RAM and 128GB of storage version, rising to CNY2,099 ($314) for 6/256GB, CNY2,399 ($359) for 8/256GB, and CNY2,799 ($419) for 8/512GB. In some regions, a government subsidy brings the starting price",
+      "published": "2026-12-26T05:02:01+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 13,
+      "reasons": [
+        "+3 price",
+        "+4 pre-order",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "a034077a5e0c844f",
+      "title": "Retroid Announces New Pocket Flip 3 Handheld Specs, Pricing & Release Date",
+      "url": "https://retrododo.com/retroid-announces-new-pocket-flip-3-handheld-specs-pricing-release-date/",
+      "canonical": "https://retrododo.com/retroid-announces-new-pocket-flip-3-handheld-specs-pricing-release-date",
+      "summary": "I ll be honest, I was surprised to see Retroid announce this device so swiftly after their Pocket Duo started landing in customers hands, not because I think Duo fans would have wanted this but because I believe it s a device that will likely not sell",
+      "published": "2026-12-26T14:38:21+00:00",
+      "source_id": "retrododo",
+      "source": "Retro Dodo",
+      "category": "weird",
+      "tier": 3,
+      "kind": "news",
+      "score": 13,
+      "reasons": [
+        "+3 release date",
+        "+3 specs",
+        "+4 handheld",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "c6889c97e959713b",
+      "title": "Samsung Galaxy A58 bags one more certification",
+      "url": "https://www.gsmarena.com/samsung_galaxy_a58_miit_certification-news-76072.php",
+      "canonical": "https://www.gsmarena.com/samsung_galaxy_a58_miit_certification-news-76072.php",
+      "summary": "Samsung unveiled the Galaxy A57 in March, and we expect the brand to announce the Galaxy A58 around the same time next year. We still don't have its launch date, but development is progressing, as the Galaxy A58 has secured another certification, bringing it a step closer to launch. The Samsung Galaxy A58, bearing model code SM-A5860, has been certified by China's MIIT. Its listing confirms 5G con",
+      "published": "2026-12-26T17:02:01+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 13,
+      "reasons": [
+        "+4 unveil",
+        "+3 launch",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "3ab68fdaf5b7a2d0",
+      "title": "Flipper One pocket-sized Linux multi-tool, Framework’s wireless keyboard, and GPD Win Mini Ultra specs: Liliputing News Roundup",
+      "url": "https://liliputing.com/flipper-one-pocket-sized-linux-multi-tool-frameworks-wireless-keyboard-and-gpd-win-mini-ultra-specs-liliputing-news-roundup/",
+      "canonical": "https://liliputing.com/flipper-one-pocket-sized-linux-multi-tool-frameworks-wireless-keyboard-and-gpd-win-mini-ultra-specs-liliputing-news-roundup",
+      "summary": "The crowdfunding campaign for the Flipper One pocket-sized Linux computer and networking tool is now live. With pledge levels starting at $399, it costs more than twice as much as the Flipper Zero, but does a whole lot more [plus 5 more news items in this roundup] The post Flipper One pocket-sized Linux multi-tool, Framework&#8217;s wireless keyboard, and GPD Win Mini Ultra specs: Liliputing News ",
+      "published": "2026-11-17T22:49:30+00:00",
+      "source_id": "liliputing",
+      "source": "Liliputing",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 12,
+      "reasons": [
+        "+6 crowdfunding",
+        "+2 campaign",
+        "+3 specs",
+        "+3 keyboard",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": [
+        "https://liliputing.com/gpd-win-mini-ultra-e-ink-spectra-6-and-reactos-liliputing-news-roundup/"
+      ]
+    },
+    {
+      "id": "a59a2b3070a47454",
+      "title": "Asus lists ROG G1000 Edition 20 gaming PC with Ryzen 9 9950X3D2, RTX 5090 & holographic fans",
+      "url": "https://www.gizmochina.com/2026/12/26/asus-lists-rog-g1000-edition-20-gaming-pc-with-ryzen-9/",
+      "canonical": "https://www.gizmochina.com/2026/12/26/asus-lists-rog-g1000-edition-20-gaming-pc-with-ryzen-9",
+      "summary": "Asus has officially listed the ROG G1000 Edition 20 2026 (GM1000), a special-edition gaming desktop marking the 20th anniversary of its Republic of Gamers brand. The original ROG G1000 debuted at CES 2026, while the anniversary model made its first appearance at Computex in June. The desktop is priced at €14,999 in Germany, £9,999.99 in [&#8230;] The post Asus lists ROG G1000 Edition 20 gaming PC ",
+      "published": "2026-12-26T02:35:52+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 12,
+      "reasons": [
+        "+3 official",
+        "+3 price",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "a4e095bbeed6b451",
+      "title": "Tensor G6 vs Snapdragon 8 Elite Extreme Gen 6: Benchmark scores, spec sheet, and more",
+      "url": "https://www.gizmochina.com/2026/12/26/tensor-g6-vs-snapdragon-8-elite-extreme-gen-6-benchmark-score-spec-sheet-and-more/",
+      "canonical": "https://www.gizmochina.com/2026/12/26/tensor-g6-vs-snapdragon-8-elite-extreme-gen-6-benchmark-score-spec-sheet-and-more",
+      "summary": "Qualcomm chips have long dominated Tensor chips in raw performance. This year, though, Google has packed the Tensor G6 with significant upgrades to its CPU, ISP capabilities, and AI compute power. Qualcomm followed up in September with its Snapdragon 8 Elite Extreme Gen 6, reaching a record 5 GHz peak CPU speed — a first for a [&#8230;] The post Tensor G6 vs Snapdragon 8 Elite Extreme Gen 6: Bench",
+      "published": "2026-12-26T11:28:29+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 12,
+      "reasons": [
+        "+4 benchmark",
+        "+2 snapdragon",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "637a49879ecc0a65",
+      "title": "Japanese brand launches powerful 15.6-inch AMD-powered gaming laptop with RTX 5060 and 144 Hz display",
+      "url": "https://www.notebookcheck.net/Japanese-brand-launches-powerful-15-6-inch-AMD-powered-gaming-laptop-with-RTX-5060-and-144-Hz-display.1487913.0.html",
+      "canonical": "https://www.notebookcheck.net/Japanese-brand-launches-powerful-15-6-inch-AMD-powered-gaming-laptop-with-RTX-5060-and-144-Hz-display.1487913.0.html",
+      "summary": "Unitcom has released an AMD-powered configuration of its iiyama Level Infinity gaming laptop in Japan. The 15.6-inch laptop features a Ryzen AI 7 450 processor, a GeForce RTX 5060 Laptop GPU, a 144 Hz display and a built-in folding stand.",
+      "published": "2026-12-25T23:16:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 11,
+      "reasons": [
+        "+3 launch",
+        "+4 japan",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "b046d7f2d46c0b6c",
+      "title": "3D printer running Doom 3 at 30 FPS is a different kind of 3DBenchy",
+      "url": "https://www.tomshardware.com/3d-printing/3d-printer-running-doom-3-at-30-fps-is-a-different-kind-of-3dbenchy-snapmakers-arm-mali-g52-gpu-powers-built-in-480-x-320-display-quake-iii-and-diablo-also-playable-via-usb-controller",
+      "canonical": "https://www.tomshardware.com/3d-printing/3d-printer-running-doom-3-at-30-fps-is-a-different-kind-of-3dbenchy-snapmakers-arm-mali-g52-gpu-powers-built-in-480-x-320-display-quake-iii-and-diablo-also-playable-via-usb-controller",
+      "summary": "Firmware developers have enabled a whole new level of 3D printer benchmarking after they shared the code to run classic PC games like Doom 3, Quake III, and Diablo with Hellfire on their 3D printer’s SoC and built-in screen.",
+      "published": "2026-12-26T11:00:00+00:00",
+      "source_id": "tomshardware",
+      "source": "Tom's Hardware",
+      "category": "pc",
+      "tier": 2,
+      "kind": "news",
+      "score": 11,
+      "reasons": [
+        "+4 benchmark",
+        "+3 3d printer",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "a0761b136db2862e",
+      "title": "Morpho UV desktop 3D printer review: Bigger, vibrant prints with less odor",
+      "url": "https://www.tomshardware.com/3d-printing/morpho-uv-desktop-3d-printer-review-bigger-vibrant-prints-with-less-odor",
+      "canonical": "https://www.tomshardware.com/3d-printing/morpho-uv-desktop-3d-printer-review-bigger-vibrant-prints-with-less-odor",
+      "summary": "Morpho enters the UV texture printing arena with a champion.",
+      "published": "2026-12-26T16:00:00+00:00",
+      "source_id": "tomshardware",
+      "source": "Tom's Hardware",
+      "category": "pc",
+      "tier": 2,
+      "kind": "news",
+      "score": 11,
+      "reasons": [
+        "+4 review",
+        "+3 3d printer",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "title": "Nagome: the voice-capture bracelet for your ideas",
+      "url": "https://www.kickstarter.com/projects/nagome/nagome-the-voice-capture-bracelet-for-your-ideas",
+      "summary": "Press to record. Find your thoughts as organised notes with European AI. Designed and developed in Belgium. — Wearables / BE / 目標 45,000 EUR に対して 417%・支援者 1250人 / 締切 2026-12-26（取得時点）",
+      "image": "https://i.kickstarter.com/assets/055/820/726/8b4b54515ef681a39d35aaf5738553b2_original.jpeg?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1794167064&width=560&sig=DKINV7KJZgihTonPRVQ7RzF8qLkdUZ5PAFDLgENoeqc%3D",
+      "published": "2026-11-09T15:46:26+00:00",
+      "source_id": "kickstarter_json",
+      "source": "Kickstarter",
+      "category": "weird",
+      "tier": 1,
+      "kind": "crowdfunding",
+      "id": "4ac9cb54fb2c1e8f",
+      "canonical": "https://www.kickstarter.com/projects/nagome/nagome-the-voice-capture-bracelet-for-your-ideas",
+      "score": 10,
+      "reasons": [
+        "+4 wearable",
+        "+8 クラファン発",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "title": "VIVIFoCAL S1: All-Sight Smart Adaptive Eyewear",
+      "url": "https://www.kickstarter.com/projects/vivifocal/vivifocal-s1-all-sight-smart-adaptive-eyewear",
+      "summary": "Adaptive Focus | Near-to-Far Clarity | Full-Lens Clarity | <0.1s Focus Shift | 8+ Hr | App Tuning | Custom Lenses | Magnetic Sunglasses — Wearables / HK / 目標 78,455 HKD に対して 4642%・支援者 1137人 / 締切 2027-01-01（取得時点）",
+      "image": "https://i.kickstarter.com/assets/056/307/330/05e5d7062a0a471d0b94c3e13a114a0a_original.png?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1798271717&width=560&sig=6cRwx1YLuELpqNEqBSEpMhHdyeLLbCgIYmqQj%2FH%2FHdw%3D",
+      "published": "2026-11-17T15:45:25+00:00",
+      "source_id": "kickstarter_json",
+      "source": "Kickstarter",
+      "category": "weird",
+      "tier": 1,
+      "kind": "crowdfunding",
+      "id": "ecf4645c347a6e07",
+      "canonical": "https://www.kickstarter.com/projects/vivifocal/vivifocal-s1-all-sight-smart-adaptive-eyewear",
+      "score": 10,
+      "reasons": [
+        "+4 wearable",
+        "+8 クラファン発",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "4a859d5f80924362",
+      "title": "A tiny dumb phone, Intel Arc G3 Play for cheap(er) handhelds, and what to consider before backing the Librem 5v2 Linux smartphone campaign: Liliputing News Roundup",
+      "url": "https://liliputing.com/a-tiny-dumb-phone-intel-arc-g3-play-for-cheaper-handhelds-and-what-to-consider-before-backing-the-librem-5v2-linux-smartphone-campaign-liliputing-news-roundup/",
+      "canonical": "https://liliputing.com/a-tiny-dumb-phone-intel-arc-g3-play-for-cheaper-handhelds-and-what-to-consider-before-backing-the-librem-5v2-linux-smartphone-campaign-liliputing-news-roundup",
+      "summary": "The Amoeba One mini keychain phone with 4G LTE, 4GB RAM, 32GB of storage, and a custom Android-based dumphone OS is crowdfunding now for $99 and up... but it's not expected to ship until October 2027 [plus 4 more news items in this roundup] The post A tiny dumb phone, Intel Arc G3 Play for cheap(er) handhelds, and what to consider before backing the Librem 5v2 Linux smartphone campaign: Liliputing",
+      "published": "2026-11-22T21:39:00+00:00",
+      "source_id": "liliputing",
+      "source": "Liliputing",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 10,
+      "reasons": [
+        "+6 crowdfunding",
+        "+2 campaign",
+        "+4 handheld",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "665cef221c41ffb0",
+      "title": "Intel and Meta Engineers Speed Up Older AMD CPUs on Linux",
+      "url": "https://www.techpowerup.com/356123/intel-and-meta-engineers-speed-up-older-amd-cpus-on-linux",
+      "canonical": "https://www.techpowerup.com/356123/intel-and-meta-engineers-speed-up-older-amd-cpus-on-linux",
+      "summary": "Something interesting just happened over in Linux town, as engineers at Meta and Intel teamed up to give AMD CPUs a small speedup on Linux. Meta's Kiryl Shutsemau wrote the Linux patch , while Intel's Dave Hansen was the one who suggested it. The patch was merged for Linux 7.5 on December 22, and all it does is delete 67 lines of code. The results are interesting too, as on a Zen 4 system, freeing",
+      "published": "2026-12-25T23:04:27+00:00",
+      "source_id": "techpowerup",
+      "source": "TechPowerUp",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 10,
+      "reasons": [
+        "+3 tier1",
+        "+3 fresh",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "Phoronix"
+      ],
+      "related_urls": [
+        "https://www.phoronix.com/news/Linux-7.5-Crypto"
+      ]
+    },
+    {
+      "id": "f9c25596f76dde7c",
+      "title": "Modder Gets Steam Running on Sony's PlayStation Portal",
+      "url": "https://www.techpowerup.com/356128/modder-gets-steam-running-on-sonys-playstation-portal",
+      "canonical": "https://www.techpowerup.com/356128/modder-gets-steam-running-on-sonys-playstation-portal",
+      "summary": "Sony built the PlayStation Portal to stream PlayStation games, but curiously, one modder is using theirs for Steam. A developer called scanf shared a photo of Steam being streamed to the $250 handheld on December 23. Two days later, they claimed root access on firmware 8.0.0, which is the latest version. The dev also showed Steam Link, Moonlight, and Chrome installed. The Portal runs Android under",
+      "published": "2026-12-26T01:12:32+00:00",
+      "source_id": "techpowerup",
+      "source": "TechPowerUp",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 10,
+      "reasons": [
+        "+4 handheld",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "acc4652a84eb85da",
+      "title": "iQOO's sub-flagship phone with 9,100mAh battery and 200MP camera leaked",
+      "url": "https://www.notebookcheck.net/iQOO-s-sub-flagship-phone-with-9-100mAh-battery-and-200MP-camera-leaked.1488541.0.html",
+      "canonical": "https://www.notebookcheck.net/iQOO-s-sub-flagship-phone-with-9-100mAh-battery-and-200MP-camera-leaked.1488541.0.html",
+      "summary": "The iQOO 16R has appeared in China Telecom's database ahead of its official debut. The listing reveals the phone's design and key specifications. It is expected to launch in China in January 2027.",
+      "published": "2026-12-26T01:40:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 10,
+      "reasons": [
+        "+3 launch",
+        "+3 official",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "4bb25e0d48d7f9a4",
+      "title": "iQOO 16R carrier listing confirms design, Dimensity 9500M chip, and 9,100mAh battery",
+      "url": "https://www.gizmochina.com/2026/12/26/iqoo-16r-china-telecom-listing-confirms-design-dimensity-9500m-chip-and-9100mah-battery/",
+      "canonical": "https://www.gizmochina.com/2026/12/26/iqoo-16r-china-telecom-listing-confirms-design-dimensity-9500m-chip-and-9100mah-battery",
+      "summary": "According to a post shared by a tipster on X, this 16R is a substantially different phone. It is powered by MediaTek’s Dimensity 9500M, a binned version of the flagship Dimensity 9500 that drops one GPU core. The post iQOO 16R carrier listing confirms design, Dimensity 9500M chip, and 9,100mAh battery appeared first on Gizmochina .",
+      "published": "2026-12-26T03:22:54+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 10,
+      "reasons": [
+        "+3 tier1",
+        "+3 fresh",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "GSMArena"
+      ],
+      "related_urls": [
+        "https://www.gsmarena.com/iqoo_16r_shows_up_in_a_carrier_listing_with_a_huge_battery-news-76067.php"
+      ]
+    },
+    {
+      "id": "003afed989ddb614",
+      "title": "STH Weekly Newsletters You Want to Subscribe in Q4 2026",
+      "url": "https://www.servethehome.com/sth-weekly-newsletters-you-want-to-subscribe-in-q4-2026/",
+      "canonical": "https://www.servethehome.com/sth-weekly-newsletters-you-want-to-subscribe-in-q4-2026",
+      "summary": "Subscribe to our newsletters to stay up to date on the latest reviews and coverage from STH and more delivered to your inbox The post STH Weekly Newsletters You Want to Subscribe in Q4 2026 appeared first on ServeTheHome .",
+      "published": "2026-12-26T04:17:51+00:00",
+      "source_id": "servethehome",
+      "source": "ServeTheHome",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 10,
+      "reasons": [
+        "+4 review",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "af234444efc39a50",
+      "title": "TCL Q10N 系列 SQD-Mini LED 电视发售：55~98 英寸 7999~31499 元",
+      "url": "https://www.ithome.com/1/047/961.htm",
+      "canonical": "https://www.ithome.com/1/047/961.htm",
+      "summary": "IT之家 12 月 26 日消息，TCL Q10N 及 Q10N Pro 系列 SQD-Mini LED 电视现已在京东上架，IT之家汇总价格如下： TCL Q10N 98 英寸：首发价 24999 元，叠加国补后 23499 元，叠加 500 元券后 22999 元 85 英寸：首发价 15999 元，叠加国补后 14499 元，叠加 500 元券后 13999 元 75 英寸：首发价 12999 元，叠加国补后 11499 元，叠加 500 元券后 10999 元 65 英寸：首发价 9999 元，叠加国补后 8499 元，叠加 500 元券后 7999 元 55 英寸：首发价 7999 元，叠加国补后 6799 元，叠加 500 元券后 6299 元 TCL Q10N Pro 98 英寸：首发价 31499 元，叠加国补后 29999 元，叠加 500 元券后 29499 元 85 ",
+      "published": "2026-12-26T10:45:05+00:00",
+      "source_id": "ithome_cn",
+      "source": "IT之家（中国）",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 10,
+      "reasons": [
+        "+3 tier1",
+        "+3 fresh",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "TechPowerUp"
+      ],
+      "related_urls": [
+        "https://www.techpowerup.com/356122/tcl-to-show-its-first-sqd-mini-led-monitor-in-january"
+      ]
+    },
+    {
+      "id": "e014d94e7bb2d4ce",
+      "title": "9-in-1 Blu-ray hub hits Kickstarter for $59, has a built-in phone charger — burns 100GB BDXL and 100-year M-Discs",
+      "url": "https://www.tomshardware.com/peripherals/docking-stations-hubs/9-in-1-blu-ray-hub-hits-kickstarter-for-usd59-has-a-built-in-phone-charger-burns-100gb-bdxl-and-100-year-m-discs",
+      "canonical": "https://www.tomshardware.com/peripherals/docking-stations-hubs/9-in-1-blu-ray-hub-hits-kickstarter-for-usd59-has-a-built-in-phone-charger-burns-100gb-bdxl-and-100-year-m-discs",
+      "summary": "This 9-in-1 hub will let you burn CDs, DVDs, and Blu-ray discs while charging your phone and transferring files to your device.",
+      "published": "2026-12-26T15:00:00+00:00",
+      "source_id": "tomshardware",
+      "source": "Tom's Hardware",
+      "category": "pc",
+      "tier": 2,
+      "kind": "news",
+      "score": 10,
+      "reasons": [
+        "+6 kickstarter",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "f8dd6ee2db5b8392",
+      "title": "Moore Threads Teases New Gaming GPU with 50x Ray Tracing Performance and 64 GB VRAM",
+      "url": "https://www.techpowerup.com/356135/moore-threads-teases-new-gaming-gpu-with-50x-ray-tracing-performance-and-64-gb-vram",
+      "canonical": "https://www.techpowerup.com/356135/moore-threads-teases-new-gaming-gpu-with-50x-ray-tracing-performance-and-64-gb-vram",
+      "summary": "Chinese GPU maker Moore Threads is set to unveil a new gaming graphics card at the MUSA Developer Conference (MDC 2026) in Beijing, scheduled for December 29-30. The new GPU is promised to deliver significant performance improvements in ray tracing, game rendering, AI performance, and overall VRAM capacity. According to the latest teaser from Moore Threads, the company's next desktop graphics card",
+      "published": "2026-12-26T18:03:37+00:00",
+      "source_id": "techpowerup",
+      "source": "TechPowerUp",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 10,
+      "reasons": [
+        "+4 unveil",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "1d2cea3e38eadaa2",
+      "title": "2026 Winners and Losers: Google",
+      "url": "https://www.gsmarena.com/2026_winners_and_losers_google-news-75904.php",
+      "canonical": "https://www.gsmarena.com/2026_winners_and_losers_google-news-75904.php",
+      "summary": "Damn, 2026 went by fast - is it really December? Yes, alright, we've got some yearly grades to give out, so let's take a look at Google during the last 12 months. We gave the big G an overall positive review last year around this time, though looking at its 2026, some things haven't changed much. In fact, Google's entire lineup hasn't changed much, or evolved much. You still have four Pixel phones",
+      "published": "2026-12-26T20:02:02+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 10,
+      "reasons": [
+        "+4 review",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "title": "AXILOOP MC8 — 8 Independent Tool Head Multi-Color 3D Printer",
+      "url": "https://www.kickstarter.com/projects/axiloop/axiloop-mc8-8-independent-tool-head-multi-color-3d-printer",
+      "summary": "4s Tool Changes | No-Wipe Alignment | 600mm/s Speed | 300³ Build Volume | 2500-Point Eddy Current Leveling | AI Smart Monitoring — 3D Printing / HK / 目標 392,210 HKD に対して 1310%・支援者 428人 / 締切 2026-12-27（取得時点）",
+      "image": "https://i.kickstarter.com/assets/056/309/029/8b2f4fe5bd79da64cac00ac67a8bfb05_original.png?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1798297803&width=560&sig=rj8ofm3XvzXwCSlj%2FSsENhbw6QQjiC8czMJu%2BMhB6b8%3D",
+      "published": "2026-11-12T15:00:06+00:00",
+      "source_id": "kickstarter_json",
+      "source": "Kickstarter",
+      "category": "weird",
+      "tier": 1,
+      "kind": "crowdfunding",
+      "id": "e55f6618b48b4873",
+      "canonical": "https://www.kickstarter.com/projects/axiloop/axiloop-mc8-8-independent-tool-head-multi-color-3d-printer",
+      "score": 9,
+      "reasons": [
+        "+3 3d printer",
+        "+8 クラファン発",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "title": "Rainy 75 V2: Redefining the $100 Mechanical Keyboard. Again.",
+      "url": "https://www.kickstarter.com/projects/keeb/rainy75v2",
+      "summary": "Best-sounding wireless mechanical keyboard for work & gaming: 10000 mAh battery, 17.4mm front height and 8kHz wired & wireless polling. — Hardware / US / 目標 10,000 USD に対して 10994%・支援者 6870人 / 締切 2027-01-06（取得時点）",
+      "image": "https://i.kickstarter.com/assets/055/968/259/65ad52f5cdb29ff02cebd2f37985401d_original.jpg?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1795252901&width=560&sig=YD5MCispbtTfLndvm2Lx2ZajoYgs6RqeTATV2mTqQUc%3D",
+      "published": "2026-11-17T14:00:23+00:00",
+      "source_id": "kickstarter_json",
+      "source": "Kickstarter",
+      "category": "weird",
+      "tier": 1,
+      "kind": "crowdfunding",
+      "id": "b6d93944625ec34c",
+      "canonical": "https://www.kickstarter.com/projects/keeb/rainy75v2",
+      "score": 9,
+      "reasons": [
+        "+3 keyboard",
+        "+8 クラファン発",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    }
+  ],
+  "japan_launch": [
+    {
+      "title": "日本初、身元保証の申込がスマホで完結するWeb申込を開始（大阪府限定）",
+      "url": "https://prtimes.jp/main/html/rd/p/000000004.000004707.html",
+      "summary": "[ＮＰＯ法人 ひとり暮らし高齢者の笑顔をつくる会] 入院の書類で止まる身元保証人の欄を来所も郵送もなしに埋める 来週、入院が決まっている。 病院から渡された入院手続きの書類に、身元保証人の名前と住所を書く欄がある。 ひとり暮らしで、頼める親族はいない...",
+      "published": "2026-12-26T14:10:02+00:00",
+      "source": "PR TIMES",
+      "source_id": "prtimes",
+      "kind": "japan_launch",
+      "id": "b75ec598eca3cf9a"
+    }
+  ]
+}
