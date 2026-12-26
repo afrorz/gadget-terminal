@@ -63,7 +63,7 @@ sources:
   - title: "Meet Beni, Your First All-Terrain Camera Robot"
     url: https://www.kickstarter.com/projects/mondorobotics/beni-all-terrain-camera-robot
     publisher: Kickstarter
-modified: 2026-12-09
+modified: 2026-12-27
 videos_after:
   - id: NydmJ0dx-PU
     title: "Petoi Quaddle: Універсальний робо-пес із відкритим кодом та ШІ"
@@ -71,6 +71,18 @@ videos_after:
     published: 2026-09-07
     added: 2026-11-14
     note: "個人チャンネルによる Petoi Quaddle の紹介動画（ウクライナ語）"
+  - id: ee_YYXTG5jE
+    title: "How to Build a Robot at Home — Quaddle Assembly & Feature Demo | Open Source Physical AI Kit"
+    channel: "PetoiCamp"
+    published: 2026-09-08
+    added: 2026-12-27
+    note: "Petoi公開。Quaddleを部品から組み立て、機能を実演する動画（英語）"
+  - id: kbk8TnLfSDU
+    title: "Finger-control Mini Robot Dog Quaddle | Physical AI Robotics Kit"
+    channel: "PetoiCamp"
+    published: 2026-10-15
+    added: 2026-12-27
+    note: "Quaddleを指で操作する様子を紹介する動画（英語）"
 ---
 
 机の上や家の中で動く小型ロボットが、この秋クラウドファンディングに相次いで出てきた。Gadget Terminalが9月から10月に取り上げた4機種は、どれも手で持てる大きさだが、やることはまったく違う。顔の表情で話し相手になるもの、プログラミングの教材にもなるロボット犬、配線を無くした作りそのものが見どころの四足ロボット、持ち主を追いかけて撮るカメラだ。

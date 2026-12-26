@@ -61,7 +61,7 @@ sources:
 - title: "NYX60, World's First Light-Guided RT Optical Keyboard"
   url: https://www.kickstarter.com/projects/rawm/nyx60-worlds-first-adjustable-pre-travel-optical-keyboard
   publisher: Kickstarter
-modified: 2026-11-27
+modified: 2026-12-27
 videos_after:
   - id: EG_Waz-jv90
     title: "¿Mejor que Hall Effect? RAWM NYX60 Review"
@@ -69,6 +69,12 @@ videos_after:
     published: 2026-10-01
     added: 2026-11-27
     note: "RAWM NYX60 のレビュー動画（スペイン語）"
+  - id: H4b_-RhZ4Tk
+    title: "Light-Guided RT Optical Keyboard - RAWM NYX60"
+    channel: "AimAdapt"
+    published: 2026-10-23
+    added: 2026-12-27
+    note: "光ガイド式の光学キーボードNyx60の紹介・内容物確認の動画（英語）"
 ---
 
 深圳のeスポーツ周辺機器ブランドRAWMが、光学式スイッチを採用した60%ゲーミングキーボード「Nyx60」を発表した。この価格帯のハイエンド競技用キーボードは、WootingやRazerが採用する磁気(ホールエフェクト)方式が主流だが、RAWMはあえて光でスイッチの押し込みを検知する方式を選び、「フルアルミボディで光学スイッチを採用するのは世界初」とうたう。Kickstarterでの先行予約は、11月26日時点ですでに終わっている。
