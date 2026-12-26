@@ -1,0 +1,61 @@
+今週は「いつもの道具に、新しい役目を足した」製品が並びました。
+
+・ゲームボーイに挿すと、音楽プレーヤーになるカートリッジ（anyway）
+・声で絵を描き替えられる、電子ペーパーの額縁（Fraimic Mini）
+・置き忘れを音で探せる充電ケースつきのスマートリング（Ultrahuman Ring PRO）
+・押入れのネガを、ボタン1つでJPEGにするスキャナー（RetroView）
+・背面を電子ペーパーに替えられるタブレット（Jolla smartPad）
+・押して話すだけでメモになる、画面なしの腕輪（nagome Opus 1）
+・キーホルダーとして持ち歩く、Apple Watchの充電器（COWZRY T6）
+・子どもがボタンを押して朝の支度を進める時計（Skylight Buddy）
+・耳当て部にスピーカーを入れた、眠るためのアイマスク（NightPod）
+・デュアルバンドGPSを積んだ、頑丈なスマートウォッチ（Rollme G9 Pro）
+
+今週は10本です。気になるものから読んでください。
+
+1. anyway（1万6,000円から）
+東京のnanuが作った、ゲームボーイ用の音楽カートリッジです。microSDの曲を、ジャケットを見ながら選んで鳴らします。歌詞の表示や、曲から作るリズムゲームも入ります。
+https://gadgetterminal.com/posts/anyway-game-boy-music-cartridge.html
+
+2. Fraimic Mini（予約199ドル、約3万円）
+8×10インチの枠に収まるカラー電子ペーパーの額縁です。話しかけると絵が生成され、表示は電気を使わず保たれます。出荷は2027年春の予定です。
+https://gadgetterminal.com/posts/fraimic-mini-color-eink-frame.html
+
+3. Ultrahuman Ring PRO
+チタン製のリングに、スピーカーと振動モーターを持つ充電ケースを組み合わせました。置き忘れたケースは近くで鳴らして探せます。電池は公称でリング15日、ケース込みで45日です。
+https://gadgetterminal.com/posts/ultrahuman-ring-pro-titanium-case-japan.html
+
+4. RetroView（先着49ドル、約7,000円）
+5インチ液晶でネガやスライドを確かめ、ボタンを押すとJPEGで保存します。Kickstarterで6.7万ドル超が集まっています。
+https://gadgetterminal.com/posts/retroview-film-scanner-kickstarter.html
+
+5. Jolla smartPad（予約649ユーロ、約11万円）
+Sailfish OSを載せた8.4インチのAMOLEDタブレットです。背面カバーを別売の7インチE Inkに替えると、前面で作業して背面で読む使い分けができます。出荷は2027年7〜8月の予定です。
+https://gadgetterminal.com/posts/jolla-smartpad-sailfish-tablet-eink-preorder.html
+
+6. nagome Opus 1（149ユーロ、約2.4万円）
+厚さ9mm未満の、画面のないブレスレットです。ボタンを押して話すと、AIがメモ、タスク、カレンダーに整理します。調達額は17万ユーロを超えています。
+https://gadgetterminal.com/posts/nagome-opus-1-voice-capture-bracelet-kickstarter.html
+
+7. COWZRY T6（306香港ドルから）
+幅3.2cm、25gのアルミ筐体に磁気のUSB-Cケーブルを内蔵しました。ケーブルがそのままフックになり、バッグやキーホルダーに付けられます。
+https://gadgetterminal.com/posts/cowzry-t6-apple-watch-magnetic-charger-kickstarter.html
+
+8. Skylight Buddy（159.99ドル、約2.5万円）
+4〜10歳向けの卓上端末です。親がアプリで登録したやることを、子どもが大きなボタンで1つずつ消します。目覚ましとナイトライトも兼ね、カメラとマイクはありません。
+https://gadgetterminal.com/posts/skylight-buddy-kids-routine-clock.html
+
+9. NightPod（超早割39ドルから、約6,000円）
+遮光マスクの耳当て部にスピーカーを入れたので、耳の穴には何も入れずに済みます。白色雑音を12種類内蔵し、音声でも操作できます。
+https://gadgetterminal.com/posts/nightpod-sleep-mask-speakers-kickstarter.html
+
+10. Rollme G9 Pro（79.99ドル、約1万円）
+1.43型AMOLEDにL1とL5のGPS、オフライン地図、高度計と気圧計を載せた登山向けの時計です。電池は公称で12〜15日です。
+https://gadgetterminal.com/posts/rollme-g9-pro-rugged-smartwatch.html
+
+Kickstarterとマクアケの案件は、出資や応援購入は購入ではありません。価格は掲載時点です。
+
+毎朝3本、海外ガジェットを紹介しています。
+https://gadgetterminal.com/
+
+#ガジェット #海外ガジェット
