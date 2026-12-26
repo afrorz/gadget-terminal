@@ -1,17 +1,12 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "days": 7,
  "source": "GA4",
  "paths": [
   {
    "path": "/posts/figurobot-fr-nia.html",
-   "visits": 49,
-   "views": 48
-  },
-  {
-   "path": "/posts/peyako-smart-cushion-pro-makuake.html",
-   "visits": 25,
-   "views": 23
+   "visits": 45,
+   "views": 44
   },
   {
    "path": "/posts/petaira-ai-cat-collar-kickstarter.html",
@@ -20,8 +15,18 @@
   },
   {
    "path": "/posts/spark-ring-ai-voice-smart-ring-kickstarter.html",
+   "visits": 24,
+   "views": 24
+  },
+  {
+   "path": "/posts/peyako-smart-cushion-pro-makuake.html",
    "visits": 22,
-   "views": 22
+   "views": 21
+  },
+  {
+   "path": "/posts/zyren-blu-ray-hub-kickstarter.html",
+   "visits": 16,
+   "views": 16
   },
   {
    "path": "/posts/typixdeck-pro-palm-linux-pc-kickstarter.html",
@@ -34,58 +39,43 @@
    "views": 16
   },
   {
-   "path": "/posts/innioasis-y2-click-wheel-player.html",
-   "visits": 12,
-   "views": 13
-  },
-  {
-   "path": "/posts/aawireless-nexus-nano-wireless-android-auto.html",
-   "visits": 10,
-   "views": 10
+   "path": "/posts/lilygo-t-deck-max-eink-lora-4g-handheld.html",
+   "visits": 11,
+   "views": 12
   },
   {
    "path": "/posts/rokid-color-full-color-ai-glasses-kickstarter.html",
-   "visits": 10,
+   "visits": 11,
    "views": 10
   },
   {
-   "path": "/posts/ubiquiti-unifi-remote-kvm.html",
+   "path": "/posts/color-eink-devices-roundup.html",
    "visits": 10,
-   "views": 10
+   "views": 11
   },
   {
-   "path": "/posts/vivifocal-s1-autofocus-glasses-kickstarter.html",
+   "path": "/posts/retroid-pocket-nova-amazon-price.html",
+   "visits": 10,
+   "views": 9
+  },
+  {
+   "path": "/posts/innioasis-y2-click-wheel-player.html",
    "visits": 9,
    "views": 11
   },
   {
-   "path": "/posts/color-eink-devices-roundup.html",
+   "path": "/posts/ubiquiti-unifi-remote-kvm.html",
    "visits": 9,
    "views": 9
   },
   {
-   "path": "/posts/retroid-pocket-nova-amazon-price.html",
-   "visits": 9,
-   "views": 8
-  },
-  {
-   "path": "/posts/lilygo-t-deck-max-eink-lora-4g-handheld.html",
-   "visits": 8,
-   "views": 9
-  },
-  {
-   "path": "/posts/kiwear-ring-gesture-smart-ring.html",
+   "path": "/posts/nagome-opus-1-voice-capture-bracelet-kickstarter.html",
    "visits": 8,
    "views": 8
   },
   {
-   "path": "/posts/m5stack-corep4x-esp32-p4x-touch-controller.html",
+   "path": "/posts/vivifocal-s1-autofocus-glasses-kickstarter.html",
    "visits": 8,
-   "views": 8
-  },
-  {
-   "path": "/posts/pliavo-folding-piano-kickstarter.html",
-   "visits": 7,
    "views": 8
   },
   {
@@ -99,9 +89,19 @@
    "views": 6
   },
   {
-   "path": "/posts/brolan-clearx-shoe-cleaner-kickstarter.html",
+   "path": "/posts/heypcb-aura-open-source-smart-ring.html",
    "visits": 6,
-   "views": 5
+   "views": 7
+  },
+  {
+   "path": "/posts/pliavo-folding-piano-kickstarter.html",
+   "visits": 6,
+   "views": 7
+  },
+  {
+   "path": "/posts/aawireless-nexus-nano-wireless-android-auto.html",
+   "visits": 6,
+   "views": 6
   }
  ]
 }
