@@ -299,6 +299,10 @@
   "id": "EdwWHhZ0cng",
   "title": "Lucy AI Studio｜AIエージェントに1台まるごと渡す、常時稼働の小型PC"
  },
+ "m5stack-cardputer-uno-q-linux-pocket-computer": {
+  "id": "Ph6bc8mnu70",
+  "title": "M5Stack Cardputer for UNO Q｜Arduinoの基板にキーボードを着せて、ポケットのLinux機に"
+ },
  "m5stack-core-matrix-esp32-c61-led-matrix": {
   "id": "bs9doiyc8m4",
   "title": "M5Stack Core Matrix｜画面の代わりに、白いLED256個で文字やアイコンを出すマイコン"
@@ -426,6 +430,10 @@
  "redmagic-12-pro-global": {
   "id": "fY8GTRme11g",
   "title": "RedMagic 12 Pro｜自撮りカメラが画面の下に消えた、背中でファンが回るスマホ"
+ },
+ "retroid-pocket-flip-3-qcs8550-amoled-clamshell": {
+  "id": "oe8H3POmHs0",
+  "title": "Retroid Pocket Flip 3｜パカッと開くと6インチ有機EL、冷却ファン入りの折りたたみ携帯機"
  },
  "retroid-pocket-nova-amazon-price": {
   "id": "AyJPH2E4tJo",
@@ -566,6 +574,10 @@
  "unihertz-titan-2-elite-white": {
   "id": "x9P1aqLN9CQ",
   "title": "Unihertz Titan 2 Elite｜キーをなぞるとスクロールする、キーボード付き5Gスマホ"
+ },
+ "viewe-desknob-esp32-s31-touch-rotary-knob": {
+  "id": "T3ng8hGOZXM",
+  "title": "VIEWE DeskNob｜回すつまみのてっぺんが、丸いタッチ画面になったスマートノブ"
  },
  "vivifocal-s1-autofocus-glasses-kickstarter": {
   "id": "zJoVyaTti8o",

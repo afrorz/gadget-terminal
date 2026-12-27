@@ -1,42 +1,37 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "days": 7,
  "source": "GA4",
  "paths": [
   {
-   "path": "/posts/figurobot-fr-nia.html",
-   "visits": 45,
-   "views": 44
+   "path": "/posts/zyren-blu-ray-hub-kickstarter.html",
+   "visits": 187,
+   "views": 190
   },
   {
-   "path": "/posts/petaira-ai-cat-collar-kickstarter.html",
-   "visits": 24,
-   "views": 30
+   "path": "/posts/figurobot-fr-nia.html",
+   "visits": 39,
+   "views": 40
   },
   {
    "path": "/posts/spark-ring-ai-voice-smart-ring-kickstarter.html",
-   "visits": 24,
-   "views": 24
+   "visits": 27,
+   "views": 27
   },
   {
    "path": "/posts/peyako-smart-cushion-pro-makuake.html",
-   "visits": 22,
-   "views": 21
+   "visits": 20,
+   "views": 19
   },
   {
-   "path": "/posts/zyren-blu-ray-hub-kickstarter.html",
-   "visits": 16,
-   "views": 16
-  },
-  {
-   "path": "/posts/typixdeck-pro-palm-linux-pc-kickstarter.html",
+   "path": "/posts/color-eink-devices-roundup.html",
    "visits": 15,
    "views": 14
   },
   {
-   "path": "/posts/anyway-game-boy-music-cartridge.html",
-   "visits": 14,
-   "views": 16
+   "path": "/posts/nycto-m6-ultra-dual-lens-night-vision-kickstarter.html",
+   "visits": 13,
+   "views": 13
   },
   {
    "path": "/posts/lilygo-t-deck-max-eink-lora-4g-handheld.html",
@@ -49,9 +44,9 @@
    "views": 10
   },
   {
-   "path": "/posts/color-eink-devices-roundup.html",
-   "visits": 10,
-   "views": 11
+   "path": "/posts/typixdeck-pro-palm-linux-pc-kickstarter.html",
+   "visits": 11,
+   "views": 10
   },
   {
    "path": "/posts/retroid-pocket-nova-amazon-price.html",
@@ -64,9 +59,14 @@
    "views": 11
   },
   {
-   "path": "/posts/ubiquiti-unifi-remote-kvm.html",
+   "path": "/posts/vivifocal-s1-autofocus-glasses-kickstarter.html",
    "visits": 9,
    "views": 9
+  },
+  {
+   "path": "/posts/petaira-ai-cat-collar-kickstarter.html",
+   "visits": 9,
+   "views": 8
   },
   {
    "path": "/posts/nagome-opus-1-voice-capture-bracelet-kickstarter.html",
@@ -74,14 +74,24 @@
    "views": 8
   },
   {
-   "path": "/posts/vivifocal-s1-autofocus-glasses-kickstarter.html",
+   "path": "/posts/ubiquiti-unifi-remote-kvm.html",
    "visits": 8,
    "views": 8
+  },
+  {
+   "path": "/posts/pliavo-folding-piano-kickstarter.html",
+   "visits": 7,
+   "views": 9
   },
   {
    "path": "/posts/wyndme-o1-pro-ai-robot-makuake.html",
    "visits": 7,
    "views": 8
+  },
+  {
+   "path": "/posts/anyway-game-boy-music-cartridge.html",
+   "visits": 7,
+   "views": 7
   },
   {
    "path": "/posts/da1-camera-thermal-print-no-screen.html",
@@ -92,16 +102,6 @@
    "path": "/posts/heypcb-aura-open-source-smart-ring.html",
    "visits": 6,
    "views": 7
-  },
-  {
-   "path": "/posts/pliavo-folding-piano-kickstarter.html",
-   "visits": 6,
-   "views": 7
-  },
-  {
-   "path": "/posts/aawireless-nexus-nano-wireless-android-auto.html",
-   "visits": 6,
-   "views": 6
   }
  ]
 }
