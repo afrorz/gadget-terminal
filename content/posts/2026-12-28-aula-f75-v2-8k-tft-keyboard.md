@@ -41,6 +41,15 @@ images:
   - url: "https://cdn.shopify.com/s/files/1/0280/3931/5529/files/AULA_F75V2_scene_1920x1080_1.webp?v=1797323739"
     caption: 斜めから見たF75 V2。透過キーキャップの下から光が漏れる
 credit: EPOMAKER 公式製品ページ（AULA F75 V2）
+clips:
+- file: aula-f75-v2-8k-tft-keyboard/lightup.mp4
+  caption: "無線なのに8,000Hzで動く（AULA F75 V2）"
+  credit: "EPOMAKER 公式 YouTube"
+  source: "https://www.youtube.com/watch?v=UgWg6QrIKyw"
+- file: aula-f75-v2-8k-tft-keyboard/knob.mp4
+  caption: "金属ノブと光る側面"
+  credit: "EPOMAKER 公式 YouTube"
+  source: "https://www.youtube.com/watch?v=UgWg6QrIKyw"
 sources:
   - title: AULA launches F75 V2 mechanical keyboard with dual 8K polling, TFT display & 10,000mAh battery
     url: https://www.gizmochina.com/2026/12/27/aula-f75-v2-mechanical-keyboard-launched-specs-price/

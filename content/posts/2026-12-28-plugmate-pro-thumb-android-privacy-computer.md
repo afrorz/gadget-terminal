@@ -35,6 +35,15 @@ images:
   - url: "https://www.plugos.net/assets/static/plugmate-pro-hero.Cj28Es37.webp"
     caption: PlugMate Pro本体。黒い筐体の端にUSB-Cコネクターがあり、片手の指でつまめる大きさ
 credit: TrustKernel PlugOS 公式サイト
+clips:
+- file: plugmate-pro-thumb-android-privacy-computer/spin.mp4
+  caption: "挿すだけで別のAndroid（PlugMate Pro）"
+  credit: "TrustKernel 公式 YouTube"
+  source: "https://www.youtube.com/watch?v=aErtLn-flQg"
+- file: plugmate-pro-thumb-android-privacy-computer/exploded.mp4
+  caption: "CPUもメモリも本体の中"
+  credit: "TrustKernel 公式 YouTube"
+  source: "https://www.youtube.com/watch?v=aErtLn-flQg"
 sources:
   - title: "PlugMate Pro: World's Smallest Portable Privacy Computer"
     url: https://www.kickstarter.com/projects/trustkernel/trustkernel-plugmate-pro-your-thumb-sized-privacy-computer
