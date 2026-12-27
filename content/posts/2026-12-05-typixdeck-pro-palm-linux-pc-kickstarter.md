@@ -9,6 +9,7 @@ x_hook: |
 keyword: TypixDeck Pro
 category: pc
 date: 2026-12-05
+modified: 2026-12-27
 kicker: 米国のTypixNodeが、61キーの物理キーボードと3.2インチのタッチ画面を備えた手のひらサイズのLinux PC「TypixDeck Pro」をKickstarterで募集している。Raspberry Pi Compute Module（CM0/CM4/CM5）を差し替えて使い、本体のみのリターンは359ドルから。
 tags:
   - TypixDeck Pro
@@ -39,6 +40,10 @@ faq:
     a: Kickstarterは世界中への発送をうたっていますが、日本向けの送料と関税は掲載時点で確認できていません。出資は購入ではありません。
   - q: いつ届きますか
     a: キャンペーンは2026年12月24日まで。お届け予定は、今回取得できた情報では確認できていません。
+embeds:
+  - type: youtube
+    id: wawcijWPnX0
+    caption: "メーカー公式の紹介動画（Typixnode）"
 images:
   - url: "https://typixnode.com/assets/cyberdeck.png"
     caption: 左に61キーのキーボード、右に3.2インチの画面。本体は削り出しのアルミ。手前の側面にUSB-Cと3.5mmの音声端子が見える（設計データのレンダリング）

@@ -10,6 +10,7 @@ x_hook: |
 keyword: UniFi Remote KVM
 category: pc
 date: 2026-12-19
+modified: 2026-12-27
 kicker: Ubiquitiが、ハードウェアKVM「UniFi Remote KVM」を発表した。PoEで給電する小型機で、4K映像とBIOSレベルのキーボード・マウス操作に対応し、米国ストアでは199ドル（サーチャージ込み219ドル）、出荷は2027年1月の予定。
 tags:
 - Ubiquiti
@@ -23,6 +24,10 @@ giteki:
   checked: 2026-12-19
   radio: ""
   note: 公式ページに無線機能の記載が無く、技適は確認できていない
+embeds:
+  - type: youtube
+    id: u35SYpK-NOU
+    caption: "メーカー公式の紹介動画（Ubiquiti・英語）"
 images:
 - url: "https://cdn.blog.svc.ui.com/large_Remote_KVM_03_a5e5329c52.jpg"
   caption: UniFi Remote KVMの外観。前面の小型ディスプレイにオフィス名とIPアドレス、操作中のユーザーが表示される。右の硬貨との比較で小ささが分かる
@@ -70,6 +75,13 @@ sources:
 - title: Ubiquiti UniFi Remote KVM Launched
   url: https://www.servethehome.com/ubiquiti-unifi-remote-kvm-launched/
   publisher: ServeTheHome
+videos_after:
+  - id: AsIF_mx8834
+    title: "Ubiquiti Made a KVM. I Tested It on My Mac Studio"
+    channel: "InsideWire"
+    published: 2026-12-15
+    added: 2026-12-27
+    note: "Mac Studioにつなぎ、スリープからの復帰やログインを試した実機レビュー（英語）"
 ---
 
 Ubiquitiが、UniFiの管理画面から使えるハードウェアKVM「UniFi Remote KVM」を発表した。対象のPCにHDMIとUSB-Cで接続すると、OSが起動しない状態やBIOS画面でも、ネットワーク越しにキーボードとマウスを操作できる。米国ストアの価格は**199ドル**（サーチャージ込み219ドル）、出荷は**2027年1月**の予定だ（価格・時期は掲載時点）。

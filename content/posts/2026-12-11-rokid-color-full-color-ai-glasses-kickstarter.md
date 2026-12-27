@@ -10,7 +10,7 @@ x_hook: |
 keyword: Rokid Color
 category: smartphone
 date: 2026-12-11
-modified: 2026-12-20
+modified: 2026-12-27
 kicker: 中国・杭州のRokidが、左右のレンズの両方にフルカラーのmicro-LED画面を入れたAIグラス「Rokid Color」を、近くKickstarterで募集すると発表した。重さは55gで、4Kの写真と動画を撮れる。中国での価格は4,999元から。米国での価格と募集の開始日は、まだ発表されていない。
 tags:
   - Rokid
@@ -39,6 +39,10 @@ faq:
     a: Notebookcheckが伝えたRokidの初期の仕様表では、電池は263mAhです。何時間もつかは、Rokidはまだ示していません（2026年12月20日時点）。
   - q: 日本で使えますか
     a: Rokid Colorの技適は、型番が未公表のため確認できていません。ただ、Rokidは前の機種を日本で正規に売っていて、その機種は技適を取得済みです。公式ストアには日本語の予告ページもあります。Kickstarterの出資は購入ではありません。
+embeds:
+  - type: youtube
+    id: EgsVW84slQk
+    caption: "メーカー公式の予告動画。レンズに映るフルカラーの表示を見せるイメージ映像（Rokid）"
 images:
   - url: "https://store.rokid.com/cdn/shop/files/rokid-color-kv-1207r2-desktop-lossless.webp"
     caption: Rokid Colorをかけた様子。レンズの中に出る地図や予定、天気をイメージで重ねている

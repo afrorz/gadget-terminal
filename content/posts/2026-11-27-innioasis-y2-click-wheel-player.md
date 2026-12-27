@@ -8,7 +8,7 @@ slug: innioasis-y2-click-wheel-player
 keyword: Innioasis Y2
 category: weird
 date: 2026-11-27
-modified: 2026-12-20
+modified: 2026-12-27
 kicker: Innioasisの「Y2」は、画面の下に円形のタッチホイールを置いた小型の音楽プレーヤー。FLACなどのロスレスに対応し、米国の公式ストアでは、8GBが65.99ドル、72GBが79.99ドルのセール価格になっている（2026年12月20日時点）。
 tags:
   - Innioasis
@@ -17,6 +17,13 @@ tags:
   - iPod
   - FLAC
   - Bluetooth
+embeds:
+  - type: youtube
+    id: EDg2lsegdyM
+    caption: "開封から設定、先代Y1との比較まで。本体はメーカー提供（Michis・英語）"
+  - type: youtube
+    id: QrLCizDnv24
+    caption: "先代Y1の音質に問題があると評した人が、Y2で直ったかを確かめるレビュー（Super* Review・英語）"
 images:
   - url: "https://www.innioasis.com/cdn/shop/files/Y2_Black_1380x1380.jpg?v=1795229624"
     caption: ブラックの本体。上に小さなカラー画面、下に円形のタッチホイール

@@ -10,6 +10,7 @@ x_hook: |
 keyword: Petaira
 category: weird
 date: 2026-12-19
+modified: 2026-12-27
 kicker: 香港のPetairaが、猫の動きと声から一日の様子を読み取るAI首輪「Petaira」をKickstarterで募集している。重さ28g、電池は最大72時間で、早期支援は690香港ドルから。お届けは2027年2月の予定。
 tags:
 - Petaira
@@ -23,6 +24,10 @@ giteki:
   checked: 2026-12-19
   radio: ""
   note: 無線方式がキャンペーンページに書かれておらず、型番も不明
+embeds:
+  - type: youtube
+    id: S9wNp_LQaSc
+    caption: "メーカー公式の実演動画。試作機の首輪をアプリにつなぎ、猫の行動が画面に出るまでを見られる（petaira・英語）"
 images:
 - url: "https://i.kickstarter.com/assets/056/210/609/1e925092729996d4a8d99ed6321c39c7_original.png?fit=scale-down&origin=ugc&q=100&v=1797401443&width=700&sig=ELyrzAVCOmquM77szuY5rWTL4hGJDMR1mL%2ByWMZO8zE%3D"
   caption: 猫の首に付けた淡いブルーの首輪と、アプリ画面。ライブAIアバター、感情認識、健康トラッキング、AIコミックの4機能が並ぶ

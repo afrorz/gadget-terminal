@@ -11,7 +11,6 @@ x_hook: |
 keyword: PEYAKO Smart Cushion PRO
 category: weird
 date: 2026-12-03
-modified: 2026-12-21
 kicker: 振動・エア圧・温熱の3つを座面に入れたクッション「PEYAKO Smart Cushion PRO」が、12月21日にMakuakeで先行販売を始めた。一般販売予定価格は3万3,800円で、Makuakeでは最大33%引きの2万2,646円から。Kickstarterでは目標1万香港ドルに対して約51万香港ドルを集めた。日本では輸入販売のMinoaka Tradingが扱う。
 tags:
 - PEYAKO
@@ -88,6 +87,20 @@ faq:
   a: 一般販売予定価格は3万3,800円（税込）です。Makuakeでは最大33%引きの2万2,646円（税込）からで、この価格は超超早割の先着20名に限られます（2026年12月21日時点）。
 - q: 技適は必要ですか
   a: 仕様にWi-FiやBluetoothなどの無線の記載はなく、操作は有線のコントローラーで行います。電波を出さない製品なので、技適は関係しません。
+modified: 2026-12-27
+videos_after:
+  - id: irGg9qTcL_E
+    title: "もっと快適な座り心地を手に入れたい！PEYAKO Smart Cushion PROを1週間使った正直な感想"
+    channel: "スーログ / Appleとカメラとガジェット"
+    published: 2026-12-06
+    added: 2026-12-27
+    note: "1週間使った感想（日本語）"
+  - id: gTDFIW3YyOs
+    title: "PEYAKO Smart Cushion PRO｜座るだけで振動・温熱!? 3機能搭載スマートクッションの実力【正直レビュー】"
+    channel: "Hamui【西の紹介屋さん】"
+    published: 2026-11-20
+    added: 2026-12-27
+    note: "使い心地や動作音など、気になった点も話すレビュー。製品は提供品（日本語）"
 ---
 
 座っているあいだに、座布団の側が体に働きかける。そんな考え方のクッション「PEYAKO Smart Cushion PRO」が、日本に来た。輸入販売のMinoaka Tradingが、12月21日10時にMakuakeで先行販売を始めた。一般販売予定価格は3万3,800円で、Makuakeでは最大33%引きの2万2,646円から申し込める。

@@ -10,6 +10,7 @@ x_hook: |
 keyword: Pocket Nova
 category: pc
 date: 2026-12-23
+modified: 2026-12-27
 kicker: Retroidの4:3携帯ゲーム機「Pocket Nova」が発売から約半年でAmazon米国に出た。売るのは8GB+128GB版だけで、価格は全色309ドル。公式サイトの8GB版は239ドルからで、差は70ドルある。
 tags:
 - Retroid
@@ -23,6 +24,13 @@ giteki:
   checked: 2026-12-23
   radio: Wi-Fi 7 / Bluetooth 5.3
   note: 総務省DBに接続できず、型番も特定できていない
+embeds:
+  - type: youtube
+    id: QntymbB9a2Q
+    caption: "実機のレビュー。レトロゲームから新しめの機種まで動かして試している。本体はメーカー提供（Retro Game Corps・英語）"
+  - type: youtube
+    id: fAHVi56nA70
+    caption: "約1か月使ったあとの感想（Retro Game Corps・英語）"
 images:
 - url: "http://www.goretroid.com/cdn/shop/files/1_0ab3b9bf-beae-4d9e-abdc-7c90a8b1a799_1200x1200.jpg?v=1782382557"
   caption: 透明系の外装のPocket Nova。4:3の画面と左右のスティックが見える

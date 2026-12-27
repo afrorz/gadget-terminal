@@ -8,6 +8,7 @@ x_hook: |
 keyword: T-Deck Max
 category: weird
 date: 2026-12-24
+modified: 2026-12-27
 kicker: 深圳のLILYGOが、3.1インチの電子ペーパーと物理QWERTYキーボードを備えたハンドヘルド「T-Deck Max」を出した。ESP32-S3にLoRa、GPS、4G LTE Cat 1モデム、スピーカーまで載り、公式ストアの価格は109.87ドル。
 tags:
   - LILYGO
@@ -28,6 +29,10 @@ alternatives:
     url: https://item.rakuten.co.jp/zmart-shop/3182/
     merchant: rakuten
     image: "https://thumbnail.image.rakuten.co.jp/@0_mall/zmart-shop/cabinet/21/3182-1.jpg"
+embeds:
+  - type: youtube
+    id: QYoC8_AWoQM
+    caption: "メーカー公式の紹介動画。T-Deck MaxとT-Deck Proの違いを実機で見せる（LILYGO・英語）"
 images:
   - url: "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-Deck-Max.jpg?v=1784174594"
     caption: 正面の電子ペーパー、QWERTYキーボード、3つのタッチボタンと、各インターフェースの割り当て図

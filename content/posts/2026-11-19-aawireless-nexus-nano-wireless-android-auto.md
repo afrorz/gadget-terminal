@@ -10,7 +10,7 @@ x_hook: |
 keyword: AAWireless NANO
 category: smartphone
 date: 2026-11-19
-modified: 2026-12-20
+modified: 2026-12-27
 kicker: 無線Android Autoアダプターの老舗AAWirelessが、新型の「NEXUS」と「NANO」を12月8日に発売した。どちらもWi-Fi 6と新SoCを載せ、価格は69.99ドル。旧型のTWO Plusと比べ、NEXUSは約7割、NANOは8割以上小さい。
 tags:
 - AAWireless
@@ -18,6 +18,10 @@ tags:
 - NANO
 - Android Auto
 - CarPlay
+embeds:
+  - type: youtube
+    id: Z6fsImJ4HxU
+    caption: "メーカー公式の紹介動画（AAWireless・英語）"
 images:
 - url: "https://www.aawireless.io/cms-media/preorder-nexus-nano-stage-98a2a173.png?w=1200&v=3&f=webp"
   caption: 右が円盤型のNEXUS、左がUSB-Aに直挿しするスティック型のNANO。どちらも前面にAAWのロゴと、状態を示す光る縁がある
