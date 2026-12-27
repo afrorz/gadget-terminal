@@ -1,0 +1,733 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T06:31:19.329801+09:00",
+  "stats": {
+    "fetched": 760,
+    "unique": 719,
+    "new": 256,
+    "clusters": 247,
+    "selected": 30
+  },
+  "items": [
+    {
+      "id": "00bf40da6f97f279",
+      "title": "Gabit launches screenless fitness band with no subscription fees, HRV tracking, 18-day battery",
+      "url": "https://www.gizmochina.com/2026/12/27/gabit-band-screenless-fitness-tracker-launched-specs-price/",
+      "canonical": "https://www.gizmochina.com/2026/12/27/gabit-band-screenless-fitness-tracker-launched-specs-price",
+      "summary": "Gabit has expanded its wearable lineup with the launch of the Gabit Band, a screenless fitness tracker designed for users who prefer a more discreet approach to health tracking. The company, previously known for its smart ring, is also taking a subscription-free approach with its latest wearable. Gabit Band Specifications Unlike several premium fitness trackers [&#8230;] The post Gabit launches sc",
+      "published": "2026-12-27T00:59:03+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 20,
+      "reasons": [
+        "+3 launch",
+        "+4 wearable",
+        "+4 smart ring",
+        "+3 fitness tracker",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "94909a307672416e",
+      "title": "(PR) Samsung Display to Unveil the First 1,100Hz QD-OLED for Monitors at CES 2027",
+      "url": "https://www.techpowerup.com/356155/samsung-display-to-unveil-the-first-1-100hz-qd-oled-for-monitors-at-ces-2027",
+      "canonical": "https://www.techpowerup.com/356155/samsung-display-to-unveil-the-first-1-100hz-qd-oled-for-monitors-at-ces-2027",
+      "summary": "Samsung Display announced today that it will unveil a wide range of new QD-OLED products at CES 2027, held in Las Vegas in January. The lineup spans from a 27-inch model that refreshes the screen 1,100 times per second (1,100 Hz), the highest refresh rate among existing OLED monitors, to a 31.5-inch 5K (5120 x 2880) model with 14.75 million pixels. The new portfolio is set to redefine the standard",
+      "published": "2026-12-27T11:47:43+00:00",
+      "source_id": "techpowerup",
+      "source": "TechPowerUp",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 17,
+      "reasons": [
+        "+4 unveil",
+        "+3 announced",
+        "+3 tier1",
+        "+3 fresh",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "Wccftech"
+      ],
+      "related_urls": [
+        "https://wccftech.com/samsung-displays-premium-monitors-1100hz-5k-panels-head-to-ces-2027/"
+      ]
+    },
+    {
+      "id": "a3627a1401388824",
+      "title": "Retroid launches Pocket Flip 3 clamshell gaming handheld with 120Hz AMOLED display & 12GB RAM",
+      "url": "https://www.gizmochina.com/2026/12/27/retroid-pocket-flip-3-gaming-handheld-launched-specs-price/",
+      "canonical": "https://www.gizmochina.com/2026/12/27/retroid-pocket-flip-3-gaming-handheld-launched-specs-price",
+      "summary": "Retroid has launched its latest Android gaming handheld, the Pocket Flip 3. The device retains the clamshell design of its predecessor and comes with several hardware and display upgrades. It starts at $289, with pre-orders opening on December 28 at 8:30 PM ET. Shipments are scheduled to begin in late January 2027. Retroid Pocket Flip [&#8230;] The post Retroid launches Pocket Flip 3 clamshell gam",
+      "published": "2026-12-27T19:44:20+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 17,
+      "reasons": [
+        "+3 launch",
+        "+4 pre-order",
+        "+4 handheld",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "b7495eaf66eea8a2",
+      "title": "AULA launches F75 V2 mechanical keyboard with dual 8K polling, TFT display & 10,000mAh battery",
+      "url": "https://www.gizmochina.com/2026/12/27/aula-f75-v2-mechanical-keyboard-launched-specs-price/",
+      "canonical": "https://www.gizmochina.com/2026/12/27/aula-f75-v2-mechanical-keyboard-launched-specs-price",
+      "summary": "AULA has introduced the F75 V2, the successor to its popular F75 mechanical keyboard. The new model brings several upgrades while retaining the affordable pricing that made its predecessor popular. It is now available for pre-order in China, starting at 299 yuan ($45). AULA F75 V2 Specifications The F75 V2 features a 75% layout with [&#8230;] The post AULA launches F75 V2 mechanical keyboard with ",
+      "published": "2026-12-27T00:23:50+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 16,
+      "reasons": [
+        "+3 launch",
+        "+4 pre-order",
+        "+3 keyboard",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "253172cc998b5533",
+      "title": "Retroid's new clamshell handheld has a single screen, Snapdragon chip, and a $289 starting price",
+      "url": "https://www.notebookcheck.net/Retroid-Pocket-Flip-3-launches-with-12GB-of-RAM-up-to-512GB-of-storage-for-289.1488887.0.html",
+      "canonical": "https://www.notebookcheck.net/Retroid-Pocket-Flip-3-launches-with-12GB-of-RAM-up-to-512GB-of-storage-for-289.1488887.0.html",
+      "summary": "Retroid's Pocket Flip 3 has launched as the brand's newest, and probably last handheld for 2026. The clamshell Android device arrives with key upgrades in addition to a higher price tag. It will also be available in a surprise fifth color when it begins shipping in January 2027.",
+      "published": "2026-12-27T07:28:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 16,
+      "reasons": [
+        "+3 launch",
+        "+3 price",
+        "+4 handheld",
+        "+2 snapdragon",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "25c92397f62dc978",
+      "title": "Epomaker is bringing AULA F75 V2 to global markets with dual 8K wireless polling",
+      "url": "https://www.gizmochina.com/2026/12/27/epomaker-is-bringing-aula-f75-v2-to-global-markets/",
+      "canonical": "https://www.gizmochina.com/2026/12/27/epomaker-is-bringing-aula-f75-v2-to-global-markets",
+      "summary": "Epomaker is preparing to release the AULA F75 V2 to the global market following its initial launch in China. The 75 percent layout mechanical keyboard is currently listed as coming soon on the manufacturer&#8217;s official website. While the exact launch date and pricing have not been disclosed, the product page outlines the hardware specifications, focusing [&#8230;] The post Epomaker is bringing",
+      "published": "2026-12-27T10:54:51+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 15,
+      "reasons": [
+        "+3 launch",
+        "+3 official",
+        "+3 keyboard",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "title": "ARVEX: Dual-Module Magnetic Hand Warmer and 12,000 mAh Power",
+      "url": "https://www.kickstarter.com/projects/1224085528/arvex-dual-module-magnetic-hand-warmer-and-12000-mah-power",
+      "summary": "Snap Apart, Warm Both Hands | 12000mAh Total Capacity | 4 Heat Levels | 5s Heating Start | 20W PD Fast Charging | Built-in USB-C Cable — Hardware / US / 目標 1,000 USD に対して 72%・支援者 10人 / 締切 2027-01-10（取得時点）",
+      "image": "https://i.kickstarter.com/assets/056/292/566/c076a939b43fab9a79df9a3c19c1be45_original.png?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1798095334&width=560&sig=0ehUpGryDxlszY8Fif1yI4mIAe29%2F%2FGIuMtOmUvD4yY%3D",
+      "published": "2026-12-26T11:32:24+00:00",
+      "source_id": "kickstarter_json",
+      "source": "Kickstarter",
+      "category": "weird",
+      "tier": 1,
+      "kind": "crowdfunding",
+      "id": "d5287e86e0174eb2",
+      "canonical": "https://www.kickstarter.com/projects/1224085528/arvex-dual-module-magnetic-hand-warmer-and-12000-mah-power",
+      "score": 14,
+      "reasons": [
+        "+8 クラファン発",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "1a921f3e9ff2a185",
+      "title": "Huawei Watch 6 46mm review",
+      "url": "https://www.gsmarena.com/huawei_watch_6_46mm_review-news-75725.php",
+      "canonical": "https://www.gsmarena.com/huawei_watch_6_46mm_review-news-75725.php",
+      "summary": "Huawei's smartwatch collection is a bit crazy. No other brand has this diversity - Watch Ultimate, GT line, Fit, and also this - the numbered series. And yet, every series has an identity, and the Huawei Watch 6 is all about being special. It's a mix of qualities and styles: it's classy and stylish, but isn't classic in its design, with a unique case and a domed, convex sapphire glass face. It's f",
+      "published": "2026-12-27T02:07:02+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 14,
+      "reasons": [
+        "+4 review",
+        "+4 smartwatch",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "d032eddf8ea68d4e",
+      "title": "Tiny 0.7L AMD Ryzen mini PC launches with upgradeable DDR4 RAM and support for three monitors",
+      "url": "https://www.notebookcheck.net/Tiny-0-7L-AMD-Ryzen-mini-PC-launches-with-upgradeable-DDR4-RAM-and-support-for-three-monitors.1488668.0.html",
+      "canonical": "https://www.notebookcheck.net/Tiny-0-7L-AMD-Ryzen-mini-PC-launches-with-upgradeable-DDR4-RAM-and-support-for-three-monitors.1488668.0.html",
+      "summary": "Galax is launching a new AMD-powered mini PC called the ENT A1. The new 0.7L model turns to DDR4 memory paired with a quad-core Ryzen 5 3501U, making it a potentially cheaper alternative to Galax's recently announced Ryzen AI Max+ 395 mini PCs.",
+      "published": "2026-12-27T06:39:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 14,
+      "reasons": [
+        "+3 announced",
+        "+3 launch",
+        "+4 mini pc",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "be3e3d44c0a4aaec",
+      "title": "Ulefone Armor 35 Pro hands-on",
+      "url": "https://www.gsmarena.com/ulefone_armor_35_pro_handson-news-76075.php",
+      "canonical": "https://www.gsmarena.com/ulefone_armor_35_pro_handson-news-76075.php",
+      "summary": "Rugged phones have been the unorthodox proving ground, embracing maximalist “everything but the kitchen-sink” engineering that mainstream brands wouldn't dare touch. We’ve seen just about everything from devices with 25,000 mAh batteries and built-in projectors to units with lighters and everything in between. The Ulefone Armor 35 Pro is the latest rugged phone to come through our doorstep and its",
+      "published": "2026-12-27T09:02:03+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 14,
+      "reasons": [
+        "+5 hands-on",
+        "+3 projector",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "title": "Scarab: 3D Printable Arduino SCARA Robot Arm DIY",
+      "url": "https://www.kickstarter.com/projects/sc96/scarab-3d-printable-arduino-scara-robot-arm-diy",
+      "summary": "A desk robot arm you print yourself. It sorts parts with your phone camera, plays tic-tac-toe and runs in your browser. — DIY Electronics / IT / 目標 500 EUR に対して 153%・支援者 17人 / 締切 2027-01-26（取得時点）",
+      "image": "https://i.kickstarter.com/assets/056/308/263/345caef7fb48b607f0e24b4431bae0bd_original.jpg?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1798288363&width=560&sig=R7N8Jh1N7uUKSauHfe9nMNrHF8xEEaTXv3wSwdJRHyU%3D",
+      "published": "2026-12-27T15:05:39+00:00",
+      "source_id": "kickstarter_json",
+      "source": "Kickstarter",
+      "category": "weird",
+      "tier": 1,
+      "kind": "crowdfunding",
+      "id": "f46ff2da41eccb96",
+      "canonical": "https://www.kickstarter.com/projects/sc96/scarab-3d-printable-arduino-scara-robot-arm-diy",
+      "score": 14,
+      "reasons": [
+        "+8 クラファン発",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "e8c33e482b4421da",
+      "title": "GTA 6 PS5 prices surge in Japan despite lack of disc, with code-in-box to expire",
+      "url": "https://www.notebookcheck.net/GTA-6-PS5-prices-surge-in-Japan-despite-lack-of-disc-with-code-in-box-to-expire.1489474.0.html",
+      "canonical": "https://www.notebookcheck.net/GTA-6-PS5-prices-surge-in-Japan-despite-lack-of-disc-with-code-in-box-to-expire.1489474.0.html",
+      "summary": "The disc-less GTA 6 PS5 release hasn’t deterred buyers in Japan. Physical games still thrive in the country, but the Rockstar title is selling for up to twice its launch price. Some collectors are content acquiring the case and poster, while others fear the expiring digital code-in-box could vanish.",
+      "published": "2026-12-27T21:14:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 14,
+      "reasons": [
+        "+3 launch",
+        "+3 price",
+        "+4 japan",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "5653606eef353110",
+      "title": "Steam Deck Sales Down an Estimated 76% in 2026",
+      "url": "https://www.techpowerup.com/356139/steam-deck-sales-down-an-estimated-76-in-2026",
+      "canonical": "https://www.techpowerup.com/356139/steam-deck-sales-down-an-estimated-76-in-2026",
+      "summary": "It looks like 2026 was a rough year for Steam Deck sales. Linux gaming site Boiling Steam estimates that Valve has moved roughly 270,000 units in 2026, compared with about 1.13 million in 2025. That works out to an estimated drop of around 76%, which is quite significant. These numbers are modeled from the handheld's position on Steam's weekly top sellers chart because Valve doesn't share hardware",
+      "published": "2026-12-26T22:01:41+00:00",
+      "source_id": "techpowerup",
+      "source": "TechPowerUp",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 13,
+      "reasons": [
+        "+4 handheld",
+        "+3 steam deck",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "b68e8581e3916f9d",
+      "title": "Anbernic and Mangmi Handhelds Reportedly Ship With Heavily Worn Storage Chips",
+      "url": "https://www.techpowerup.com/356144/anbernic-and-mangmi-handhelds-reportedly-ship-with-heavily-worn-storage-chips",
+      "canonical": "https://www.techpowerup.com/356144/anbernic-and-mangmi-handhelds-reportedly-ship-with-heavily-worn-storage-chips",
+      "summary": "Some Anbernic and Mangmi owners on Reddit say their brand-new handhelds came with storage chips that have already used up a good chunk of their rated life. That's quite odd for a handheld that's supposed to be brand new. It started with an Anbernic RG DDS , a dual-screen handheld that only launched on December 14. Its 256 GB Samsung UFS chip is dated November 22 and reports 40-50% wear. One RG 476",
+      "published": "2026-12-26T23:58:17+00:00",
+      "source_id": "techpowerup",
+      "source": "TechPowerUp",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 13,
+      "reasons": [
+        "+3 launch",
+        "+4 handheld",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "c54e0baf79837696",
+      "title": "Honor 800 and Honor 800 Pro Max show up in IMEI database",
+      "url": "https://www.gizmochina.com/2026/12/27/honor-800-and-honor-800-pro-max-show-up-in-imei-database/",
+      "canonical": "https://www.gizmochina.com/2026/12/27/honor-800-and-honor-800-pro-max-show-up-in-imei-database",
+      "summary": "Honor&#8217;s next number series is already showing signs of a lineup change. Just over a month after launching the Honor 700 series in China, the company has two new phones registered in the GSMA IMEI database. One is the expected Honor 800, but the other carries a new name: Honor 800 Pro Max. Both devices [&#8230;] The post Honor 800 and Honor 800 Pro Max show up in IMEI database appeared first ",
+      "published": "2026-12-27T13:36:18+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 13,
+      "reasons": [
+        "+3 launch",
+        "+3 tier1",
+        "+3 fresh",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "IT之家（中国）"
+      ],
+      "related_urls": [
+        "https://www.ithome.com/1/048/222.htm"
+      ]
+    },
+    {
+      "id": "3ab68fdaf5b7a2d0",
+      "title": "Flipper One pocket-sized Linux multi-tool, Framework’s wireless keyboard, and GPD Win Mini Ultra specs: Liliputing News Roundup",
+      "url": "https://liliputing.com/flipper-one-pocket-sized-linux-multi-tool-frameworks-wireless-keyboard-and-gpd-win-mini-ultra-specs-liliputing-news-roundup/",
+      "canonical": "https://liliputing.com/flipper-one-pocket-sized-linux-multi-tool-frameworks-wireless-keyboard-and-gpd-win-mini-ultra-specs-liliputing-news-roundup",
+      "summary": "The crowdfunding campaign for the Flipper One pocket-sized Linux computer and networking tool is now live. With pledge levels starting at $399, it costs more than twice as much as the Flipper Zero, but does a whole lot more [plus 5 more news items in this roundup] The post Flipper One pocket-sized Linux multi-tool, Framework&#8217;s wireless keyboard, and GPD Win Mini Ultra specs: Liliputing News ",
+      "published": "2026-11-17T22:49:30+00:00",
+      "source_id": "liliputing",
+      "source": "Liliputing",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 12,
+      "reasons": [
+        "+6 crowdfunding",
+        "+2 campaign",
+        "+3 specs",
+        "+3 keyboard",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": [
+        "https://liliputing.com/gpd-win-mini-ultra-e-ink-spectra-6-and-reactos-liliputing-news-roundup/"
+      ]
+    },
+    {
+      "id": "86a06fa40f2fd6e8",
+      "title": "Asus launches an ultra-affordable 8GB microSD card with 100MB/s read speeds",
+      "url": "https://www.gizmochina.com/2026/12/26/asus-8gb-adol-microsd-card-launched-specs-price/",
+      "canonical": "https://www.gizmochina.com/2026/12/26/asus-8gb-adol-microsd-card-launched-specs-price",
+      "summary": "Asus has launched a new 8GB version of its Adol microSD card in China. The memory card carries the AC300 model number and is priced at 25.9 yuan (around $4). It is currently available on JD.com. Asus Adol AC300 Specifications The new 8GB variant comes in a Meteorite Gray colorway, unlike the red finish of [&#8230;] The post Asus launches an ultra-affordable 8GB microSD card with 100MB/s read speed",
+      "published": "2026-12-26T23:10:54+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 12,
+      "reasons": [
+        "+3 launch",
+        "+3 price",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "7a1dc090d116208d",
+      "title": "Modder shrinks Xbox Series S into a coat-pocket handheld that runs GTA VI",
+      "url": "https://www.tomshardware.com/video-games/handheld-gaming/modder-shrinks-xbox-series-s-into-a-coat-pocket-handheld-that-runs-gta-vi-packs-a-7-inch-1080p-amoled-screen-and-dual-nvme-ssds",
+      "canonical": "https://www.tomshardware.com/video-games/handheld-gaming/modder-shrinks-xbox-series-s-into-a-coat-pocket-handheld-that-runs-gta-vi-packs-a-7-inch-1080p-amoled-screen-and-dual-nvme-ssds",
+      "summary": "This is u/wewillmakeitnow's next handheld console project after the PS4 Slim.",
+      "published": "2026-12-27T15:00:00+00:00",
+      "source_id": "tomshardware",
+      "source": "Tom's Hardware",
+      "category": "pc",
+      "tier": 2,
+      "kind": "news",
+      "score": 12,
+      "reasons": [
+        "+4 handheld",
+        "+1 tier2",
+        "+3 fresh",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "TechEBlog"
+      ],
+      "related_urls": [
+        "https://www.techeblog.com/diy-custom-built-xbox-series-s-handheld-console/"
+      ]
+    },
+    {
+      "id": "ff352eec5ce5b8a3",
+      "title": "Keychron Publishes Magnetic Keyboard Firmware Underpinning HE 8K-Series Gaming Keyboards",
+      "url": "https://www.techpowerup.com/356159/keychron-publishes-magnetic-keyboard-firmware-underpinning-he-8k-series-gaming-keyboards",
+      "canonical": "https://www.techpowerup.com/356159/keychron-publishes-magnetic-keyboard-firmware-underpinning-he-8k-series-gaming-keyboards",
+      "summary": "Keychron was once known for using the open-source QMK firmware in its mechanical keyboards and publishing firmware files as dictated by QMK's licensing terms , although sometimes with a notable delay in publishing following the launch of an actual product. One of the big questions surrounding the launch of the new HE 8K keyboards, like the Q19 HE 8K , was what happened to those open firmware polic",
+      "published": "2026-12-27T20:14:02+00:00",
+      "source_id": "techpowerup",
+      "source": "TechPowerUp",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 12,
+      "reasons": [
+        "+3 launch",
+        "+3 keyboard",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "title": "Sinfully Beautiful · +30 Female Fantasy Miniatures & NSFW",
+      "url": "https://www.kickstarter.com/projects/playtabletopgames/sinfully-beautiful-120mm-fantasy-miniatures",
+      "summary": "30 irresistible female miniatures in 120mm, with 4 NSFW versions. Pre-supported STL files for resin 3D printing. — 3D Printing / FR / 目標 50 EUR に対して 480%・支援者 20人 / 締切 2027-01-08（取得時点）",
+      "image": "https://i.kickstarter.com/assets/056/174/955/8064ed457ffddddd0094facf242e4aae_original.png?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1797083767&width=560&sig=gSl1CabTHF7LI6IxzoRWFDoaHfZ02GTJbEj2dR5YK6I%3D",
+      "published": "2026-12-24T17:02:27+00:00",
+      "source_id": "kickstarter_json",
+      "source": "Kickstarter",
+      "category": "weird",
+      "tier": 1,
+      "kind": "crowdfunding",
+      "id": "b821a2f5a76a4763",
+      "canonical": "https://www.kickstarter.com/projects/playtabletopgames/sinfully-beautiful-120mm-fantasy-miniatures",
+      "score": 11,
+      "reasons": [
+        "+8 クラファン発",
+        "+3 tier1"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "title": "EMSORA: The 2-in-1 Heated EMS Muscle Care Tool",
+      "url": "https://www.kickstarter.com/projects/586318209/emsora-the-2-in-1-heated-ems-muscle-care-tool",
+      "summary": "Constant-Temperature Heating | EMS Pulse Technology | 5-Level Independent Control | Conductive Alloy Head | 12-Hour Battery Life — Hardware / US / 目標 5,000 USD に対して 30%・支援者 30人 / 締切 2027-01-09（取得時点）",
+      "image": "https://i.kickstarter.com/assets/056/269/428/91162fb43927f9bcf930ac4d1cf6df3f_original.png?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1797922451&width=560&sig=ynP40Laauy0ykehovy9BBJQ7Iw1LVsudSyK6zBdH3AQ%3D",
+      "published": "2026-12-25T11:41:41+00:00",
+      "source_id": "kickstarter_json",
+      "source": "Kickstarter",
+      "category": "weird",
+      "tier": 1,
+      "kind": "crowdfunding",
+      "id": "b79add225e0367c0",
+      "canonical": "https://www.kickstarter.com/projects/586318209/emsora-the-2-in-1-heated-ems-muscle-care-tool",
+      "score": 11,
+      "reasons": [
+        "+8 クラファン発",
+        "+3 tier1"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "7a4080f982f14d0a",
+      "title": "New budget mini PC launches with 24 GB RAM, 6-core AMD processor, USB4 and triple-display support",
+      "url": "https://www.notebookcheck.net/New-budget-mini-PC-launches-with-24-GB-RAM-6-core-AMD-processor-USB4-and-triple-display-support.1488846.0.html",
+      "canonical": "https://www.notebookcheck.net/New-budget-mini-PC-launches-with-24-GB-RAM-6-core-AMD-processor-USB4-and-triple-display-support.1488846.0.html",
+      "summary": "Beelink has released a new Ryzen 5 8540U-powered version of the SER8 in China. The mini PC comes with 24 GB of LPDDR5X RAM, vapor chamber cooling, USB4 connectivity and support for up to three external displays.",
+      "published": "2026-12-26T23:15:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 11,
+      "reasons": [
+        "+3 launch",
+        "+4 mini pc",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "92e3aa70f1b56e41",
+      "title": "Affordable ultra-compact tablet arrives with 8-core CPU, 5000 mAh battery, and up to 1 TB microSD support",
+      "url": "https://www.notebookcheck.net/Affordable-ultra-compact-tablet-arrives-with-8-core-CPU-5000-mAh-battery-and-up-to-1-TB-microSD-support.1487716.0.html",
+      "canonical": "https://www.notebookcheck.net/Affordable-ultra-compact-tablet-arrives-with-8-core-CPU-5000-mAh-battery-and-up-to-1-TB-microSD-support.1487716.0.html",
+      "summary": "The Blackview Wave 3 was officially unveiled earlier this quarter. We now have some concrete pricing details regarding the tablet, revealing an impressively affordable proposition.",
+      "published": "2026-12-27T00:17:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 11,
+      "reasons": [
+        "+4 unveil",
+        "+3 official",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "9fbc48323ec0305b",
+      "title": "Nintendo now selling Switch 2 console and controller battery replacements at steep prices",
+      "url": "https://www.notebookcheck.net/Nintendo-now-selling-Switch-2-console-and-controller-battery-replacements-at-steep-prices.1489087.0.html",
+      "canonical": "https://www.notebookcheck.net/Nintendo-now-selling-Switch-2-console-and-controller-battery-replacements-at-steep-prices.1489087.0.html",
+      "summary": "Gamers in the UK and Ireland can now estimate the price of replacing Switch 2 batteries. Nintendo has opened orders for kits compatible with the EU console, Pro Controller, and Joy-Con 2. Repairing the handheld repeatedly is more practical than fixing the accessories.",
+      "published": "2026-12-27T03:37:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 11,
+      "reasons": [
+        "+3 price",
+        "+4 handheld",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "42691741c6a94ccb",
+      "title": "GTA: San Andreas runs on the New Nintendo 3DS at up to 30 fps in an unofficial port",
+      "url": "https://www.notebookcheck.net/GTA-San-Andreas-runs-on-the-New-Nintendo-3DS-at-up-to-30-fps-in-an-unofficial-port.1489154.0.html",
+      "canonical": "https://www.notebookcheck.net/GTA-San-Andreas-runs-on-the-New-Nintendo-3DS-at-up-to-30-fps-in-an-unofficial-port.1489154.0.html",
+      "summary": "The fan port works without an emulator, supports glasses-free 3D at a lower frame rate, and shows the map on the second screen. One step of the setup takes minutes on a PC, but up to 14 hours on the handheld.",
+      "published": "2026-12-27T04:40:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 11,
+      "reasons": [
+        "+3 official",
+        "+4 handheld",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "69fbfc9ec7ac0fa6",
+      "title": "The Galaxy S27 Ultra could launch in these five stunning colors",
+      "url": "https://www.phonearena.com/news/s27-ultra-colors-and-launch-window_id185808",
+      "canonical": "https://www.phonearena.com/news/s27-ultra-colors-and-launch-window_id185808",
+      "summary": "Samsung's next flagship is tipped to come out in some vibrant colors.",
+      "published": "2026-12-27T12:06:43+00:00",
+      "source_id": "phonearena",
+      "source": "PhoneArena",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 11,
+      "reasons": [
+        "+3 launch",
+        "+1 tier2",
+        "+3 fresh",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "9to5Google"
+      ],
+      "related_urls": [
+        "https://9to5google.com/2026/12/26/samsung-galaxy-s27-ultra-colors-leak/"
+      ]
+    },
+    {
+      "id": "f360e74d63f93b2d",
+      "title": "Redmi Turbo 6 specs leak",
+      "url": "https://www.gsmarena.com/redmi_turbo_6_specs_leak-news-76071.php",
+      "canonical": "https://www.gsmarena.com/redmi_turbo_6_specs_leak-news-76071.php",
+      "summary": "We have heard a lot about the Redmi Turbo 6 Max over the past few months, including its screen details, design, and over 10,000 mAh battery. Today, Digital Chat Station has shared the first details about the standard Redmi Turbo 6 on Weibo. According to him, the Turbo 6 will pack a 6.59-inch \"1.5K\" display, the Snapdragon 7 Gen 4 chipset, a battery in the 9,000 mAh class with 100W charging, and a ",
+      "published": "2026-12-27T13:01:02+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 11,
+      "reasons": [
+        "+3 specs",
+        "+2 snapdragon",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "2676f9dc20b4680c",
+      "title": "Headwolf Hai01 AI Smart Glasses",
+      "url": "https://thegadgetflow.com/product/headwolf-hai01-smart-glasses/",
+      "canonical": "https://thegadgetflow.com/product/headwolf-hai01-smart-glasses",
+      "summary": "The Headwolf Hai01 AI Smart Glasses put a camera, speakers, and a voice assistant in one wearable frame, so you can record and get help without holding your phone. Stabilized 8MP camera: It takes photos and videos from your point.. The post Headwolf Hai01 AI Smart Glasses appeared first on Gadget Flow .",
+      "published": "2026-12-27T14:00:35+00:00",
+      "source_id": "gadgetflow",
+      "source": "Gadget Flow",
+      "category": "weird",
+      "tier": 3,
+      "kind": "news",
+      "score": 11,
+      "reasons": [
+        "+4 wearable",
+        "+4 smart glasses",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "125dc359d3c4cc13",
+      "title": "Acer Nitro XZ340CKR 34-inch WUHD dual-mode gaming monitor review: Extra-fine pixel density with speedy performance",
+      "url": "https://www.tomshardware.com/monitors/gaming-monitors/acer-nitro-xz340ckr-34-inch-wuhd-dual-mode-gaming-monitor-review",
+      "canonical": "https://www.tomshardware.com/monitors/gaming-monitors/acer-nitro-xz340ckr-34-inch-wuhd-dual-mode-gaming-monitor-review",
+      "summary": "Acer’s 34-inch Ultra-wide Nitro XZ340CKR is a 5120 x 2160 pixel VA panel that runs at 180 Hz. It can also do 360 Hz at 2560 x 1080 with HDR10, Adaptive-Sync, and wide gamut color. It delivers premium game performance for a surprisingly low price.",
+      "published": "2026-12-27T16:00:00+00:00",
+      "source_id": "tomshardware",
+      "source": "Tom's Hardware",
+      "category": "pc",
+      "tier": 2,
+      "kind": "news",
+      "score": 11,
+      "reasons": [
+        "+4 review",
+        "+3 price",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "title": "VIVIFoCAL S1: All-Sight Smart Adaptive Eyewear",
+      "url": "https://www.kickstarter.com/projects/vivifocal/vivifocal-s1-all-sight-smart-adaptive-eyewear",
+      "summary": "Adaptive Focus | Near-to-Far Clarity | Full-Lens Clarity | <0.1s Focus Shift | 8+ Hr | App Tuning | Custom Lenses | Magnetic Sunglasses — Wearables / HK / 目標 78,455 HKD に対して 4736%・支援者 1162人 / 締切 2027-01-01（取得時点）",
+      "image": "https://i.kickstarter.com/assets/056/316/216/be15374a294628fbc28fc195a67a24c4_original.png?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1798386473&width=560&sig=EFvW7JGhW4d9%2FF9UvdYlBzeumFV0ux0nHC0j9dmFc%2F8%3D",
+      "published": "2026-11-17T15:45:25+00:00",
+      "source_id": "kickstarter_json",
+      "source": "Kickstarter",
+      "category": "weird",
+      "tier": 1,
+      "kind": "crowdfunding",
+      "id": "ecf4645c347a6e07",
+      "canonical": "https://www.kickstarter.com/projects/vivifocal/vivifocal-s1-all-sight-smart-adaptive-eyewear",
+      "score": 10,
+      "reasons": [
+        "+4 wearable",
+        "+8 クラファン発",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    }
+  ],
+  "japan_launch": [
+    {
+      "title": "電子タバコ「DR.CHILL PRO」、先着100セットの先行販売が8時間29分で完売",
+      "url": "https://prtimes.com/main/html/rd/p/000000040.000159724.html",
+      "summary": "",
+      "published": "2026-12-27T11:07:36+00:00",
+      "source": "PR TIMES",
+      "source_id": "prtimes",
+      "kind": "japan_launch",
+      "id": "58224b63fc356958"
+    },
+    {
+      "title": "【LOVEBOAT】大好評のシールがミラーになって登場！ヒョウ柄×ステッカー風デザインの「折りたたみミラー（全2種）」が新発売！",
+      "url": "https://prtimes.com/main/html/rd/p/000000442.000085881.html",
+      "summary": "",
+      "published": "2026-12-27T01:00:02+00:00",
+      "source": "PR TIMES",
+      "source_id": "prtimes",
+      "kind": "japan_launch",
+      "id": "b6a421ca6502e21b"
+    },
+    {
+      "title": "パン業界で日本初！そしゃく配慮食品のJAS認証を取得した「おばあちゃんぱん」。品川区のウェルビーイング・SDGs推進ファンド事業として、オンラインモニター販売開始！全国で無料試食会も！",
+      "url": "https://prtimes.jp/main/html/rd/p/000000011.000175756.html",
+      "summary": "[株式会社しながわ街づくり計画] 2026年12月25日（金曜日）、株式会社しながわ街づくり計画（本社：東京都品川区、代表取締役：佐藤亮太）は、そしゃく配慮食品のJAS認証を取得した「おばあちゃんぱん」のオンラインモニター販売(https://kaido-b...",
+      "published": "2026-12-25T09:15:18+00:00",
+      "source": "PR TIMES",
+      "source_id": "prtimes",
+      "kind": "japan_launch",
+      "id": "db126d7beb02c12e"
+    }
+  ]
+}
