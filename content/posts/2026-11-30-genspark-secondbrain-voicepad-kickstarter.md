@@ -69,7 +69,7 @@ sources:
 - title: SecondBrain VoicePad replaces typing with five keys and your voice
   url: https://the-gadgeteer.com/2026/11/24/secondbrain-voicepad/
   publisher: The Gadgeteer
-modified: 2026-12-14
+modified: 2026-12-28
 videos_after:
   - id: _CxlX2nrzh8
     title: "Genspark VoicePad: Is It Actually Worth $169? (FULL TEST)"
@@ -83,6 +83,12 @@ videos_after:
     published: 2026-11-16
     added: 2026-12-14
     note: "VoicePad を紹介する動画（英語）"
+  - id: kjeGEbEem9U
+    title: "My desk setup just got a lot smaller: SecondBrain VoicePad"
+    channel: "That Mark Gilroy"
+    published: 2026-11-24
+    added: 2026-12-28
+    note: "SecondBrain VoicePad を机に置いて使う紹介動画（英語）"
 ---
 
 Genspark（本社パロアルト）が、5つの物理キーで声を文字にするデバイス「SecondBrain VoicePad」をKickstarterで募集している。2026年11月24日に開始し、締め切りは12月29日だ。これは**まだ製品ではなく、出資の募集**で、納期の遅れや仕様の変更がありうる。

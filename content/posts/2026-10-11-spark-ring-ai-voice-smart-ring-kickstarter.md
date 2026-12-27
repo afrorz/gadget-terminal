@@ -71,7 +71,7 @@ faq:
   a: 確認できていません。総務省のデータベースに「Spark Ring」「SparkRing」の名称・型式での登録は見つかりませんでした。プレスリリースはBLE 5.0とNFCを備えると書いており、無線機器にあたるため技適が論点になります。
 - q: いつ届きますか
   a: 実行者は2026年12月23日に、順次出荷を始めると告知しました。倉庫を出てから届くまでの目安は約7〜14日と説明しています。後から支援した分も配送予定は2026年12月の表示ですが、予定であり、遅れる可能性があります。
-modified: 2026-12-27
+modified: 2026-12-28
 videos_after:
   - id: 2DXrDOAbtQE
     title: "AI Smart Ring That Records Every Idea — Spark Ring Review | Best AI Ring 2026?"
@@ -85,6 +85,12 @@ videos_after:
     published: 2026-09-24
     added: 2026-11-15
     note: "個人の YouTuber による Kickstarter 中の Spark Ring のレビュー（英語）"
+  - id: 892WUcFsVmA
+    title: "【Spark Ring】この指輪、聞いて覚えて整理する。【ガジェットレビュー】"
+    channel: "ぶつりぼ!【物理ボタン同好会】"
+    published: 2026-12-23
+    added: 2026-12-28
+    note: "日本のチャンネルによる Spark Ring のガジェットレビュー（日本語）"
 ---
 
 Kickstarterで927人が支援した「Spark Ring」は、指に着けるスマートリングだ。2回タップして話すと録音が始まり、音声はアプリでAIが文字起こしし、メモ、ToDo、リマインダーに整理する。外装はジルコニアセラミックで、重さは2.8g（サイズによる）。募集は2026年10月22日に終わり、いまは後からの支援（Late Pledge）を受け付けている。**一般販売はまだ確認できておらず、出資は購入ではない。**

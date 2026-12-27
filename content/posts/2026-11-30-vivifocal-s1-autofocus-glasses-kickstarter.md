@@ -68,7 +68,7 @@ sources:
   - title: "US$300,000+ Raised! A Look Inside S1 Production（Kickstarterの更新、2026年12月9日）"
     url: https://www.kickstarter.com/projects/vivifocal/vivifocal-s1-all-sight-smart-adaptive-eyewear/posts/4881924
     publisher: Kickstarter（公式）
-modified: 2026-12-20
+modified: 2026-12-28
 videos_after:
   - id: QDC62QXlIoY
     title: "VIVIFoCAL S1 Review: The End of Bifocals?"
@@ -82,6 +82,18 @@ videos_after:
     published: 2026-10-27
     added: 2026-12-14
     note: "ベータ版を使った実機のレビュー（英語）"
+  - id: TVHlmFk58N0
+    title: "I Didn't Expect Adaptive Glasses To Work This Well.  ViviFocal S1 Adaptive Eye Glasses."
+    channel: "Fix64"
+    published: 2026-12-04
+    added: 2026-12-28
+    note: "個人の YouTuber による VIVIFoCAL S1 の使用レビュー（英語）"
+  - id: GVPvMHgIfgc
+    title: "VIVIFoCAL Adaptive Eyewear review"
+    channel: "Ken Spriggs"
+    published: 2026-11-18
+    added: 2026-12-28
+    note: "VIVIFoCAL 適応型アイウェアのレビュー（英語）"
 ---
 
 香港のVIVIFoCALが、見ている距離に合わせてレンズの度数を自動で変える眼鏡「VIVIFoCAL S1」をKickstarterで募集している。2026年11月18日に始まり、締め切りは2027年1月2日。これは**まだ製品ではなく、出資の募集**で、納期の遅れや仕様の変更がありうる。
