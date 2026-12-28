@@ -40,12 +40,12 @@ sources:
   publisher: Notebookcheck
 origin: SZX 深圳
 alternatives:
-  - name: ASUS ROG Flow Z13 (2025) GZ302EA-AI916C
-    why: 同じRyzen AI Max+系の2-in-1で、国内の販売店から買える。メモリは32GBで、大きなAIモデルをローカルで動かす用途にはSuper X Proに及ばない。
-    url: https://item.rakuten.co.jp/r-kojima/0197105877160/
-    merchant: rakuten
+  - name: "ASUS ROG Flow Z13 (2025) GZ302EA-AI916C"
+    why: "同じRyzen AI Max+系の2-in-1で、Amazon.co.jpが販売している。メモリは32GBで、大きなAIモデルをローカルで動かす用途にはSuper X Proに及ばない。"
+    url: https://www.amazon.co.jp/dp/B0DW93JT1L
+    merchant: amazon
     image: "https://thumbnail.image.rakuten.co.jp/@0_mall/r-kojima/cabinet/n0000001358/0197105877160_1.jpg"
-    picked: 2026-11-15
+    picked: 2026-12-28
 faq:
 - q: Super X Proはいくらですか
   a: 公式ストアの価格は、128GB・4TBのStandardが4,699ドル、同じ構成の水冷版が4,779ドル、192GB・4TBが7,999ドル（水冷版は8,079ドル）です（2026年10月20日時点）。

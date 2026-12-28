@@ -21,10 +21,11 @@ giteki:
   note: 無線機能のないPCIe拡張カード
 alternatives:
 - name: "StarTech.com QUAD-M2-PCIE-CARD-B"
-  why: "PCIe 4.0 x16接続でM.2 NVMe SSDを4枚挿せる拡張カード。同じ用途の国内流通品"
-  url: https://item.rakuten.co.jp/synnexstore/zu20379/
-  merchant: rakuten
-  image: "https://thumbnail.image.rakuten.co.jp/@0_mall/synnexstore/cabinet/ds_helper/zu203_012345678/zu20379.jpg"
+  why: "PCIe 4.0 x16接続でM.2 NVMe SSDを4枚挿せる拡張カード。同じ用途の国内流通品で、StarTechの日本法人がAmazon.co.jpで販売している。"
+  url: https://www.amazon.co.jp/dp/B09Z2ZZ844
+  merchant: amazon
+  image: "https://thumbnail.image.rakuten.co.jp/@0_mall/murauchi-dvd/cabinet/m2/01201/0065030895606.jpg"
+  picked: 2026-12-28
 gear:
 - name: "Samsung 990 EVO Plus 2TB MZ-V9S2T0B-IT"
   why: "ESP4BのM.2スロットのうちSSD1・SSD2はPCIe 4.0 x4まで。Gen4 x4対応のNVMe SSDなら、2枚挿しでも速度を余さず使える"

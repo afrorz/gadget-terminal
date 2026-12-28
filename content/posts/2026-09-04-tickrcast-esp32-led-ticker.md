@@ -38,11 +38,12 @@ faq:
 - q: 何が新しいのですか
   a: ESP32-S3を積んだHUB75 LEDパネルをディジーチェーン(数珠つなぎ)で拡張でき、サーバー側でレンダリングしたスポーツスコア・天気・SNS指標・フライト情報などを常時表示できる点です。30種類以上のプラグインが用意され、サブスクリプションは不要とされています。
 alternatives:
-- name: Divoom Pixoo-Max ピクセルディスプレイ(Amazon.co.jp)
-  why: 常時稼働のBluetooth接続LED表示デバイスとして国内から今日購入できる。TickrCastのようなスポーツ速報プラグインではなくドット絵やメッセージ表示が主用途だが、「ネット経由の情報を壁に表示する」という使い方自体は今すぐ試せる。
-  url: https://www.amazon.co.jp/dp/B08D2Z2N87
+- name: "Divoom Pixoo 64"
+  why: "64×64のLEDパネルを備えたWi-Fi接続のピクセルアートディスプレイ。TickrCastのようなスポーツ速報のプラグインではないが、時計や天気、ドット絵を壁掛けやスタンドで常時表示する使い方は今日から試せる。技適の登録（210-163934）がある。"
+  url: https://www.amazon.co.jp/dp/B09MTLJKMY
   merchant: amazon
-  image: "https://thumbnail.image.rakuten.co.jp/@0_mall/raspberrymarket/cabinet/g/2/e9tgqfq7tn-5.jpg?_ex=400x400"
+  image: "https://thumbnail.image.rakuten.co.jp/@0_mall/renew06/cabinet/root_sniper_folder/sniper_folder_00009/imgrc0106880191.jpg"
+  picked: 2026-12-28
 sources:
 - title: TickrCast - An ESP32-S3 HUB75 LED ticker display with server-side rendering and OTA (Crowdfunding)
   url: https://www.cnx-software.com/2026/09/03/tickrcast-esp32-s3-hub75-led-ticker-display-with-server-side-rendering-and-ota/

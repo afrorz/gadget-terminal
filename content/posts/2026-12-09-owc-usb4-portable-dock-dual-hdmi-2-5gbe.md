@@ -45,11 +45,12 @@ sources:
   url: https://www.owc.com/solutions/usb4-portable-dock
   publisher: Other World Computing（公式）
 alternatives:
-  - name: OWC Thunderbolt Go Dock（TBT 4×2、USB-C、USB-A×3、SD 4.0、2.5GbE、HDMI）
-    why: 同じOWCの据え置き寄りのドックで、国内の販売店が2年保証つきで扱っている。2.5GbEとThunderbolt 4を備え、ノートPCに一本つなぐ使い方は同じ。
-    url: https://item.rakuten.co.jp/etre/1258329/
-    merchant: rakuten
-    image: "https://thumbnail.image.rakuten.co.jp/@0_mall/etre/cabinet/itemimage21/1258329.jpg"
+  - name: "OWC Thunderbolt Go Dock（11ポート）"
+    why: "同じOWCの据え置き寄りのドックで、OWCの直営ストアがAmazon.co.jpで販売している。2.5GbEとThunderbolt 4を備え、ノートPCに一本つなぐ使い方は同じ。"
+    url: https://www.amazon.co.jp/dp/B0BW24CTZ2
+    merchant: amazon
+    image: "https://thumbnail.image.rakuten.co.jp/@0_mall/amuletinc/cabinet/pict01/thunderboltgodock01.jpg"
+    picked: 2026-12-28
 faq:
 - q: OWC USB4 Portable Dockはいくらですか
   a: 米国で109.99ドルです。掲載時点の発表値で、送料や税は含みません。USB-C電源アダプターは付属しません。

@@ -34,11 +34,12 @@ sources:
   url: https://www.kickstarter.com/projects/loda/slashvibe
   publisher: Kickstarter（公式）
 alternatives:
-  - name: Elgato Stream Deck MK.2（日本語パッケージ）
-    why: 液晶キー15個にショートカットやマクロを割り当てる、国内正規品のコントロールパッド。AIエージェントの状況表示や音声入力は無いが、操作の手元デバイスを今日から使える。
-    url: https://item.rakuten.co.jp/r-kojima/9760092474523/
-    merchant: rakuten
-    image: "https://thumbnail.image.rakuten.co.jp/@0_mall/r-kojima/cabinet/n0000000490/9760092474523_1.jpg"
+  - name: "Elgato Stream Deck MK.2"
+    why: "液晶キー15個にショートカットやマクロを割り当てるコントロールパッドで、Amazon.co.jpが販売している。AIエージェントの状況表示や音声入力は無いが、操作の手元デバイスを今日から使える。"
+    url: https://www.amazon.co.jp/dp/B0CDWSWLWV
+    merchant: amazon
+    image: "https://thumbnail.image.rakuten.co.jp/@0_mall/biccamera/cabinet/product/6750/00000009672637_a01.jpg"
+    picked: 2026-12-28
 faq:
 - q: SlashVibeはいくらですか
   a: Kickstarterでは149ドル（VIP）から。早割は189ドル、2台セットは298ドル。2026年11月13日時点で、プロジェクト側は通常価格を249ドルとしています。

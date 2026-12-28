@@ -37,11 +37,12 @@ faq:
 - q: いつ発売されますか
   a: グローバル市場向けにはすでに発表済みです。インド市場向けの発表は数日後を予定していると案内されています。日本での発売時期は確認できていません。
 alternatives:
-- name: POCO M7 Pro 5G
-  why: 同じPOCOブランドの大容量バッテリー機で、Amazon.co.jpで技適取得済みの国内正規品として販売中。POCO X8の国内発売を待たずに近いブランド体験を今日から試せる。
-  url: https://www.amazon.co.jp/dp/B0DYF4KF65
+- name: "POCO M8 5G（日本語版・8GB+256GB）"
+  why: "同じPOCOブランドの日本語版SIMフリー機で、Amazon.co.jpが販売している。Snapdragon 6 Gen 3と6.77インチの有機ELを積み、POCO X8の国内発売を待たずに近い価格帯のPOCOを今日から使える。電池は5,520mAhで、X8の8,340mAhには届かない。"
+  url: https://www.amazon.co.jp/dp/B0G4MFVLTW
   merchant: amazon
-  image: "https://thumbnail.image.rakuten.co.jp/@0_mall/etre/cabinet/itemimage41/1300284.jpg?_ex=400x400"
+  image: "https://thumbnail.image.rakuten.co.jp/@0_mall/xiaomiofficial/cabinet/14382936/toutuyouhua8.jpg"
+  picked: 2026-12-28
 sources:
 - title: Poco X8 is official with an 8,340 mAh battery and the Snapdragon 6s Gen 4 SoC
   url: https://www.gsmarena.com/poco_x8_is_official_with_an_8340_mah_battery_and_the_snapdragon_6s_gen_4_soc-news-74434.php
@@ -76,4 +77,4 @@ POCOはXiaomiのサブブランドで、日本の通信キャリアや家電量�
 
 技適についても現時点で情報がない。個人輸入した端末を国内で電波を発する状態のまま使い続けるには技適の取得が前提になり、取得状況は掲載時点で案内がなく、日本向けが出れば確認できる。価格はユーロ建てで、為替によって実質的な負担額は変わる。円換算した金額は掲載しない。
 
-同じPOCOブランドの製品を今日から試したいなら、Amazon.co.jpで技適取得済みで販売する「POCO M7 Pro 5G」が候補になる。チップセットはSnapdragon 6s Gen 4ではなくDimensity 7025-Ultraだが、大容量バッテリーとAMOLEDディスプレイという方向性は近く、国内正規保証も付く。
+同じPOCOブランドの製品を今日から試したいなら、Amazon.co.jpが日本語版を販売する「POCO M8 5G」が候補になる。チップセットはSnapdragon 6s Gen 4ではなくSnapdragon 6 Gen 3で、電池は5,520mAhとPOCO X8より小さいが、有機ELディスプレイを積んだ同じブランドの機種を待たずに使える。

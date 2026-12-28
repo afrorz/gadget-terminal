@@ -53,11 +53,12 @@ sources:
   url: https://www.elecrow.com/wiki/ThinkNode_M8_Meshtastic_Wearable_Watch_with_1.54inch_E-Ink_Display.html
   publisher: Elecrow
 alternatives:
-- name: GARMIN Instinct E 45mm
-  why: GPSを積んだ屋外向けの腕時計で、国内の正規流通品。圏外で仲間に文字を送る機能は無いが、位置の記録と軌跡の確認は今日から使える。
-  url: https://item.rakuten.co.jp/jism/0753759344993-51-58596-n/
+- name: "GARMIN Instinct 3 Dual Power 45mm"
+  why: "GPSを積んだ屋外向けの腕時計で、国内の家電量販店が扱っている。ソーラー充電とSuicaに対応する。圏外で仲間に文字を送る機能は無いが、位置の記録と軌跡の確認は今日から使える。"
+  url: https://item.rakuten.co.jp/jism/0753759345624-51-58596-n/
   merchant: rakuten
-  image: "https://thumbnail.image.rakuten.co.jp/@0_mall/jism/cabinet/0462/0753759344993.jpg"
+  image: "https://thumbnail.image.rakuten.co.jp/@0_mall/jism/cabinet/0462/0753759345624.jpg"
+  picked: 2026-12-28
 ---
 
 **ThinkNode M8** は、携帯電話の電波が届かない場所でも、LoRa無線でメッセージと位置を仲間に送れる腕時計だ。Elecrowが発売し、Meshtasticのファームウェアを書き込んだ状態で届く。報じたのは CNX Software で、このほかの報道は確認できていない。

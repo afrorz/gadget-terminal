@@ -52,9 +52,6 @@ products:
 
       6,000円台で買えるのに、技適も**機種そのものの名前で工事設計認証**が出ています。前の世代（Cardputer）も別の番号で認証済みです。
     url: https://www.switch-science.com/products/10737
-    rakuten:
-      url: https://item.rakuten.co.jp/marutsuelec/3652770/
-      shop: マルツオンライン
     source: https://docs.m5stack.com/ja/certification
     availability: verified
   - name: HHKB Studio

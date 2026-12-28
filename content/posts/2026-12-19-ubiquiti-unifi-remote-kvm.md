@@ -42,11 +42,12 @@ buy:
   giteki: 未取得
   note: 米国ストアの予約（購入権の確保）形式で、日本向けストアでは掲載時点で取り扱いが始まっていない。
 alternatives:
-- name: GL.iNet Comet（GL-RM1V2）リモートKVM
-  why: HDMI入力とEthernetを備え、4K@30HzとTailscaleに対応するリモートKVM。楽天市場で今日から買える。
-  url: https://item.rakuten.co.jp/ciel-sora/m2seoybhq35yacxgxlt6mryq34/
-  merchant: rakuten
-  image: "https://thumbnail.image.rakuten.co.jp/@0_mall/ciel-sora/cabinet/14024043/37432141_1.jpg"
+- name: "GL.iNet Comet（GL-RM1V2）リモートKVM"
+  why: "HDMI入力とEthernetを備え、4K@30HzとTailscaleに対応するリモートKVM。メーカーのGL.iNetがAmazon.co.jpで販売していて、今日から買える。"
+  url: https://www.amazon.co.jp/dp/B0G8XVFP8T
+  merchant: amazon
+  image: "https://thumbnail.image.rakuten.co.jp/@0_mall/pio-market/cabinet/z20261216091948/b0g8xvfp8t-1.jpg"
+  picked: 2026-12-28
 faq:
 - q: 日本で買えますか
   a: 掲載時点では日本向けのストアでの取り扱いは始まっておらず、米国ストアの予約が先に開いています。出荷は2027年1月の予定です。
@@ -119,4 +120,4 @@ Ubiquitiはこの機器を、画面共有（UniFi Endpoint）とMac・Windows向
 - 国内の価格と発売日
 - 型番ごとの技適の扱い
 
-UniFiで既にネットワークを組んでいる人は、国内の取り扱いを待つのが無理がない。今すぐ必要なら、楽天市場で買えるGL.iNet Comet（4K@30HzとTailscale対応）が同じ用途を埋める。技適の取得状況は、購入前に販売店ページで確かめたい。国内の取り扱いが始まったら、この記事に追記する。
+UniFiで既にネットワークを組んでいる人は、国内の取り扱いを待つのが無理がない。今すぐ必要なら、Amazon.co.jpで買えるGL.iNet Comet（4K@30HzとTailscale対応）が同じ用途を埋める。技適の取得状況は、購入前に販売店ページで確かめたい。国内の取り扱いが始まったら、この記事に追記する。

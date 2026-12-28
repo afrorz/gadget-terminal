@@ -49,11 +49,12 @@ sources:
   url: https://us.arcticfox.com/
   publisher: Arctic Fox（公式）
 alternatives:
-  - name: Elgato Stream Deck MK.2（日本語パッケージ）
-    why: 液晶キー15個にショートカットやマクロを割り当てる国内正規品。画面付きの手元操作を、マウスを替えずに今日から試せる。
-    url: https://item.rakuten.co.jp/r-kojima/9760092474523/
-    merchant: rakuten
-    image: "https://thumbnail.image.rakuten.co.jp/@0_mall/r-kojima/cabinet/n0000000490/9760092474523_1.jpg"
+  - name: "Elgato Stream Deck MK.2"
+    why: "液晶キー15個にショートカットやマクロを割り当てる手元機器で、Amazon.co.jpが販売している。画面付きの手元操作を、マウスを替えずに今日から試せる。"
+    url: https://www.amazon.co.jp/dp/B0CDWSWLWV
+    merchant: amazon
+    image: "https://thumbnail.image.rakuten.co.jp/@0_mall/biccamera/cabinet/product/6750/00000009672637_a01.jpg"
+    picked: 2026-12-28
 faq:
 - q: Super Mouseはいくらですか
   a: Kickstarterの支援価格は199ドルからと報じられています（2026年10月28日時点）。送料は別に案内される可能性があり、確認できていません。

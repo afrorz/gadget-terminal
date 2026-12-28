@@ -43,11 +43,12 @@ alternatives:
     url: https://item.rakuten.co.jp/attackshark/ra-x68pro/
     merchant: rakuten
     image: "https://thumbnail.image.rakuten.co.jp/@0_mall/attackshark/cabinet/13274003/x68prohe/x68pro.jpg"
-  - name: Wooting 60HE v2
-    why: HE60が似せているとされる60%磁気キーボードの本家。国内の取扱店が8000Hz対応のv2を扱っている
-    url: https://item.rakuten.co.jp/onostore/ono00600/
-    merchant: rakuten
-    image: "https://thumbnail.image.rakuten.co.jp/@0_mall/onostore/cabinet/12983761/5.jpg"
+  - name: "Pulsar PCMK 3 HE 60（英語配列）"
+    why: "HE60と同じ60%サイズの磁気キーボードで、国内正規品をAmazon.co.jpが販売している。8kHzポーリングとラピッドトリガーに対応する。接続は有線のみ。"
+    url: https://www.amazon.co.jp/dp/B0FCL5B2GG
+    merchant: amazon
+    image: "https://thumbnail.image.rakuten.co.jp/@0_mall/ecjoy/cabinet/image1462/22407074.jpg"
+    picked: 2026-12-28
 gear:
 - name: "HyperX Wrist Rest リストレスト コンパクト 4Z7X0AA"
   why: "HE60は幅298.5mmの60%サイズ。60%・65%向けの幅318mmのリストレストなら、本体より少し広く手首を預けられる"
@@ -95,6 +96,6 @@ TechPowerUpは、筐体の形が60%磁気キーボードの先行機種である
 
 技適：Bluetoothと2.4GHzの無線を積むため、国内で電波を出して使うには技適の対象になる。公式ページに技適の記載は確認できなかった。技適マークがない状態で日本国内の無線を使うのは電波法の問題になり得るので、有線のUSB-C接続だけで使うか、国内の取扱いを待つのが無難だ。
 
-代替：国内で今日買える、ラピッドトリガー対応の磁気キーボードがある。無線の3モードならATTACK SHARKのX68PRO HE、60%サイズで本家に当たるのはWooting 60HE v2。HE60のように59.99ドルで8kHz無線という組み合わせは、国内では見つけられなかった。
+代替：国内で今日買える、ラピッドトリガー対応の磁気キーボードがある。無線の3モードならATTACK SHARKのX68PRO HE、60%サイズで8kHzに対応するのは有線のPulsar PCMK 3 HE 60。HE60のように59.99ドルで8kHz無線という組み合わせは、国内では見つけられなかった。
 
 向いている人：英語配列に抵抗がなく、60%サイズの磁気キーボードを安く試したいFPSプレイヤー。レビューや実機の検証がまだ出ていないため、キー入力の安定性や無線8kHzの実効性能は確認できていない。
