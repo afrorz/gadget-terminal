@@ -48,6 +48,14 @@ faq:
   a: 配送先は全世界で、米国・EU・英国・日本はDDP（関税・通関手数料・VAT込み）に対応すると書かれています。送料は20〜50ドルほどで、発送前に確定します。
 - q: 技適は取得していますか
   a: 確認できていません。標準版の無線機能は明記されておらず、Arduino UNO Q入りの4Qとラズパイ5を使う4Pには無線機能を持つ基板が入る可能性があります。
+modified: 2026-12-30
+videos_after:
+  - id: zZwkqIzBb34
+    title: "Mini Pupper 4 Review, This Tiny Robot Has Skills"
+    channel: "Bens Stuff"
+    published: 2026-12-10
+    added: 2026-12-30
+    note: "題名は Mini Pupper 4 のレビュー（英語）"
 ---
 
 MangDangの「Mini Pupper 4」は、手のひらサイズの四足歩行ロボットの第4世代だ。2026年12月16日朝の時点で、Kickstarterの目標50,000香港ドルに対して283,150香港ドル（566%）、支援者83人が集まっている。募集は2027年1月29日までで、お届け予定は2027年3月。**出資は購入ではなく、納期の遅れや仕様の変更が起こり得る。**
