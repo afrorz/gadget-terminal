@@ -1,27 +1,32 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "days": 7,
  "source": "GA4",
  "paths": [
   {
    "path": "/posts/zyren-blu-ray-hub-kickstarter.html",
-   "visits": 266,
-   "views": 268
+   "visits": 279,
+   "views": 281
   },
   {
    "path": "/posts/figurobot-fr-nia.html",
-   "visits": 32,
-   "views": 35
+   "visits": 28,
+   "views": 32
   },
   {
    "path": "/posts/spark-ring-ai-voice-smart-ring-kickstarter.html",
-   "visits": 24,
-   "views": 23
+   "visits": 23,
+   "views": 22
   },
   {
-   "path": "/posts/vivifocal-s1-autofocus-glasses-kickstarter.html",
+   "path": "/posts/m5stack-cardputer-uno-q-linux-pocket-computer.html",
    "visits": 14,
-   "views": 13
+   "views": 14
+  },
+  {
+   "path": "/posts/plugmate-pro-thumb-android-privacy-computer.html",
+   "visits": 14,
+   "views": 14
   },
   {
    "path": "/posts/lilygo-t-deck-max-eink-lora-4g-handheld.html",
@@ -39,24 +44,24 @@
    "views": 12
   },
   {
-   "path": "/posts/rokid-color-full-color-ai-glasses-kickstarter.html",
+   "path": "/posts/seeed-xiao-ch32x035-1-dollar-risc-v.html",
    "visits": 13,
    "views": 12
   },
   {
-   "path": "/posts/m5stack-cardputer-uno-q-linux-pocket-computer.html",
+   "path": "/posts/vivifocal-s1-autofocus-glasses-kickstarter.html",
    "visits": 12,
-   "views": 12
+   "views": 11
   },
   {
-   "path": "/posts/innioasis-y2-click-wheel-player.html",
-   "visits": 11,
-   "views": 13
+   "path": "/posts/ketibry-phone-keyboard-stand-kickstarter.html",
+   "visits": 12,
+   "views": 9
   },
   {
-   "path": "/posts/typixdeck-pro-palm-linux-pc-kickstarter.html",
+   "path": "/posts/boox-palma-3-eink-phone.html",
    "visits": 11,
-   "views": 10
+   "views": 11
   },
   {
    "path": "/posts/retroid-pocket-nova-amazon-price.html",
@@ -64,34 +69,24 @@
    "views": 9
   },
   {
-   "path": "/posts/peyako-smart-cushion-pro-makuake.html",
-   "visits": 9,
+   "path": "/posts/rokid-color-full-color-ai-glasses-kickstarter.html",
+   "visits": 10,
    "views": 9
-  },
-  {
-   "path": "/posts/plugmate-pro-thumb-android-privacy-computer.html",
-   "visits": 9,
-   "views": 9
-  },
-  {
-   "path": "/posts/pliavo-folding-piano-kickstarter.html",
-   "visits": 8,
-   "views": 11
   },
   {
    "path": "/posts/nagome-opus-1-voice-capture-bracelet-kickstarter.html",
-   "visits": 8,
-   "views": 8
+   "visits": 9,
+   "views": 9
   },
   {
-   "path": "/posts/seeed-xiao-ch32x035-1-dollar-risc-v.html",
+   "path": "/posts/innioasis-y2-click-wheel-player.html",
    "visits": 8,
-   "views": 8
+   "views": 9
   },
   {
-   "path": "/posts/petaira-ai-cat-collar-kickstarter.html",
+   "path": "/posts/typixdeck-pro-palm-linux-pc-kickstarter.html",
    "visits": 8,
-   "views": 6
+   "views": 8
   },
   {
    "path": "/posts/heypcb-aura-open-source-smart-ring.html",
@@ -99,9 +94,14 @@
    "views": 8
   },
   {
-   "path": "/posts/wyndme-o1-pro-ai-robot-makuake.html",
+   "path": "/posts/anyway-game-boy-music-cartridge.html",
    "visits": 7,
-   "views": 8
+   "views": 7
+  },
+  {
+   "path": "/posts/enough-phone-small-5g-removable-battery.html",
+   "visits": 7,
+   "views": 6
   }
  ]
 }
