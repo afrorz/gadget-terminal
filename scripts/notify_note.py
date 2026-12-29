@@ -89,6 +89,9 @@ def main() -> int:
     grid = bool(fm.get("header_hook")) and n_items > 5
     site = yaml.safe_load((ROOT / "config" / "site.yaml").read_text(encoding="utf-8"))
     base = site["site"]["base_url"].rstrip("/")
+    # サイト内の写真(/clips/… )は住所を補う。相対のままだと x-poster が写真を受け取れず、
+    # 本文と見出し画像から抜けて残りがずれる(2026-12-27 の週、1本目の anyway)
+    body = re.sub(r"(!\[[^\]]*\]\()/(?!/)", lambda m: f"{m.group(1)}{base}/", body)
     payload = {
         "id": path.stem,
         "title": fm.get("title") or "",
