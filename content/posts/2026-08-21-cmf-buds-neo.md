@@ -20,7 +20,7 @@ tags:
 giteki:
   status: 確認できない
   number: []
-  checked: 2026-12-23
+  checked: 2026-12-30
   radio: "Bluetooth 6.0"
 seo_title: CMF Buds Neoは日本でも発売済み、国内価格3,800円
 faq:

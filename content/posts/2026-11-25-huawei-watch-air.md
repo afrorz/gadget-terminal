@@ -14,7 +14,7 @@ tags:
 giteki:
   status: 確認できない
   number: []
-  checked: 2026-12-23
+  checked: 2026-12-30
   radio: Bluetooth 6.0 / NFC
   note: 中国向けモデルで、日本向けの技適の情報が見つからない。
 x_hook: |

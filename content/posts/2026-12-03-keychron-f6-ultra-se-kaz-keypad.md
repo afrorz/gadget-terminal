@@ -19,7 +19,7 @@ tags:
 giteki:
   status: 確認できない
   number: []
-  checked: 2026-12-23
+  checked: 2026-12-30
   radio: Bluetooth / 2.4GHz
   note: 総務省DBにKeychronの他機種の登録はあるが、F6 Ultra SEは見つからない
 images:

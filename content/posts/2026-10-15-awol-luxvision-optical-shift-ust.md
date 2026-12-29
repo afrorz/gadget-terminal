@@ -32,7 +32,7 @@ japan:
 giteki:
   status: 確認できない
   number: []
-  checked: 2026-12-23
+  checked: 2026-12-30
   radio: "Wi-Fi 7 / Bluetooth 5.4"
 embeds:
   - type: youtube

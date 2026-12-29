@@ -20,7 +20,7 @@ tags:
 giteki:
   status: 確認できない
   number: []
-  checked: 2026-12-27
+  checked: 2026-12-30
   radio: Wi-Fi 5 / Bluetooth 5.1
   note: 総務省DBにM5Stack名義の別製品はあるが、このキットとArduino UNO Qは型番を照合できていない
 origin: SZX 深圳

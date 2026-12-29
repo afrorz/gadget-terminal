@@ -13,10 +13,12 @@ tags:
   - Indiegogo
   - クラウドファンディング
 giteki:
-  status: 確認できない
-  number: []
-  checked: 2026-12-23
+  status: 取得済み
+  number: ["211-261109"]
+  checked: 2026-12-30
   radio: Wi-Fi(遠隔監視機能)
+  found: 2026-12-30
+  note: "型番SPARKX i8で登録(2026-12-30 再確認)"
 images:
   - url: "https://cdn.images.indiegogo.com/richtextimage/richtext/cef027ce-e98c-48cd-be4e-8aa308143b5d.jpg"
     caption: Sparkx i8のホットエンド部。緑色のラインは81点オートレベリングのスキャン、ビルドプレートに260x260x255mmの表記が見える
