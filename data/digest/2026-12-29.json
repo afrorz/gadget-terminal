@@ -1,0 +1,759 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T10:14:18.944235+09:00",
+  "stats": {
+    "fetched": 760,
+    "unique": 720,
+    "new": 419,
+    "clusters": 400,
+    "selected": 30
+  },
+  "items": [
+    {
+      "title": "Makuake｜【アンコール】定位置が決まるミドルバッグに新軽量撥水モデル登場｜Makuake（マクアケ）",
+      "url": "https://www.makuake.com/project/quick-pack-11s14s-ts-encore/",
+      "summary": "【本プロジェクトはアンコールプロジェクト（※）です】（※）アンコールプロジェクトとは、過去実施したプロジェクトが好評だった場合において、プロジェクト終了後から一般販売までに再び実施するプロジェクトを言います。\r\n\r\nいちばんよく使うスマホだから1日に100回以上も触れるといわれているスマホ。ズボンのポケットではかさばるし、リュックでは取り出しにくい。すばやく簡単に出し入れできるように、スマホ専用ポ",
+      "image": "https://static.makuake.com/upload/project/54971/main_54971.jpg?version=1797208309&amp;width=690&amp;height=388",
+      "published": "2027-01-05T00:00:00+00:00",
+      "source_id": "makuake",
+      "source": "Makuake",
+      "category": "weird",
+      "tier": 1,
+      "kind": "crowdfunding",
+      "id": "0e627d79745668b3",
+      "canonical": "https://www.makuake.com/project/quick-pack-11s14s-ts-encore",
+      "score": 24,
+      "reasons": [
+        "+6 makuake",
+        "+2 登場",
+        "+2 軽量",
+        "+8 クラファン発",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "title": "Makuake｜【約8日間で1.5億超】世界最小の日本製スマートリング｜SOXAI RING X｜Makuake（マクアケ）",
+      "url": "https://www.makuake.com/project/soxai-ring-x/",
+      "summary": "着けていることを忘れる。そのための小ささと、長持ちするバッテリー。SOXAI RING Xは、世界最小幅の5.19mmを実現したスマートリングです※1。「リングを小さくすれば、バッテリーの持ちは短くなる」というサイズとバッテリーの壁を越え、最大10日間※2のバッテリー駆動を両立しました。※1 公開情報の調査と企業へのヒアリングにより、国内外の健康計測型スマートリング24企業・ブランド候補、29製品",
+      "image": "https://static.makuake.com/upload/project/55226/main_55226.jpg?version=1798188987&amp;width=690&amp;height=388",
+      "published": "2027-01-06T00:00:00+00:00",
+      "source_id": "makuake",
+      "source": "Makuake",
+      "category": "weird",
+      "tier": 1,
+      "kind": "crowdfunding",
+      "id": "e34f2cb9c3624b19",
+      "canonical": "https://www.makuake.com/project/soxai-ring-x",
+      "score": 24,
+      "reasons": [
+        "+6 makuake",
+        "+4 スマートリング",
+        "+8 クラファン発",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "title": "Makuake｜約300g×最大16万回転！ホコリ・水滴・落ち葉を吹き飛ばす手のひら暴風ブロワー｜Makuake（マクアケ）",
+      "url": "https://www.makuake.com/project/aero-blast160/",
+      "summary": "リターン品の配送が完了するまで、＜大徳通商株式会社＞は「AERO BLAST 160」の日本における独占販売権を有する正規代理店です。詳細に関しては、ページ下部のリスク&チャレンジをご確認ください。PCのキーボード、車内に入り込んだ砂やホコリ、屋外の落ち葉、洗車後に残った水滴。掃除したい場所によって道具を使い分けるのは、意外と手間がかかります。そこで活躍するのが、コンパクトなボディにパワフルな送風",
+      "image": "https://static.makuake.com/upload/project/55183/main_55183.png?version=1798078859&amp;width=690&amp;height=388",
+      "published": "2027-01-05T00:00:00+00:00",
+      "source_id": "makuake",
+      "source": "Makuake",
+      "category": "weird",
+      "tier": 1,
+      "kind": "crowdfunding",
+      "id": "6b4c1b8dd4c63e7b",
+      "canonical": "https://www.makuake.com/project/aero-blast160",
+      "score": 23,
+      "reasons": [
+        "+6 makuake",
+        "+3 キーボード",
+        "+8 クラファン発",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "daca493a0d5e6f09",
+      "title": "Linux 7.5 Benchmarks Show Significant Performance Boosts on AMD Strix Halo",
+      "url": "https://www.techpowerup.com/356179/linux-7-5-benchmarks-show-significant-performance-boosts-on-amd-strix-halo",
+      "canonical": "https://www.techpowerup.com/356179/linux-7-5-benchmarks-show-significant-performance-boosts-on-amd-strix-halo",
+      "summary": "A lot of Linux 7.5 code submissions we've seen so far revolve around CPU scheduler improvements and hardware enablement, and we're now seeing those improvements come to fruition, with new benchmarks out of Phoronix noting significant CPU performance improvement gains, even before the new Kernel version officially launches. In a recent batch of benchmarks run on the AMD Ryzen AI Max+ Pro 395 Strix ",
+      "published": "2026-12-28T03:18:09+00:00",
+      "source_id": "techpowerup",
+      "source": "TechPowerUp",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 20,
+      "reasons": [
+        "+4 benchmark",
+        "+3 launch",
+        "+3 official",
+        "+3 tier1",
+        "+3 fresh",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "Tom's Hardware"
+      ],
+      "related_urls": [
+        "https://www.tomshardware.com/software/linux/early-linux-7-5-benchmarks-deliver-up-to-35-percent-gains-on-amd-strix-halo-synthetic-system-workloads-lead-while-lighter-games-see-a-3-percent-bump"
+      ]
+    },
+    {
+      "title": "Makuake｜【京都の着物帯×児島デニム】和の華やぎを気軽に楽しむ、大人のトートバッグ｜Makuake（マクアケ）",
+      "url": "https://www.makuake.com/project/akari-totebag/",
+      "summary": "Q. トートバッグにはA4サイズの書類が入りますか？A. はい、A4サイズの書類を収納できます。本体サイズは横35cm×高さ27cm×マチ13cmです。高さに持ち手は含みません。Q. ノートパソコンも入りますか？A. A4サイズ程度の一般的なノートパソコンを収納できます。ただし、機種やケースの厚みによって異なるため、お手持ちの機器の外寸とバッグのサイズをご確認ください。すべ",
+      "image": "https://static.makuake.com/upload/project/55224/main_55224.png?version=1798187228&amp;width=690&amp;height=388",
+      "published": "2027-01-04T00:00:00+00:00",
+      "source_id": "makuake",
+      "source": "Makuake",
+      "category": "weird",
+      "tier": 1,
+      "kind": "crowdfunding",
+      "id": "7094d951313e981f",
+      "canonical": "https://www.makuake.com/project/akari-totebag",
+      "score": 20,
+      "reasons": [
+        "+6 makuake",
+        "+8 クラファン発",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "title": "Makuake｜普段は車内掃除、緊急時はエンジン始動！約428gの4in1マルチクリーナー｜Makuake（マクアケ）",
+      "url": "https://www.makuake.com/project/fan_q2/",
+      "summary": "リターン品の配送が完了するまで、当社は「4in1マルチクリーナー」が日本における独占販売権を有する正規代理店です。詳細に関しては、ページ下部のリスク＆チャレンジをご確認ください。非常時専用のジャンプスターターは、年に一度使うかどうかのアイテムだからこそ、購入したままトランクの奥にしまい込みがちです。その結果、いざバッテリーが上がってしまった肝心な時に「いつの間にか自然放電して充電が切れていた&he",
+      "image": "https://static.makuake.com/upload/project/55136/main_55136.png?version=1797911425&amp;width=690&amp;height=388",
+      "published": "2027-01-06T00:00:00+00:00",
+      "source_id": "makuake",
+      "source": "Makuake",
+      "category": "weird",
+      "tier": 1,
+      "kind": "crowdfunding",
+      "id": "467efa020f33b5a9",
+      "canonical": "https://www.makuake.com/project/fan_q2",
+      "score": 20,
+      "reasons": [
+        "+6 makuake",
+        "+8 クラファン発",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "7dff783f0fcb8d0e",
+      "title": "Citizen launches two new limited-edition cherry blossom watches with open-heart dials",
+      "url": "https://www.gizmochina.com/2026/12/28/citizen-collection-pc1015-67y-and-pr1046-57y-watches-launched-specs-price/",
+      "canonical": "https://www.gizmochina.com/2026/12/28/citizen-collection-pc1015-67y-and-pr1046-57y-watches-launched-specs-price",
+      "summary": "Citizen has announced two new limited-edition mechanical watches under its Citizen Collection lineup. The new models, PC1015-67Y and PR1046-57Y, feature a cherry blossom-inspired design and are priced at 73,700 yen ($453) each. Both watches are set to go on sale in Japan on January 14, 2027. Design Details Also Read The Best Citizen Watches You [&#8230;] The post Citizen launches two new limited-e",
+      "published": "2026-12-28T18:39:02+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 19,
+      "reasons": [
+        "+3 announced",
+        "+3 launch",
+        "+3 price",
+        "+4 japan",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "24a28c0f401f3dd2",
+      "title": "Compact Motorola Razr Flex 27 hits stores at surprisingly low price, days before launch",
+      "url": "https://www.notebookcheck.net/Compact-Motorola-Razr-Flex-27-hits-stores-at-surprisingly-low-price-days-before-launch.1490398.0.html",
+      "canonical": "https://www.notebookcheck.net/Compact-Motorola-Razr-Flex-27-hits-stores-at-surprisingly-low-price-days-before-launch.1490398.0.html",
+      "summary": "The relatively small Motorola Razr Flex 27 won't be officially unveiled until next week, but it's already available from a European retailer. The smartphone is expected to stand out with a 7,000-nit display, two 50 MP cameras, and a speedy Snapdragon 8 Gen 5.",
+      "published": "2026-12-28T20:20:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 19,
+      "reasons": [
+        "+4 unveil",
+        "+3 launch",
+        "+3 official",
+        "+3 price",
+        "+2 snapdragon",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "804b28eede18edd2",
+      "title": "Samsung Galaxy S27 Ultra colors leak",
+      "url": "https://www.gsmarena.com/samsung_galaxy_s27_ultra_colors_leak-news-76079.php",
+      "canonical": "https://www.gsmarena.com/samsung_galaxy_s27_ultra_colors_leak-news-76079.php",
+      "summary": "There's been some confusion about when Samsung plans on announcing the Galaxy S27 series, with different reports claiming different months. Now, legendary leaker Evan Blass has weighed in on the matter, and according to him, the Galaxy S27 devices will be made official in February. Furthermore, he also revealed the colors of the Galaxy S27 Ultra: Aqua Blue, Blue Black, Cream, Pink Vanilla, and Ras",
+      "published": "2026-12-28T11:33:02+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 17,
+      "reasons": [
+        "+3 official",
+        "+3 tier1",
+        "+3 fresh",
+        "+8 3媒体が報道"
+      ],
+      "also_covered_by": [
+        "9to5Google",
+        "Android Police"
+      ],
+      "related_urls": [
+        "https://www.androidpolice.com/samsung-isocell-hpu-200mp-camera-specs-release-date/",
+        "https://9to5google.com/2026/12/28/samsungs-latest-200mp-camera-sensor-is-40-larger-than-the-one-in-the-galaxy-s26-ultra/"
+      ]
+    },
+    {
+      "id": "17908f49fddbc679",
+      "title": "Intel Core Ultra 9 4970K BFC Shows Up at UK Retailer with £558 Price Tag",
+      "url": "https://www.techpowerup.com/356180/intel-core-ultra-9-4970k-bfc-shows-up-at-uk-retailer-with-gbp-558-price-tag",
+      "canonical": "https://www.techpowerup.com/356180/intel-core-ultra-9-4970k-bfc-shows-up-at-uk-retailer-with-gbp-558-price-tag",
+      "summary": "Intel has long been rumored to be releasing a new 28-core Core Ultra 9 4970K BFC CPU, with previous benchmarks showing healthy performance numbers on early drivers. Now, ahead of the expected Q1 2027 launch, the Intel Core Ultra 9 4970K has shown up on a UK retailer's site ahead of launch. As spotted by @momomo_us on X , both the Intel Core Ultra 9 4970K and Core Ultra 7 4870K have shown up on the",
+      "published": "2026-12-28T03:52:03+00:00",
+      "source_id": "techpowerup",
+      "source": "TechPowerUp",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 16,
+      "reasons": [
+        "+4 benchmark",
+        "+3 launch",
+        "+3 price",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "8f2ee31f479138ca",
+      "title": "Ketibry transforms your smartphone into a mini laptop with a 64-key Bluetooth keyboard (Crowdfunding)",
+      "url": "https://www.cnx-software.com/2026/12/28/ketibry-transforms-your-smartphone-into-a-mini-laptop-with-a-64-key-bluetooth-keyboard/",
+      "canonical": "https://www.cnx-software.com/2026/12/28/ketibry-transforms-your-smartphone-into-a-mini-laptop-with-a-64-key-bluetooth-keyboard",
+      "summary": "Ketibry is a portable accessory for any smartphone that combines a detachable 64-key Bluetooth keyboard with a foldable magnetic aluminum alloy stand, turning an Android smartphone or iPhone into a small, laptop-like setup. The keyboard supports Bluetooth and 2.4 GHz wireless connectivity through a USB receiver, integrates a gyroscope for motion-based controls, and comes with a USB-C port for char",
+      "published": "2026-12-28T04:00:29+00:00",
+      "source_id": "cnx_software",
+      "source": "CNX Software",
+      "category": "weird",
+      "tier": 2,
+      "kind": "news",
+      "score": 16,
+      "reasons": [
+        "+6 crowdfunding",
+        "+3 foldable",
+        "+3 keyboard",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "4c5b0a2ca954b01b",
+      "title": "Retroid Pocket Flip 3 brings Snapdragon 8 Gen 2 power, $289 price tag, and it goes on sale today",
+      "url": "https://www.androidauthority.com/retroid-pocket-flip-3-price-specs-availability-3750043/",
+      "canonical": "https://www.androidauthority.com/retroid-pocket-flip-3-price-specs-availability-3750043",
+      "summary": "Looking for a quality clamshell handheld? Then you can buy the Retroid Pocket Flip 3 today.",
+      "published": "2026-12-28T08:01:24+00:00",
+      "source_id": "androidauthority",
+      "source": "Android Authority",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 15,
+      "reasons": [
+        "+3 price",
+        "+4 handheld",
+        "+2 snapdragon",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "5760193ea9c86bb7",
+      "title": "Nothing Phone (4c) launches with a 120Hz LCD and no Glyph lights",
+      "url": "https://www.gizmochina.com/2026/12/28/nothing-phone-4c-launches-with-a-120hz-lcd-and-no-glyph-lights/",
+      "canonical": "https://www.gizmochina.com/2026/12/28/nothing-phone-4c-launches-with-a-120hz-lcd-and-no-glyph-lights",
+      "summary": "Nothing dropped plans to launch a budget phone under its CMF sub-brand earlier this year, citing memory price hikes. The company announced the Nothing Phone (4c) today, a budget phone under its own name instead. However, it’s not as appealing as Nothing phones used to be. First off, Nothing swapped its signature see-through panel and [&#8230;] The post Nothing Phone (4c) launches with a 120Hz LCD ",
+      "published": "2026-12-28T11:36:46+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 15,
+      "reasons": [
+        "+3 announced",
+        "+3 launch",
+        "+3 price",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "484511d3b1161378",
+      "title": "Lenovo launches Legion K7 98 MKB gaming keyboard with dual 8K polling & custom Kailh switches",
+      "url": "https://www.gizmochina.com/2026/12/28/lenovo-legion-k7-98-mkb-gaming-keyboard-launched-specs-price/",
+      "canonical": "https://www.gizmochina.com/2026/12/28/lenovo-legion-k7-98-mkb-gaming-keyboard-launched-specs-price",
+      "summary": "Lenovo has launched the Legion K7 98 MKB, a new tri-mode mechanical gaming keyboard in China. It is priced at 499 yuan (around $74) and combines gaming-focused features with a design inspired by custom mechanical keyboards. Lenovo Legion K7 98 MKB Specifications Also Read The Best Gaming Keyboards You Can Buy in 2026 The Legion [&#8230;] The post Lenovo launches Legion K7 98 MKB gaming keyboard wi",
+      "published": "2026-12-28T16:36:25+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 15,
+      "reasons": [
+        "+3 launch",
+        "+3 price",
+        "+3 keyboard",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "cf12994af9e59891",
+      "title": "Seiko unveils new limited-edition Japanese solar titanium watches with starry dials and GPS",
+      "url": "https://www.notebookcheck.net/Seiko-unveils-new-limited-edition-Japanese-solar-titanium-watches-with-starry-dials-and-GPS.1489659.0.html",
+      "canonical": "https://www.notebookcheck.net/Seiko-unveils-new-limited-edition-Japanese-solar-titanium-watches-with-starry-dials-and-GPS.1489659.0.html",
+      "summary": "Seiko has debuted four limited-edition Astron Nexter Starry Sky watches with black titanium cases and glittery brown dials. Two of them use GPS solar movements, while the others are radio-controlled. Prices in Japan start at ¥165,000 (about $1,019).",
+      "published": "2026-12-28T17:14:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 15,
+      "reasons": [
+        "+4 unveil",
+        "+3 price",
+        "+4 japan",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "f28bbc7897944ee6",
+      "title": "AOC Launches 710 Hz Tri-Mode IPS Gaming Monitor",
+      "url": "https://www.techpowerup.com/356201/aoc-launches-710-hz-tri-mode-ips-gaming-monitor",
+      "canonical": "https://www.techpowerup.com/356201/aoc-launches-710-hz-tri-mode-ips-gaming-monitor",
+      "summary": "AOC, the brand known for making affordable, high-refresh rate gaming and content creation monitors, has officially announced the Q27G41SE6, a new fast IPS gaming monitor that clocks in at up to 710 Hz refresh rate. The new monitor is already available on the brand's Chinese product page, and an international launch is likely in the coming weeks. The Q27G41SE6 is a triple-mode monitor, featuring th",
+      "published": "2026-12-28T22:03:27+00:00",
+      "source_id": "techpowerup",
+      "source": "TechPowerUp",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 15,
+      "reasons": [
+        "+3 announced",
+        "+3 launch",
+        "+3 official",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "219b09c6a635d5e6",
+      "title": "Nothing Phone (4c) goes official with just 4GB of RAM, headphone jack for $250",
+      "url": "https://9to5google.com/2026/12/28/nothing-phone-4c-specs-price/",
+      "canonical": "https://9to5google.com/2026/12/28/nothing-phone-4c-specs-price",
+      "summary": "Nothing has officially announced its new budget-focused Phone (4c), which costs around $250 and has a mere 4GB of RAM. more…",
+      "published": "2026-12-28T15:40:00+00:00",
+      "source_id": "9to5google",
+      "source": "9to5Google",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 14,
+      "reasons": [
+        "+3 announced",
+        "+3 official",
+        "+1 tier2",
+        "+3 fresh",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "TechEBlog"
+      ],
+      "related_urls": [
+        "https://www.techeblog.com/nothing-phone-4c-launch-specs-price-unboxing-release/"
+      ]
+    },
+    {
+      "id": "6c16bafa18f53a82",
+      "title": "(PR) VZMORE Debuts AX9 Max Gen 2 at CES 2027, Bringing LPCAMM2 Memory to Mini PCs",
+      "url": "https://www.techpowerup.com/356196/vzmore-debuts-ax9-max-gen-2-at-ces-2027-bringing-lpcamm2-memory-to-mini-pcs",
+      "canonical": "https://www.techpowerup.com/356196/vzmore-debuts-ax9-max-gen-2-at-ces-2027-bringing-lpcamm2-memory-to-mini-pcs",
+      "summary": "VZMORE will unveil the AX9 Max (Gen 2) at ShowStoppers @ CES 2027, a compact mini PC built around replaceable LPCAMM2 memory rather than traditional SO-DIMMs or soldered RAM. As one of the first mini PC brands to adopt the format, VZMORE is testing whether LPCAMM2 is ready to become the next standard for laptops and compact desktops. Housed in a compact 0.8L chassis, the AX9 Max (Gen 2) pairs a ne",
+      "published": "2026-12-28T18:11:04+00:00",
+      "source_id": "techpowerup",
+      "source": "TechPowerUp",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 14,
+      "reasons": [
+        "+4 unveil",
+        "+4 mini pc",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "93e11e531c39ca32",
+      "title": "Samsung ISOCELL HPU brings a nearly 1-inch format to its 200MP sensors",
+      "url": "https://www.gsmarena.com/samsung_isocell_hpu_brings_a_nearly_1inch_format_to_its_200mp_sensors-news-76087.php",
+      "canonical": "https://www.gsmarena.com/samsung_isocell_hpu_brings_a_nearly_1inch_format_to_its_200mp_sensors-news-76087.php",
+      "summary": "Samsung has unveiled the ISOCELL HPU, its largest mobile image sensor yet. It is a 200MP sensor in a 1/1.1-inch optical format, up from the 1/1.3-inch format of the ISOCELL HPC it introduced in August, and its individual pixels grow from 0.6µm to 0.7µm in the process. The HPU builds on the DeepPix technology that debuted in the HPC, with a larger photodiode area per pixel. Full well capacity rises",
+      "published": "2026-12-29T00:23:01+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 14,
+      "reasons": [
+        "+4 unveil",
+        "+3 tier1",
+        "+3 fresh",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "Gizmochina"
+      ],
+      "related_urls": [
+        "https://www.gizmochina.com/2026/12/28/samsung-isocell-hpu-brings-bigger-pixels-to-a-1-1-1-inch-200mp-sensor/"
+      ]
+    },
+    {
+      "id": "79906adfa5505cfc",
+      "title": "(PR) SK hynix Completes Development and Begins Mass Production of HBM4E",
+      "url": "https://www.techpowerup.com/356167/sk-hynix-completes-development-and-begins-mass-production-of-hbm4e",
+      "canonical": "https://www.techpowerup.com/356167/sk-hynix-completes-development-and-begins-mass-production-of-hbm4e",
+      "summary": "SK hynix Inc. (or the company , www.skhynix.com) announced today that it has completed the development of 'HBM4E,' its next-generation, ultra-high-performance DRAM for AI, and has started mass production. Justin Kim, President and Head of AI Infra (Chief Marketing Officer) at SK hynix By starting mass production early, we can supply production-grade units for qualification to multiple global custo",
+      "published": "2026-12-27T21:31:01+00:00",
+      "source_id": "techpowerup",
+      "source": "TechPowerUp",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 13,
+      "reasons": [
+        "+3 announced",
+        "+3 tier1",
+        "+3 fresh",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "Tom's Hardware"
+      ],
+      "related_urls": [
+        "https://www.tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply"
+      ]
+    },
+    {
+      "id": "c66c5c496901724c",
+      "title": "Modder Turns Xbox Series S Into Gaming Handheld with 1080p AMOLED Display",
+      "url": "https://www.techpowerup.com/356173/modder-turns-xbox-series-s-into-gaming-handheld-with-1080p-amoled-display",
+      "canonical": "https://www.techpowerup.com/356173/modder-turns-xbox-series-s-into-gaming-handheld-with-1080p-amoled-display",
+      "summary": "The hardware modding scene has caught onto what is possible in smaller form factors, like the handheld Wii projects and the more recent SteamBoy, which packaged the Valve Steam Deck into a vertical form factor akin to a classic Game Boy . In a similarly impressive effort, u/wewillmakeitnow on Reddit has just published their Xbox Series S handheld build—aka the Xbox Series P—which packs all of the ",
+      "published": "2026-12-27T23:31:32+00:00",
+      "source_id": "techpowerup",
+      "source": "TechPowerUp",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 13,
+      "reasons": [
+        "+4 handheld",
+        "+3 steam deck",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "120774b385836306",
+      "title": "Super-compact AMD mini PC launches with upgradable RAM and triple-display support",
+      "url": "https://www.gizmochina.com/2026/12/28/super-compact-amd-mini-pc-launches-with-upgradable-ram-and-triple-display-support/",
+      "canonical": "https://www.gizmochina.com/2026/12/28/super-compact-amd-mini-pc-launches-with-upgradable-ram-and-triple-display-support",
+      "summary": "The 0.7L Galax ENT A1 mini PC packs a Ryzen 5 3501U, upgradable RAM, dual LAN, an extra M.2 slot, and triple-display support. The post Super-compact AMD mini PC launches with upgradable RAM and triple-display support appeared first on Gizmochina .",
+      "published": "2026-12-28T06:47:50+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 13,
+      "reasons": [
+        "+3 launch",
+        "+4 mini pc",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "ed2a4d6a85048883",
+      "title": "Leak provides our best look yet at the Galaxy Buds Active and Galaxy Studio",
+      "url": "https://www.androidauthority.com/samsung-galaxy-buds-active-studio-colors-leak-3750160/",
+      "canonical": "https://www.androidauthority.com/samsung-galaxy-buds-active-studio-colors-leak-3750160",
+      "summary": "Samsung could launch these audio products alongside the Galaxy S27 series in early 2027.",
+      "published": "2026-12-28T12:56:01+00:00",
+      "source_id": "androidauthority",
+      "source": "Android Authority",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 13,
+      "reasons": [
+        "+3 launch",
+        "+3 tier1",
+        "+3 fresh",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "Notebookcheck (Smartphone)"
+      ],
+      "related_urls": [
+        "https://www.notebookcheck.net/First-look-at-Galaxy-Studio-headphones-Galaxy-Buds-Active-earbuds.1490219.0.html"
+      ]
+    },
+    {
+      "id": "88f44e220a5f6317",
+      "title": "Ayaneo is resurrecting the Xperia Play with dual touchpads, triggers, and a sliding mechanism",
+      "url": "https://9to5google.com/2026/12/28/ayaneo-is-resurrecting-the-xperia-play-with-dual-touchpads-triggers-and-a-sliding-mechanism/",
+      "canonical": "https://9to5google.com/2026/12/28/ayaneo-is-resurrecting-the-xperia-play-with-dual-touchpads-triggers-and-a-sliding-mechanism",
+      "summary": "The phone is launching on Kickstarter in January and is being made “exclusively for true gamers.” more…",
+      "published": "2026-12-28T17:25:42+00:00",
+      "source_id": "9to5google",
+      "source": "9to5Google",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 13,
+      "reasons": [
+        "+6 kickstarter",
+        "+3 launch",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "1888e9db80e3a4fc",
+      "title": "ASRock Brings a SteamOS Mini PC With Radeon RX 9060 XT to CES 2027",
+      "url": "https://www.techpowerup.com/356211/asrock-brings-a-steamos-mini-pc-with-radeon-rx-9060-xt-to-ces-2027",
+      "canonical": "https://www.techpowerup.com/356211/asrock-brings-a-steamos-mini-pc-with-radeon-rx-9060-xt-to-ces-2027",
+      "summary": "The Steam Machine was an excellent idea, but the global memory crisis nudged its price a little too high for most PC gamers. However, the concept is still alive, and ASRock is going to take a crack at it in spirit. The company is bringing a living room PC with SteamOS to CES 2027. The demo system is part of the company's CES lineup this year, and it puts a Radeon RX 9060 XT PRO 16 GB inside the 8-",
+      "published": "2026-12-28T23:45:27+00:00",
+      "source_id": "techpowerup",
+      "source": "TechPowerUp",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 13,
+      "reasons": [
+        "+3 price",
+        "+4 mini pc",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "3ab68fdaf5b7a2d0",
+      "title": "Flipper One pocket-sized Linux multi-tool, Framework’s wireless keyboard, and GPD Win Mini Ultra specs: Liliputing News Roundup",
+      "url": "https://liliputing.com/flipper-one-pocket-sized-linux-multi-tool-frameworks-wireless-keyboard-and-gpd-win-mini-ultra-specs-liliputing-news-roundup/",
+      "canonical": "https://liliputing.com/flipper-one-pocket-sized-linux-multi-tool-frameworks-wireless-keyboard-and-gpd-win-mini-ultra-specs-liliputing-news-roundup",
+      "summary": "The crowdfunding campaign for the Flipper One pocket-sized Linux computer and networking tool is now live. With pledge levels starting at $399, it costs more than twice as much as the Flipper Zero, but does a whole lot more [plus 5 more news items in this roundup] The post Flipper One pocket-sized Linux multi-tool, Framework&#8217;s wireless keyboard, and GPD Win Mini Ultra specs: Liliputing News ",
+      "published": "2026-11-17T22:49:30+00:00",
+      "source_id": "liliputing",
+      "source": "Liliputing",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 12,
+      "reasons": [
+        "+6 crowdfunding",
+        "+2 campaign",
+        "+3 specs",
+        "+3 keyboard",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": [
+        "https://liliputing.com/gpd-win-mini-ultra-e-ink-spectra-6-and-reactos-liliputing-news-roundup/"
+      ]
+    },
+    {
+      "id": "52432eacea27e675",
+      "title": "Akko Teases 65% Low-Profile Mechanical Keyboard with AI Integrations for Global Launch in 2027",
+      "url": "https://www.techpowerup.com/356165/akko-teases-65-low-profile-mechanical-keyboard-with-ai-integrations-for-global-launch-in-2027",
+      "canonical": "https://www.techpowerup.com/356165/akko-teases-65-low-profile-mechanical-keyboard-with-ai-integrations-for-global-launch-in-2027",
+      "summary": "With CES 2027 fast approaching, it's not a surprise to see brands starting to show off new products planned for launch in 2027, and Akko is no different. The peripherals maker known for its mechanical keyboards recently published a teaser on X revealing a new keyboard called the Linx68. Akko already launched the Linx68 in July 2026 in China , but it appears to be planning an international launch f",
+      "published": "2026-12-27T22:24:24+00:00",
+      "source_id": "techpowerup",
+      "source": "TechPowerUp",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 12,
+      "reasons": [
+        "+3 launch",
+        "+3 keyboard",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "412d508679bca7c8",
+      "title": "Analyst Predicts Sony Will \"Subsidize the Hell Out Of\" Early PS6 Hardware",
+      "url": "https://www.techpowerup.com/356176/analyst-predicts-sony-will-subsidize-the-hell-out-of-early-ps6-hardware",
+      "canonical": "https://www.techpowerup.com/356176/analyst-predicts-sony-will-subsidize-the-hell-out-of-early-ps6-hardware",
+      "summary": "Given that the official launch is likely still over a year away, there is already a surprising amount of rumored and leaked information about the upcoming console generation floating around, including speculation about performance and pricing strategy , including that it might come in over $200 cheaper than the Xbox Helix . However, Omdia's James McWhirter predicts in the latest issue of Edge Maga",
+      "published": "2026-12-28T00:08:54+00:00",
+      "source_id": "techpowerup",
+      "source": "TechPowerUp",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 12,
+      "reasons": [
+        "+3 launch",
+        "+3 official",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "af54e0ebe364f8d4",
+      "title": "HTC Wildfire E9 Plus launches with 6,800mAh battery, 6.75″ display",
+      "url": "https://www.gizmochina.com/2026/12/28/htc-wildfire-e9-plus-launches-with-6800mah-battery-6-75-display-and-64mp-camera/",
+      "canonical": "https://www.gizmochina.com/2026/12/28/htc-wildfire-e9-plus-launches-with-6800mah-battery-6-75-display-and-64mp-camera",
+      "summary": "The phone prioritizes battery life and practicality over raw performance or 5G, making it a straightforward option for users who want a large screen and all-day endurance at a low price. The post HTC Wildfire E9 Plus launches with 6,800mAh battery, 6.75&#8243; display appeared first on Gizmochina .",
+      "published": "2026-12-28T00:09:35+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 12,
+      "reasons": [
+        "+3 launch",
+        "+3 price",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "ac821edbb0224a22",
+      "title": "Ugreen launches Studio Max 8 headphones with 48dB ANC, LDAC, AI translation & 120h battery life",
+      "url": "https://www.gizmochina.com/2026/12/28/ugreen-studio-max-8-headphones-launched-specs-price/",
+      "canonical": "https://www.gizmochina.com/2026/12/28/ugreen-studio-max-8-headphones-launched-specs-price",
+      "summary": "Ugreen has launched its latest over-ear Bluetooth headphones, the Studio Max 8, in China. The headphones are priced at 599 yuan (around $89) and are now available for purchase. Ugreen Studio Max 8 Specifications The Ugreen Studio Max 8 features 40mm carbon fiber dynamic drivers tuned in collaboration with four-time Grammy Award winner Terri Lyne [&#8230;] The post Ugreen launches Studio Max 8 head",
+      "published": "2026-12-28T00:41:53+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 12,
+      "reasons": [
+        "+3 launch",
+        "+3 price",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    }
+  ],
+  "japan_launch": [
+    {
+      "title": "電子タバコ「DR.CHILL PRO」、先着100セットの先行販売が8時間29分で完売",
+      "url": "https://prtimes.jp/main/html/rd/p/000000040.000159724.html",
+      "summary": "[株式会社SOCIAL GREEN TECH] [画像1: https://prcdn.freetls.fastly.net/release_image/159724/40/159724-40-b80e5b3d28123aaa092bcd660302b5a9-1672x941.png?width=536&amp;quality=85%2C75&amp;format=jpeg&amp;auto=webp&amp;fit=bounds&a...",
+      "published": "2026-12-28T18:40:02+00:00",
+      "source": "PR TIMES",
+      "source_id": "prtimes",
+      "kind": "japan_launch",
+      "id": "3ce716b134d4f62e"
+    },
+    {
+      "title": "弥栄AION、顔認証インターホン「DNAKE S414」の日本国内専用管理プログラムを提供開始　登録・予約を管理",
+      "url": "https://prtimes.com/main/html/rd/p/000000040.000189008.html",
+      "summary": "",
+      "published": "2026-12-28T05:32:26+00:00",
+      "source": "PR TIMES",
+      "source_id": "prtimes",
+      "kind": "japan_launch",
+      "id": "4bf0216242bd7b61"
+    },
+    {
+      "title": "第19回MOE絵本屋さん大賞受賞の山口真美、待望の最新作！『赤ちゃんは何を見ているのか』電子書籍の予約受付開始",
+      "url": "https://prtimes.com/main/html/rd/p/000001219.000007254.html",
+      "summary": "",
+      "published": "2026-12-28T04:00:02+00:00",
+      "source": "PR TIMES",
+      "source_id": "prtimes",
+      "kind": "japan_launch",
+      "id": "9e256d1272729830"
+    }
+  ]
+}
