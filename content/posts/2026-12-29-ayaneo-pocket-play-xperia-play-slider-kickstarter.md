@@ -36,6 +36,11 @@ images:
   - url: "https://ayaneo-1305909189.cos.accelerate.myqcloud.com/ayaneo_com/image/product/2026/AYANEO_POCKET_PLAY/20260210-home.webp"
     caption: ホワイトの本体。画面を上へスライドさせると、十字キー、ABXYボタン、円形のタッチパッド2枚が現れる公式レンダリング
 credit: AYANEO 公式サイト
+clips:
+- file: ayaneo-pocket-play-xperia-play-slider-kickstarter/slide.mp4
+  caption: "スマホの下からゲーム機が出る（AYANEO Pocket PLAY）"
+  credit: "AYANEO 公式 YouTube"
+  source: "https://www.youtube.com/watch?v=XVDNGMIlzmI"
 sources:
   - title: Ayaneo is resurrecting the Xperia Play with dual touchpads, triggers, and a sliding mechanism
     url: https://9to5google.com/2026/12/28/ayaneo-is-resurrecting-the-xperia-play-with-dual-touchpads-triggers-and-a-sliding-mechanism/
