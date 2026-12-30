@@ -1,0 +1,754 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T06:31:20.552849+09:00",
+  "stats": {
+    "fetched": 762,
+    "unique": 722,
+    "new": 354,
+    "clusters": 332,
+    "selected": 30
+  },
+  "items": [
+    {
+      "id": "99b336542624367a",
+      "title": "Mchose Officially Launches GT75 HE Gaming Keyboard with Full CNC Aluminium Case and 16 kHz Polling",
+      "url": "https://www.techpowerup.com/356237/mchose-officially-launches-gt75-he-gaming-keyboard-with-full-cnc-aluminium-case-and-16-khz-polling",
+      "canonical": "https://www.techpowerup.com/356237/mchose-officially-launches-gt75-he-gaming-keyboard-with-full-cnc-aluminium-case-and-16-khz-polling",
+      "summary": "Following the launch of the Ace75 HE gaming keyboard , Mchose has officially unveiled the GT75 HE, a new take on the 75% Hall effect gaming keyboard featuring a louder, mecha-inspired chassis design and translucent keycaps. The GT75 will be available in two colors: Black and Gold and Silver. Both versions come with color-matched keycaps, and the launch price is $199 on the Mchose store . The keyca",
+      "published": "2026-12-30T03:26:36+00:00",
+      "source_id": "techpowerup",
+      "source": "TechPowerUp",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 22,
+      "reasons": [
+        "+4 unveil",
+        "+3 launch",
+        "+3 official",
+        "+3 price",
+        "+3 keyboard",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "title": "Makuake｜スマホを一瞬で出し入れできる大きなポケット。財布機能付きミニショルダーバッグ｜Makuake（マクアケ）",
+      "url": "https://www.makuake.com/project/tokitoma_design38/",
+      "summary": "徹底したミニマルデザインの中で、ひとつだけ外側に設けたスマホ用特等席。ファスナーを使わず、外からは見えない「隠しマグネット」で口を固定しています。金具の存在感すら消し去りながら、すぐに出して、すぐ戻せる快感を実現しました。隠しマグネットで、フタをピタッと閉じます。スマホを収納することを想定して、できるだけ簡単に収納できて、中身が落ちないバランスを考えました。マグネットは布の内側に縫製されていて、外",
+      "image": "https://static.makuake.com/upload/project/55129/main_55129.png?version=1798074963&amp;width=690&amp;height=388",
+      "published": "2027-01-07T00:00:00+00:00",
+      "source_id": "makuake",
+      "source": "Makuake",
+      "category": "weird",
+      "tier": 1,
+      "kind": "crowdfunding",
+      "id": "04d6dfd2c30cc64d",
+      "canonical": "https://www.makuake.com/project/tokitoma_design38",
+      "score": 20,
+      "reasons": [
+        "+6 makuake",
+        "+8 クラファン発",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "title": "LightVim NB1: Your Personal AI Health Band, No Subscription",
+      "url": "https://www.kickstarter.com/projects/1516270051/lightvim-the-light-powered-smart-band",
+      "summary": "Perovskite charging from sunlight and indoor light. Track heart rate, blood oxygen, sleep & more. No subscription fees. — Wearables / US / 目標 2,500 USD に対して 55%・支援者 19人 / 締切 2027-01-28（取得時点）",
+      "image": "https://i.kickstarter.com/assets/056/344/154/ba37a15e8224f0c9e82088ed5e7bdcee_original.png?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1798621679&width=560&sig=dJaQXQbzXXwVFwN2WaGCvbprlxW1lC4cq4biWqPtHLs%3D",
+      "published": "2026-12-29T13:00:06+00:00",
+      "source_id": "kickstarter_json",
+      "source": "Kickstarter",
+      "category": "weird",
+      "tier": 1,
+      "kind": "crowdfunding",
+      "id": "24abf1fd0c7c327f",
+      "canonical": "https://www.kickstarter.com/projects/1516270051/lightvim-the-light-powered-smart-band",
+      "score": 18,
+      "reasons": [
+        "+4 wearable",
+        "+8 クラファン発",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "title": "PICUS: Peel & Stick Outsole Grip Pads",
+      "url": "https://www.kickstarter.com/projects/picus/picus-quick-stick-anti-slip-sole-pads",
+      "summary": "New high-rubber compound | 2mm quick-stick anti-slip grip | Works on any shoe — Wearables / HK / 目標 40,000 HKD に対して 38%・支援者 33人 / 締切 2027-01-26（取得時点）",
+      "image": "https://i.kickstarter.com/assets/056/347/430/45144b5f27e7962b4e0794c3cc7ec724_original.png?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1798646552&width=560&sig=EDB8Gvua8SK21i6pYF8fl%2FAfB%2BXRHCsbW0bfLRUJGgM%3D",
+      "published": "2026-12-29T13:01:49+00:00",
+      "source_id": "kickstarter_json",
+      "source": "Kickstarter",
+      "category": "weird",
+      "tier": 1,
+      "kind": "crowdfunding",
+      "id": "30a6415e3a3629f6",
+      "canonical": "https://www.kickstarter.com/projects/picus/picus-quick-stick-anti-slip-sole-pads",
+      "score": 18,
+      "reasons": [
+        "+4 wearable",
+        "+8 クラファン発",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "a02856fd8cd097b1",
+      "title": "Xiaomi launches new 25L smart dehumidifier with Panasonic compressor & quiet operation",
+      "url": "https://www.gizmochina.com/2026/12/30/xiaomi-mijia-smart-dehumidifier-25l-launched-specs-price/",
+      "canonical": "https://www.gizmochina.com/2026/12/30/xiaomi-mijia-smart-dehumidifier-25l-launched-specs-price",
+      "summary": "Xiaomi has launched a new smart home appliance in China called the Mijia Smart Dehumidifier 25L. It carries a suggested retail price of 1,599 yuan ($238) but is currently available at a crowdfunding price of 1,199 yuan ($178). Mijia Smart Dehumidifier 25L Specifications Also Read The Best Xiaomi Mijia Gadgets You Can Actually Buy in [&#8230;] The post Xiaomi launches new 25L smart dehumidifier wit",
+      "published": "2026-12-30T15:37:27+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 18,
+      "reasons": [
+        "+6 crowdfunding",
+        "+3 launch",
+        "+3 price",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "b66a9c745a2e6737",
+      "title": "The Galaxy S28 Ultra may finally offer an upgraded telephoto camera",
+      "url": "https://www.gsmarena.com/the_galaxy_s28_ultra_may_finally_offer_an_upgraded_telephoto_camera-news-76115.php",
+      "canonical": "https://www.gsmarena.com/the_galaxy_s28_ultra_may_finally_offer_an_upgraded_telephoto_camera-news-76115.php",
+      "summary": "Recent leaks suggest the upcoming Galaxy S27 Ultra could drop its 3x telephoto while offering only a small improvement to the 5x zoom camera. However, a new report claims Samsung could finally bring a significant telephoto upgrade with the Galaxy S28 Ultra in 2028. According to a report from GalaxyClub, Samsung is planning to equip the Galaxy S28 Ultra with a 200MP periscope telephoto camera. The ",
+      "published": "2026-12-30T19:09:02+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 18,
+      "reasons": [
+        "+3 tier1",
+        "+3 fresh",
+        "+12 4媒体が報道"
+      ],
+      "also_covered_by": [
+        "9to5Google",
+        "Android Authority",
+        "Gizmochina"
+      ],
+      "related_urls": [
+        "https://9to5google.com/2026/12/30/samsung-galaxy-s28-ultra-gets-a-major-telephoto-camera-upgrade-report/",
+        "https://www.androidauthority.com/samsung-galaxy-s28-ultra-200mp-telephoto-camera-leak-3750912/",
+        "https://www.gizmochina.com/2026/12/30/galaxy-s28-ultra-200mp-telephoto-camera-rumor/"
+      ]
+    },
+    {
+      "id": "7dcf75dead548b40",
+      "title": "Galaxy Buds4 Pro and Buds3 Pro can now work as hearing aids in the US",
+      "url": "https://www.gsmarena.com/galaxy_buds4_pro_and_buds3_pro_can_now_work_as_hearing_aids_in_the_us-news-76107.php",
+      "canonical": "https://www.gsmarena.com/galaxy_buds4_pro_and_buds3_pro_can_now_work_as_hearing_aids_in_the_us-news-76107.php",
+      "summary": "Back in the summer, Samsung's Hearing Aid feature for the Galaxy Buds got cleared by the FDA in the US. Today the company has announced that the feature, along with the hearing test that tunes it and a loud-noise protection mode, is finally rolling out to Galaxy Buds4 Pro and Galaxy Buds3 Pro users in the United States. Everything sits in the Galaxy Buds settings menu under Hearing Health, with te",
+      "published": "2026-12-30T01:31:02+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 17,
+      "reasons": [
+        "+3 announced",
+        "+3 tier1",
+        "+3 fresh",
+        "+8 3媒体が報道"
+      ],
+      "also_covered_by": [
+        "Notebookcheck (Smartphone)",
+        "PhoneArena"
+      ],
+      "related_urls": [
+        "https://www.notebookcheck.net/Samsung-Galaxy-Buds4-Pro-and-Buds3-Pro-can-now-officially-be-used-as-hearing-aids-in-the-US.1491875.0.html",
+        "https://www.phonearena.com/news/samsung-galaxy-buds-4-pro-and-buds-3-pro-now-work-as-fda-cleared-hearing-aids_id185841"
+      ]
+    },
+    {
+      "id": "8b60a0238c039a85",
+      "title": "Moore Threads MTT S180 3DMark Speedway Test Puts it at RTX 5060 Performance Level",
+      "url": "https://www.techpowerup.com/356255/moore-threads-mtt-s180-3dmark-speedway-test-puts-it-at-rtx-5060-performance-level",
+      "canonical": "https://www.techpowerup.com/356255/moore-threads-mtt-s180-3dmark-speedway-test-puts-it-at-rtx-5060-performance-level",
+      "summary": "Moore Threads yesterday held a media event to launch its flagship gaming GPU, the MTT S180. Its star attraction is a massive 96 GB video memory that runs at a bandwidth of 920 GB/s, and over 58 TFLOPS in FP32 performance. The company had, at the time, not shared any gaming performance benchmarks, leaving us with no clue just how fast the card is. It turns out, that one of the media experience zone",
+      "published": "2026-12-30T09:30:29+00:00",
+      "source_id": "techpowerup",
+      "source": "TechPowerUp",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 17,
+      "reasons": [
+        "+4 benchmark",
+        "+3 launch",
+        "+3 tier1",
+        "+3 fresh",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "Tom's Hardware"
+      ],
+      "related_urls": [
+        "https://www.tomshardware.com/pc-components/gpus/early-moore-threads-s180-rt-performance-falls-short-of-its-paper-potential-new-chinese-flagship-card-trades-blows-with-the-rtx-5060-in-ray-traced-3dmark-speed-way-test"
+      ]
+    },
+    {
+      "id": "05b53d3e9e246f88",
+      "title": "Hisense unveils its first 32-inch RGB Mini LED monitor with flagship TV technology",
+      "url": "https://www.gizmochina.com/2026/12/30/hisense-ux32-rgb-mini-led-monitor-unveiled-specs-price/",
+      "canonical": "https://www.gizmochina.com/2026/12/30/hisense-ux32-rgb-mini-led-monitor-unveiled-specs-price",
+      "summary": "Hisense has unveiled a new premium monitor in China called the Hisense UX 32 (32UX). The company claims it is the world&#8217;s first RGB Mini LED monitor, bringing its flagship TV backlighting technology to the desktop. It is currently listed on JD.com at an introductory price of 9,999 yuan (around $1,490). The Hisense UX 32 [&#8230;] The post Hisense unveils its first 32-inch RGB Mini LED monito",
+      "published": "2026-12-30T20:28:31+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 17,
+      "reasons": [
+        "+4 unveil",
+        "+3 price",
+        "+3 tier1",
+        "+3 fresh",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "Notebookcheck (Smartphone)"
+      ],
+      "related_urls": [
+        "https://www.notebookcheck.net/Hisense-s-first-RGB-Mini-LED-monitor-arrives-months-late-with-lower-refresh-rates-than-announced.1492301.0.html"
+      ]
+    },
+    {
+      "id": "6b2de948866467fd",
+      "title": "(PR) ASRock Launches OSD Pilot for Intuitive Monitor Control on Windows PCs",
+      "url": "https://www.techpowerup.com/356259/asrock-launches-osd-pilot-for-intuitive-monitor-control-on-windows-pcs",
+      "canonical": "https://www.techpowerup.com/356259/asrock-launches-osd-pilot-for-intuitive-monitor-control-on-windows-pcs",
+      "summary": "ASRock, the global leading manufacturer of motherboards, graphics cards, mini PCs, gaming monitors, power supply units, and AIO liquid coolers, today announced the launch of ASRock OSD Pilot, a new Windows application that enables users to conveniently access and adjust supported monitor settings directly from their PCs. With an intuitive graphical interface, OSD Pilot simplifies display managemen",
+      "published": "2026-12-30T12:51:08+00:00",
+      "source_id": "techpowerup",
+      "source": "TechPowerUp",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 16,
+      "reasons": [
+        "+3 announced",
+        "+3 launch",
+        "+4 mini pc",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "d640993df49921dd",
+      "title": "Gaming handheld gets Snapdragon 8 Gen 2 upgrade: New mainboard costs about $180",
+      "url": "https://www.notebookcheck.net/Gaming-handheld-gets-Snapdragon-8-Gen-2-upgrade-New-mainboard-costs-about-180.1492352.0.html",
+      "canonical": "https://www.notebookcheck.net/Gaming-handheld-gets-Snapdragon-8-Gen-2-upgrade-New-mainboard-costs-about-180.1492352.0.html",
+      "summary": "KT Pocket is crowdfunding the KT-R3 with a much faster chip than the KT-R2. The company says that owners of the older handheld can buy just the mainboard with this chip and keep the other parts. Shipping is not planned before June 2027.",
+      "published": "2026-12-30T20:36:13+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 16,
+      "reasons": [
+        "+6 crowdfunding",
+        "+4 handheld",
+        "+2 snapdragon",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "3bd78988a277fe55",
+      "title": "Lenovo launches new gaming keyboard with a swappable screen and knob module, dual 8K polling",
+      "url": "https://www.gizmochina.com/2026/12/29/lenovo-legion-k7p-87-mkb-keyboard-launched-specs-price/",
+      "canonical": "https://www.gizmochina.com/2026/12/29/lenovo-legion-k7p-87-mkb-keyboard-launched-specs-price",
+      "summary": "Following the recent launch of the Lenovo Legion K7 98 MKB gaming keyboard, Lenovo has introduced another mechanical gaming keyboard called the Legion K7P 87 MKB. It is priced at 649 yuan (around $97) and comes in Ice White and Carbon Black color options. Lenovo Legion K7P 87 MKB Specifications Also Read The Best Gaming [&#8230;] The post Lenovo launches new gaming keyboard with a swappable screen",
+      "published": "2026-12-29T23:48:41+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 15,
+      "reasons": [
+        "+3 launch",
+        "+3 price",
+        "+3 keyboard",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "02c1d46a39574e29",
+      "title": "Citizen launches Endeavor Chrono with a stunning champagne dial & Eco-Drive movement",
+      "url": "https://www.gizmochina.com/2026/12/30/citizen-endeavor-chrono-ca4792-01p-watch-launched-specs-price/",
+      "canonical": "https://www.gizmochina.com/2026/12/30/citizen-endeavor-chrono-ca4792-01p-watch-launched-specs-price",
+      "summary": "Citizen has expanded its watch lineup in the US with the launch of the Endeavor Chrono (CA4792-01P). The new watch combines a marine-inspired design with the brand’s signature Eco-Drive technology. It is priced at $650 and is available to purchase through Citizen’s official US website. Design Details The Endeavor Chrono features a 44mm stainless steel [&#8230;] The post Citizen launches Endeavor C",
+      "published": "2026-12-30T00:14:03+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 15,
+      "reasons": [
+        "+3 launch",
+        "+3 official",
+        "+3 price",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "4b2931dd46645eae",
+      "title": "QCY launches Crossky C50 Pro clip-on earbuds with LDAC, AI translation & 45h battery life",
+      "url": "https://www.gizmochina.com/2026/12/30/qcy-crossky-c50-pro-clip-on-earbuds-launched-specs-price/",
+      "canonical": "https://www.gizmochina.com/2026/12/30/qcy-crossky-c50-pro-clip-on-earbuds-launched-specs-price",
+      "summary": "QCY has launched its latest open-ear wireless earbuds, the Crossky C50 Pro, in China, following the debut of the standard Crossky C50 last year. The new earbuds are priced at 239 yuan ($36) and are now available to purchase through JD.com. QCY Crossky C50 Pro Specifications The QCY Crossky C50 Pro features a clip-on design [&#8230;] The post QCY launches Crossky C50 Pro clip-on earbuds with LDAC, ",
+      "published": "2026-12-30T11:54:43+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 15,
+      "reasons": [
+        "+3 launch",
+        "+3 price",
+        "+3 earbuds",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "7b6634afd59834f6",
+      "title": "Tiny 27 g 4G phone with OLED display becomes available to pre-order for ¥2,800",
+      "url": "https://www.notebookcheck.net/Tiny-27-g-4G-phone-with-OLED-display-becomes-available-to-pre-order-for-yen2-800.1492348.0.html",
+      "canonical": "https://www.notebookcheck.net/Tiny-27-g-4G-phone-with-OLED-display-becomes-available-to-pre-order-for-yen2-800.1492348.0.html",
+      "summary": "Measuring just 70 mm long and weighing 27 g, the LONG-CZ J60 4G features a 0.66-inch OLED display, physical keypad, Bluetooth connectivity and expandable storage. The miniature mobile phone is now available to pre-order in Japan for an introductory price of around $17.",
+      "published": "2026-12-30T19:56:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 15,
+      "reasons": [
+        "+3 price",
+        "+4 pre-order",
+        "+4 japan",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "title": "NEXUS TOWER – The Modular 3D Printable Rotating Organizer",
+      "url": "https://www.kickstarter.com/projects/772710724/nexus-tower-the-modular-3d-printable-rotating-organizer",
+      "summary": "10 interchangeable tops, 4 stackable tier sizes and up to 24 removable drawers. Build your own storage system with STL & 3MF files. — 3D Printing / NL / 目標 100 EUR に対して 792%・支援者 18人 / 締切 2027-01-20（取得時点）",
+      "image": "https://i.kickstarter.com/assets/056/337/141/4ec2ebf906055b554eea4a25c121ae5f_original.png?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1798564033&width=560&sig=A8pssIqtFC6JYMqapw%2BnSNQ2%2Be%2BKIz7C1pq640yH1lk%3D",
+      "published": "2026-12-29T17:44:25+00:00",
+      "source_id": "kickstarter_json",
+      "source": "Kickstarter",
+      "category": "weird",
+      "tier": 1,
+      "kind": "crowdfunding",
+      "id": "4a027230ae86590a",
+      "canonical": "https://www.kickstarter.com/projects/772710724/nexus-tower-the-modular-3d-printable-rotating-organizer",
+      "score": 14,
+      "reasons": [
+        "+8 クラファン発",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "title": "HubKeys G4:17-in-1 Smart Shortcut Hub with 1.28\" Screen Knob",
+      "url": "https://www.kickstarter.com/projects/66072671/hubkeys-g4-17-in-1-smart-shortcut-hub-with-128-screen-knob",
+      "summary": "17-in-1 Hub ：11 Ports+6 Ctrls｜1.28\" Screen Knob｜4 Shortcuts & Win/Mac｜4K@60Hz｜10Gbps｜100W PD/85W｜SD/TF & Gigabit — Gadgets / HK / 目標 10,000 HKD に対して 289%・支援者 33人 / 締切 2027-01-29（取得時点）",
+      "image": "https://i.kickstarter.com/assets/056/291/046/86bd591d5427325093eca29fa76cc515_original.png?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1798080970&width=560&sig=ltopPemmhiMxdrVNU%2Fw7NSGv%2FwbLSrqJGGijF97gc0o%3D",
+      "published": "2026-12-30T08:00:20+00:00",
+      "source_id": "kickstarter_json",
+      "source": "Kickstarter",
+      "category": "weird",
+      "tier": 1,
+      "kind": "crowdfunding",
+      "id": "3b1455d6398a6c46",
+      "canonical": "https://www.kickstarter.com/projects/66072671/hubkeys-g4-17-in-1-smart-shortcut-hub-with-128-screen-knob",
+      "score": 14,
+      "reasons": [
+        "+8 クラファン発",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "title": "Vaydeer：Most Advanced Monitor Riser with 9.2\" PC Dashboard",
+      "url": "https://www.kickstarter.com/projects/334227540/a-monitor-riser-with-a-customizable-92-inch-pc-dashboard",
+      "summary": "9.2″ Display | Live CPU & GPU Stats | Custom Themes & Layouts | Up to 66W Fast Charging| Wireless Charging | 50kg Capacity|RGB Lighting — Hardware / US / 目標 8,000 USD に対して 47%・支援者 11人 / 締切 2027-01-29（取得時点）",
+      "image": "https://i.kickstarter.com/assets/056/342/831/feb15b78efe3e5a63bf9f7a75c0c5ae6_original.jpg?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1798613590&width=560&sig=oqJBmpIoDXFnoCqN8cJePwBPFNtEzTeeeqw4pKwmgps%3D",
+      "published": "2026-12-30T10:48:31+00:00",
+      "source_id": "kickstarter_json",
+      "source": "Kickstarter",
+      "category": "weird",
+      "tier": 1,
+      "kind": "crowdfunding",
+      "id": "637055cd550d2fbe",
+      "canonical": "https://www.kickstarter.com/projects/334227540/a-monitor-riser-with-a-customizable-92-inch-pc-dashboard",
+      "score": 14,
+      "reasons": [
+        "+8 クラファン発",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "title": "DiscTape Mem: A Retro Music Experience Reimagined",
+      "url": "https://www.kickstarter.com/projects/13941229/retro-cd-player-a-retro-music-experience-reimagined",
+      "summary": "Nostalgic Listen | 8‑in‑1 Retro Player | CD | Cassette | Bidirectional Bluetooth | USB | TF Card | FM Radio | AUX | Headphone Output — Sound / HK / 目標 13,000 HKD に対して 79%・支援者 11人 / 締切 2027-01-30（取得時点）",
+      "image": "https://i.kickstarter.com/assets/056/345/214/1666a2db629f933a305f6c55fbf4e3f6_original.png?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1798630382&width=560&sig=HJfsPdv5b6midHR8MKm%2BWdEGwUgRtL8jo%2FkBOk60r3s%3D",
+      "published": "2026-12-30T12:00:01+00:00",
+      "source_id": "kickstarter_json",
+      "source": "Kickstarter",
+      "category": "weird",
+      "tier": 1,
+      "kind": "crowdfunding",
+      "id": "0448e85e26f93898",
+      "canonical": "https://www.kickstarter.com/projects/13941229/retro-cd-player-a-retro-music-experience-reimagined",
+      "score": 14,
+      "reasons": [
+        "+8 クラファン発",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "c4965bf2d66bf12c",
+      "title": "没有 NVLink 接口也能组 SLI？英伟达 RTX 5090 双卡跑分跻身 3DMark 前三",
+      "url": "https://www.ithome.com/1/050/039.htm",
+      "canonical": "https://www.ithome.com/1/050/039.htm",
+      "summary": "IT之家 12 月 30 日消息，英伟达（NVIDIA）已逐步放弃消费级显卡的 SLI（可扩展链接接口）技术，但玩家没有放弃。 根据 Madness! 今日分享的测试结果，他成功在 RTX 50 系列显卡上解锁了 SLI 功能，然后使用两张华硕 RTX 5090 显卡完成 3DMark 基准测试，并在 Time Spy Extreme 排行榜中取得第三名的成绩，一举打入 3DMark “名人堂”。 该测试平台采用了两张经过水冷改造的华硕 RTX 5090 显卡，以及英特尔酷睿 i9-14900K 处理器，最终 3DMark Time Spy Extreme 总分达 40160 分（其中显卡得分为 55507 分，CPU 得分为 15647 分）。3DMark 页面已收录并验证这项成绩。 这一尝试的特别之处在于，RTX 5090 并未配备 NVLink 接口，也不支持传统意义上的硬件 SLI",
+      "published": "2026-12-30T14:08:07+00:00",
+      "source_id": "ithome_cn",
+      "source": "IT之家（中国）",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 14,
+      "reasons": [
+        "+3 tier1",
+        "+3 fresh",
+        "+8 3媒体が報道"
+      ],
+      "also_covered_by": [
+        "TechPowerUp",
+        "Wccftech"
+      ],
+      "related_urls": [
+        "https://wccftech.com/nvidia-sli-reportedly-unlocked-on-geforce-rtx-50-series-gpus-dual-rtx-5090s-secure-third-place-in-3dmark-hall-of-fame/",
+        "https://www.techpowerup.com/356261/nvidia-sli-makes-unofficial-return-with-dual-geforce-rtx-5090-configuration"
+      ]
+    },
+    {
+      "id": "65acc26825bc6bed",
+      "title": "PS6 console and handheld AMD chips possibly spotted, hinting at earlier release date",
+      "url": "https://www.notebookcheck.net/PS6-console-and-handheld-AMD-chips-possibly-spotted-hinting-at-earlier-release-date.1492285.0.html",
+      "canonical": "https://www.notebookcheck.net/PS6-console-and-handheld-AMD-chips-possibly-spotted-hinting-at-earlier-release-date.1492285.0.html",
+      "summary": "A new finding in AMD RDNA 5 drivers could point to a PS6 release date in 2027 after all. The codenames for the chips resemble the identifiers used for PS5-generation hardware. High storage and memory prices led to speculation about delays for Sony’s next home console and handheld.",
+      "published": "2026-12-30T17:15:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 14,
+      "reasons": [
+        "+3 price",
+        "+3 release date",
+        "+4 handheld",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "bafa87419b980238",
+      "title": "The Elec: The iPhone 20 Pro models will use next-gen Samsung displays",
+      "url": "https://www.gsmarena.com/the_elec_the_iphone_20_pro_models_will_use_next_gen_samsung_displays-news-76103.php",
+      "canonical": "https://www.gsmarena.com/the_elec_the_iphone_20_pro_models_will_use_next_gen_samsung_displays-news-76103.php",
+      "summary": "Samsung announced the M16 luminescent material back in September – this display tech made its way into the iPhone 18 Pro series and the iPhone Duo (and Android phones like the iQOO 16). Its sequel will reportedly be used for the 20th anniversary edition iPhones. Samsung M17 uses Phosphorescent Sensitized Fluorescence (PSF) emissive material, according to Korean publication The Elec. This is applie",
+      "published": "2026-12-30T00:31:03+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 13,
+      "reasons": [
+        "+3 announced",
+        "+3 tier1",
+        "+3 fresh",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "PhoneArena"
+      ],
+      "related_urls": [
+        "https://www.phonearena.com/news/apple-reportedly-approves-use-of-samsungs-next-gen-display-for-iphone-20-pro_id185837"
+      ]
+    },
+    {
+      "id": "221fc73763fe1610",
+      "title": "(PR) Samsung To Showcase New Odyssey Gaming Monitor Lineup at CES 2027",
+      "url": "https://www.techpowerup.com/356254/samsung-to-showcase-new-odyssey-gaming-monitor-lineup-at-ces-2027",
+      "canonical": "https://www.techpowerup.com/356254/samsung-to-showcase-new-odyssey-gaming-monitor-lineup-at-ces-2027",
+      "summary": "Samsung Electronics Co., Ltd. today announced that it will showcase its 2027 Odyssey gaming monitor lineup, featuring six models designed for a wide range of games and play styles, at CES 2027. The lineup includes the 57-inch Odyssey Neo G9 and the 45-inch Odyssey OLED G9, as well as the 49-inch Odyssey OLED G9, 32-inch Odyssey OLED G8, and 42-inch Odyssey OLED G7. With a variety of screen sizes, ",
+      "published": "2026-12-30T09:01:13+00:00",
+      "source_id": "techpowerup",
+      "source": "TechPowerUp",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 13,
+      "reasons": [
+        "+3 announced",
+        "+3 tier1",
+        "+3 fresh",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "Wccftech"
+      ],
+      "related_urls": [
+        "https://wccftech.com/samsung-brings-upgraded-2027-odyssey-lineup-with-57-inch-dual-mode-neo-g9-monitor/"
+      ]
+    },
+    {
+      "id": "fc8069a101325262",
+      "title": "Anker MultiGo power bank leak reveals 20,000mAh capacity, dual built-in USB-C cables and Apple Find My support",
+      "url": "https://www.gizmochina.com/2026/12/30/anker-multigo-power-bank-with-20000mah-capacity-dual-built-in-usb-c-cables-and-apple-find-my-support-leaks/",
+      "canonical": "https://www.gizmochina.com/2026/12/30/anker-multigo-power-bank-with-20000mah-capacity-dual-built-in-usb-c-cables-and-apple-find-my-support-leaks",
+      "summary": "What stands out is the charging setup. The MultiGo combines one USB-C port with two integrated USB-C cables, allowing it to charge two devices simultaneously without having to carry cables separately. The post Anker MultiGo power bank leak reveals 20,000mAh capacity, dual built-in USB-C cables and Apple Find My support appeared first on Gizmochina .",
+      "published": "2026-12-30T11:14:31+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 13,
+      "reasons": [
+        "+3 power bank",
+        "+3 tier1",
+        "+3 fresh",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "Notebookcheck (Smartphone)"
+      ],
+      "related_urls": [
+        "https://www.notebookcheck.net/New-20-000mAh-power-bank-with-built-in-USB-C-cable-and-55W-charging-launched.1492038.0.html"
+      ]
+    },
+    {
+      "id": "da9d1f3e4c16925a",
+      "title": "Report: Samsung will unveil the Galaxy S27 series on February 17",
+      "url": "https://www.gsmarena.com/report_samsung_will_unveil_the_galaxy_s27_series_on_february_17_-news-76116.php",
+      "canonical": "https://www.gsmarena.com/report_samsung_will_unveil_the_galaxy_s27_series_on_february_17_-news-76116.php",
+      "summary": "Samsung has reportedly chosen the date for its next big (and arguably biggest of 2027) Unpacked event, and it's February 17. The event will host the new Galaxy S27 series among other things. In context, Samsung launched the S26 series on February 25, 2026, the S25 on January 22, 2025, and the S24 series earliest, on January 17, 2024. Expect an expanded four-strong lineup with the Galaxy S27 Ultra,",
+      "published": "2026-12-30T16:01:01+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 13,
+      "reasons": [
+        "+4 unveil",
+        "+3 launch",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "93433ca634580040",
+      "title": "Asus teased a new laptop for CES 2027, and \"Think smaller\" may be the biggest clue",
+      "url": "https://www.notebookcheck.net/Asus-teased-a-new-laptop-for-CES-2027-and-Think-smaller-may-be-the-biggest-clue.1492328.0.html",
+      "canonical": "https://www.notebookcheck.net/Asus-teased-a-new-laptop-for-CES-2027-and-Think-smaller-may-be-the-biggest-clue.1492328.0.html",
+      "summary": "No specs, no price, and no release date just yet: Here is what Asus' 16-second Zenbook Duo teaser does tell us ahead of CES 2027.",
+      "published": "2026-12-30T17:42:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 13,
+      "reasons": [
+        "+3 price",
+        "+3 release date",
+        "+3 specs",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "3ab68fdaf5b7a2d0",
+      "title": "Flipper One pocket-sized Linux multi-tool, Framework’s wireless keyboard, and GPD Win Mini Ultra specs: Liliputing News Roundup",
+      "url": "https://liliputing.com/flipper-one-pocket-sized-linux-multi-tool-frameworks-wireless-keyboard-and-gpd-win-mini-ultra-specs-liliputing-news-roundup/",
+      "canonical": "https://liliputing.com/flipper-one-pocket-sized-linux-multi-tool-frameworks-wireless-keyboard-and-gpd-win-mini-ultra-specs-liliputing-news-roundup",
+      "summary": "The crowdfunding campaign for the Flipper One pocket-sized Linux computer and networking tool is now live. With pledge levels starting at $399, it costs more than twice as much as the Flipper Zero, but does a whole lot more [plus 5 more news items in this roundup] The post Flipper One pocket-sized Linux multi-tool, Framework&#8217;s wireless keyboard, and GPD Win Mini Ultra specs: Liliputing News ",
+      "published": "2026-11-17T22:49:30+00:00",
+      "source_id": "liliputing",
+      "source": "Liliputing",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 12,
+      "reasons": [
+        "+6 crowdfunding",
+        "+2 campaign",
+        "+3 specs",
+        "+3 keyboard",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": [
+        "https://liliputing.com/gpd-win-mini-ultra-e-ink-spectra-6-and-reactos-liliputing-news-roundup/"
+      ]
+    },
+    {
+      "id": "ad21536d4511d189",
+      "title": "Image of Honor's upcoming wide phone surfaces, camera details leak",
+      "url": "https://www.gsmarena.com/image_of_honors_upcoming_wide_phone_surfaces_camera_details_leak-news-76097.php",
+      "canonical": "https://www.gsmarena.com/image_of_honors_upcoming_wide_phone_surfaces_camera_details_leak-news-76097.php",
+      "summary": "Honor is working on its first wide foldable and its first wide slab phone. The latter is expected to be part of the Honor 800 series and will be equipped with powerful hardware, judging by the specs reported by @RODENT950. The leakster posted a render of the upcoming phone, which shows a rear display similar to the Honor 700 series. The bump on the back is allegedly home to three 200MP camera sens",
+      "published": "2026-12-30T05:02:02+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 12,
+      "reasons": [
+        "+3 specs",
+        "+3 foldable",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "0f7b28ec96ddcff6",
+      "title": "Belkin’s semi-solid-state 10,000mAh power bank with 60W output launches in China for ~$80",
+      "url": "https://www.gizmochina.com/2026/12/30/belkins-semi-solid-state-10000mah-power-bank-with-60w-output-launches-in-china/",
+      "canonical": "https://www.gizmochina.com/2026/12/30/belkins-semi-solid-state-10000mah-power-bank-with-60w-output-launches-in-china",
+      "summary": "Belkin’s new 10,000mAh semi-solid-state power bank delivers 60W fast charging, 40W input, and a built-in display. Available in China for ~$80. The post Belkin&#8217;s semi-solid-state 10,000mAh power bank with 60W output launches in China for ~$80 appeared first on Gizmochina .",
+      "published": "2026-12-30T07:03:23+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 12,
+      "reasons": [
+        "+3 launch",
+        "+3 power bank",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "d73ab93d2fe1ba2d",
+      "title": "iQOO 16R pre-reservations go live in China",
+      "url": "https://www.gsmarena.com/iqoo_16r_prereservations_go_live_in_china-news-76111.php",
+      "canonical": "https://www.gsmarena.com/iqoo_16r_prereservations_go_live_in_china-news-76111.php",
+      "summary": "Last week, a leak revealed the iQOO 16R's design and full specifications. Now, the company has officially teased the phone's China launch and opened pre-reservations. While iQOO hasn't revealed an exact launch date yet, a recent leak claimed the phone will debut in China on January 13. In the meantime, interested buyers can pre-reserve the handset through iQOO's official online store in China. The",
+      "published": "2026-12-30T11:01:02+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 12,
+      "reasons": [
+        "+3 launch",
+        "+3 official",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    }
+  ],
+  "japan_launch": [
+    {
+      "title": "KOBEカウントダウンフェス2026-2027　　日本初！夜空に「デコトラ」が出現、地上にはデコトラ約50台が大集合！約500機のドローンが描く光のアートで2027年へ",
+      "url": "https://prtimes.jp/main/html/rd/p/000000050.000111600.html",
+      "summary": "[イルミナージュ事務局] [画像1: https://prcdn.freetls.fastly.net/release_image/111600/50/111600-50-f25f2f192893a153cb57907562ccc84d-1672x941.png?width=536&amp;quality=85%2C75&amp;format=jpeg&amp;auto=webp&amp;fit=bounds&a...",
+      "published": "2026-12-30T14:10:02+00:00",
+      "source": "PR TIMES",
+      "source_id": "prtimes",
+      "kind": "japan_launch",
+      "id": "0ef0fe7f836069c3"
+    },
+    {
+      "title": "KOBEカウントダウンフェス2026-2027　　日本初！夜空に「デコトラ」が出現、地上にはデコトラ約50台が大集合！約500機のドローンが描く光のアートで2027年へ",
+      "url": "https://prtimes.com/main/html/rd/p/000000050.000111600.html",
+      "summary": "",
+      "published": "2026-12-30T01:00:01+00:00",
+      "source": "PR TIMES",
+      "source_id": "prtimes",
+      "kind": "japan_launch",
+      "id": "c583ae0d1c810773"
+    }
+  ]
+}
