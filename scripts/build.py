@@ -279,7 +279,7 @@ def parse_post(path: Path) -> dict | None:
         return None
 
     MD.reset()
-    meta["body_html"] = wrap_tables(add_yen_to_tables(link_giteki(body_images(MD.convert(body_md),
+    meta["body_html"] = wrap_tables(add_yen_to_tables(link_giteki(body_images(pros_cons(MD.convert(body_md)),
                                                                                meta))))
     # slug を書き忘れた記事は、ファイル名から日付を外した名前にする。ショート動画の
     # 説明欄・X・Threads はどれも日付なしの URL を組み立てるため(2026-11-22、日付付きの
@@ -2800,6 +2800,29 @@ def crop_wrap(src: str, img: str, hero: bool = False, scene: bool = False) -> st
     return f'<span class="crop" style="aspect-ratio:{cw}/{ch};width:{box_w:.0f}px">{img}</span>'
 
 
+def pros_cons(body_html: str) -> str:
+    """実機レビューの「- 良かった点: ◯」「- 気になった点: ◯」の箇条書きを、2つの枠に分けて並べる(2026-12-30 本人の指示)。
+
+    箇条書きの全部の行がどちらかで始まるときだけ変える。ほかの箇条書きはそのまま。
+    """
+    def block(m: re.Match) -> str:
+        items = re.findall(r"<li>(.*?)</li>", m.group(1), flags=re.S)
+        got: dict[str, list[str]] = {"良かった点": [], "気になった点": []}
+        for it in items:
+            k = re.match(r"\s*(?:<p>)?(良かった点|気になった点)[:：]\s*(.*?)(?:</p>)?\s*$", it, flags=re.S)
+            if not k:
+                return m.group(0)
+            got[k.group(1)].append(k.group(2))
+        if not all(got.values()):
+            return m.group(0)
+        return '<div class="pc-grid">' + "".join(
+            f'<section class="pc-box pc-{c}"><h3 class="pc-h">{h}</h3>'
+            f'<ul>{"".join(f"<li>{x}</li>" for x in got[h])}</ul></section>'
+            for h, c in (("良かった点", "good"), ("気になった点", "bad"))) + "</div>"
+
+    return re.sub(r"<ul>((?:(?!</?ul>).)*?良かった点[:：](?:(?!</?ul>).)*?)</ul>", block, body_html, flags=re.S)
+
+
 def body_images(body_html: str, meta: dict) -> str:
     """本文の Markdown に書いた写真(2026-11-22〜)。
 
@@ -4598,6 +4621,22 @@ img{max-width:100%}
 .inline-shot>img{display:block;width:100%;height:auto;max-height:100cqw;object-fit:cover;object-position:center;background:#fff}
 .inline-shot.is-scene>img{max-height:66.67cqw}
 .inline-shot figcaption{padding:9px 12px 10px;font-size:12.5px;line-height:1.7;color:var(--ink-3)}
+.prose>.inline-shot{margin:28px 0}
+/* 良かった点・気になった点(pros_cons) */
+.pc-grid{--pc-good:#1f8a5b;--pc-bad:#a86a12;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:22px 0 28px}
+[data-theme="dark"] .pc-grid{--pc-good:#6cc492;--pc-bad:#e0ac57}
+.pc-box{--pc:var(--pc-good);background:var(--surface);border:1px solid var(--rule-2);border-top:3px solid var(--pc);border-radius:6px;padding:16px 18px 18px}
+.pc-bad{--pc:var(--pc-bad)}
+.prose .pc-h{margin:0 0 10px;padding:0;border:0;font-size:15px;line-height:1.5;color:var(--pc)}
+.prose .pc-h::before{content:none}
+.prose .pc-box ul{list-style:none;margin:0;padding:0}
+.prose .pc-box li{position:relative;margin:0;padding:9px 0 9px 22px;border-top:1px solid var(--rule-2);font-size:15px;line-height:1.7}
+.prose .pc-box li:first-child{border-top:0;padding-top:0}
+.prose .pc-box li:last-child{padding-bottom:0}
+.prose .pc-box li::before{content:"+";position:absolute;left:2px;top:9px;width:auto;height:auto;background:none;border-radius:0;color:var(--pc);font-weight:700;line-height:1.7}
+.prose .pc-box li:first-child::before{top:0}
+.prose .pc-bad li::before{content:"−"}
+@media (max-width:560px){.pc-grid{grid-template-columns:1fr}}
 /* 元画像に入っている余白を切る箱(crop_wrap) */
 .crop{display:block;position:relative;overflow:hidden;max-width:100%;background:#fff;margin:0 auto}
 .crop>img{position:absolute;max-width:none!important;max-height:none!important}
