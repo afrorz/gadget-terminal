@@ -1,30 +1,40 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "days": 7,
  "source": "GA4",
  "paths": [
   {
    "path": "/posts/zyren-blu-ray-hub-kickstarter.html",
-   "visits": 279,
-   "views": 281
+   "visits": 281,
+   "views": 283
   },
   {
    "path": "/posts/figurobot-fr-nia.html",
-   "visits": 28,
-   "views": 32
+   "visits": 26,
+   "views": 31
   },
   {
    "path": "/posts/spark-ring-ai-voice-smart-ring-kickstarter.html",
-   "visits": 23,
-   "views": 22
+   "visits": 21,
+   "views": 20
   },
   {
-   "path": "/posts/m5stack-cardputer-uno-q-linux-pocket-computer.html",
-   "visits": 14,
-   "views": 14
+   "path": "/posts/seeed-xiao-ch32x035-1-dollar-risc-v.html",
+   "visits": 19,
+   "views": 18
   },
   {
    "path": "/posts/plugmate-pro-thumb-android-privacy-computer.html",
+   "visits": 18,
+   "views": 18
+  },
+  {
+   "path": "/posts/m5stack-cardputer-uno-q-linux-pocket-computer.html",
+   "visits": 16,
+   "views": 16
+  },
+  {
+   "path": "/posts/nycto-m6-ultra-dual-lens-night-vision-kickstarter.html",
    "visits": 14,
    "views": 14
   },
@@ -34,18 +44,13 @@
    "views": 14
   },
   {
-   "path": "/posts/nycto-m6-ultra-dual-lens-night-vision-kickstarter.html",
+   "path": "/posts/ketibry-phone-keyboard-stand-kickstarter.html",
    "visits": 13,
-   "views": 13
+   "views": 10
   },
   {
-   "path": "/posts/color-eink-devices-roundup.html",
-   "visits": 13,
-   "views": 12
-  },
-  {
-   "path": "/posts/seeed-xiao-ch32x035-1-dollar-risc-v.html",
-   "visits": 13,
+   "path": "/posts/nagome-opus-1-voice-capture-bracelet-kickstarter.html",
+   "visits": 12,
    "views": 12
   },
   {
@@ -54,47 +59,42 @@
    "views": 11
   },
   {
-   "path": "/posts/ketibry-phone-keyboard-stand-kickstarter.html",
-   "visits": 12,
-   "views": 9
-  },
-  {
    "path": "/posts/boox-palma-3-eink-phone.html",
    "visits": 11,
    "views": 11
   },
   {
-   "path": "/posts/retroid-pocket-nova-amazon-price.html",
-   "visits": 10,
-   "views": 9
-  },
-  {
-   "path": "/posts/rokid-color-full-color-ai-glasses-kickstarter.html",
-   "visits": 10,
-   "views": 9
-  },
-  {
-   "path": "/posts/nagome-opus-1-voice-capture-bracelet-kickstarter.html",
-   "visits": 9,
-   "views": 9
-  },
-  {
-   "path": "/posts/innioasis-y2-click-wheel-player.html",
-   "visits": 8,
+   "path": "/posts/color-eink-devices-roundup.html",
+   "visits": 11,
    "views": 9
   },
   {
    "path": "/posts/typixdeck-pro-palm-linux-pc-kickstarter.html",
-   "visits": 8,
+   "visits": 9,
+   "views": 10
+  },
+  {
+   "path": "/posts/rokid-color-full-color-ai-glasses-kickstarter.html",
+   "visits": 9,
    "views": 8
   },
   {
-   "path": "/posts/heypcb-aura-open-source-smart-ring.html",
+   "path": "/posts/retroid-pocket-nova-amazon-price.html",
+   "visits": 8,
+   "views": 7
+  },
+  {
+   "path": "/posts/ayaneo-pocket-play-xperia-play-slider-kickstarter.html",
    "visits": 7,
    "views": 8
   },
   {
    "path": "/posts/anyway-game-boy-music-cartridge.html",
+   "visits": 7,
+   "views": 7
+  },
+  {
+   "path": "/posts/innioasis-y2-click-wheel-player.html",
    "visits": 7,
    "views": 7
   },
