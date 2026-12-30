@@ -295,50 +295,86 @@ def collect_kickstarter_json(src: dict, cfg: dict) -> list[dict]:
 
 
 # ────────────────────────── Indiegogo（一覧ページ）──────────────────────────
-def collect_indiegogo_explore(src: dict, cfg: dict, seen: set[str], id_of=None) -> list[dict]:
-    """カテゴリの一覧ページからプロジェクトURLを拾い、各ページの OGP を読む。
+def _indiegogo_list(page: str) -> list[dict]:
+    """一覧ページの script に埋め込まれた検索結果(JSON)から案件を取り出す。"""
+    import json as _json
+    out: list[dict] = []
 
-    Indiegogo には公開のフィードが無い。一覧ページはサーバー側でリンクを
-    出しているので、そこから /projects/<slug> を集める(robots.txt は Allow: /)。
+    def walk(o):
+        if isinstance(o, dict):
+            if o.get("relativeUrl") and "phaseLabel" in o:
+                out.append(o)
+            for v in o.values():
+                walk(v)
+        elif isinstance(o, list):
+            for v in o:
+                walk(v)
+
+    for m in re.finditer(r"SearchProjectsResults, (?=\{)", page):
+        try:
+            walk(_json.JSONDecoder().raw_decode(page, m.end())[0])
+        except ValueError:
+            continue
+    return out
+
+
+def collect_indiegogo_explore(src: dict, cfg: dict, seen: set[str], id_of=None) -> list[dict]:
+    """分野ごとの一覧から、募集中の案件を支援者の多い順に拾う。
+
+    公開のフィードは無いが、一覧ページに段階・締切・支援者数まで入っている(robots.txt は Allow: /)。
+    支援者が min_backers 人に届かない案件は返さない。返すと既読になり、後で伸びても拾えなくなる。
     """
     interval = float(cfg.get("request_interval", 1.2))
-    page = _curl(src["url"])
-    if not page:
-        print(f"  ! {src['id']}: 取得できず（この回はスキップ）", file=sys.stderr)
+    found: dict[str, dict] = {}
+    got = failed = 0
+    for cat in src.get("categories", []):
+        for n in range(int(src.get("list_pages", 2))):
+            if got or failed:
+                time.sleep(interval)
+            page = _curl(f"{src['url']}?projectCatalogCategories={cat}" + (f"&pageIndex={n}" if n else ""))
+            if not page:
+                failed += 1
+                if not got:  # 最初から拒否される環境(GitHub Actions)では、残りを試さない
+                    print(f"  ! {src['id']}: 取得できず（この回はスキップ）", file=sys.stderr)
+                    return []
+                continue
+            got += 1
+            for o in _indiegogo_list(page):
+                found[o["relativeUrl"]] = o
+    if not found:
+        print(f"  ! {src['id']}: 一覧から1件も読めない（ページの作りが変わった可能性）", file=sys.stderr)
         return []
-    # 2026-12 時点のリンクは /en/projects/<作り手>/<案件>。古い /projects/<案件> の形だと
-    # 作り手の名前だけを拾って 404 になり、9/22 以降1件も取れていなかった。
-    slugs = []
-    for s in re.findall(r"/en/projects/([a-z0-9][a-z0-9-]*/[a-z0-9][a-z0-9-]*)", page):
-        if s not in slugs:
-            slugs.append(s)
-    urls = [f"https://www.indiegogo.com/en/projects/{s}" for s in slugs]
-    known = (lambda u: id_of(u) in seen) if id_of else (lambda u: u in seen)
-    todo = [u for u in urls if not known(u)][: int(src.get("max_pages", 15))]
-    print(f"  + {src['id']}: 一覧 {len(urls)}件 → 新規 {len(todo)}件を確認")
+
+    now = datetime.now(timezone.utc).isoformat()
+    # phase: 0=公開前 / 10=募集中 / 20=募集中(目標達成) / 36・40=募集終了後
+    live = [o for o in found.values()
+            if o.get("phase") in (10, 20) and (o.get("campaignEnd") or "") > now
+            and (o.get("backersCount") or 0) >= int(src.get("min_backers", 3))]
+    live.sort(key=lambda o: -(o.get("backersCount") or 0))
     items = []
-    for url in todo:
-        time.sleep(interval)
-        html_text = _curl(url)
-        if not html_text:
+    for o in live:
+        url = "https://www.indiegogo.com" + o["relativeUrl"]
+        if (id_of(url) if id_of else url) in seen:
             continue
-        og = _ogp(html_text)
-        title = _unescape(og.get("title", ""))
-        if not title or ADULT.search(f"{title} {og.get('description', '')}"):
+        name, desc = o.get("name") or "", o.get("shortDescription") or ""
+        if not name or ADULT.search(f"{name} {desc}"):
             continue
+        by = (o.get("creator") or {}).get("name") or ""
         items.append({
-            "title": title[:300],
+            "title": f"{name}{' by ' + by if by else ''} - Indiegogo"[:300],
             "url": url,
-            "summary": _unescape(og.get("description", ""))[:400],
-            "image": og.get("image", ""),
-            "published": datetime.now(timezone.utc).isoformat(),
+            "summary": f"支援者{o['backersCount']}人・{o['campaignEnd'][:10]}まで。{desc}"[:400],
+            "image": o.get("imageUrl") or "",
+            "published": now,
             "source_id": src["id"],
             "source": src["name"],
             "category": src.get("category", "weird"),
             "tier": src.get("tier", 1),
             "kind": "crowdfunding",
         })
-    print(f"    → {len(items)}件を採用")
+        if len(items) >= int(src.get("max_pages", 15)):
+            break
+    print(f"  + {src['id']}: 一覧 {len(found)}件(取得失敗 {failed}ページ) → 募集中 {len(live)}件 → 新規 {len(items)}件")
     return items
 
 

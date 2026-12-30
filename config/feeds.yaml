@@ -353,12 +353,17 @@ crowdfunding:
     - id: indiegogo_tech
       name: Indiegogo
       type: indiegogo_explore
-      url: https://www.indiegogo.com/explore/tech-innovation?project_timing=all&sort=trending
-      max_pages: 15
+      url: https://www.indiegogo.com/en/projects/search
+      categories: [PhonesAndAccessories, Audio, CameraGear, Productivity, Home, FashionAndWearables,
+                   TravelAndOutdoors, HealthAndFitness, Transportation, EnergyAndGreenTech, Education]
+      list_pages: 2      # 1分野あたりのページ数(1ページ24件)
+      min_backers: 3     # これ未満は既読にせず、伸びたら拾う
+      max_pages: 15      # 1回に拾う上限
       category: weird
       tier: 1
       note: |
-        2026-10-05 追加。公開フィードが無いので、一覧ページのリンクから各プロジェクトの OGP を読む。
+        分野ごとの一覧に入っているデータから、募集中の案件を支援者の多い順に拾う。
+        クラウドからは 403 なので、自宅PCの ks_prefetch.py が毎晩取って渡す。
 
     - id: campfire
       name: CAMPFIRE
