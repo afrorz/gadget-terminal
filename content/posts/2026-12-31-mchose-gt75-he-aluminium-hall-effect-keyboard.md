@@ -38,6 +38,15 @@ images:
   - url: "https://www.mchose.store/cdn/shop/files/GT-75____GT_45.jpg?v=1796709948"
     caption: シルバーを斜めから見たところ。アルミ筐体の厚みと傾斜が分かる
 credit: MCHOSE 公式ストア
+clips:
+- file: mchose-gt75-he-aluminium-hall-effect-keyboard/sweep.mp4
+  caption: "1秒に1万6千回入力を送る（MCHOSE GT75 HE）"
+  credit: "Mchose 公式 YouTube"
+  source: "https://www.youtube.com/watch?v=qSObDpdKBR0"
+- file: mchose-gt75-he-aluminium-hall-effect-keyboard/rise.mp4
+  caption: "筐体はフルアルミ（CNC加工）"
+  credit: "Mchose 公式 YouTube"
+  source: "https://www.youtube.com/watch?v=qSObDpdKBR0"
 sources:
   - title: Mchose Officially Launches GT75 HE Gaming Keyboard with Full CNC Aluminium Case and 16 kHz Polling
     url: https://www.techpowerup.com/356237/mchose-officially-launches-gt75-he-gaming-keyboard-with-full-cnc-aluminium-case-and-16-khz-polling

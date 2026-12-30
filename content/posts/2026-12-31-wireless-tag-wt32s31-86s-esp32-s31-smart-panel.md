@@ -38,6 +38,11 @@ images:
   - url: "https://shop.wireless-tag.com/cdn/shop/files/WT32S31-86S_01_rear_size.png?v=1798082488"
     caption: 背面。RJ45とUSB-C、端子台が見える。寸法は86.77×86.77×37.40mm
 credit: Wireless-Tag 公式ストア
+clips:
+- file: wireless-tag-wt32s31-86s-esp32-s31-smart-panel/voice.mp4
+  caption: "壁のスイッチに話しかける（WT32S31-86S）"
+  credit: "WIRELESS TAG 公式 YouTube"
+  source: "https://www.youtube.com/watch?v=014-XstibLs"
 sources:
   - title: Wireless-Tag WT32S31-86S – An 86-type Smart Home control panel with ESP32-S31, 3.95-inch touchscreen, PoE, and RS485
     url: https://www.cnx-software.com/2026/12/29/wireless-tag-wt32s31-86s-an-86-type-smart-home-control-panel-with-esp32-s31-3-95-inch-touchscreen-poe-and-rs485/
