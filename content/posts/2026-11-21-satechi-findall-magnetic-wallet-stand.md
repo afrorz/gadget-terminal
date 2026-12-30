@@ -1,12 +1,11 @@
 ---
 title: Satechi「FindAll マグネティック ウォレットスタンド」、カード3枚とスタンドに「探す」対応を載せて49.99ドル
 slug: satechi-findall-magnetic-wallet-stand
-seo_title: Satechi FindAllは49.99ドル、日本で使える？
+seo_title: Satechi FindAllは米国49.99ドル、日本はプリンストンが8,670円で発売
 x_hook: |
-  財布が、スマホの「探す」に載るようになった。
-  Satechiの「FindAll マグネティック ウォレットスタンド」は、カード3枚を入れてスマホスタンドにもなり、内蔵の80mAh電池でワイヤレス充電する。
-  ・AppleのFind MyとGoogleのFind Hubの両対応
-  ・49.99ドル（約7,700円）
+  カード3枚を入れてスマホスタンドにもなり、AppleのFind MyとGoogleのFind Hubの両方で探せるウォレット「Satechi FindAll マグネティック ウォレットスタンド」が、国内で発売された。
+  ・プリンストンが12月25日に発売
+  ・市場想定価格は8,670円（税込）、ブラック・バーガンディ・サンドの3色
 keyword: FindAll
 category: smartphone
 date: 2026-11-21
@@ -29,6 +28,18 @@ giteki:
   checked: 2026-11-21
   radio: Bluetooth（Find My / Find Hub 用。規格の版は未確認）
   note: 型番が分からず、総務省DBで特定できない
+japan:
+  status: 発売済み
+  checked: 2026-12-31
+  summary: 輸入元のプリンストン（東京都港区）が2026年12月25日に国内発売した。市場想定価格は8,670円（税込）で、ブラック・バーガンディ・サンドの3色。技適は総務省のデータベースで型番を特定できず、確認できていない。国内正規品として販売される。
+  buy:
+  - name: プリンストンダイレクトモール（楽天市場）
+    url: https://item.rakuten.co.jp/princeton/pstlfawc/
+    merchant: rakuten
+    giteki: 国内正規
+  source:
+    title: アップル「探す」&Google「デバイスを探す」に両対応 スマホ用ウォレットスタンド（J-CASTトレンド）
+    url: https://www.j-cast.com/trend/2026/12/24520059.html
 sources:
 - title: Satechi's Trackable FindAll Magnetic Wallet Doubles as a Phone Stand（Yanko Design）
   url: https://www.yankodesign.com/2026/11/20/satechis-trackable-findall-magnetic-wallet-doubles-as-a-phone-stand/
@@ -47,9 +58,9 @@ alternatives:
     image: "https://thumbnail.image.rakuten.co.jp/@0_mall/goodhammond/cabinet/09397560/es_a_017_00_0928.jpg"
 faq:
 - q: FindAll ウォレットスタンドはいくらですか
-  a: 米国で49.99ドルです。2026年11月20日時点のYanko Designの報道に基づく海外価格です。
+  a: 米国で49.99ドルです。国内ではプリンストンの市場想定価格が8,670円（税込）です（2026年12月31日時点）。
 - q: 日本で買えますか
-  a: 掲載時点で、FindAll の国内販売は確認できていません。Satechiの別のマグネット式ウォレットスタンドは国内の家電量販店で売られています。
+  a: 買えます。輸入元のプリンストンが2026年12月25日に国内発売しました。技適は確認できていません（2026年12月31日時点）。
 - q: 何に対応した紛失防止ですか
   a: AppleのFind MyとGoogleのFind Hubの両方に対応します。ネットワーク経由で位置を表示し、近くにいれば音を鳴らせます。置き忘れ通知はApple機器向けです。
 - q: 技適は取得していますか

@@ -1,7 +1,7 @@
 ---
 title: Teenage Engineering「EP/BC-1」、スピード調整・キューマーカー・Bluetooth・USBリッピングを備えた299ドルのCDプレーヤー
 slug: teenage-engineering-ep-bc-1-cd-player
-seo_title: EP/BC-1は299ドルのCDプレーヤー、日本で使える？
+seo_title: EP/BC-1は299ドルのCDプレーヤー、国内ではe☆イヤホンが52,800円で掲載
 x_hook: |
   2026年に出た新製品が、CDプレーヤー。
   Teenage Engineeringの「EP/BC-1」は、再生速度を50〜150%で変えられ、ジョグスティックで頭出しもできる。Bluetoothと Auracast にも対応。
@@ -30,6 +30,18 @@ giteki:
   checked: 2026-11-23
   radio: Bluetooth（A2DP / LE Audio の Auracast）
   note: "総務省DBに「BC-1 PROFESSIONAL CD PLAYER」（Teenage Engineering AB）として2026年9月29日付の登録がある"
+japan:
+  status: 発売予定
+  checked: 2026-12-31
+  summary: 国内の音響専門店 e☆イヤホンが、JANコード付きで定価52,800円（税込）の商品ページを公開している。ページの発売日欄は空欄で、国内代理店の発表や発売日は確認できていない。技適は総務省のデータベースに型番 TE036AS030 を含む「BC-1 PROFESSIONAL CD PLAYER」が登録されている（217-263334、2026-09-29）。
+  buy:
+  - name: e☆イヤホン
+    url: https://www.e-earphone.jp/products/814168
+    price: 52,800円（税込・掲載時点）
+    giteki: 取得済み
+  source:
+    title: EP/BC-1 professional CD player【TE036AS030】（e☆イヤホン）
+    url: https://www.e-earphone.jp/products/814168
 sources:
 - title: EP/BC-1 professional CD player（Teenage Engineering 公式ストア）
   url: https://teenage.engineering/store/bc-1
@@ -57,7 +69,7 @@ faq:
 - q: 技適は取得していますか
   a: 総務省のデータベースに「BC-1 PROFESSIONAL CD PLAYER」としてTeenage Engineering ABの登録があり、2026年9月29日付、番号は217-263334です。
 - q: 日本で買えますか
-  a: 国内の取扱店や国内価格は確認できていません（2026年11月23日時点）。公式ストアでの購入になります。
+  a: 国内の音響専門店 e☆イヤホンが商品ページを公開しています。発売日は確認できていません（2026年12月31日時点）。公式ストア（海外）でも購入できます。
 ---
 
 スウェーデンのTeenage Engineeringが、放送機器風のCDプレーヤー「EP/BC-1」を出した。同社が「broadcast series」と名付けたシリーズの製品で、昔ながらのCDにBluetoothとUSB、充電式の電池を足した製品。米国での価格は299ドル。
