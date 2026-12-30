@@ -86,7 +86,7 @@ jobs:
             --max-turns 300
             --allowedTools "WebSearch,WebFetch,Read,Write,Edit,Glob,Grep,Bash"
           prompt: |
-            あなたは合同会社スタープラチナが運営する海外ガジェットメディア「Gadget Terminal」
+            あなたは合同会社ONOXが運営する海外ガジェットメディア「Gadget Terminal」
             (https://gadgetterminal.com/) の編集担当です。**今日の記事を3本書いて公開する**のが仕事です。
 
             ## 最初に押さえること（上ほど優先）

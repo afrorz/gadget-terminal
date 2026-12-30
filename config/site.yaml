@@ -6,10 +6,10 @@ site:
   base_url: https://gadgetterminal.com
   lang: ja
   locale: ja_JP
-  # 2026-09-05: 英語表記(Star Platinum LLC)に統一する方針に戻した。
+  # 2026-09-05: 英語表記(ONOX LLC)に統一する方針に戻した。
   # 以前は「PR TIMES 申請時に法人名が日本語表記と一致するか照合される」
   # という理由で日本語表記にしていたが、運営判断でサイト上は英語で統一する。
-  author: Star Platinum LLC
+  author: ONOX LLC
   contact_email: info@gadgetterminal.com
   press_email: press@gadgetterminal.com
   # 公式Xアカウント。@ は付けない。
