@@ -2828,6 +2828,7 @@ def body_images(body_html: str, meta: dict) -> str:
 
     ・1行だけの `![説明](URL "出典")` は、images と同じ写真の枠にしてその場所に出す
       (まとめ記事で、各機種の段落のすぐ下にその機種の写真を置くため)
+    ・その写真を空行なしで2行続けて書くと、横に並ぶ(見比べてほしい写真に使う)
     ・表の中に書いた `![機種名](URL)` は小さな写真にする(.prose td img)
     どちらも権利者のサーバーの画像をそのまま参照する(ホットリンク)。出典を省くと記事の credit を出す。
     """
@@ -2841,6 +2842,12 @@ def body_images(body_html: str, meta: dict) -> str:
                             str(meta.get("title") or ""))
 
     body_html = re.sub(r"<p>(<img [^>]*>)</p>", block, body_html)
+
+    # 空行をあけずに2行以上続けて書いた写真は、横に並べる(スマホの幅では縦に積む)
+    def row(m: re.Match) -> str:
+        return _media_group([block(i) for i in re.finditer(r"(<img [^>]*>)", m.group(1))])
+
+    body_html = re.sub(r"<p>((?:<img [^>]*>\s*){2,})</p>", row, body_html)
 
     def small(m: re.Match) -> str:
         a = attrs(m.group(0))
