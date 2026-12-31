@@ -1,37 +1,32 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "days": 7,
  "source": "GA4",
  "paths": [
   {
    "path": "/posts/zyren-blu-ray-hub-kickstarter.html",
-   "visits": 281,
-   "views": 283
+   "visits": 284,
+   "views": 286
+  },
+  {
+   "path": "/posts/plugmate-pro-thumb-android-privacy-computer.html",
+   "visits": 23,
+   "views": 24
   },
   {
    "path": "/posts/figurobot-fr-nia.html",
-   "visits": 26,
-   "views": 31
+   "visits": 22,
+   "views": 25
   },
   {
-   "path": "/posts/spark-ring-ai-voice-smart-ring-kickstarter.html",
+   "path": "/posts/seeed-xiao-ch32x035-1-dollar-risc-v.html",
    "visits": 21,
    "views": 20
   },
   {
-   "path": "/posts/seeed-xiao-ch32x035-1-dollar-risc-v.html",
-   "visits": 19,
-   "views": 18
-  },
-  {
-   "path": "/posts/plugmate-pro-thumb-android-privacy-computer.html",
+   "path": "/posts/m5stack-cardputer-uno-q-linux-pocket-computer.html",
    "visits": 18,
    "views": 18
-  },
-  {
-   "path": "/posts/m5stack-cardputer-uno-q-linux-pocket-computer.html",
-   "visits": 16,
-   "views": 16
   },
   {
    "path": "/posts/nycto-m6-ultra-dual-lens-night-vision-kickstarter.html",
@@ -39,9 +34,9 @@
    "views": 14
   },
   {
-   "path": "/posts/lilygo-t-deck-max-eink-lora-4g-handheld.html",
-   "visits": 13,
-   "views": 14
+   "path": "/posts/spark-ring-ai-voice-smart-ring-kickstarter.html",
+   "visits": 14,
+   "views": 13
   },
   {
    "path": "/posts/ketibry-phone-keyboard-stand-kickstarter.html",
@@ -49,14 +44,19 @@
    "views": 10
   },
   {
-   "path": "/posts/nagome-opus-1-voice-capture-bracelet-kickstarter.html",
-   "visits": 12,
-   "views": 12
-  },
-  {
    "path": "/posts/vivifocal-s1-autofocus-glasses-kickstarter.html",
    "visits": 12,
    "views": 11
+  },
+  {
+   "path": "/posts/color-eink-devices-roundup.html",
+   "visits": 12,
+   "views": 10
+  },
+  {
+   "path": "/posts/reetle-smartink-i-review.html",
+   "visits": 11,
+   "views": 18
   },
   {
    "path": "/posts/boox-palma-3-eink-phone.html",
@@ -64,9 +64,19 @@
    "views": 11
   },
   {
-   "path": "/posts/color-eink-devices-roundup.html",
+   "path": "/posts/nagome-opus-1-voice-capture-bracelet-kickstarter.html",
    "visits": 11,
-   "views": 9
+   "views": 11
+  },
+  {
+   "path": "/posts/lilygo-t-deck-max-eink-lora-4g-handheld.html",
+   "visits": 10,
+   "views": 11
+  },
+  {
+   "path": "/posts/ayaneo-pocket-play-xperia-play-slider-kickstarter.html",
+   "visits": 9,
+   "views": 10
   },
   {
    "path": "/posts/typixdeck-pro-palm-linux-pc-kickstarter.html",
@@ -79,19 +89,9 @@
    "views": 8
   },
   {
-   "path": "/posts/retroid-pocket-nova-amazon-price.html",
-   "visits": 8,
-   "views": 7
-  },
-  {
-   "path": "/posts/ayaneo-pocket-play-xperia-play-slider-kickstarter.html",
+   "path": "/posts/wyndme-o1-pro-ai-robot-makuake.html",
    "visits": 7,
    "views": 8
-  },
-  {
-   "path": "/posts/anyway-game-boy-music-cartridge.html",
-   "visits": 7,
-   "views": 7
   },
   {
    "path": "/posts/innioasis-y2-click-wheel-player.html",
@@ -99,7 +99,7 @@
    "views": 7
   },
   {
-   "path": "/posts/enough-phone-small-5g-removable-battery.html",
+   "path": "/posts/cowzry-t6-apple-watch-magnetic-charger-kickstarter.html",
    "visits": 7,
    "views": 6
   }
