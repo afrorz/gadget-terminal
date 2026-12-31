@@ -30,6 +30,10 @@ alternatives:
     url: https://item.rakuten.co.jp/grass-road/ko-3210/
     merchant: rakuten
     image: "https://thumbnail.image.rakuten.co.jp/@0_mall/grass-road/cabinet/robot/01557354/03210.jpg"
+embeds:
+  - type: youtube
+    id: Jdku5EaHrXU
+    caption: メーカー公式の紹介動画。歩く、座る、起き上がる、布を拾う様子を続けて見られる（Hiwonder、36秒）
 images:
   - url: "https://cdn.shopify.com/s/files/1/0084/2799/5187/files/WonderDuck-1.jpg?v=1796196576"
     caption: 白と黄色の2体。首の先にカメラ付きの頭、黒いサーボの脚。公式製品ページの画像
@@ -38,6 +42,19 @@ images:
   - url: "https://cdn.shopify.com/s/files/1/0084/2799/5187/files/WonderDuck-3-1.jpg?v=1795512639"
     caption: シミュレーションの学習から50Hzのエッジ実行までの4段階。公式製品ページの画像
 credit: Hiwonder 公式製品ページ
+clips:
+- file: hiwonder-wonderduck-biped-duck-robot/yt-getup.mp4
+  caption: "床に倒れた状態から、頭を支えにして立ち上がる"
+  credit: "Hiwonder 公式 YouTube"
+  source: "https://www.youtube.com/watch?v=Jdku5EaHrXU"
+- file: hiwonder-wonderduck-biped-duck-robot/yt-cloth.mp4
+  caption: "しゃがんで床の布をくちばしでくわえ、持ち上げる"
+  credit: "Hiwonder 公式 YouTube"
+  source: "https://www.youtube.com/watch?v=Jdku5EaHrXU"
+- file: hiwonder-wonderduck-biped-duck-robot/yt-kick.mp4
+  caption: "小さなサッカーボールに歩み寄って蹴る"
+  credit: "Hiwonder 公式 YouTube"
+  source: "https://www.youtube.com/watch?v=tiY8MkiwefY"
 sources:
   - title: "Hiwonder WonderDuck: Open-Source Embodied AI Bipedal Robot（Hiwonder 公式）"
     url: https://www.hiwonder.com/products/wonderduck
