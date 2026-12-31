@@ -1,0 +1,725 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T06:31:17.657437+09:00",
+  "stats": {
+    "fetched": 757,
+    "unique": 717,
+    "new": 307,
+    "clusters": 288,
+    "selected": 30
+  },
+  "items": [
+    {
+      "id": "0984dcec31f73e57",
+      "title": "Huawei Watch D3 review",
+      "url": "https://www.gsmarena.com/huawei_watch_d3_review-news-75790.php",
+      "canonical": "https://www.gsmarena.com/huawei_watch_d3_review-news-75790.php",
+      "summary": "With the Huawei Watch D3, Huawei continues to carve out a unique niche in the wearable market by pairing everyday smartwatch styling with a miniaturized, cuff-based blood pressure monitor. [#InlinePriceWidget,14926,1#] Huawei Watch D3 specs at a glance: Body: 46.5x41.0x11.3mm, 40g; Glass front, aluminum frame, plastic back; Blood Pressure Measurement & ECG with built-in pump & inflatable strap. Di",
+      "published": "2026-12-31T04:02:02+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 24,
+      "reasons": [
+        "+4 review",
+        "+3 price",
+        "+3 specs",
+        "+4 smartwatch",
+        "+4 wearable",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "6177b799b597b165",
+      "title": "Xiaomi announces Wireless Lavalier Microphone with three noise reduction levels",
+      "url": "https://www.gizmochina.com/2026/12/31/xiaomi-announces-wireless-lavalier-microphone-with-three-noise-reduction-levels/",
+      "canonical": "https://www.gizmochina.com/2026/12/31/xiaomi-announces-wireless-lavalier-microphone-with-three-noise-reduction-levels",
+      "summary": "Xiaomi&#8216;s little clip-on mic finally has a name and a price. After teasing it last week, the Xiaomi Wireless Lavalier Microphone is now listed on Youpin before its crowdfunding campaign opens on January 4, and you can get one transmitter with one receiver for 169 yuan (~$25). What you get with the Xiaomi Wireless Lavalier [&#8230;] The post Xiaomi announces Wireless Lavalier Microphone with t",
+      "published": "2026-12-31T04:02:20+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 21,
+      "reasons": [
+        "+6 crowdfunding",
+        "+2 campaign",
+        "+3 price",
+        "+3 tier1",
+        "+3 fresh",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "Notebookcheck (Smartphone)"
+      ],
+      "related_urls": [
+        "https://www.notebookcheck.net/Xiaomi-launches-40-wireless-lavalier-microphone-with-AI-noise-reduction-and-up-to-36-hours-of-battery-life.1491901.0.html"
+      ]
+    },
+    {
+      "id": "fcadd77ab74baee1",
+      "title": "Motorola Razr 27 images leak",
+      "url": "https://www.gsmarena.com/blurry_low_quality_images_of_the_motorola_razr_27_leak-news-76126.php",
+      "canonical": "https://www.gsmarena.com/blurry_low_quality_images_of_the_motorola_razr_27_leak-news-76126.php",
+      "summary": "Motorola is expected to unveil the Razr Flex 27, its first wide foldable, on January 6 at CES 2027, and it will not be alone. Today, official-looking but very blurry and low-quality marketing images of the Razr 27 have leaked, showing Motorola's next flip-style foldable ahead of an announcement likely taking place on the same day. The design changes little compared to the Razr 2026, also known as ",
+      "published": "2026-12-31T08:57:03+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 20,
+      "reasons": [
+        "+4 unveil",
+        "+3 official",
+        "+3 foldable",
+        "+3 tier1",
+        "+3 fresh",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "PhoneArena"
+      ],
+      "related_urls": [
+        "https://www.phonearena.com/news/motorola-razr-27-leak-reveals-three-colors-with-surprisingly-different-textures_id185869"
+      ]
+    },
+    {
+      "title": "Luma X1 by OBVIZ - Indiegogo",
+      "url": "https://www.indiegogo.com/en/projects/obviz/luma-x1",
+      "summary": "支援者13人・2027-01-30まで。The Luma X1 is the world’s smallest AI-powered portable full-color night vision imaging module. Paired with OBVIZ CAM app, it instantly turns your smartphone into a high-performance night vision device upon connection.",
+      "image": "https://cdn.images.indiegogo.com/projectimage/projects/449342/6686183f-83db-4588-aa75-0c23f9aa4f8e.png",
+      "published": "2026-12-31T17:04:50.357590+00:00",
+      "source_id": "indiegogo_tech",
+      "source": "Indiegogo",
+      "category": "weird",
+      "tier": 1,
+      "kind": "crowdfunding",
+      "id": "4df47a717e714bf2",
+      "canonical": "https://www.indiegogo.com/en/projects/obviz/luma-x1",
+      "score": 20,
+      "reasons": [
+        "+6 indiegogo",
+        "+8 クラファン発",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "eae4b4654835e941",
+      "title": "Casio launches five new LTP-CB666 watches with minimalist designs & Japanese quartz movements",
+      "url": "https://www.gizmochina.com/2026/12/31/casio-ltp-cb666-watches-launched-specs-price/",
+      "canonical": "https://www.gizmochina.com/2026/12/31/casio-ltp-cb666-watches-launched-specs-price",
+      "summary": "Casio has launched a new series of analog watches in China designed specifically for students preparing for examinations. The new LTP-CB666 lineup consists of five models, each featuring a different dial color. The watches are priced at 350 yuan ($52) each and are available through Casio’s official online store in China. Design Details The LTP-CB666 [&#8230;] The post Casio launches five new LTP-C",
+      "published": "2026-12-31T19:52:29+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 19,
+      "reasons": [
+        "+3 launch",
+        "+3 official",
+        "+3 price",
+        "+4 japan",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "8cad3d3d245fa184",
+      "title": "英伟达 GTX 1650 显卡上演“开核”奇迹：成功解锁 RT 与 Tensor 核心，2304 核追平 RTX 2070",
+      "url": "https://www.ithome.com/1/050/665.htm",
+      "canonical": "https://www.ithome.com/1/050/665.htm",
+      "summary": "IT之家 12 月 31 日消息，借助开源工具 nv-uefi-unlocker，GitHub 用户 ZuzeTt 于当地时间 12 月 31 日提交了首个 TU106 版 GTX 1650 的解锁报告。 他成功将这款原本只有 896 个 CUDA 核心的 GPU 恢复了完整的 TU106 配置，使其 CUDA 核心增至 2304 个，同时激活了“RTX”显卡才有的 RT 核心与 Tensor 核心，整体规格直接提升到 RTX 2070 级别，《赛博朋克 2077》游戏帧率达到解锁前的 3.54 倍之高。 ZuzeTt 使用的是 NV UEFI Unlocker 最新 v2.3.0-rc7 实验版本，将该显卡启用的流式多处理器（SM）数量从 14 个增加至 36 个，图形处理集群（GPC）数量从 2 个增加至 3 个，CUDA 核心数量增加约 157%，这也是目前该工具成功开核案例中最夸张",
+      "published": "2026-12-31T15:11:45+00:00",
+      "source_id": "ithome_cn",
+      "source": "IT之家（中国）",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 18,
+      "reasons": [
+        "+3 tier1",
+        "+3 fresh",
+        "+12 4媒体が報道"
+      ],
+      "also_covered_by": [
+        "Gizmochina",
+        "TechPowerUp",
+        "Wccftech"
+      ],
+      "related_urls": [
+        "https://wccftech.com/nvidia-geforce-gtx-1650-goes-rtx-hidden-2304-cuda-cores-rt-tensor-cores-unlocked-cyberpunk-2077-runs-up-to-3-54x-faster/",
+        "https://www.gizmochina.com/2026/12/31/free-tool-unlocks-all-2304-cuda-cores-on-geforce-gtx-1650-matching-rtx-2070/",
+        "https://www.techpowerup.com/356276/nvidia-gtx-1650-gets-its-disabled-rt-and-tensor-cores-back-through-a-free-tool"
+      ]
+    },
+    {
+      "id": "fc55a365c1595cc6",
+      "title": "How disruptive is Claude’s 3D designer, really? A hands-on review and a free alternative",
+      "url": "https://www.notebookcheck.net/How-disruptive-is-Claude-s-3D-designer-really-A-hands-on-review-and-a-free-alternative.1492767.0.html",
+      "canonical": "https://www.notebookcheck.net/How-disruptive-is-Claude-s-3D-designer-really-A-hands-on-review-and-a-free-alternative.1492767.0.html",
+      "summary": "Claude’s 3D designer is a capable tool aimed especially at 3D printer owners. It is easy to use, though with a little more effort, you can achieve broadly comparable results for free.",
+      "published": "2026-12-31T09:07:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 16,
+      "reasons": [
+        "+5 hands-on",
+        "+4 review",
+        "+3 3d printer",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "11d1613652c7b192",
+      "title": "Lenovo lists Legion 34W-25 ultrawide gaming monitor with 240Hz curved VA display",
+      "url": "https://www.gizmochina.com/2026/12/31/lenovo-legion-34w-25-240hz-ultrawide-monitor/",
+      "canonical": "https://www.gizmochina.com/2026/12/31/lenovo-legion-34w-25-240hz-ultrawide-monitor",
+      "summary": "Lenovo has launched several Legion gaming peripherals over the past week, including the Legion K7 98 MKB keyboard. It has now listed another addition to the lineup, the Legion 34W-25, a 240Hz ultrawide gaming monitor. Lenovo&#8217;s specification page identifies Japan as the destination for this model, making it a launch for a market outside the [&#8230;] The post Lenovo lists Legion 34W-25 ultraw",
+      "published": "2026-12-31T13:14:53+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 16,
+      "reasons": [
+        "+3 launch",
+        "+3 keyboard",
+        "+4 japan",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "2ebb908714c7aa48",
+      "title": "Warhammer 40,000: Dark Heresy Delayed for Further Polish and Potential Multi-Platform Launch",
+      "url": "https://www.techpowerup.com/356274/warhammer-40-000-dark-heresy-delayed-for-further-polish-and-potential-multi-platform-launch",
+      "canonical": "https://www.techpowerup.com/356274/warhammer-40-000-dark-heresy-delayed-for-further-polish-and-potential-multi-platform-launch",
+      "summary": "Warhammer 40,000: Dark Heresy is an upcoming CRPG from Owlcat Games , the same studio behind the upcoming The Expanse: Osiris Reborn. Dark Heresy was originally meant to launch on January 28, 2027, but that launch has been moved up to 25 February. Owlcat announced this in a post on the game's official Steam Store page, and it says that the game needed to be delayed in order to give the developers ",
+      "published": "2026-12-30T23:21:55+00:00",
+      "source_id": "techpowerup",
+      "source": "TechPowerUp",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 15,
+      "reasons": [
+        "+3 announced",
+        "+3 launch",
+        "+3 official",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "9db016592bbb3b09",
+      "title": "Gemini Live may soon tap through Android apps for you",
+      "url": "https://www.gsmarena.com/gemini_live_may_soon_tap_through_android_apps_for_you-news-76123.php",
+      "canonical": "https://www.gsmarena.com/gemini_live_may_soon_tap_through_android_apps_for_you-news-76123.php",
+      "summary": "Google seems to be working on a way for Gemini Live to operate the Android app on your screen while you talk to it. Today, a teardown of version 17.88 of the Google app has found a new cursor-shaped button next to the Gemini Live shortcut in the chat input area. Long-pressing it brings up a tooltip that says \"Start Real Time Computer Use\", although tapping the button currently does nothing. Code r",
+      "published": "2026-12-31T02:02:02+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 15,
+      "reasons": [
+        "+5 teardown",
+        "+3 tier1",
+        "+3 fresh",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "Android Police"
+      ],
+      "related_urls": [
+        "https://www.androidpolice.com/gemini-live-android-app-control/"
+      ]
+    },
+    {
+      "id": "20e3349784a2e54e",
+      "title": "Casio unveils new affordable, compact steel watches with quiet Japanese movements",
+      "url": "https://www.notebookcheck.net/Casio-unveils-new-affordable-compact-steel-watches-with-quiet-Japanese-movements.1492353.0.html",
+      "canonical": "https://www.notebookcheck.net/Casio-unveils-new-affordable-compact-steel-watches-with-quiet-Japanese-movements.1492353.0.html",
+      "summary": "Casio has launched five compact LTP-CB666D watches in China for CNY 350 (~$52) each. Made for students sitting exams, they get easy-to-read dials, a steel bracelet, a quiet Japanese movement, a three-year battery and a gift box with lucky cards.",
+      "published": "2026-12-31T07:58:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 15,
+      "reasons": [
+        "+4 unveil",
+        "+3 launch",
+        "+4 japan",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "1c05caaa5c7f4218",
+      "title": "Galaxy Z Fold9 S Pen return gets backed by a second report",
+      "url": "https://www.gsmarena.com/galaxy_z_fold9_s_pen_return_gets_backed_by_a_second_report-news-76131.php",
+      "canonical": "https://www.gsmarena.com/galaxy_z_fold9_s_pen_return_gets_backed_by_a_second_report-news-76131.php",
+      "summary": "Samsung's book-style foldables supported the S Pen from the Galaxy Z Fold3 through the Galaxy Z Fold6, before the company dropped it with the Galaxy Z Fold7 in the name of a thinner and lighter design. Today, a fresh leak says Samsung is considering bringing stylus support back for three of the four foldable phones it will launch in 2027, echoing a report from a few days ago that pointed to the sa",
+      "published": "2026-12-31T21:01:02+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 15,
+      "reasons": [
+        "+3 backed",
+        "+3 launch",
+        "+3 foldable",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "title": "TravGlasses : AI + AR Travel Smart Glasses",
+      "url": "https://www.kickstarter.com/projects/travglasses/ai-travel-smart-glasses",
+      "summary": "AI-powered smart glasses with real-time translation, navigation, teleprompter, hands-free camera, and your personal travel assistant. — Wearables / US / 目標 5,000 USD に対して 174%・支援者 23人 / 締切 2027-01-01（取得時点）",
+      "image": "https://i.kickstarter.com/assets/056/074/589/893765e02fda134aad0e24622d81f46d_original.png?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1796174781&width=560&sig=a027lnm99hT1Qqxy4IQ02g8%2BuvuJ9sXu67VHrQgbkhk%3D",
+      "published": "2026-12-02T02:04:41+00:00",
+      "source_id": "kickstarter_json",
+      "source": "Kickstarter",
+      "category": "weird",
+      "tier": 1,
+      "kind": "crowdfunding",
+      "id": "15f0f08ce4e3ab07",
+      "canonical": "https://www.kickstarter.com/projects/travglasses/ai-travel-smart-glasses",
+      "score": 14,
+      "reasons": [
+        "+4 wearable",
+        "+4 smart glasses",
+        "+8 クラファン発",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "5b8e8814f7015099",
+      "title": "Year 2026 in review, CNX Software stats, and what to expect in 2027",
+      "url": "https://www.cnx-software.com/2026/12/31/year-2026-in-review-cnx-software-stats-and-what-to-expect-in-2027/",
+      "canonical": "https://www.cnx-software.com/2026/12/31/year-2026-in-review-cnx-software-stats-and-what-to-expect-in-2027",
+      "summary": "Last day of 2026 and last post of the year on CNX Software. It&#8217;s time to look back at key developments and notable products launched in 2026, share some CNX Software website traffic statistics, and look ahead to 2027. Year 2026 in Review When I published the year 2025 in review post, I wrote: &#8220;I don’t think it’s a good time for the Raspberry Pi 6, especially with the high RAM prices ex",
+      "published": "2026-12-31T09:48:54+00:00",
+      "source_id": "cnx_software",
+      "source": "CNX Software",
+      "category": "weird",
+      "tier": 2,
+      "kind": "news",
+      "score": 14,
+      "reasons": [
+        "+4 review",
+        "+3 launch",
+        "+3 price",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "title": "NORTH: Smart Heated Gloves for Every Winter Adventure",
+      "url": "https://www.kickstarter.com/projects/446891428/north-smart-heated-gloves-for-every-winter-adventure",
+      "summary": "Cordless Heating | 40/50/60°C | 5,000mAh per Hand | 7–8H Runtime | Touchscreen Palm | Built-in Watch & Compass — Hardware / US / 目標 1,700 USD に対して 36%・支援者 6人 / 締切 2027-01-14（取得時点）",
+      "image": "https://i.kickstarter.com/assets/056/320/703/4b096632548bdbb89dea1582eabf766e_original.png?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1798429290&width=560&sig=XxYEyoYrZjMeWQWn3gO5rW3KhGKI9wRSFGgLBUlSf7o%3D",
+      "published": "2026-12-31T10:44:19+00:00",
+      "source_id": "kickstarter_json",
+      "source": "Kickstarter",
+      "category": "weird",
+      "tier": 1,
+      "kind": "crowdfunding",
+      "id": "5e21aad222a30e54",
+      "canonical": "https://www.kickstarter.com/projects/446891428/north-smart-heated-gloves-for-every-winter-adventure",
+      "score": 14,
+      "reasons": [
+        "+8 クラファン発",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "ceeaf2e03c4f6b3c",
+      "title": "Acemagic F5A “AMD Ryzen AI 9 HX 470” Mini PC Review: One of the Fastest & Coolest Gorgon Mini PC With OCuLink & Near-Silent Operation",
+      "url": "https://wccftech.com/review/acemagic-f5a-amd-ryzen-ai-9-hx-470-mini-pc-review/",
+      "canonical": "https://wccftech.com/review/acemagic-f5a-amd-ryzen-ai-9-hx-470-mini-pc-review",
+      "summary": "The adoption of AMD's APUs in modern-day mini-PCs is at its peak right now, with several PC manufacturers emerging on the scene to capitalize on the market demand. This indeed has made it difficult for an average consumer to opt for a specific manufacturer, but out of all the options available, ACEMAGIC definitely stands out, and this isn't just a statement; rather, it is backed by reviews of the ",
+      "published": "2026-12-31T12:15:05+00:00",
+      "source_id": "wccftech",
+      "source": "Wccftech",
+      "category": "pc",
+      "tier": 3,
+      "kind": "news",
+      "score": 14,
+      "reasons": [
+        "+3 backed",
+        "+4 review",
+        "+4 mini pc",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "5c9593612e101df3",
+      "title": "Motorola Razr Flex 27 cases leak revealing an unusually low Qi2 ring",
+      "url": "https://www.gsmarena.com/motorola_razr_flex_27_cases_leak_revealing_an_unusually_low_qi2_ring-news-76125.php",
+      "canonical": "https://www.gsmarena.com/motorola_razr_flex_27_cases_leak_revealing_an_unusually_low_qi2_ring-news-76125.php",
+      "summary": "Motorola is unveiling its first wide foldable on January 6 at CES 2027, and legendary leaker Evan Blass has now shared images of accessories for the Razr Flex 27. Alongside screen protectors, the leak includes a dark green case designed by Motorola and a clear case from Zagg, and both point to the same quirk. Motorola Razr Flex 27 in cases in leaked images Each case carries a magnetic alignment ri",
+      "published": "2026-12-31T00:02:01+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 13,
+      "reasons": [
+        "+4 unveil",
+        "+3 foldable",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "5dd014dcd6624991",
+      "title": "Vivo Y700 Pro Max teaser reveals 800-drop durability and two-hour waterproofing",
+      "url": "https://www.gizmochina.com/2026/12/31/vivo-y700-pro-max-800-drops-waterproofing-battery-teaser/",
+      "canonical": "https://www.gizmochina.com/2026/12/31/vivo-y700-pro-max-800-drops-waterproofing-battery-teaser",
+      "summary": "Vivo unveiled the Vivo Y700 Pro Max on December 28, revealing its design and describing the upcoming Y-series handset as a phone built for durability. The company said at the time that the device would make its debut in early January. Vivo has shared more official teasers about the handset over the past two days. [&#8230;] The post Vivo Y700 Pro Max teaser reveals 800-drop durability and two-hour ",
+      "published": "2026-12-31T03:15:22+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 13,
+      "reasons": [
+        "+4 unveil",
+        "+3 official",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "5c5fbad91c390411",
+      "title": "Best Gaming Handhelds You Can Buy: Windows and Android Picks",
+      "url": "https://www.gizmochina.com/2026/12/31/best-gaming-handhelds-you-can-buy-windows-and-android-picks/",
+      "canonical": "https://www.gizmochina.com/2026/12/31/best-gaming-handhelds-you-can-buy-windows-and-android-picks",
+      "summary": "Gaming handhelds have become considerably more interesting, but buying one has also become more expensive. Windows devices now offer enough power to run demanding PC games, while Android handhelds have become capable alternatives for retro gaming and emulation. The problem is that rising memory costs have pushed several manufacturers to increase prices during 2026. Handheld [&#8230;] The post Best",
+      "published": "2026-12-31T03:32:46+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 13,
+      "reasons": [
+        "+3 price",
+        "+4 handheld",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "9d03c6e3775c0c98",
+      "title": "Huawei nova 17 SE to pack a 12,100 mAh battery, design revealed",
+      "url": "https://www.gsmarena.com/huawei_nova_17_se_to_pack_a_12100_mah_battery_design_revealed-news-76127.php",
+      "canonical": "https://www.gsmarena.com/huawei_nova_17_se_to_pack_a_12100_mah_battery_design_revealed-news-76127.php",
+      "summary": "The Huawei nova 17 lineup is scheduled to launch in China on January 5. Ahead of the launch, the company has been gradually revealing details about the lineup, with its latest teaser confirming the nova 17 SE's design and battery capacity. Huawei confirmed in a post on Weibo that the nova 17 SE, also known as the Super Edition, will pack a 12,100mAh battery. As for the design, the phone features a",
+      "published": "2026-12-31T07:30:02+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 13,
+      "reasons": [
+        "+3 launch",
+        "+3 tier1",
+        "+3 fresh",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "PhoneArena"
+      ],
+      "related_urls": [
+        "https://www.phonearena.com/news/huawei-nova-17-se-packs-a-massive-12100-mah-battery-and-new-design_id185870"
+      ]
+    },
+    {
+      "id": "efe271eaf27387f8",
+      "title": "Motorola Mocks Apple’s iPhone Duo With Its Surprisingly Compact Razr Flex 27",
+      "url": "https://www.gizmochina.com/2026/12/31/motorola-razr-flex-27-vs-iphone-duo-teaser/",
+      "canonical": "https://www.gizmochina.com/2026/12/31/motorola-razr-flex-27-vs-iphone-duo-teaser",
+      "summary": "Motorola is turning up the heat ahead of CES 2027, taking a playful dig at Apple’s iPhone Duo with its latest Razr Flex 27 teaser. The company isn’t focusing on bigger displays or a thinner body this time. Instead, it wants to show just how much smaller a book-style foldable can be. Motorola Japan shared [&#8230;] The post Motorola Mocks Apple’s iPhone Duo With Its Surprisingly Compact Razr Flex 2",
+      "published": "2026-12-31T10:00:42+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 13,
+      "reasons": [
+        "+3 foldable",
+        "+4 japan",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "0213f8a9a242790b",
+      "title": "Intel Arc B580 Linux Driver Improvements Boosted Performance By 55% in 2026",
+      "url": "https://www.techpowerup.com/356295/intel-arc-b580-linux-driver-improvements-boosted-performance-by-55-in-2026",
+      "canonical": "https://www.techpowerup.com/356295/intel-arc-b580-linux-driver-improvements-boosted-performance-by-55-in-2026",
+      "summary": "We've previously reported on Intel's Arc B580 Linux drivers gradually improving performance since the GPU's initial launch , and it seems as though that trend has continued in the ensuing months. Most recently, Phoronix conducted end-of-year testing to evaluate the performance of Intel's drivers at the end of 2026 compared to at the end of 2025, and the results are nothing short of impressive. On ",
+      "published": "2026-12-31T16:45:16+00:00",
+      "source_id": "techpowerup",
+      "source": "TechPowerUp",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 13,
+      "reasons": [
+        "+3 launch",
+        "+3 tier1",
+        "+3 fresh",
+        "+4 2媒体が報道"
+      ],
+      "also_covered_by": [
+        "Phoronix"
+      ],
+      "related_urls": [
+        "https://www.phoronix.com/review/intel-arc-battlemage-linux-2026"
+      ]
+    },
+    {
+      "id": "be351fcc00a3bbaf",
+      "title": "ATK Gear Teases Aimlabs Collaboration Following Corsair PureVector Launch in 2026",
+      "url": "https://www.techpowerup.com/356296/atk-gear-teases-aimlabs-collaboration-following-corsair-purevector-launch-in-2026",
+      "canonical": "https://www.techpowerup.com/356296/atk-gear-teases-aimlabs-collaboration-following-corsair-purevector-launch-in-2026",
+      "summary": "In October 2026, Aimlabs partnered with Corsair to release the Sabre V3 PureVector mouse series , which claimed to personalize players' gaming mouse DPI according to their Aimlabs scores and data—although this feature's actual usability and value was hotly debated in subsequent reviews. Despite this, it seems as though Aimlabs is planning a similar collaboration with ATK Gear, a popular maker of a",
+      "published": "2026-12-31T17:10:12+00:00",
+      "source_id": "techpowerup",
+      "source": "TechPowerUp",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 13,
+      "reasons": [
+        "+4 review",
+        "+3 launch",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "3ab68fdaf5b7a2d0",
+      "title": "Flipper One pocket-sized Linux multi-tool, Framework’s wireless keyboard, and GPD Win Mini Ultra specs: Liliputing News Roundup",
+      "url": "https://liliputing.com/flipper-one-pocket-sized-linux-multi-tool-frameworks-wireless-keyboard-and-gpd-win-mini-ultra-specs-liliputing-news-roundup/",
+      "canonical": "https://liliputing.com/flipper-one-pocket-sized-linux-multi-tool-frameworks-wireless-keyboard-and-gpd-win-mini-ultra-specs-liliputing-news-roundup",
+      "summary": "The crowdfunding campaign for the Flipper One pocket-sized Linux computer and networking tool is now live. With pledge levels starting at $399, it costs more than twice as much as the Flipper Zero, but does a whole lot more [plus 5 more news items in this roundup] The post Flipper One pocket-sized Linux multi-tool, Framework&#8217;s wireless keyboard, and GPD Win Mini Ultra specs: Liliputing News ",
+      "published": "2026-11-17T22:49:30+00:00",
+      "source_id": "liliputing",
+      "source": "Liliputing",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 12,
+      "reasons": [
+        "+6 crowdfunding",
+        "+2 campaign",
+        "+3 specs",
+        "+3 keyboard",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": [
+        "https://liliputing.com/gpd-win-mini-ultra-e-ink-spectra-6-and-reactos-liliputing-news-roundup/"
+      ]
+    },
+    {
+      "id": "5d093672b1b683a0",
+      "title": "New GMKtec mini PC with 128 GB RAM and 16-core AMD CPU goes on sale before CES 2027",
+      "url": "https://www.notebookcheck.net/New-GMKtec-mini-PC-with-128-GB-RAM-and-16-core-AMD-CPU-goes-on-sale-before-CES-2027.1493080.0.html",
+      "canonical": "https://www.notebookcheck.net/New-GMKtec-mini-PC-with-128-GB-RAM-and-16-core-AMD-CPU-goes-on-sale-before-CES-2027.1493080.0.html",
+      "summary": "The EVO-X2 Plus with the AMD Ryzen AI Max+ 495 costs about $3,940 in Japan with a 2 TB SSD. In Germany, Italy, and Spain, GMKtec charges about $5,440 for a version with only 1 TB. The improvements over the older EVO-X2 are small.",
+      "published": "2026-12-31T15:11:30+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 12,
+      "reasons": [
+        "+4 mini pc",
+        "+4 japan",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": [
+        "https://www.notebookcheck.net/New-budget-GMKtec-AMD-Mini-PC-goes-on-sale-with-Ryzen-7-CPU-24-GB-RAM-100-off.1492840.0.html"
+      ]
+    },
+    {
+      "id": "4205f83e95ec972f",
+      "title": "Nubia Watch GT Pro launches in China with AMOLED display, up to 30-day battery life",
+      "url": "https://www.gizmochina.com/2026/12/31/nubia-watch-gt-pro-launches-in-china-with-amoled-display-up-to-30-day-battery-life/",
+      "canonical": "https://www.gizmochina.com/2026/12/31/nubia-watch-gt-pro-launches-in-china-with-amoled-display-up-to-30-day-battery-life",
+      "summary": "The Nubia Watch GT Pro went on sale in China on December 31. It carries a promotional price of 649 yuan (about $97). The post Nubia Watch GT Pro launches in China with AMOLED display, up to 30-day battery life appeared first on Gizmochina .",
+      "published": "2026-12-31T19:15:11+00:00",
+      "source_id": "gizmochina",
+      "source": "Gizmochina",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 12,
+      "reasons": [
+        "+3 launch",
+        "+3 price",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "19a91976fceebef2",
+      "title": "Intel Graphics, NVIDIA Vera & Ryzen 9 9950X3D2 Topped 2026 For Linux Fans",
+      "url": "https://www.phoronix.com/news/Top-Phoronix-Articles-2026",
+      "canonical": "https://www.phoronix.com/news/Top-Phoronix-Articles-2026",
+      "summary": "So far this year on Phoronix were 229 original Linux hardware reviews / multi-page featured benchmark articles (a 230th still should be out tomorrow...) with a wide range of CPU, GPU, and other hardware testing plus kernel performance benchmarks, Linux distribution performance tests, and more. Here is what attracted the most reader interest in 2026...",
+      "published": "2026-12-31T01:46:46+00:00",
+      "source_id": "phoronix",
+      "source": "Phoronix",
+      "category": "pc",
+      "tier": 3,
+      "kind": "news",
+      "score": 11,
+      "reasons": [
+        "+4 review",
+        "+4 benchmark",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "0348b1c0c330f2cd",
+      "title": "Honor Play 90 Pro makes a silent debut with an 8,300 mAh battery",
+      "url": "https://www.gsmarena.com/honor_play_90_pro_makes_a_silent_debut_with_an_8300_mah_battery-news-76129.php",
+      "canonical": "https://www.gsmarena.com/honor_play_90_pro_makes_a_silent_debut_with_an_8300_mah_battery-news-76129.php",
+      "summary": "Honor has quietly launched the Play 80 Pro's successor in China. The new Play 90 Pro brings a larger battery and a few other upgrades over its predecessor, which debuted in April. The phone is already available for purchase in China. The Honor Play 90 Pro packs an 8,300 mAh battery that supports 45W wired fast charging. It is powered by a Snapdragon 4 Gen 4 chipset and runs Android 16-based MagicO",
+      "published": "2026-12-31T11:39:01+00:00",
+      "source_id": "gsmarena",
+      "source": "GSMArena",
+      "category": "smartphone",
+      "tier": 1,
+      "kind": "news",
+      "score": 11,
+      "reasons": [
+        "+3 launch",
+        "+2 snapdragon",
+        "+3 tier1",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "ed4032e4c9d024fe",
+      "title": "$500 AMD mini PC with ageing Radeon 680M runs Forza Horizon 6 at over 40 fps",
+      "url": "https://www.notebookcheck.net/500-AMD-mini-PC-with-ageing-Radeon-680M-runs-Forza-Horizon-6-at-over-40-fps.1493161.0.html",
+      "canonical": "https://www.notebookcheck.net/500-AMD-mini-PC-with-ageing-Radeon-680M-runs-Forza-Horizon-6-at-over-40-fps.1493161.0.html",
+      "summary": "The recently launched GMKtec M10 Plus pairs a nearly four-year-old AMD Ryzen 7 processor with 24 GB of RAM. Despite its ageing hardware, the mini PC manages to run some relatively demanding AAA games, albeit with a few compromises.",
+      "published": "2026-12-31T19:58:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 11,
+      "reasons": [
+        "+3 launch",
+        "+4 mini pc",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "title": "VIVIFoCAL S1: All-Sight Smart Adaptive Eyewear",
+      "url": "https://www.kickstarter.com/projects/vivifocal/vivifocal-s1-all-sight-smart-adaptive-eyewear",
+      "summary": "Adaptive Focus | Near-to-Far Clarity | Full-Lens Clarity | <0.1s Focus Shift | 8+ Hr | App Tuning | Custom Lenses | Magnetic Sunglasses — Wearables / HK / 目標 78,455 HKD に対して 5155%・支援者 1261人 / 締切 2027-01-01（取得時点）",
+      "image": "https://i.kickstarter.com/assets/056/358/153/a515e98151c34b4da837a677504f46a2_original.png?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1798734705&width=560&sig=BOVncvXX4pYhbeR1b%2BpO4n5ZjCPkjgUUTqmRDAZ0Juk%3D",
+      "published": "2026-11-17T15:45:25+00:00",
+      "source_id": "kickstarter_json",
+      "source": "Kickstarter",
+      "category": "weird",
+      "tier": 1,
+      "kind": "crowdfunding",
+      "id": "ecf4645c347a6e07",
+      "canonical": "https://www.kickstarter.com/projects/vivifocal/vivifocal-s1-all-sight-smart-adaptive-eyewear",
+      "score": 10,
+      "reasons": [
+        "+4 wearable",
+        "+8 クラファン発",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    }
+  ],
+  "japan_launch": []
+}
