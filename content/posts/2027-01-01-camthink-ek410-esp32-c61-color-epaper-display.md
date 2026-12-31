@@ -36,6 +36,11 @@ images:
   - url: "https://www.camthink.ai/resource/ek410-with-stand.webp"
     caption: 背面。支柱を出して立てる。リセットボタン、LED、microSDの表記が見える
 credit: CamThink 公式ストア
+clips:
+- file: camthink-ek410-esp32-c61-color-epaper-display/colors.mp4
+  caption: "額縁の中身が6色に変わる（CamThink EK410）"
+  credit: "CamThink 公式 YouTube"
+  source: "https://www.youtube.com/watch?v=fNgazm6XlvQ"
 sources:
   - title: "EK410 7.09-inch Full-Color E-Paper Display（CamThink 公式ストア）"
     url: https://www.camthink.ai/store/ek410-e-paper-display/

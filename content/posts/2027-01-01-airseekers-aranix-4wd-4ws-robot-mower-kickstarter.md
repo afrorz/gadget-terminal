@@ -37,6 +37,15 @@ images:
   - url: "https://i.kickstarter.com/assets/055/882/483/51f576a8fdd19de8c509d96d8125cbdc_original.jpg?fit=scale-down&origin=ugc&q=92&v=1794569755&width=700&sig=Xs9FiOogJmc7bVEbDYxJus8G%2F1t5wvuroWP%2BcYZq89U%3D"
     caption: 4WD+4WS、85%の斜面、70mmの段差、FlowCut 2.0、縁刈りモジュール、ナビゲーションを並べた公式画像
 credit: Airseekers Kickstarter プロジェクトページ
+clips:
+- file: airseekers-aranix-4wd-4ws-robot-mower-kickstarter/slope.mp4
+  caption: "最大40°の坂を登る（勾配85%）"
+  credit: "AIRSEEKERS 公式 YouTube"
+  source: "https://www.youtube.com/watch?v=pa9Xeof8obk"
+- file: airseekers-aranix-4wd-4ws-robot-mower-kickstarter/rock.mp4
+  caption: "70mmの段差も越えていく"
+  credit: "AIRSEEKERS 公式 YouTube"
+  source: "https://www.youtube.com/watch?v=pa9Xeof8obk"
 sources:
   - title: "ARANIX — The World's First 4WD+4WS All-Terrain Robotic Mower（Kickstarter）"
     url: https://www.kickstarter.com/projects/airseekers/aranix-the-worlds-first-4wd-4ws-all-terrain-robotic-mower

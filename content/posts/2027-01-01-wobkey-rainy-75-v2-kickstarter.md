@@ -46,6 +46,15 @@ images:
   - url: "https://i.kickstarter.com/assets/055/869/933/0a876624f8244ae3538d4bad25fc6137_original.png?fit=scale-down&origin=ugc&q=100&v=1794480072&width=700&sig=ZfXWjtPl8fKzT6mn53DPMBSCom9NeVfoeqBZnJnhOy0%3D"
     caption: 秋葉原のヨドバシカメラ・遊舎工房、上野のビックカメラの売り場。プロジェクトページに掲載された写真
 credit: WOBKEY（Keeb Inc.）Kickstarter プロジェクトページ
+clips:
+- file: wobkey-rainy-75-v2-kickstarter/screen.mp4
+  caption: "1万ドルの目標に120万ドル超（WOBKEY Rainy 75 V2）"
+  credit: "WOBKEY 公式 YouTube"
+  source: "https://www.youtube.com/watch?v=S_zdxlitzOI"
+- file: wobkey-rainy-75-v2-kickstarter/open.mp4
+  caption: "工具なしでケースが開く（ガスケットは3種類）"
+  credit: "WOBKEY 公式 YouTube"
+  source: "https://www.youtube.com/watch?v=S_zdxlitzOI"
 sources:
   - title: "Rainy 75 V2: Redefining the $100 Mechanical Keyboard. Again.（Kickstarter）"
     url: https://www.kickstarter.com/projects/keeb/rainy75v2
