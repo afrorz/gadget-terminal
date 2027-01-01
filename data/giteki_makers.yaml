@@ -160,6 +160,12 @@ brands:
     note: 登録者名がブランド名そのもの。型式欄は 1015/1016 など数字(2026-10-15確認)
     registrants:
     - Valve Corporation
+  Wyndme:
+    aliases:
+    - ワイミー
+    note: DB上は Kuiniu Intelligent Technology (Guangzhou) Co., Ltd.。型式 KN001WM03 はメーカーの卸売ページ(Global Sources)の WYNDME の型番と一致(2027-01-01確認)
+    registrants:
+    - Kuiniu Intelligent Technology
   XGIMI:
     note: 型式欄は B942C のような型番で製品名では引けないことが多い
     registrants:
