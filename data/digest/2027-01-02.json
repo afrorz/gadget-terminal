@@ -1,178 +1,14 @@
 {
   "date": "2027-01-02",
-  "generated_at": "2027-01-02T06:31:22.170301+09:00",
+  "generated_at": "2027-01-02T07:52:04.187044+09:00",
   "stats": {
-    "fetched": 758,
-    "unique": 718,
-    "new": 254,
-    "clusters": 246,
+    "fetched": 716,
+    "unique": 676,
+    "new": 57,
+    "clusters": 54,
     "selected": 30
   },
   "items": [
-    {
-      "id": "928ea7b6194b314a",
-      "title": "Casio's Roman numeral Tank-style watches launch elsewhere with a huge markup",
-      "url": "https://www.notebookcheck.net/Casio-s-Roman-numeral-Tank-style-watches-launch-elsewhere-with-a-huge-markup.1493357.0.html",
-      "canonical": "https://www.notebookcheck.net/Casio-s-Roman-numeral-Tank-style-watches-launch-elsewhere-with-a-huge-markup.1493357.0.html",
-      "summary": "Casio's MTP-B190L and MTP-B190GL dress watches are officially coming to Japan, with prices starting at JPY 16,500 (~$102). However, local shops already sell the same navy model as an import for as little as JPY 9,680 (~$60), although without a box.",
-      "published": "2027-01-01T09:06:00+00:00",
-      "source_id": "notebookcheck_smart",
-      "source": "Notebookcheck (Smartphone)",
-      "category": "smartphone",
-      "tier": 2,
-      "kind": "news",
-      "score": 17,
-      "reasons": [
-        "+3 launch",
-        "+3 official",
-        "+3 price",
-        "+4 japan",
-        "+1 tier2",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "e1af2a14c9ca7aaf",
-      "title": "Casio launches gorpcore-inspired GA-010CG and GD-010CG G-Shocks with 10-year battery life",
-      "url": "https://www.gizmochina.com/2027/01/01/casio-ga-010cg-and-gd-010cg-watches-launched-specs-price/",
-      "canonical": "https://www.gizmochina.com/2027/01/01/casio-ga-010cg-and-gd-010cg-watches-launched-specs-price",
-      "summary": "Casio is bringing the gorpcore aesthetic to its G-Shock lineup with the introduction of the GA-010CG and GD-010CG series in Japan this month. The new watches blend outdoor-inspired styling with bio-based plastic construction and batteries rated to last approximately 10 years. Design Details The lineup is split into two versions: the analog-digital GA-010CG and the [&#8230;] The post Casio launches",
-      "published": "2027-01-01T20:15:45+00:00",
-      "source_id": "gizmochina",
-      "source": "Gizmochina",
-      "category": "weird",
-      "tier": 1,
-      "kind": "news",
-      "score": 17,
-      "reasons": [
-        "+3 launch",
-        "+4 japan",
-        "+3 tier1",
-        "+3 fresh",
-        "+4 2媒体が報道"
-      ],
-      "also_covered_by": [
-        "Notebookcheck (Smartphone)"
-      ],
-      "related_urls": [
-        "https://www.notebookcheck.net/Casio-launches-new-gorpcore-inspired-G-Shocks-with-blue-accents.1493283.0.html"
-      ]
-    },
-    {
-      "id": "c0de8d2d7adfca36",
-      "title": "Casio unveils new Japan-made G-Shock with Hokusai-inspired dial",
-      "url": "https://www.notebookcheck.net/Casio-unveils-new-Japan-made-G-Shock-with-Hokusai-inspired-dial.1493223.0.html",
-      "canonical": "https://www.notebookcheck.net/Casio-unveils-new-Japan-made-G-Shock-with-Hokusai-inspired-dial.1493223.0.html",
-      "summary": "Casio’s new G-Shock DW-5600KHKI27-1 watch has been launched in Japan. This is the latest digital watch from the brand to feature a design inspired by a work by Hokusai. Features of the model include an LED backlight and 200 m water resistance.",
-      "published": "2027-01-01T13:06:00+00:00",
-      "source_id": "notebookcheck_smart",
-      "source": "Notebookcheck (Smartphone)",
-      "category": "smartphone",
-      "tier": 2,
-      "kind": "news",
-      "score": 15,
-      "reasons": [
-        "+4 unveil",
-        "+3 launch",
-        "+4 japan",
-        "+1 tier2",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "title": "AEROVA: Powerful 1500W Ceramic Heater for Personal Comfort",
-      "url": "https://www.kickstarter.com/projects/471495497/aerova-powerful-1500w-ceramic-heater-for-personal-comfort",
-      "summary": "3-second rapid heating, 90° oscillation, 59–95°F temperature control, 3 operating modes, 12-hour timer, and quiet operation. — Hardware / US / 目標 2,000 USD に対して 49%・支援者 12人 / 締切 2027-01-15（取得時点）",
-      "image": "https://i.kickstarter.com/assets/056/322/929/c34a01f927650858ad5e365ad7f22f40_original.png?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1798452441&width=560&sig=0bC9ULwN5tC1zMcEJZLtwJUMwo0Qy0qkrSZixEdAioI%3D",
-      "published": "2026-12-31T10:45:45+00:00",
-      "source_id": "kickstarter_json",
-      "source": "Kickstarter",
-      "category": "weird",
-      "tier": 1,
-      "kind": "crowdfunding",
-      "id": "d775ed9673b785ba",
-      "canonical": "https://www.kickstarter.com/projects/471495497/aerova-powerful-1500w-ceramic-heater-for-personal-comfort",
-      "score": 14,
-      "reasons": [
-        "+8 クラファン発",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "492110e7a11f2d52",
-      "title": "Samsung to bring dual-mode 57-inch Neo G9 and five Odyssey OLED monitors to CES 2027",
-      "url": "https://www.gizmochina.com/2027/01/01/samsung-odyssey-ces-2027-57-inch-neo-g9/",
-      "canonical": "https://www.gizmochina.com/2027/01/01/samsung-odyssey-ces-2027-57-inch-neo-g9",
-      "summary": "ASUS announced five ROG OLED gaming monitors for CES 2027 in December, and other display makers have also previewed products for the Las Vegas event. Many of these upcoming screens reach higher refresh rates and let players switch between sharper images and smoother motion. Samsung has now revealed the Odyssey gaming monitors it plans to [&#8230;] The post Samsung to bring dual-mode 57-inch Neo G9",
-      "published": "2027-01-01T05:13:24+00:00",
-      "source_id": "gizmochina",
-      "source": "Gizmochina",
-      "category": "weird",
-      "tier": 1,
-      "kind": "news",
-      "score": 13,
-      "reasons": [
-        "+4 review",
-        "+3 announced",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "c667f775611b1933",
-      "title": "Skyblivion: Fan-made Oblivion remake gets March 2027 release date after 13 years of development",
-      "url": "https://www.notebookcheck.net/Skyblivion-Fan-made-Oblivion-remake-gets-March-2027-release-date-after-13-years-of-development.1493541.0.html",
-      "canonical": "https://www.notebookcheck.net/Skyblivion-Fan-made-Oblivion-remake-gets-March-2027-release-date-after-13-years-of-development.1493541.0.html",
-      "summary": "A remake of The Elder Scrolls IV: Oblivion will launch on March 20, 2027, the team behind Skyblivion has announced. Built using Skyrim's engine, the project delivers a fully handcrafted world, redesigned cities and dungeons, restored gameplay mechanics, and an expanded soundtrack.",
-      "published": "2027-01-01T11:42:00+00:00",
-      "source_id": "notebookcheck_smart",
-      "source": "Notebookcheck (Smartphone)",
-      "category": "smartphone",
-      "tier": 2,
-      "kind": "news",
-      "score": 13,
-      "reasons": [
-        "+3 announced",
-        "+3 launch",
-        "+3 release date",
-        "+1 tier2",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "eb0a8a012db939c4",
-      "title": "Samsung Galaxy S27 to Galaxy S27 Ultra: Industry report reveals retail prices",
-      "url": "https://www.notebookcheck.net/Samsung-Galaxy-S27-to-Galaxy-S27-Ultra-Industry-report-reveals-retail-prices.1493556.0.html",
-      "canonical": "https://www.notebookcheck.net/Samsung-Galaxy-S27-to-Galaxy-S27-Ultra-Industry-report-reveals-retail-prices.1493556.0.html",
-      "summary": "Another report offers clues about the planned retail prices of the Galaxy S27 series, which will replace the three Galaxy S26 flagships in February. Unlike the previous leak from South Korea, this report suggests that all four Galaxy S27 models will see roughly the same price increase over Galaxy S26 launch prices. However, Samsung has already raised prices for the Galaxy S26 series mid-year.",
-      "published": "2027-01-01T12:05:00+00:00",
-      "source_id": "notebookcheck_smart",
-      "source": "Notebookcheck (Smartphone)",
-      "category": "smartphone",
-      "tier": 2,
-      "kind": "news",
-      "score": 13,
-      "reasons": [
-        "+3 launch",
-        "+3 price",
-        "+3 ships",
-        "+1 tier2",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
     {
       "id": "3ab68fdaf5b7a2d0",
       "title": "Flipper One pocket-sized Linux multi-tool, Framework’s wireless keyboard, and GPD Win Mini Ultra specs: Liliputing News Roundup",
@@ -200,94 +36,6 @@
       ]
     },
     {
-      "id": "acdfa40b380bf196",
-      "title": "Jon Prosser Details the Cleaner Rear Panel and A20 Chip on the Upcoming Base iPhone 18",
-      "url": "https://www.techeblog.com/front-page-tech-iphone-18-base-model-leak-specs-release/",
-      "canonical": "https://www.techeblog.com/front-page-tech-iphone-18-base-model-leak-specs-release",
-      "summary": "Photo credit: Jon Prosser &#124; fpt Jon Prosser of Front Page Tech has detailed the existing specifications for the base iPhone 18. This cycle, Apple changed the basic model&#8217;s fall launch window. The Pro versions were released in September 2026 alongside a foldable device, while the base iPhone 18 will be announced in March 2027. [...]",
-      "published": "2026-12-31T22:56:48+00:00",
-      "source_id": "techeblog",
-      "source": "TechEBlog",
-      "category": "weird",
-      "tier": 3,
-      "kind": "news",
-      "score": 12,
-      "reasons": [
-        "+3 announced",
-        "+3 launch",
-        "+3 foldable",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "481f1578257e6b3b",
-      "title": "Huawei nova 17 and nova 17 View full specs leak",
-      "url": "https://www.gsmarena.com/huawei_nova_17_and_nova_17_view_full_specs_leak-news-76136.php",
-      "canonical": "https://www.gsmarena.com/huawei_nova_17_and_nova_17_view_full_specs_leak-news-76136.php",
-      "summary": "Huawei is launching the nova 17 series in China on January 5, and Digital Chat Station has now shared the full specifications of the standard nova 17 and the wide nova 17 View on Weibo. The vanilla model is said to feature a 6.68-inch \"1.5K\" LTPS flat display and the Kirin 9010S chipset. Its cameras reportedly include a 50MP selfie shooter, a 200MP large-sensor main camera, and a 50MP periscope te",
-      "published": "2027-01-01T08:35:02+00:00",
-      "source_id": "gsmarena",
-      "source": "GSMArena",
-      "category": "smartphone",
-      "tier": 1,
-      "kind": "news",
-      "score": 12,
-      "reasons": [
-        "+3 launch",
-        "+3 specs",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "feeb7ef03a817ec3",
-      "title": "Vivo launches its 33W 20000mAh power bank in a stunning new blue color",
-      "url": "https://www.gizmochina.com/2027/01/01/vivo-clear-sky-blue-power-bank-20000mah-33w-launched-specs-price/",
-      "canonical": "https://www.gizmochina.com/2027/01/01/vivo-clear-sky-blue-power-bank-20000mah-33w-launched-specs-price",
-      "summary": "Vivo has added a new blue color option to its 20,000mAh power bank lineup. Originally launched in white last month, the power bank is available in 33W and 66W configurations and appears to be the refreshed version of the iQOO power banks released last October. Currently, the new Clear Sky Blue color is available for [&#8230;] The post Vivo launches its 33W 20000mAh power bank in a stunning new blu",
-      "published": "2027-01-01T12:49:03+00:00",
-      "source_id": "gizmochina",
-      "source": "Gizmochina",
-      "category": "weird",
-      "tier": 1,
-      "kind": "news",
-      "score": 12,
-      "reasons": [
-        "+3 launch",
-        "+3 power bank",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "2b227cde9d10eda8",
-      "title": "Samsung Galaxy Buds On could get two new colors",
-      "url": "https://www.gsmarena.com/samsung_galaxy_buds_on_could_get_two_new_colors_for_europe-news-76143.php",
-      "canonical": "https://www.gsmarena.com/samsung_galaxy_buds_on_could_get_two_new_colors_for_europe-news-76143.php",
-      "summary": "Samsung's first clip-on earbuds, the Samsung Galaxy Buds On, launched in South Korea and the US last year in black only. That could change soon, as evidence of two additional colors has surfaced ahead of their European launch. Digging through One UI 9.5 Beta 3 has turned up three color identifiers for the earbuds, codenamed Able: ABLE_BLACK, ABLE_WHITE, and ABLE_BEIGE. A white version was already ",
-      "published": "2027-01-01T20:01:03+00:00",
-      "source_id": "gsmarena",
-      "source": "GSMArena",
-      "category": "smartphone",
-      "tier": 1,
-      "kind": "news",
-      "score": 12,
-      "reasons": [
-        "+3 launch",
-        "+3 earbuds",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
       "title": "Hands-On Digital & Embedded Electronics Lab Kit",
       "url": "https://www.kickstarter.com/projects/evoinmotion/hands-on-digital-and-embedded-electronics-lab-kit",
       "summary": "MCU + FPGA projects that connect engineering fundamentals with real-world applications through progressive learning. — Hardware / CA / 目標 6,500 CAD に対して 1867%・支援者 191人 / 締切 2027-01-13（取得時点）",
@@ -309,76 +57,6 @@
       ],
       "also_covered_by": [],
       "related_urls": []
-    },
-    {
-      "id": "21d58d14fdc2524b",
-      "title": "Citizen unveils new lightweight solar pilot-style watches with one-year power reserve",
-      "url": "https://www.notebookcheck.net/Citizen-unveils-new-lightweight-solar-pilot-style-watches-with-one-year-power-reserve.1493447.0.html",
-      "canonical": "https://www.notebookcheck.net/Citizen-unveils-new-lightweight-solar-pilot-style-watches-with-one-year-power-reserve.1493447.0.html",
-      "summary": "Citizen has unveiled three new pilot-style Eco-Drive watches in Hong Kong. The BM7467 models feature 40 mm stainless steel cases, easy-to-read dials, a date window and a one-year power reserve. Each one is priced at HKD 1,780, or approximately $227.",
-      "published": "2027-01-01T09:52:00+00:00",
-      "source_id": "notebookcheck_smart",
-      "source": "Notebookcheck (Smartphone)",
-      "category": "smartphone",
-      "tier": 2,
-      "kind": "news",
-      "score": 11,
-      "reasons": [
-        "+4 unveil",
-        "+3 price",
-        "+1 tier2",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "8a368ce7366c39a7",
-      "title": "Citizen unveils new steel solar watches with stunning galaxy dials, sapphire crystal",
-      "url": "https://www.notebookcheck.net/Citizen-unveils-new-steel-solar-watches-with-stunning-galaxy-dials-sapphire-crystal.1493468.0.html",
-      "canonical": "https://www.notebookcheck.net/Citizen-unveils-new-steel-solar-watches-with-stunning-galaxy-dials-sapphire-crystal.1493468.0.html",
-      "summary": "Citizen has unveiled two new Eco-Drive watches with multicolored galaxy dials. The BM7597-83L and the smaller EW2667-82L both feature black stainless steel cases, sapphire crystals and a one-year power reserve. Prices start at HKD 3,180 (~$406).",
-      "published": "2027-01-01T20:32:00+00:00",
-      "source_id": "notebookcheck_smart",
-      "source": "Notebookcheck (Smartphone)",
-      "category": "smartphone",
-      "tier": 2,
-      "kind": "news",
-      "score": 11,
-      "reasons": [
-        "+4 unveil",
-        "+3 price",
-        "+1 tier2",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "99af9aeb6e8b3837",
-      "title": "Unofficial Bloodborne PC port gets new engine that runs up to 96% faster on an RTX 5080",
-      "url": "https://www.notebookcheck.net/Unofficial-Bloodborne-PC-port-gets-new-engine-that-runs-up-to-96-faster-on-an-RTX-5080.1494039.0.html",
-      "canonical": "https://www.notebookcheck.net/Unofficial-Bloodborne-PC-port-gets-new-engine-that-runs-up-to-96-faster-on-an-RTX-5080.1494039.0.html",
-      "summary": "The free fan port by developer SuperMedo now offers a second engine, which is still being tested but achieved higher average frame rates in all of the developer's published tests. A new update also fixes black screens with the new engine on AMD Radeon graphics cards. Players need their own copy of the PS4 game.",
-      "published": "2027-01-01T20:54:35+00:00",
-      "source_id": "notebookcheck_smart",
-      "source": "Notebookcheck (Smartphone)",
-      "category": "smartphone",
-      "tier": 2,
-      "kind": "news",
-      "score": 11,
-      "reasons": [
-        "+3 official",
-        "+1 tier2",
-        "+3 fresh",
-        "+4 2媒体が報道"
-      ],
-      "also_covered_by": [
-        "Wccftech"
-      ],
-      "related_urls": [
-        "https://wccftech.com/bloodbornes-unofficial-pc-port-gets-a-new-engine-nearly-doubles-performance-hits-467-fps-without-frame-generation/"
-      ]
     },
     {
       "id": "4a859d5f80924362",
@@ -427,91 +105,21 @@
       "related_urls": []
     },
     {
-      "id": "ebd1488f84b83ebb",
-      "title": "Honor confirms its first wide foldable for MWC 2027",
-      "url": "https://www.gizmochina.com/2027/01/01/honor-confirms-first-wide-foldable-mwc-2027/",
-      "canonical": "https://www.gizmochina.com/2027/01/01/honor-confirms-first-wide-foldable-mwc-2027",
-      "summary": "Honor could unveil its first wide foldable at MWC 2027, as we wrote in our December 30 report on a leak, which named that event only as a possible venue. The company had only said that the phone would arrive in March 2027. CEO Li Jian has now confirmed that MWC will host the device&#8217;s [&#8230;] The post Honor confirms its first wide foldable for MWC 2027 appeared first on Gizmochina .",
-      "published": "2027-01-01T13:21:48+00:00",
-      "source_id": "gizmochina",
-      "source": "Gizmochina",
-      "category": "weird",
+      "id": "fcd5eabfa8051e1f",
+      "title": "AMD Wants to Keep AM4 Going in 2027",
+      "url": "https://www.techpowerup.com/356314/amd-wants-to-keep-am4-going-in-2027",
+      "canonical": "https://www.techpowerup.com/356314/amd-wants-to-keep-am4-going-in-2027",
+      "summary": "AMD's AM4 is the socket that just won't quit, and surprisingly, it looks like AMD isn't done with it yet. In a New Year Q A with AKIBA PC Hotline , a presales representative from AMD Japan listed extended AM4 support and more low-end products among the company's goals for 2027. This is a goal, reportedly, and we don't yet know how long the extension will last. There's also no mention of any new AM",
+      "published": "2027-01-01T22:45:46+00:00",
+      "source_id": "techpowerup",
+      "source": "TechPowerUp",
+      "category": "pc",
       "tier": 1,
       "kind": "news",
       "score": 10,
       "reasons": [
-        "+4 unveil",
-        "+3 foldable",
-        "-3 ceo",
+        "+4 japan",
         "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "59277f5a43ee9b56",
-      "title": "Aukey's Smart Battery Charger Station holds up to 46 batteries",
-      "url": "https://www.notebookcheck.net/Aukey-s-Smart-Battery-Charger-Station-holds-up-to-46-batteries.1493714.0.html",
-      "canonical": "https://www.notebookcheck.net/Aukey-s-Smart-Battery-Charger-Station-holds-up-to-46-batteries.1493714.0.html",
-      "summary": "Aukey has started a Kickstarter project for its new Smart Battery Charger Station, which can hold up to 46 batteries in either the AA or the AAA format, though it charges four at a time. Like Olight's Ostation 2 Pro charger it also supports lithium-ion cells and features a display. But there is also a cheaper version.",
-      "published": "2027-01-01T13:56:00+00:00",
-      "source_id": "notebookcheck_smart",
-      "source": "Notebookcheck (Smartphone)",
-      "category": "smartphone",
-      "tier": 2,
-      "kind": "news",
-      "score": 10,
-      "reasons": [
-        "+6 kickstarter",
-        "+1 tier2",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "a0deea2d302ecb88",
-      "title": "DDR5 太贵：AMD 宣布让 AM4 再战一年，2027 继续支持并扩充入门级 CPU 产品线",
-      "url": "https://www.ithome.com/1/050/845.htm",
-      "canonical": "https://www.ithome.com/1/050/845.htm",
-      "summary": "IT之家 1 月 1 日消息，据日本媒体 AKIBA PC Hotline! 今日报道，AMD 高管确认 2027 年将继续延长 AM4 平台支持，并扩大入门级处理器产品阵容，同时继续布局游戏、创作和 AI 等市场。 AMD 日本公司组件渠道（APJ）售前负责人佐藤美明在采访中表示，AMD 将继续提供适合游戏、创作和 AI 等不同需求的产品，并通过延长 AM4 插槽支持、扩充低端产品阵容，让用户继续升级和完善 PC。 在处理器方面，他还特别推荐了面向 AM4 平台的 R5 5500F，以及面向 AM5 平台的 R5 7500F。前者采用 Zen 3 架构，兼容 DDR4 内存，可供现有 AM4 用户升级时考虑。 在 AM4 产品方面，R5 5500F 是 AMD 于 2026 年 9 月最新推出的 Zen 3 桌面处理器，采用 6 核 12 线程设计，支持 DDR4 内存，附带“幽灵潜行”",
-      "published": "2027-01-01T15:44:37+00:00",
-      "source_id": "ithome_cn",
-      "source": "IT之家（中国）",
-      "category": "weird",
-      "tier": 1,
-      "kind": "news",
-      "score": 10,
-      "reasons": [
-        "+3 tier1",
-        "+3 fresh",
-        "+4 2媒体が報道"
-      ],
-      "also_covered_by": [
-        "Notebookcheck (Smartphone)"
-      ],
-      "related_urls": [
-        "https://www.notebookcheck.net/AMD-plans-to-extend-AM4-socket-support-in-2027-and-expand-its-range-of-low-end-products.1494012.0.html"
-      ]
-    },
-    {
-      "id": "1f1c0635039f42f5",
-      "title": "Budget rugged phone launches with dual displays, 8,000 mAh battery, and up to 2 TB microSD storage",
-      "url": "https://www.notebookcheck.net/Budget-rugged-phone-launches-with-dual-displays-8-000-mAh-battery-and-up-to-2-TB-microSD-storage.1494006.0.html",
-      "canonical": "https://www.notebookcheck.net/Budget-rugged-phone-launches-with-dual-displays-8-000-mAh-battery-and-up-to-2-TB-microSD-storage.1494006.0.html",
-      "summary": "The Blade 30 Pro is a new rugged smartphone that aims to stand out with a low price and a secondary display. Its three card slots make it easy to expand storage inexpensively.",
-      "published": "2027-01-01T17:00:00+00:00",
-      "source_id": "notebookcheck_smart",
-      "source": "Notebookcheck (Smartphone)",
-      "category": "smartphone",
-      "tier": 2,
-      "kind": "news",
-      "score": 10,
-      "reasons": [
-        "+3 launch",
-        "+3 price",
-        "+1 tier2",
         "+3 fresh"
       ],
       "also_covered_by": [],
@@ -541,61 +149,19 @@
       "related_urls": []
     },
     {
-      "id": "30e2d70af5329576",
-      "title": "Happy New Year!",
-      "url": "https://www.gsmarena.com/happy_new_year-news-76078.php",
-      "canonical": "https://www.gsmarena.com/happy_new_year-news-76078.php",
-      "summary": "Another year has come and gone, and it's time to welcome 2027! We hope the new year brings plenty of reasons to smile, exciting opportunities and, of course, lots of interesting new tech to look forward to. 2026 was another eventful year for the industry. Smartphones continued to evolve, AI found its way into even more corners of our everyday lives, but above all, rising prices became an unavoidab",
-      "published": "2027-01-01T01:02:02+00:00",
-      "source_id": "gsmarena",
-      "source": "GSMArena",
-      "category": "smartphone",
-      "tier": 1,
-      "kind": "news",
-      "score": 9,
-      "reasons": [
-        "+3 price",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "2d69f5fa2e1cfb65",
-      "title": "Microsoft Support Reportedly Used Third-Party Tool to Activate Windows 11",
-      "url": "https://www.techpowerup.com/356304/microsoft-support-reportedly-used-third-party-tool-to-activate-windows-11",
-      "canonical": "https://www.techpowerup.com/356304/microsoft-support-reportedly-used-third-party-tool-to-activate-windows-11",
-      "summary": "A Windows 11 Pro customer says Microsoft's own support team used an unofficial tool to activate their genuine Windows copy. Reddit user u/Chrysis_Manspider posted about it on December 28 after their Windows wouldn't reactivate following a BIOS update. The chat support couldn't fix it, so a technician connected remotely and ran a PowerShell command. That did work, but the web address in the command",
-      "published": "2027-01-01T01:26:34+00:00",
-      "source_id": "techpowerup",
-      "source": "TechPowerUp",
+      "id": "e3f525cfcdf13b46",
+      "title": "JetKVM Mini Wired Quick Look",
+      "url": "https://www.servethehome.com/jetkvm-mini-wired-quick-look/",
+      "canonical": "https://www.servethehome.com/jetkvm-mini-wired-quick-look",
+      "summary": "We take a quick look at the JetKVM Mini, a small, $39, remote KVM device that is super useful, especially at that price The post JetKVM Mini Wired Quick Look appeared first on ServeTheHome .",
+      "published": "2027-01-01T22:34:47+00:00",
+      "source_id": "servethehome",
+      "source": "ServeTheHome",
       "category": "pc",
       "tier": 1,
       "kind": "news",
       "score": 9,
       "reasons": [
-        "+3 official",
-        "+3 tier1",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "d45a18fb5e2aecb2",
-      "title": "New report points to a 10% Galaxy S27 price hike across the lineup",
-      "url": "https://www.gsmarena.com/new_report_points_to_a_10_galaxy_s27_price_hike_across_the_lineup-news-76133.php",
-      "canonical": "https://www.gsmarena.com/new_report_points_to_a_10_galaxy_s27_price_hike_across_the_lineup-news-76133.php",
-      "summary": "We have heard this one before, more than once. Back in October, a rumor claimed the Galaxy S27 series would cost at least $95 more than its predecessors in South Korea, and earlier this month another tip suggested only the Pro and Ultra would go up, and only by single-digit percentages. Today a new report out of South Korea puts the increase at around 10% across the lineup. According to the report",
-      "published": "2027-01-01T04:01:02+00:00",
-      "source_id": "gsmarena",
-      "source": "GSMArena",
-      "category": "smartphone",
-      "tier": 1,
-      "kind": "news",
-      "score": 9,
-      "reasons": [
         "+3 price",
         "+3 tier1",
         "+3 fresh"
@@ -604,63 +170,65 @@
       "related_urls": []
     },
     {
-      "id": "c44dfbce07cfd48e",
-      "title": "18-inch MSI gaming laptop launches with 300Hz refresh rate",
-      "url": "https://www.gizmochina.com/2027/01/01/msi-katana-18-hx-a14w-launch-specs-price/",
-      "canonical": "https://www.gizmochina.com/2027/01/01/msi-katana-18-hx-a14w-launch-specs-price",
-      "summary": "MSI has launched the Katana 18 HX A14W globally, expanding its Katana gaming lineup with an 18-inch laptop that can be configured with a 300Hz display. We recently covered the company&#8217;s smaller Cyborg 15 C3M, which depends entirely on integrated graphics to run games. The new Katana instead combines a larger screen with dedicated graphics [&#8230;] The post 18-inch MSI gaming laptop launches",
-      "published": "2027-01-01T07:49:57+00:00",
-      "source_id": "gizmochina",
-      "source": "Gizmochina",
+      "id": "4dc547313eb38432",
+      "title": "One Key Module Developer Program Recap",
+      "url": "https://frame.work/blog/one-key-module-developer-program-recap",
+      "canonical": "https://frame.work/blog/one-key-module-developer-program-recap",
+      "summary": "Last year, we announced the One Key Module to enable development of custom ultra-low-profile keyboards and Input Modules for Framework Laptop 16. After around three years of design and prototyping along with an extensive Developer Program that we launched earlier this year, we’ve come to the conclusion that unfortunately we won’t be able to turn this into a sellable product. As a general rule, we ",
+      "published": "2026-09-10T20:41:46+00:00",
+      "source_id": "framework_blog",
+      "source": "Framework（公式ブログ）",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 7,
+      "reasons": [
+        "+3 announced",
+        "+3 launch",
+        "+3 keyboard",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "ed024cc06f12f8ac",
+      "title": "Purism Is Crowdfunding A RISC-V Smartphone, and FiiO launches a USB DAC that’s also a Gamepad: Liliputing News Roundup",
+      "url": "https://liliputing.com/a-usb-dac-thats-also-a-gamepad-and-purism-is-crowdfunding-a-risc-v-smartphone-liliputing-news-roundup/",
+      "canonical": "https://liliputing.com/a-usb-dac-thats-also-a-gamepad-and-purism-is-crowdfunding-a-risc-v-smartphone-liliputing-news-roundup",
+      "summary": "Purism has begun crowfunding for the Librem 5 v2, a Linux smartphone with a SpacemiT K1 RISC-V processor, a 5.7 inch display, 8GB of RAM, 128GB of storage, WiFi and camera kill switches, and modular design [+3 more news items in this roundup] The post Purism Is Crowdfunding A RISC-V Smartphone, and FiiO launches a USB DAC that&#8217;s also a Gamepad: Liliputing News Roundup appeared first on Lilip",
+      "published": "2026-11-14T22:42:54+00:00",
+      "source_id": "liliputing",
+      "source": "Liliputing",
       "category": "weird",
       "tier": 1,
       "kind": "news",
-      "score": 9,
+      "score": 7,
       "reasons": [
+        "+6 crowdfunding",
         "+3 launch",
         "+3 tier1",
-        "+3 fresh"
+        "-5 stale"
       ],
       "also_covered_by": [],
       "related_urls": []
     },
     {
-      "id": "78c12f107ed08ea4",
-      "title": "Skyblivion Project Manager Rebelzize Says Every Flower, Mud Crab, and Bandit Was Hand-Placed in the Oblivion Remake Launching March 20, 2027",
-      "url": "https://wccftech.com/skyblivion-hand-placed-oblivion-remake-march-20-2027/",
-      "canonical": "https://wccftech.com/skyblivion-hand-placed-oblivion-remake-march-20-2027",
-      "summary": "The very first news of 2027 is one Oblivion and Skyrim fans have been waiting for a long time: Skyblivion finally has a release date. The ambitious total conversion mod that brings The Elder Scrolls IV: Oblivion to the more recent engine of The Elder Scrolls V: Skyrim has been in the works for nearly 15 years, and we've been covering it for over a decade. It was originally supposed to launch in 20",
-      "published": "2027-01-01T10:00:00+00:00",
-      "source_id": "wccftech",
-      "source": "Wccftech",
-      "category": "pc",
-      "tier": 3,
-      "kind": "news",
-      "score": 9,
-      "reasons": [
-        "+3 launch",
-        "+3 release date",
-        "+3 fresh"
-      ],
-      "also_covered_by": [],
-      "related_urls": []
-    },
-    {
-      "id": "134f0f51da32e3d8",
-      "title": "GTA Vice City Stories gets 6-player story co-op on PC, and even revives 10 PSP-only modes",
-      "url": "https://www.notebookcheck.net/GTA-Vice-City-Stories-gets-6-player-story-co-op-on-PC-and-even-revives-10-PSP-only-modes.1493558.0.html",
-      "canonical": "https://www.notebookcheck.net/GTA-Vice-City-Stories-gets-6-player-story-co-op-on-PC-and-even-revives-10-PSP-only-modes.1493558.0.html",
-      "summary": "A new fan mod called VCS Multiplayer lets two to six players go through the whole GTA Vice City Stories campaign together on PC, and it brings back the ten multiplayer modes that were once exclusive to the PSP. The catch is that it only works with the unofficial PC fan port, and this first build is openly labeled a test version.",
-      "published": "2027-01-01T13:03:00+00:00",
-      "source_id": "notebookcheck_smart",
-      "source": "Notebookcheck (Smartphone)",
+      "id": "6bf7c5228239f0b5",
+      "title": "SamMobile Daily Recap, December 31, 2026: Galaxy S27 price hike, Fold 9 S Pen support, and more",
+      "url": "https://www.sammobile.com/news/sammobile-daily-recap-december-31-2026/",
+      "canonical": "https://www.sammobile.com/news/sammobile-daily-recap-december-31-2026",
+      "summary": "On the last day of 2026, most of the news was about what Samsung has planned for 2027. The Galaxy S27 series could get a price hike, the S Pen could return with the Galaxy Z Fold 9, and the Galaxy Fit 4 showed up in three colors. Samsung also explained why the Galaxy S24 [ ]",
+      "published": "2027-01-01T00:29:30+00:00",
+      "source_id": "sammobile",
+      "source": "SamMobile",
       "category": "smartphone",
       "tier": 2,
       "kind": "news",
-      "score": 9,
+      "score": 7,
       "reasons": [
-        "+2 campaign",
-        "+3 official",
+        "+3 price",
         "+1 tier2",
         "+3 fresh"
       ],
@@ -668,21 +236,422 @@
       "related_urls": []
     },
     {
-      "id": "442dbc86d0fa3c70",
-      "title": "I found these 5 free, open source launchers that I'd recommend to Niagara fans",
-      "url": "https://www.androidpolice.com/i-found-free-open-source-launchers-id-recommend-to-niagara-fans/",
-      "canonical": "https://www.androidpolice.com/i-found-free-open-source-launchers-id-recommend-to-niagara-fans",
-      "summary": "If you love Niagara, you'll love these minimalist launchers",
-      "published": "2027-01-01T14:30:18+00:00",
-      "source_id": "androidpolice",
-      "source": "Android Police",
+      "id": "c58f87b7fcef0b2a",
+      "title": "Galaxy S27 series may have to compete with four iPhone 20 Pro models",
+      "url": "https://www.sammobile.com/news/galaxy-s27-compete-four-iphone-20-pro-models/",
+      "canonical": "https://www.sammobile.com/news/galaxy-s27-compete-four-iphone-20-pro-models",
+      "summary": "A few days ago, reports suggested that the iPhone Duo 2 could get camera upgrades, potentially putting the Galaxy Z Fold 9 at a disadvantage. However, that isn&#8217;t the only high-end phone Apple is launching in 2027. It is rumored to debut as many as four iPhone 20 Pro models, which would go up against [ ]",
+      "published": "2027-01-01T03:29:50+00:00",
+      "source_id": "sammobile",
+      "source": "SamMobile",
       "category": "smartphone",
       "tier": 2,
       "kind": "news",
-      "score": 9,
+      "score": 7,
       "reasons": [
         "+3 launch",
-        "+2 open source",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "62fe95e928976a3e",
+      "title": "Galaxy S27 could feature even more optimized AI performance",
+      "url": "https://www.sammobile.com/news/galaxy-s27-feature-more-optimized-ai-performance/",
+      "canonical": "https://www.sammobile.com/news/galaxy-s27-feature-more-optimized-ai-performance",
+      "summary": "After the launch of the Galaxy S24, Samsung has been improving existing AI features and adding new ones every six months. It has also been upgrading the AI performance on its phones every year. Next year, the company could offer even more optimized AI performance with the Galaxy S27 series, thanks to its partner Nota [ ]",
+      "published": "2027-01-01T05:12:53+00:00",
+      "source_id": "sammobile",
+      "source": "SamMobile",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 7,
+      "reasons": [
+        "+3 launch",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "0adb946b95bf9381",
+      "title": "Report: India's Shinkansen-based bullet train project will launch with slower Indian train sets",
+      "url": "https://www.notebookcheck.net/Report-India-s-Shinkansen-based-bullet-train-project-will-launch-with-slower-Indian-train-sets.1494040.0.html",
+      "canonical": "https://www.notebookcheck.net/Report-India-s-Shinkansen-based-bullet-train-project-will-launch-with-slower-Indian-train-sets.1494040.0.html",
+      "summary": "India's high-speed train project is slated to start commercial service in 2027. But the first rides won't be as fast as people might expect from the project based on the Shinkansen. However, it will be a good start to actively test the country's very first high-speed rail in a practical environment.",
+      "published": "2027-01-01T21:33:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 7,
+      "reasons": [
+        "+3 launch",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "44e3a1db05fba5d6",
+      "title": "Samsung's massive 49-inch Odyssey OLED G9 drops to an all-time low of $745 at Amazon",
+      "url": "https://www.tomshardware.com/monitors/gaming-monitors/samsungs-massive-49-inch-odyssey-oled-g9-drops-to-an-all-time-low-of-usd745-at-amazon-save-usd554-on-this-qd-oled-ultrawide",
+      "canonical": "https://www.tomshardware.com/monitors/gaming-monitors/samsungs-massive-49-inch-odyssey-oled-g9-drops-to-an-all-time-low-of-usd745-at-amazon-save-usd554-on-this-qd-oled-ultrawide",
+      "summary": "With a 43% price drop, it's hard to say no to this enormous Samsung display.",
+      "published": "2027-01-01T21:43:18+00:00",
+      "source_id": "tomshardware",
+      "source": "Tom's Hardware",
+      "category": "pc",
+      "tier": 2,
+      "kind": "news",
+      "score": 7,
+      "reasons": [
+        "+3 price",
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "title": "ClearX: Fully Automated Shoe Care: Wash, Dry & Sanitize",
+      "url": "https://www.kickstarter.com/projects/clearx/brolan-clearx-automated-shoe-care-wash-dry-and-sanitize",
+      "summary": "All-in-One Care | 90-Min Cycle | Inside-Out Cleaning | Gentle on Shoes | Micro-Nano Bubbles | No-Tumble Wash | Low-Heat Drying — Gadgets / HK / 目標 200,000 HKD に対して 2895%・支援者 1211人 / 締切 2027-01-09（取得時点）",
+      "image": "https://i.kickstarter.com/assets/056/151/191/0d8246d8f03183489ec7f9dab3420441_original.png?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1796866808&width=560&sig=cvrHGgJJf7ypdtIRVt1zo6ZiFXcdydYdL1ZTARO929o%3D",
+      "published": "2026-11-10T14:32:30+00:00",
+      "source_id": "kickstarter_json",
+      "source": "Kickstarter",
+      "category": "weird",
+      "tier": 1,
+      "kind": "crowdfunding",
+      "id": "c23bb38f2f32b61b",
+      "canonical": "https://www.kickstarter.com/projects/clearx/brolan-clearx-automated-shoe-care-wash-dry-and-sanitize",
+      "score": 6,
+      "reasons": [
+        "+8 クラファン発",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "title": "Revopoint MIRACO 2 Standalone 3D Scanner",
+      "url": "https://www.kickstarter.com/projects/revopoint3d/revopoint-miraco-2-standalone-3d-scanner",
+      "summary": "Industrial-Grade Accuracy | 10M Points/s | 6 Scan Modes| Standalone & PC | Scan-to-CAD & Inspection | Photogrammetry | Agentic Workflow — 3D Printing / US / 目標 60,000 USD に対して 3576%・支援者 1131人 / 締切 2027-01-08（取得時点）",
+      "image": "https://i.kickstarter.com/assets/056/334/587/118c7edbbc06928547569f775c11ba1c_original.png?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1798541715&width=560&sig=X9NMRJonhaw0pRu0RHci8uveppSA%2BgXaS20mfePXpeA%3D",
+      "published": "2026-11-18T13:00:01+00:00",
+      "source_id": "kickstarter_json",
+      "source": "Kickstarter",
+      "category": "weird",
+      "tier": 1,
+      "kind": "crowdfunding",
+      "id": "5addf7a940bb364c",
+      "canonical": "https://www.kickstarter.com/projects/revopoint3d/revopoint-miraco-2-standalone-3d-scanner",
+      "score": 6,
+      "reasons": [
+        "+8 クラファン発",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "title": "PlugMate Pro: World's Smallest Portable Privacy Computer",
+      "url": "https://www.kickstarter.com/projects/trustkernel/trustkernel-plugmate-pro-your-thumb-sized-privacy-computer",
+      "summary": "Plug into any phone or PC to run an isolated Android workspace, keeping your private apps and data separate from your everyday device — Hardware / HK / 目標 6,000 HKD に対して 10864%・支援者 315人 / 締切 2027-01-03（取得時点）",
+      "image": "https://i.kickstarter.com/assets/056/199/204/355e0b8b122d95902d07911b954af8a3_original.jpg?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1797321886&width=560&sig=%2ByCEWUSiji3ju6NvTTUdCAQCgNcwt4xK2P8tSgkJ%2B44%3D",
+      "published": "2026-11-19T14:59:08+00:00",
+      "source_id": "kickstarter_json",
+      "source": "Kickstarter",
+      "category": "weird",
+      "tier": 1,
+      "kind": "crowdfunding",
+      "id": "a7e6cc7bf930ef00",
+      "canonical": "https://www.kickstarter.com/projects/trustkernel/trustkernel-plugmate-pro-your-thumb-sized-privacy-computer",
+      "score": 6,
+      "reasons": [
+        "+8 クラファン発",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "title": "Light Rail: a business card sized model train layout",
+      "url": "https://www.kickstarter.com/projects/funnameproducts/light-rail-a-business-card-sized-model-train-layout",
+      "summary": "A fidget toy model railroad layout that fits in your pocket - with games! — Gadgets / US / 目標 6,969 USD に対して 262%・支援者 420人 / 締切 2027-01-11（取得時点）",
+      "image": "https://i.kickstarter.com/assets/055/942/437/0048a8e63d95144e10927f625ac3588e_original.JPG?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1795035044&width=560&sig=vJF7VxaAGmhnCTpxdQ0p1vXNj%2FqxDUmjzi6cyO9x6HY%3D",
+      "published": "2026-11-23T17:24:14+00:00",
+      "source_id": "kickstarter_json",
+      "source": "Kickstarter",
+      "category": "weird",
+      "tier": 1,
+      "kind": "crowdfunding",
+      "id": "f35b31383d19e1a9",
+      "canonical": "https://www.kickstarter.com/projects/funnameproducts/light-rail-a-business-card-sized-model-train-layout",
+      "score": 6,
+      "reasons": [
+        "+8 クラファン発",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "title": "CUBE: The 4-in-1 Splittable Lantern, ZERO DARK CORNERS",
+      "url": "https://www.kickstarter.com/projects/magpietech/cube-the-4-in-1-splittable-lantern",
+      "summary": "Splits Into 4 Lights|2K Lumens|Flashlight+Lantern|Shadowless Light|0.09lb Per Cube|3 Color Temps|IP54 Cradle|12H Runtime|Tripod Mount — Hardware / US / 目標 3,000 USD に対して 8097%・支援者 1432人 / 締切 2027-01-07（取得時点）",
+      "image": "https://i.kickstarter.com/assets/056/053/507/ec9e0011a42edd95de2098537d6fed57_original.jpg?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1796038663&width=560&sig=8uGlZgidnc9lQPDjtRbnO7NuFGtsPk0cjFUFWW07q7o%3D",
+      "published": "2026-11-30T15:03:00+00:00",
+      "source_id": "kickstarter_json",
+      "source": "Kickstarter",
+      "category": "weird",
+      "tier": 1,
+      "kind": "crowdfunding",
+      "id": "02d63756f70b29c6",
+      "canonical": "https://www.kickstarter.com/projects/magpietech/cube-the-4-in-1-splittable-lantern",
+      "score": 6,
+      "reasons": [
+        "+8 クラファン発",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "90490dbb6b4f43c7",
+      "title": "Reviews of the new Framework Laptop 12 are live",
+      "url": "https://frame.work/blog/reviews-of-the-new-framework-laptop-12-are-live",
+      "canonical": "https://frame.work/blog/reviews-of-the-new-framework-laptop-12-are-live",
+      "summary": "Reviews are live on the new Framework Laptop 12 powered by Intel Core Series 3! We designed Framework Laptop 12 from the start to be a fun, colorful, portable, Linux-ready 2-in-1. With this generation, we focused on power efficiency, CPU performance, and improvements to quality of life with options for fingerprint reader and backlit keyboard. Reviewers confirmed we maintained what makes this form ",
+      "published": "2026-10-13T18:35:03+00:00",
+      "source_id": "framework_blog",
+      "source": "Framework（公式ブログ）",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 5,
+      "reasons": [
+        "+4 review",
+        "+3 keyboard",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "e9eb48f74ce85805",
+      "title": "Pre-orders open for Framework Wireless Touchpad Keyboard",
+      "url": "https://frame.work/blog/pre-orders-open-for-framework-wireless-touchpad-keyboard",
+      "canonical": "https://frame.work/blog/pre-orders-open-for-framework-wireless-touchpad-keyboard",
+      "summary": "It’s time! Pre-orders are now open for Framework Wireless Touchpad Keyboard. We know a lot of you have been waiting for this (by far the largest email waitlist we’ve had on any product), and we’re excited to get it into your hands. A fully refundable $50 deposit is all you need to place your pre-order. The first batches ship in Q1 2027 to every region we serve, and we’re cranking up manufacturing ",
+      "published": "2026-11-17T16:20:02+00:00",
+      "source_id": "framework_blog",
+      "source": "Framework（公式ブログ）",
+      "category": "pc",
+      "tier": 1,
+      "kind": "news",
+      "score": 5,
+      "reasons": [
+        "+4 pre-order",
+        "+3 keyboard",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "c907fc30a63e0c66",
+      "title": "Another mini-laptop for distraction-free writing, Fedora Asahi Remix 45 released, and Microsoft improves Windows 11 performance for PCs with 8GB: Liliputing News Roundup",
+      "url": "https://liliputing.com/another-mini-laptop-for-distraction-free-writing-fedora-asahi-remix-45-released-and-microsoft-improves-windows-11-performance-for-pcs-with-8gb-liliputing-news-roundup/",
+      "canonical": "https://liliputing.com/another-mini-laptop-for-distraction-free-writing-fedora-asahi-remix-45-released-and-microsoft-improves-windows-11-performance-for-pcs-with-8gb-liliputing-news-roundup",
+      "summary": "With the RAM shortage driving up prices for memory, Microsoft has announced steps taken to make Windows 11 run better on PCs with 8GB of RAM, and now says the OS is 20% more responsive and multitasking is 40% faster. • The enough phone is a smartphone with a 5.3 inch screen, a MTK 7500 chip, 8GB RAM, 128GB storage, a single camera, Android or a minimal \"Oydssey OS\" experience, and a replaceable 35",
+      "published": "2026-11-04T21:18:08+00:00",
+      "source_id": "liliputing",
+      "source": "Liliputing",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 4,
+      "reasons": [
+        "+3 announced",
+        "+3 price",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "79428840faacd4d5",
+      "title": "Beelink Me Pro Modular NAS, Alpine Linux For The Kindle Paperwhite, and an ultra slim Panther Lake PC: Liliputing News Roundup",
+      "url": "https://liliputing.com/beelink-me-pro-modular-nas-alpine-linux-for-the-kindle-paperwhite-and-ai-liliputing-news-roundup/",
+      "canonical": "https://liliputing.com/beelink-me-pro-modular-nas-alpine-linux-for-the-kindle-paperwhite-and-ai-liliputing-news-roundup",
+      "summary": "The Beelink ME Pro modular NAS hits Kickstarter for $299 and (way) up, with a choice of processors ranging from Intel Gemini Lake/Alder Lake-N at the low-end to Raptor Lake or Ryzen AI 300/400 at the high end [3 more news items in this roundup] The post Beelink Me Pro Modular NAS, Alpine Linux For The Kindle Paperwhite, and an ultra slim Panther Lake PC: Liliputing News Roundup appeared first on L",
+      "published": "2026-11-11T22:00:09+00:00",
+      "source_id": "liliputing",
+      "source": "Liliputing",
+      "category": "weird",
+      "tier": 1,
+      "kind": "news",
+      "score": 4,
+      "reasons": [
+        "+6 kickstarter",
+        "+3 tier1",
+        "-5 stale"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "cf74146cc50ccfc6",
+      "title": "Galaxy Z Fold 9 may not feature an under-display camera",
+      "url": "https://www.sammobile.com/news/galaxy-z-fold-9-may-not-feature-under-display-camera/",
+      "canonical": "https://www.sammobile.com/news/galaxy-z-fold-9-may-not-feature-under-display-camera",
+      "summary": "Samsung&#8217;s Galaxy Z Fold 3 was the brand&#8217;s first smartphone to feature an under-display camera (UDC). It hid the selfie camera hole beneath the inner display to offer a more immersive viewing experience. The company continued using UDC until the Galaxy Z Fold 6 before abandoning it in favor of a conventional punch-hole camera with [ ]",
+      "published": "2026-12-31T20:16:36+00:00",
+      "source_id": "sammobile",
+      "source": "SamMobile",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 4,
+      "reasons": [
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "0388691f65dd62a6",
+      "title": "Fix for Galaxy Watch HRV tracking issue caused by One UI 9 Watch underway",
+      "url": "https://www.sammobile.com/news/fix-galaxy-watch-hrv-tracking-issue-caused-by-one-ui-9-watch-underway/",
+      "canonical": "https://www.sammobile.com/news/fix-galaxy-watch-hrv-tracking-issue-caused-by-one-ui-9-watch-underway",
+      "summary": "Recently, Samsung released the stable One UI 9 Watch (Wear OS 7) update for several eligible Galaxy Watch models. While the new software brings several UI changes and new features, it also seems to have introduced an issue affecting heart rate variability (HRV) readings. Several Galaxy Watch users are reporting unusually low HRV readings after [ ]",
+      "published": "2026-12-31T20:33:58+00:00",
+      "source_id": "sammobile",
+      "source": "SamMobile",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 4,
+      "reasons": [
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "53def2ebdd81cd36",
+      "title": "One UI 9.5 to bring AI-powered Spotify playlist suggestions to Now Brief",
+      "url": "https://www.sammobile.com/news/one-ui-9-5-ai-powered-spotify-playlist-suggestions-now-brief/",
+      "canonical": "https://www.sammobile.com/news/one-ui-9-5-ai-powered-spotify-playlist-suggestions-now-brief",
+      "summary": "Samsung is working on deeper Spotify integration with Now Brief. It lets users discover playlists based on what they feel like listening to. We have independently discovered the feature in a One UI 9.5 build and managed to get it working, giving us an early look at how it works. Deeper Spotify integration for Now [ ]",
+      "published": "2027-01-01T02:11:17+00:00",
+      "source_id": "sammobile",
+      "source": "SamMobile",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 4,
+      "reasons": [
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "915cee7487e89871",
+      "title": "Samsung releases new software update for Galaxy S26 series",
+      "url": "https://www.sammobile.com/news/samsung-releases-new-software-updates-galaxy-s26-series/",
+      "canonical": "https://www.sammobile.com/news/samsung-releases-new-software-updates-galaxy-s26-series",
+      "summary": "Samsung has started rolling out a new software update for the Galaxy S26, Galaxy S26+, and Galaxy S26 Ultra. According to the changelog, the update brings improvements to device stability, performance enhancements, bug fixes, and new and/or improved features. However, the brand hasn&#8217;t provided details about what has changed or which specific features are included. [ ]",
+      "published": "2027-01-01T05:15:54+00:00",
+      "source_id": "sammobile",
+      "source": "SamMobile",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 4,
+      "reasons": [
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "33cf81e7681f8bd6",
+      "title": "Samsung firmware updates, January 1, 2027: Galaxy S26, Tab S11 Ultra, and more",
+      "url": "https://www.sammobile.com/news/samsung-firmware-updates-january-1-2027/",
+      "canonical": "https://www.sammobile.com/news/samsung-firmware-updates-january-1-2027",
+      "summary": "The new year starts with a quiet day for Samsung firmware: there were 27 rollouts in the last 24 hours. They cover seven firmware versions for six devices, in about 11 countries and regions. Most of the list belongs to the Galaxy S26 series. The Galaxy S26 and Galaxy S26+ got 18 rollouts, or 66.7% [ ]",
+      "published": "2027-01-01T15:26:28+00:00",
+      "source_id": "sammobile",
+      "source": "SamMobile",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 4,
+      "reasons": [
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": [
+        "https://www.sammobile.com/news/samsung-firmware-updates-december-31-2026/"
+      ]
+    },
+    {
+      "id": "8ac7b450b9b2e046",
+      "title": "We found nearly 40 animations showing One UI on Samsung’s Android laptops",
+      "url": "https://www.sammobile.com/news/nearly-40-animations-show-one-ui-samsung-android-laptops/",
+      "canonical": "https://www.sammobile.com/news/nearly-40-animations-show-one-ui-samsung-android-laptops",
+      "summary": "Back in April, we exclusively reported that Samsung is working on laptops that run Android and One UI. We now have our best look yet at what that software will be like, thanks to around 40 guides, complete with animations, that we found in Samsung’s Tips app. Tips is the app Samsung uses to teach [ ]",
+      "published": "2027-01-01T20:21:02+00:00",
+      "source_id": "sammobile",
+      "source": "SamMobile",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 4,
+      "reasons": [
+        "+1 tier2",
+        "+3 fresh"
+      ],
+      "also_covered_by": [],
+      "related_urls": []
+    },
+    {
+      "id": "7ac31fe6d87be470",
+      "title": "ChatGPT Desktop sent plaintext Git code to OpenAI even with training and analytics off",
+      "url": "https://www.notebookcheck.net/ChatGPT-Desktop-sent-plaintext-Git-code-to-OpenAI-even-with-training-and-analytics-off.1493159.0.html",
+      "canonical": "https://www.notebookcheck.net/ChatGPT-Desktop-sent-plaintext-Git-code-to-OpenAI-even-with-training-and-analytics-off.1493159.0.html",
+      "summary": "Security researchers found that typing a single word inside a local Git repository was enough to make ChatGPT Desktop upload plaintext code diffs to OpenAI's analytics servers. OpenAI says that the bug was shipped in 2026 and the data was not used for training.",
+      "published": "2027-01-01T21:38:00+00:00",
+      "source_id": "notebookcheck_smart",
+      "source": "Notebookcheck (Smartphone)",
+      "category": "smartphone",
+      "tier": 2,
+      "kind": "news",
+      "score": 4,
+      "reasons": [
         "+1 tier2",
         "+3 fresh"
       ],
@@ -690,26 +659,5 @@
       "related_urls": []
     }
   ],
-  "japan_launch": [
-    {
-      "title": "◢◤「折れない心」より、しなやかに立ち直る力を。『図解 科学でわかった レジリエンス大全』1月15日発売決定、予約受付を開始。電子ブックKindle版先行販売！",
-      "url": "https://prtimes.com/main/html/rd/p/000000093.000116406.html",
-      "summary": "",
-      "published": "2027-01-01T01:00:02+00:00",
-      "source": "PR TIMES",
-      "source_id": "prtimes",
-      "kind": "japan_launch",
-      "id": "12889533ca69b80a"
-    },
-    {
-      "title": "にじさんじから「MAIMOTO＆RIKIICHI -Imaginary Day Off-」グッズが登場！2027年1月1日(金・祝)12時より販売開始！",
-      "url": "https://prtimes.jp/main/html/rd/p/000001714.000030865.html",
-      "summary": "[ANYCOLOR株式会社] [画像1: https://prcdn.freetls.fastly.net/release_image/30865/1714/30865-1714-7f29ed4fe73dff20b681030d83253aaf-1920x1080.png?width=536&amp;quality=85%2C75&amp;format=jpeg&amp;auto=webp&amp;fit=bound...",
-      "published": "2026-12-29T05:15:18+00:00",
-      "source": "PR TIMES",
-      "source_id": "prtimes",
-      "kind": "japan_launch",
-      "id": "5b7173f687fd63ea"
-    }
-  ]
+  "japan_launch": []
 }
