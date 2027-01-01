@@ -1788,6 +1788,19 @@ def pinned_feature_strip() -> str:
             f'<span class="pin-ft-imgs">{imgs}</span></a>')
 
 
+# スマホだけ、開いたときに1回、左から順に数字がめくれて止まる。動きを減らす設定なら何もしない
+STATS_JS = """<script>(function(){
+if(!matchMedia("(max-width:640px)").matches||matchMedia("(prefers-reduced-motion:reduce)").matches)return;
+document.querySelectorAll(".terminal-stats .fl:not(.fl-0)").forEach(function(e,i){
+  var end=e.textContent,n=5+i;
+  (function tick(){
+    e.textContent=n>0?String((+end+10-n%10)%10):end;
+    e.classList.remove("flip");void e.offsetWidth;e.classList.add("flip");
+    if(n-->0)setTimeout(tick,75);
+  })();
+});})();</script>"""
+
+
 def terminal_stats(posts: list[dict]) -> str:
     """トップの説明文の下の1行の実績(2026-11-22 本人「権威性を高める情報を」→「でかすぎ」で1行に、就航日数は出さない)。
 
@@ -1801,20 +1814,25 @@ def terminal_stats(posts: list[dict]) -> str:
                 domains.add(m.group(1).lower())
     checked = sum(1 for p in posts if isinstance(p.get("giteki"), dict) and p["giteki"].get("status"))
     # まとめ記事(slug が -roundup で終わる)は製品の数に入れない。中の製品はそれぞれの記事で数えている
-    items = [("紹介した製品", sum(1 for p in posts if not str(p.get("slug") or "").endswith("roundup")), "本", ""),
-             ("参照した海外ソース", len(domains), "サイト", ""),
-             ("技適を確認", checked, "本", u(GITEKI_PATH)),
-             ("日本上陸を見届けた", LANDED_AFTER[0], "本", u("jpn.html"))]
+    items = [("紹介した製品", sum(1 for p in posts if not str(p.get("slug") or "").endswith("roundup")), "本", "", "紹介した製品"),
+             ("参照した海外ソース", len(domains), "サイト", "", "海外ソース"),
+             ("技適を確認", checked, "本", u(GITEKI_PATH), "技適を確認"),
+             ("日本上陸を見届けた", LANDED_AFTER[0], "本", u("jpn.html"), "日本上陸")]
+    # スマホでは案内板と同じパタパタ表示の数字にする(2027-01-01 本人「ちょっとかっこつけたい」)。PC は1行のまま
+    width = max(len(str(x[1])) for x in items)
     parts = []
-    for label, n, unit, href in items:
+    for label, n, unit, href, short in items:
         if not n:
             continue
-        inner = f'{label} <b>{n}</b>{unit}'
+        pad = '<i class="fl fl-0" aria-hidden="true"></i>' * (width - len(str(n)))
+        digits = "".join(f'<i class="fl">{d}</i>' for d in str(n))
+        inner = (f'<span class="ts-l">{label} </span><b>{pad}{digits}</b><span class="ts-u">{unit}</span>'
+                 f'<span class="ts-s" aria-hidden="true">{short}</span>')
         parts.append(f'<a class="ts-i" href="{href}">{inner}</a>' if href else f'<span class="ts-i">{inner}</span>')
     if not parts:
         return ""
     return ('<p class="terminal-stats"><span class="ts-k">TERMINAL STATS</span>'
-            + '<span class="ts-d" aria-hidden="true">/</span>'.join(parts) + '</p>')
+            + '<span class="ts-d" aria-hidden="true">/</span>'.join(parts) + '</p>' + STATS_JS)
 
 
 def render_index(site: dict, posts: list[dict], page: int = 1, total_pages: int = 1,
@@ -4417,6 +4435,24 @@ img{max-width:100%}
 @media (hover:hover) and (pointer:fine){.terminal-stats a.ts-i:hover b{color:var(--accent)}}
 .terminal-stats b{font:600 13px/1 var(--mono);color:var(--ink);margin:0 2px 0 3px}
 .terminal-stats .ts-d{color:var(--rule-2)}
+.terminal-stats .fl{font-style:normal}
+.terminal-stats .fl-0,.terminal-stats .ts-s{display:none}
+@media (max-width:640px){
+  .terminal-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:start;gap:9px 8px;margin-top:16px}
+  .terminal-stats .ts-k{grid-column:1/-1;display:flex;align-items:center;gap:10px;margin:0}
+  .terminal-stats .ts-k::after{content:"";flex:1;height:1px;background:var(--rule-2)}
+  .terminal-stats .ts-d,.terminal-stats .ts-l,.terminal-stats .ts-u{display:none}
+  .terminal-stats .ts-i{display:flex;flex-direction:column;gap:6px;min-width:0}
+  .terminal-stats b{display:flex;gap:2px;margin:0;font-size:18px;perspective:160px}
+  .terminal-stats .fl{position:relative;display:flex;align-items:center;justify-content:center;
+    flex:0 1 23px;height:32px;border-radius:3px;color:#f3f5f8;
+    background:linear-gradient(#262c4c 50%,#171b34 50%);box-shadow:0 1px 2px rgba(20,23,46,.35)}
+  .terminal-stats .fl::after{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:#0b0d1c}
+  .terminal-stats .ts-s{display:block;font-size:11px;line-height:1.3;color:var(--ink-2);white-space:nowrap}
+  .terminal-stats a .ts-s::after{content:" →";color:var(--accent);font-family:var(--mono)}
+  .terminal-stats .flip{animation:ts-flip .075s ease-out}
+}
+@keyframes ts-flip{from{transform:rotateX(-70deg)}to{transform:none}}
 /* スマホだけの「今日の新着」(today_strip)。PC は出さない(2026-11-14 本人) */
 /* スマホの TOP は「よく読まれている記事」を案内板(日本上陸の入口まで)のすぐ下へ。PC は今の並び(2026-11-14 本人) */
 @media (max-width:767px){
