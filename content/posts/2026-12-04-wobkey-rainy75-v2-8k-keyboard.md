@@ -65,7 +65,7 @@ faq:
   a: V2は総務省のデータベースで確認できませんでした。型番が公開されておらず、取得していないと断定するものではありません。国内向けのMakuake版が出る際に確認が要ります。
 - q: いつ届きますか
   a: Kickstarterの予定は2027年1月（99〜115ドルの枠）と2月です。クラウドファンディングの納期は予定で、遅れることがあります。
-modified: 2026-12-18
+modified: 2027-01-02
 videos_after:
   - id: UCCsulLH7Pw
     title: "Wobkey Rainy 75 V2 (Unboxing and Early Review)"
@@ -79,6 +79,18 @@ videos_after:
     published: 2026-12-06
     added: 2026-12-18
     note: "日本語の YouTuber による実機のレビュー"
+  - id: 2Bs8GqsxSek
+    title: "Rainy75 V2: A Fan Favourite - With All the Fixin’s (or nearly…)"
+    channel: "Jake Reeves"
+    published: 2026-11-22
+    added: 2027-01-02
+    note: "個人の YouTuber による Rainy75 V2 のレビュー（英語）"
+  - id: s2qZDU0NWgc
+    title: "Worth the wait? - Wobkey Rainy75 V2"
+    channel: "Lunatix Studio"
+    published: 2026-11-12
+    added: 2027-01-02
+    note: "個人の YouTuber による Rainy75 V2 のレビュー（英語）"
 ---
 
 WOBKEYのアルミ製75%メカニカルキーボード「Rainy 75」の後継、**Rainy 75 V2**がKickstarterで募集中だ。2026年12月4日午前4時台（JST）の時点で調達額は647,066ドル、支援者4,069人、目標は1万ドル。締切は2027年1月6日。**まだ製品ではなく、出資は購入ではない**。納期は予定で、遅れや仕様変更がありうる。
