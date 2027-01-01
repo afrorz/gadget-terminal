@@ -608,9 +608,13 @@ def is_landed(p: dict) -> bool:
 LANDED_AFTER = [0]
 
 
+def is_landed_after(p: dict) -> bool:
+    """記事を出したあとで日本上陸が確認できたか(出した日までに買えた物は含めない)。"""
+    return is_landed(p) and str((p.get("japan") or {}).get("checked") or "") > str(p["date"])
+
+
 def count_landed_after(posts: list[dict]) -> int:
-    return sum(1 for p in posts
-               if is_landed(p) and str((p.get("japan") or {}).get("checked") or "") > str(p["date"]))
+    return sum(1 for p in posts if is_landed_after(p))
 
 
 def alert_form(s: dict, p: dict) -> str:
@@ -2687,7 +2691,8 @@ def connections_section(posts: list[dict]) -> str:
     数字を大きく、中身(商品の写真・テーマの名前)を見せる。
     """
     feats = [f for f in FEATURES_FOR_HINT if f.get("slug") != GITEKI_FEATURE_SLUG]
-    landed = sorted((p for p in posts if is_landed(p)),
+    # 「あとから日本に来た物」なので、上の実績(TERMINAL STATS)と同じ数え方にする(2027-01-01 本人)
+    landed = sorted((p for p in posts if is_landed_after(p)),
                     key=lambda p: str((p.get("japan") or {}).get("checked") or p["date"]), reverse=True)
 
     def th(url: str) -> str:
