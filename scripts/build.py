@@ -1097,7 +1097,7 @@ def header(site: dict) -> str:
     <a class="brand" href="{u("/")}">
       <span class="brand-name">{html.escape(s['title'])}</span><span class="caret" aria-hidden="true"></span>
     </a>
-    <nav class="nav">{cats}<a href="{u("topic/")}" class="nav-item nav-tp"><span class="nav-code">TPC</span><span class="nav-label">話題</span></a><a href="{u("features.html")}" class="nav-item nav-ft"><span class="nav-code">FTR</span><span class="nav-label">特集</span></a><a href="{u("jpn.html")}" class="nav-item nav-jp"><span class="nav-code">JPN</span><span class="nav-label">日本上陸</span></a></nav>
+    <nav class="nav">{cats}<a href="{u("topic/")}" class="nav-item nav-tp"><span class="nav-code">TPC</span><span class="nav-label">テーマ</span></a><a href="{u("features.html")}" class="nav-item nav-ft"><span class="nav-code">FTR</span><span class="nav-label">特集</span></a><a href="{u("jpn.html")}" class="nav-item nav-jp"><span class="nav-code">JPN</span><span class="nav-label">日本上陸</span></a></nav>
     <span class="head-tools"><button type="button" class="theme-toggle" data-theme-toggle aria-label="ダーク／ライト表示を切り替え">
       <span class="tt-ic tt-ic-moon" aria-hidden="true">☾</span><span class="tt-ic tt-ic-sun" aria-hidden="true">☀</span>
     </button></span>
@@ -1176,7 +1176,7 @@ def footer(site: dict) -> str:
     </div>
     <div class="foot-cols">
       <div class="foot-navs"><nav class="foot-site" aria-label="サイトメニュー">
-        <a href="{u("features.html")}">特集</a><a href="{u("topic/")}">話題から探す</a><a href="{u(GITEKI_PATH)}">技適一覧</a><a href="{u("jpn.html")}">日本上陸</a></nav>
+        <a href="{u("features.html")}">特集</a><a href="{u("topic/")}">テーマから探す</a><a href="{u(GITEKI_PATH)}">技適一覧</a><a href="{u("jpn.html")}">日本上陸</a></nav>
       <p class="foot-meta"><a href="{u("about.html")}">運営・免責</a><a href="{u("privacy.html")}">プライバシー</a><a href="{u("media.html")}">メーカー・広報の方へ</a><a href="mailto:{s.get('contact_email','')}">お問い合わせ</a>
       </p></div>
       <p class="foot-sister">姉妹サイト<a href="https://cozydesk.gadgetterminal.com/">Cozy Desk</a><a href="https://charge.gadgetterminal.com/">充電沼</a><a href="https://wearable.gadgetterminal.com/">Wearable Mania</a><a href="https://en.gadgetterminal.com/" hreflang="en">Gadget Terminal EN（英語圏向け）</a></p>
@@ -1270,7 +1270,7 @@ def bold_em(text) -> str:
 
 
 def card_tags(p: dict) -> str:
-    """カードの下の札: 日本で買える(緑)と、その記事の話題(最大2つ)。2026-11-11 本人了承"""
+    """カードの下の札: 日本で買える(緑)と、その記事のテーマ(最大2つ)。2026-11-11 本人了承"""
     tags = [f'<a class="cd-tag" href="{u(t["path"])}">{html.escape(t["label"])}</a>' for t in topics_of(p)[:2]]
     if is_landed(p):
         tags.insert(0, f'<a class="cd-tag jp" href="{u("jpn.html")}">日本で買える</a>')
@@ -1791,7 +1791,7 @@ def pinned_feature_strip() -> str:
 # スマホだけ、開いたときに1回、左から順に数字がめくれて止まる。動きを減らす設定なら何もしない
 STATS_JS = """<script>(function(){
 if(!matchMedia("(max-width:640px)").matches||matchMedia("(prefers-reduced-motion:reduce)").matches)return;
-document.querySelectorAll(".terminal-stats .fl:not(.fl-0)").forEach(function(e,i){
+document.querySelectorAll(".terminal-stats .fl").forEach(function(e,i){
   var end=e.textContent,n=5+i;
   (function tick(){
     e.textContent=n>0?String((+end+10-n%10)%10):end;
@@ -1818,15 +1818,14 @@ def terminal_stats(posts: list[dict]) -> str:
              ("参照した海外ソース", len(domains), "サイト", "", "海外ソース"),
              ("技適を確認", checked, "本", u(GITEKI_PATH), "技適を確認"),
              ("日本上陸を見届けた", LANDED_AFTER[0], "本", u("jpn.html"), "日本上陸")]
-    # スマホでは案内板と同じパタパタ表示の数字にする(2027-01-01 本人「ちょっとかっこつけたい」)。PC は1行のまま
-    width = max(len(str(x[1])) for x in items)
+    # スマホでは案内板と同じパタパタ表示の数字にする(2027-01-01 本人「ちょっとかっこつけたい」)。PC は1行のまま。
+    # 桁が少ない数字の前に空のタイルを足すと、数字が右に寄って見える(同日 本人)。足さずに中央でそろえる
     parts = []
     for label, n, unit, href, short in items:
         if not n:
             continue
-        pad = '<i class="fl fl-0" aria-hidden="true"></i>' * (width - len(str(n)))
         digits = "".join(f'<i class="fl">{d}</i>' for d in str(n))
-        inner = (f'<span class="ts-l">{label} </span><b>{pad}{digits}</b><span class="ts-u">{unit}</span>'
+        inner = (f'<span class="ts-l">{label} </span><b>{digits}</b><span class="ts-u">{unit}</span>'
                  f'<span class="ts-s" aria-hidden="true">{short}</span>')
         parts.append(f'<a class="ts-i" href="{href}">{inner}</a>' if href else f'<span class="ts-i">{inner}</span>')
     if not parts:
@@ -2403,9 +2402,9 @@ def render_features_index(site: dict, features: list[dict]) -> str:
     )
 
 
-# ── 話題ページ・続報まとめ・週1メール(2026-11-10 本人了承) ──────────────
-# 話題ページ: 記事のタグは836種類で表記もばらばらなので、config/topics.yaml で話題ごとにまとめ、
-#   記事が min_posts 本以上ある話題だけ /topic/<slug>.html を作る(中身の薄いページを増やさない)。
+# ── テーマページ・続報まとめ・週1メール(2026-11-10 本人了承) ──────────────
+# テーマページ: 記事のタグは836種類で表記もばらばらなので、config/topics.yaml でテーマごとにまとめ、
+#   記事が min_posts 本以上あるテーマだけ /topic/<slug>.html を作る(中身の薄いページを増やさない)。
 # 続報まとめ: 同じ製品の記事が2本に分かれたら、古いほうに merged_into: <残す記事の slug> を書く。
 #   古い記事は一覧・サイトマップから外れ、ページは残す記事へ転送する(検索の評価を1本に集める)。
 #   残す記事の front matter に story: [{date, text}] を書くと「この製品の動き」が写真の上に出る。
@@ -2446,7 +2445,7 @@ def topic_links(p: dict) -> str:
         return ""
     links = "".join(f'<a href="{u(t["path"])}">{html.escape(t["label"])}<span>{len(t["posts"])}本</span></a>'
                     for t in ts)
-    return (f'<nav class="tp-links" aria-label="この記事の話題"><p class="tp-links-h">この話題の記事をもっと見る</p>'
+    return (f'<nav class="tp-links" aria-label="この記事のテーマ"><p class="tp-links-h">このテーマの記事をもっと見る</p>'
             f'{links}</nav>')
 
 
@@ -2478,7 +2477,7 @@ def render_topic(site: dict, t: dict) -> str:
         + f"""
 <main class="wrap">
   <section class="hero hero-sm cat-weird">
-    <p class="eyebrow"><a href="{u("topic/")}">TOPIC / 話題</a></p>
+    <p class="eyebrow"><a href="{u("topic/")}">TOPIC / テーマ</a></p>
     <h1 class="hero-title">{html.escape(t['label'])}</h1>
     <p class="hero-sub">{html.escape(t['desc'])}海外で発表されたものを、日本で買えるか・技適はどうかまで追っています。</p>
     <div class="tp-stats">
@@ -2489,7 +2488,7 @@ def render_topic(site: dict, t: dict) -> str:
   </section>
   {chips}
   <section class="grid">{''.join(cards)}</section>
-  <div class="tp-rel"><p class="tp-rel-h">ほかの話題</p>{others}</div>
+  <div class="tp-rel"><p class="tp-rel-h">ほかのテーマ</p>{others}</div>
 </main>
 <script>document.querySelectorAll('.tp-chip').forEach(function(b){{b.onclick=function(){{
 document.querySelectorAll('.tp-chip').forEach(function(x){{x.classList.toggle('on',x===b)}});
@@ -2505,15 +2504,15 @@ def render_topics_index(site: dict) -> str:
         f'<span>{len(t["posts"])}本・日本で買える {sum(1 for p in t["posts"] if is_landed(p))}本</span>'
         f'<small>{html.escape(t["desc"])}</small></a>' for t in TOPICS)
     return (
-        head(site, f"話題から探す — {s['title']}",
-             "携帯ゲーム機・ミニPC・電子ペーパーなど、話題ごとに海外ガジェットの記事をまとめています。", "topic/")
+        head(site, f"テーマから探す — {s['title']}",
+             "携帯ゲーム機・ミニPC・電子ペーパーなど、テーマごとに海外ガジェットの記事をまとめています。", "topic/")
         + header(site)
         + f"""
 <main class="wrap">
   <section class="hero hero-sm">
-    <p class="eyebrow">TOPIC / 話題</p>
-    <h1 class="hero-title">話題から探す</h1>
-    <p class="hero-sub">海外で発表されたガジェットの記事を、話題ごとにまとめています。それぞれ日本で買えるものだけに絞れます。</p>
+    <p class="eyebrow">TOPIC / テーマ</p>
+    <h1 class="hero-title">テーマから探す</h1>
+    <p class="hero-sub">海外で発表されたガジェットの記事を、テーマごとにまとめています。それぞれ日本で買えるものだけに絞れます。</p>
   </section>
   <section class="tp-index">{rows}</section>
 </main>"""
@@ -2604,7 +2603,7 @@ def write_weekly_data(site: dict) -> None:
 
 
 HUB_CSS = """
-/* 話題ページ・続報・週1メール(2026-11-10) */
+/* テーマページ・続報・週1メール(2026-11-10) */
 .tp-stats{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 6px}
 .tp-stat{border:1px solid var(--rule-2);border-radius:4px;padding:10px 14px;min-width:120px}
 .tp-stat b{display:block;font:700 22px/1.1 var(--disp);color:var(--ink)}
@@ -2682,10 +2681,10 @@ HUB_CSS = """
 
 
 def connections_section(posts: list[dict]) -> str:
-    """発着案内板の下段「乗り継ぎ案内」。特集・話題・日本上陸への入口(2026-11-11 本人了承)。
+    """発着案内板の下段「乗り継ぎ案内」。特集・テーマ・日本上陸への入口(2026-11-11 本人了承)。
 
     黒い箱を3つ並べた形は「かっこよくない」で没。案内板と同じ紺・等幅の字・細い線で板の中に組み込み、
-    数字を大きく、中身(商品の写真・話題の名前)を見せる。
+    数字を大きく、中身(商品の写真・テーマの名前)を見せる。
     """
     feats = [f for f in FEATURES_FOR_HINT if f.get("slug") != GITEKI_FEATURE_SLUG]
     landed = sorted((p for p in posts if is_landed(p)),
@@ -2706,9 +2705,9 @@ def connections_section(posts: list[dict]) -> str:
                     f'<span class="cx-thumbs">{"".join(th(x) for x in ft_imgs)}</span><span class="cx-go">特集を見る →</span></a>')
     if TOPICS:
         cols.append(f'<a class="cx-col" href="{u("topic/")}"><span class="cx-code"><b>TPC</b> · GATE T</span>'
-                    f'<span class="cx-row"><span class="cx-name">話題から探す<br>ジャンルでまとめ読み</span>'
-                    f'<span class="cx-num">{len(TOPICS):02d}<small>話題</small></span></span>'
-                    f'<span class="cx-list">{tp_list}</span><span class="cx-go">話題を選ぶ →</span></a>')
+                    f'<span class="cx-row"><span class="cx-name">テーマから探す<br>ジャンルでまとめ読み</span>'
+                    f'<span class="cx-num">{len(TOPICS):02d}<small>テーマ</small></span></span>'
+                    f'<span class="cx-list">{tp_list}</span><span class="cx-go">テーマを選ぶ →</span></a>')
     if landed:
         cols.append(f'<a class="cx-col" href="{u("jpn.html")}"><span class="cx-code"><b>JPN</b> · ARRIVALS</span>'
                     f'<span class="cx-row"><span class="cx-name">日本上陸<br>あとから日本に来た物</span>'
@@ -4436,14 +4435,14 @@ img{max-width:100%}
 .terminal-stats b{font:600 13px/1 var(--mono);color:var(--ink);margin:0 2px 0 3px}
 .terminal-stats .ts-d{color:var(--rule-2)}
 .terminal-stats .fl{font-style:normal}
-.terminal-stats .fl-0,.terminal-stats .ts-s{display:none}
+.terminal-stats .ts-s{display:none}
 @media (max-width:640px){
   .terminal-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:start;gap:9px 8px;margin-top:16px}
   .terminal-stats .ts-k{grid-column:1/-1;display:flex;align-items:center;gap:10px;margin:0}
   .terminal-stats .ts-k::after{content:"";flex:1;height:1px;background:var(--rule-2)}
   .terminal-stats .ts-d,.terminal-stats .ts-l,.terminal-stats .ts-u{display:none}
-  .terminal-stats .ts-i{display:flex;flex-direction:column;gap:6px;min-width:0}
-  .terminal-stats b{display:flex;gap:2px;margin:0;font-size:18px;perspective:160px}
+  .terminal-stats .ts-i{display:flex;flex-direction:column;align-items:center;gap:6px;min-width:0}
+  .terminal-stats b{display:flex;justify-content:center;width:100%;gap:2px;margin:0;font-size:18px;perspective:160px}
   .terminal-stats .fl{position:relative;display:flex;align-items:center;justify-content:center;
     flex:0 1 23px;height:32px;border-radius:3px;color:#f3f5f8;
     background:linear-gradient(#262c4c 50%,#171b34 50%);box-shadow:0 1px 2px rgba(20,23,46,.35)}
@@ -4586,7 +4585,8 @@ img{max-width:100%}
 .board-lede{margin:10px 0 10px;font-family:var(--sans);font-size:12.5px;color:var(--ink-2)}
 .board-lede b{color:#5ad19a;font-weight:600}
 .board-lede a{color:var(--ink);margin-left:8px;white-space:nowrap}
-@media (max-width:620px){.board-tab-ja{display:none}.board-tab{padding-right:4px;margin-right:6px}}
+/* スマホは2つの札を半分ずつの同じ幅にする(2027-01-01 本人「左右の幅は揃えたい」) */
+@media (max-width:620px){.board-tab-ja{display:none}.board-title{gap:0}.board-tab{flex:1 1 0;min-width:0;justify-content:center;padding-right:0;padding-left:0;margin-right:0}}
 /* 製品名の下の「何の製品か」。広い画面は題名の列(ENTRY)があるので出さない */
 .b-key b{font-weight:600;display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .b-what{display:none;font-weight:400;font-size:11px;color:var(--ink-2);line-height:1.45;
@@ -5630,7 +5630,7 @@ def main() -> int:
         (PUBLIC / "topic" / "index.html").write_text(render_topics_index(site), encoding="utf-8")
         for t in TOPICS:
             (PUBLIC / t["path"]).write_text(render_topic(site, t), encoding="utf-8")
-        print(f"■ 話題ページ {len(TOPICS)}本 (" + "・".join(f"{t['label']}{len(t['posts'])}" for t in TOPICS) + ")")
+        print(f"■ テーマページ {len(TOPICS)}本 (" + "・".join(f"{t['label']}{len(t['posts'])}" for t in TOPICS) + ")")
     write_weekly_data(site)
     for key, cat in site["categories"].items():
         (PUBLIC / "category" / f"{cat['slug']}.html").write_text(
