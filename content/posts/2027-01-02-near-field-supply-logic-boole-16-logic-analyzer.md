@@ -31,13 +31,13 @@ alternatives:
     merchant: rakuten
     image: "https://thumbnail.image.rakuten.co.jp/@0_mall/marutsuelec/cabinet/04881820/85_1/99620.jpg"
 images:
-  - url: "https://nearfieldsupply.com/img/lb16/hero.webp"
-    caption: 基板の全体像（公式のレンダリング）。左に16チャンネルを2つに分けた8ピンのコネクター、中央上にFPGA、右にUSB-C
-  - url: "https://nearfieldsupply.com/img/lb16/photo_inputs.webp"
-    caption: 入力部の実物写真。A0〜A7とB0〜B7の入力、「INPUTS ±25 V MAX・NOT ISOLATED」の表記が読める
-  - url: "https://nearfieldsupply.com/img/lb16/pi_front.webp"
-    caption: Raspberry Pi に載せた構成（公式のレンダリング）。ケーブルはUSB 3.0の接続
-credit: Near Field Supply 公式サイト
+  - url: "https://raw.githubusercontent.com/mgwalkerjr95/logic-boole-16/a1fc79b170237d13c41d6b19ef0239f46b548336/boards/v1.0.1/docs/datasheet/img/hero.jpg"
+    caption: 基板の全体像（公式のレンダリング）。手前に16チャンネルを2つに分けたコネクター、中央にFPGA、右にUSB-C、奥にRaspberry Pi用のピン
+  - url: "https://raw.githubusercontent.com/mgwalkerjr95/logic-boole-16/a1fc79b170237d13c41d6b19ef0239f46b548336/docs/images/board_photo.jpg"
+    caption: 実物の基板を真上から撮った写真。A0〜A7とB0〜B7の入力、「INPUTS ±25 V MAX・NOT ISOLATED」の表記が読める
+  - url: "https://raw.githubusercontent.com/mgwalkerjr95/logic-boole-16/a1fc79b170237d13c41d6b19ef0239f46b548336/docs/images/on_pi_photo.jpg"
+    caption: Raspberry Pi に載せた実物。手のひらに収まる大きさ
+credit: Near Field Supply 公式 GitHub
 sources:
   - title: "Logic Boole 16（Near Field Supply 公式）"
     url: https://nearfieldsupply.com/boards/logic-boole-16/
