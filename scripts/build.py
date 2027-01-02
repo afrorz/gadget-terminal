@@ -315,6 +315,8 @@ def parse_post(path: Path) -> dict | None:
         seen_url.add(url)
         imgs.append({"url": url,
                      "caption": str(it.get("caption") or "").strip(),
+                     "pair": str(it.get("pair") or "").strip(),
+                     "section": str(it.get("section") or "").strip(),
                      "credit": str(it.get("credit") or meta.get("credit")
                                    or meta.get("thumbnail_credit") or "").strip()})
     if not imgs and meta.get("thumbnail"):
@@ -334,7 +336,8 @@ def parse_post(path: Path) -> dict | None:
                           "poster": f[:-4] + ".jpg" if (CLIPS / (f[:-4] + ".jpg")).exists() else "",
                           "caption": str(it.get("caption") or "").strip(),
                           "credit": str(it.get("credit") or "").strip(),
-                          "source": str(it.get("source") or "").strip()})
+                          "source": str(it.get("source") or "").strip(),
+                          "pair": str(it.get("pair") or "").strip()})
     meta["clips"] = clips
     # 検索結果の説明文・RSS・構造化データに使う。本文の書き出しは「日本から見ると」の
     # 注意書きを含みやすいので、要点を書いた kicker を優先する(2026-09-30)。
@@ -886,11 +889,14 @@ def japan_section(s: dict, p: dict) -> tuple[str, bool]:
     time_html = (f'<time datetime="{html.escape(checked)}">{checked.replace("-", ".")} 確認</time>'
                  if checked else "")
     list_html = f'<ul>{"".join(rows)}</ul>' if rows else ""
+    # 公開した日までに確かめた物は続報ではないので、断り書きを出さない(2027-01-02)
+    followup = ('<p class="jp-note">この枠は公開後の続報です。本文は公開時点の情報のまま残しています。</p>'
+                if checked > str(p["date"]) else "")
     return (f'<aside class="jp-update"><p class="jp-head"><span class="jp-badge">日本上陸</span>'
             f'<span class="jp-status">{html.escape(status)}</span>{time_html}</p>'
             f'<p class="jp-summary">{html.escape(str(j.get("summary") or ""))}</p>'
             f'{list_html}{src_html}'
-            f'<p class="jp-note">この枠は公開後の続報です。本文は公開時点の情報のまま残しています。</p>'
+            f'{followup}'
             f'</aside>', has_aff)
 
 
@@ -3314,10 +3320,44 @@ def render_post(site: dict, p: dict, others: list[dict]) -> str:
                       f'<img src="{fallback}" '
                       f'alt="{html.escape(p["title"])}" width="1200" height="675"></figure>')
     # 本文中に差し込むメディア。動くものが最も価値が高いので動画を先に、写真(2枚目以降)を続ける。
-    clip_html = [inline_clip(c, p["title"]) for c in p.get("clips") or []]
-    media = inline_videos + clip_html + [inline_photo(im, p["title"]) for im in imgs[1:]]
+    # clips の pair に images の url を書くと、その写真の位置で「動画が左・写真が右」の1組にする。
+    # 大きく見せたくない写真(ヒゲの剃る前・剃ったあと)用。スマホでも左右のまま(2027-01-02 本人)
+    clips = p.get("clips") or []
+    pairs = {c["pair"]: c for c in clips if c["pair"] in {im["url"] for im in imgs[1:]}}
+    # pair に別の動画の file を書くと、動画どうしを正方形で左右に並べる(縦・正方形の動画の黒い余白もなくなる)
+    by_file = {c["file"]: c for c in clips}
+    right = {c["pair"] for c in clips if c["pair"] in by_file}
+    clip_html = [f'<div class="inline-pair is-square">{inline_clip(c, p["title"])}'
+                 f'{inline_clip(by_file[c["pair"]], p["title"])}</div>' if c["pair"] in by_file
+                 else inline_clip(c, p["title"])
+                 for c in clips if c["pair"] not in pairs and c["file"] not in right]
+    # images の pair に別の写真の url を書くと、写真どうしを正方形で左右に並べる
+    by_url = {im["url"]: im for im in imgs[1:]}
+    right_im = {im["pair"] for im in imgs[1:] if im.get("pair") in by_url}
+    # images の section に見出しの文を書くと、上からの順番ではなく、その章の終わりに置く
+    photo_html, placed = [], []
+    for im in imgs[1:]:
+        if im["url"] in right_im:
+            continue
+        shot = inline_photo(im, p["title"])
+        if im["url"] in pairs:
+            shot = f'<div class="inline-pair">{inline_clip(pairs[im["url"]], p["title"])}{shot}</div>'
+        elif im.get("pair") in by_url:
+            shot = (f'<div class="inline-pair is-square">{shot}'
+                    f'{inline_photo(by_url[im["pair"]], p["title"])}</div>')
+        m = re.search(rf"<h2[^>]*>\s*{re.escape(html.escape(im['section']))}\s*</h2>", p["body_html"]) if im.get("section") else None
+        if m:
+            placed.append((m.group(0), shot))
+        else:
+            photo_html.append(shot)
+    media = inline_videos + clip_html + photo_html
     body_with_media = insert_inline_media(p["body_html"], media)
-    if clip_html:
+    for h2_tag, shot in placed:
+        at = body_with_media.index(h2_tag) + len(h2_tag)
+        nxt = re.search(r'(?:<div class="inline-media[^>]*>|<h2[\s>])', body_with_media[at:])
+        at = at + nxt.start() if nxt else len(body_with_media)
+        body_with_media = body_with_media[:at] + _media_group([shot]) + body_with_media[at:]
+    if clips:
         body_with_media += CLIP_JS
     alert_html = alert_form(s, p)
     body_with_media = style_japan_section(body_with_media, p, bool(alert_html))
@@ -4664,6 +4704,11 @@ img{max-width:100%}
 .inline-media{margin:28px 0}
 .inline-media-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start}
 .inline-media .embed{margin:0}
+/* 動画と写真の1組(clips の pair)。高さをそろえて左右に並べる */
+.inline-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.inline-pair .inline-clip video,.inline-pair .inline-shot>img{aspect-ratio:10/9;object-fit:cover}
+.inline-pair.is-square .inline-clip video,.inline-pair.is-square .inline-shot>img{aspect-ratio:1/1}
+@media (max-width:520px){.inline-pair{gap:8px}.inline-pair .inline-shot figcaption{padding:8px 9px 9px;font-size:12px;line-height:1.6}}
 /* 本文の写真(2026-11-23 本人の方針。記事の最初の写真と同じ): 枠の幅いっぱい。高さは正方形(=枠の幅)まで、
    景色の写真(data/img_fit.json)は 3:2 まで、はみ出す上下は切る。余白切り・細長い物は crop_wrap の箱で出す */
 .inline-shot{margin:0;background:var(--surface);border:1px solid var(--rule);border-radius:6px;overflow:hidden;
